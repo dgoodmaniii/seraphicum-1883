@@ -4,3 +4,32 @@ officium-defunctorum | Officium Defunctorum (appendix, c-pages)
 officium-s-mariae-in-sabbato | Officium S. Mariae in Sabbato 'circa finem Breviarii' (appendix)
 suffragia-sanctorum | Suffragia/Commemorationes communes in Psalterio post Vesperas Sabbati (~p.122)
 commemoratio-de-cruce-tp | Commemoratio de Cruce tempore paschali, Feria ii post Oct. Paschae (~p.508)
+psalterium-initium | beginning of Psalterium (modus inchoandi, Pater noster etc.) p.1
+officium-parvum-bmv | Officium parvum B. Mariae, circa finem Breviarii
+dominica-i-adventus | Dominica I Adventus (Proprium de Tempore start)
+dominica-i-adventus-r3 | iii. Responsorium Dom. I Adv. (Gloria Patri model)
+antiphonae-finales-bmv | Antiphonae B. Mariae in fine Completorii (Psalterium)
+rg-de-versibus | Rubr. gen. De Versibus
+rg-de-responsoriis | Rubr. gen. De Responsoriis
+rg-de-absolutionibus-et-benedictionibus | Rubr. gen. De Absolutionibus et Benedictionibus
+rg-de-antiphonis | Rubr. gen. De Antiphonis
+completorium-psalterii | Completorium in fine Psalterii
+invitatorium-venite | Psalm Venite in principio Psalterii (Invitatorium ordo)
+rubrica-mensis-augusti | Rubrica mensis Augusti (Proprium de Tempore, Dom. i Aug.)
+absolutiones-benedictiones | Absolutiones et Benedictiones 'in principio Brev. ante Psalt.' (before Psalterium)
+prima-psalterii | Ad Primam in Psalterio (Resp. breve ordering)
+rubrica-sabbato-in-albis | Rubrica in Sabbato in Albis (Resp. brevia T.P.)
+commemoratio-de-cruce | Commem. de Cruce in Psalt. post Laudes Feriae ii
+rubricae-circa-finem | propriae Rubricae circa finem Breviarii (Off. parvum BMV, Defunct., Ps. Poenit., Litaniae, Ps. Graduales) — maybe link several
+tabula-occurrentiae-6 | 'post Tab. Occurr. num. 6' (Rubr. gen.) — find Tabula Occurrentiae
+tabula-occurrentiae-1 | 'post Tab. Occurr. num. 1'
+decretum-ministri-generalis | 'Decr. Rmi P. Min. Gen. ad calcem Rubricarum' (end of Rubricae peculiares)
+tabula-concurrentiae-1 | 'post Tab. Concurr. num. 1'
+tabella-festorum-dupl-i-classis | 'Tabellae Breviarii Romani Festorum duplicium primae classis'
+rubrica-fer-v-hebd-iv-sept | Rubrica Feriae V. Hebd. IV. Septembris (anticipatio Ester)
+rubrica-fer-v-hebd-iv-oct | Rubrica Feriae V. Hebd. IV. Octobris (anticipatio Machabaeorum)
+orationes-pro-defunctis
+litaniae-trium-ordinum
+tabula-occurrentiae-8
+tabula-occurrentiae
+tabula-concurrentiae

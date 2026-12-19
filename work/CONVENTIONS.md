@@ -31,3 +31,8 @@ Markup:
 - Forward-ref ids: `p<page>-<slug>` (target page in id). Before writing page N, grep `#p<N>-` across pages and place `<a id>` anchors at the referred item.
 - Ids without known page: listed in work/todo-refs.txt.
 - Rubricæ generales titles: ids `rg-<slug of title>` e.g. rg-de-officio-duplici, rg-de-translatione-festorum; Rubricæ peculiares `rp-<slug>`.
+- Paragraph anchors in Rubricæ generales: links may target `rg-<slug>-N` (paragraph N of that title);
+  at assembly a script adds `<a id="rg-<slug>-N">` to every numbered paragraph inside each rg section
+  (paragraph 1 = the section's first paragraph). Manually added ones must not be duplicated.
+- Rubricæ peculiares paragraphs are numbered continuously; each gets `<a id="rp-N"></a>`; "num. N" links to #rp-N.
+- Section headings "Ad Tit. X. ... Num. n." are `####` with id `rp-ad-tit-<roman>[-num-n]` and link to the rg paragraph.
