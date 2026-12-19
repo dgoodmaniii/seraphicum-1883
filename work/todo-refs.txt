@@ -33,3 +33,5 @@ litaniae-trium-ordinum
 tabula-occurrentiae-8
 tabula-occurrentiae
 tabula-concurrentiae
+preces-feriales-laudes
+psalterium-vesperae
