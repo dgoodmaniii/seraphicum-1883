@@ -5,8 +5,6 @@ officium-s-mariae-in-sabbato | Officium S. Mariae in Sabbato 'circa finem Brevia
 commemoratio-de-cruce-tp | Commemoratio de Cruce tempore paschali, Feria ii post Oct. Paschae (~p.508)
 psalterium-initium | beginning of Psalterium (modus inchoandi, Pater noster etc.) p.1
 officium-parvum-bmv | Officium parvum B. Mariae, circa finem Breviarii
-dominica-i-adventus | Dominica I Adventus (Proprium de Tempore start)
-dominica-i-adventus-r3 | iii. Responsorium Dom. I Adv. (Gloria Patri model)
 rg-de-versibus | Rubr. gen. De Versibus
 rg-de-responsoriis | Rubr. gen. De Responsoriis
 rg-de-absolutionibus-et-benedictionibus | Rubr. gen. De Absolutionibus et Benedictionibus
