@@ -36,3 +36,4 @@ Markup:
   (paragraph 1 = the section's first paragraph). Manually added ones must not be duplicated.
 - Rubricæ peculiares paragraphs are numbered continuously; each gets `<a id="rp-N"></a>`; "num. N" links to #rp-N.
 - Section headings "Ad Tit. X. ... Num. n." are `####` with id `rp-ad-tit-<roman>[-num-n]` and link to the rg paragraph.
+- Page order: some leaves are scanned out of printed order (see page-order.txt). Assemble by printed page number, not pdf number.

@@ -1,0 +1,5 @@
+# Leaves bound/scanned out of printed order. Final assembly must order pages
+# by printed page number (the pg-N anchor), not by pdf number.
+# pdf file(s) | printed pages | note
+0258-0259 | pp. 153-154 | scanned before pp. 151-152
+0260-0261 | pp. 151-152 | scanned after pp. 153-154 (Dom. III Adventus, Matins, Lectio i-vii)
