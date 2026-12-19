@@ -7,9 +7,9 @@ Renders at 200dpi gray: $SCRATCH/r/a-NNNN.png, b-NNNN.png (regenerate with pdfto
 One file per pdf page: work/pages/GGGG.md. First line: `<!-- pdf GGGG = p. X -->`.
 Read manually (never the OCR layer). Left column then right column.
 
-Structure (from running heads; book page = G-108 in main body):
+Structure (from running heads; book page = G-107 at start of main body — G108 = p. 1, G109 = p. 2; verify offset periodically):
 - Front matter: G7-G107, pp. I-XCIX (roman upper). G12 = p. III?
-- Psalterium: p.1 (G109) - p.131 (~G239)
+- Psalterium: p.1 (G108) - p.131 (~G239)
 - Proprium de Tempore: ~p.132 - p.835 (G940). NB scan order of pp.150-155 is 150,153,154,151,152,155 (G257-262).
 - Proprium Sanctorum: p.836 (G941) - p.1656 (G1761)
 - Commune etc.: pp. ii-cxc (lower roman) G1763-G1951 (Commune, Off. Defunct., Ps. Grad., Ps. Poenit., Litaniae, Ordo Commend. Animae, Benedictio Mensae, Itinerarium, Litaniae pro nostratibus, Lit. SS. Nominis Jesu, ..., Indices)
