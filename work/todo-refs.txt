@@ -2,18 +2,15 @@ octava-s-elisabeth-in-fine-proprii | p. XXXV kalendarium Nov 19: 'ut in fine Pro
 rubrica-dom-ii-post-epiph | p. XL rg-de-dominicis n.6: 'propria Rubrica ante Dominicam i. post Epiphaniam' (rubric on Dom. ii post Epiph when Septuag. follows octave)
 officium-defunctorum | Officium Defunctorum (appendix, c-pages)
 officium-s-mariae-in-sabbato | Officium S. Mariae in Sabbato 'circa finem Breviarii' (appendix)
-suffragia-sanctorum | Suffragia/Commemorationes communes in Psalterio post Vesperas Sabbati (~p.122)
 commemoratio-de-cruce-tp | Commemoratio de Cruce tempore paschali, Feria ii post Oct. Paschae (~p.508)
 psalterium-initium | beginning of Psalterium (modus inchoandi, Pater noster etc.) p.1
 officium-parvum-bmv | Officium parvum B. Mariae, circa finem Breviarii
 dominica-i-adventus | Dominica I Adventus (Proprium de Tempore start)
 dominica-i-adventus-r3 | iii. Responsorium Dom. I Adv. (Gloria Patri model)
-antiphonae-finales-bmv | Antiphonae B. Mariae in fine Completorii (Psalterium)
 rg-de-versibus | Rubr. gen. De Versibus
 rg-de-responsoriis | Rubr. gen. De Responsoriis
 rg-de-absolutionibus-et-benedictionibus | Rubr. gen. De Absolutionibus et Benedictionibus
 rg-de-antiphonis | Rubr. gen. De Antiphonis
-completorium-psalterii | Completorium in fine Psalterii
 invitatorium-venite | Psalm Venite in principio Psalterii (Invitatorium ordo)
 rubrica-mensis-augusti | Rubrica mensis Augusti (Proprium de Tempore, Dom. i Aug.)
 absolutiones-benedictiones | Absolutiones et Benedictiones 'in principio Brev. ante Psalt.' (before Psalterium)
@@ -33,5 +30,3 @@ litaniae-trium-ordinum
 tabula-occurrentiae-8
 tabula-occurrentiae
 tabula-concurrentiae
-preces-feriales-laudes
-psalterium-vesperae
