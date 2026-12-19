@@ -1,0 +1,6 @@
+octava-s-elisabeth-in-fine-proprii | p. XXXV kalendarium Nov 19: 'ut in fine Proprii Sanctorum' -> Octava S. Elisabeth for Moniales III Ord, end of Proprium Sanctorum
+rubrica-dom-ii-post-epiph | p. XL rg-de-dominicis n.6: 'propria Rubrica ante Dominicam i. post Epiphaniam' (rubric on Dom. ii post Epiph when Septuag. follows octave)
+officium-defunctorum | Officium Defunctorum (appendix, c-pages)
+officium-s-mariae-in-sabbato | Officium S. Mariae in Sabbato 'circa finem Breviarii' (appendix)
+suffragia-sanctorum | Suffragia/Commemorationes communes in Psalterio post Vesperas Sabbati (~p.122)
+commemoratio-de-cruce-tp | Commemoratio de Cruce tempore paschali, Feria ii post Oct. Paschae (~p.508)
