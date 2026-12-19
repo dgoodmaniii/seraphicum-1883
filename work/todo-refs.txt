@@ -29,7 +29,6 @@ tabula-occurrentiae-8
 tabula-occurrentiae
 tabula-concurrentiae
 commune-apostolorum-i-vesperae | Commune Apostolorum, i. Vesperæ (Dixit Dominus cum reliquis), p. i of Commune; referenced p.172
-capitulum-ipsi-peribunt
 commune-unius-martyris
 hymnus-invicte-martyr
 hymnus-deus-tuorum-militum
@@ -41,4 +40,4 @@ commune-confessoris-pontificis
 commune-confessoris-non-pontificis
 festa-bmv-per-annum
 commune-apostolorum-ii-vesperae
-epiphania-i-vesperae
+psalmi-poenitentiales | Septem Psalmi Poenitentiales, in fine Breviarii
