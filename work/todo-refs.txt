@@ -43,4 +43,3 @@ commune-apostolorum-ii-vesperae
 psalmi-poenitentiales | Septem Psalmi Poenitentiales, in fine Breviarii
 psalmi-graduales | Psalmi Graduales, in fine Breviarii
 feria-v-in-coena-domini-vesperae | Vesperae Feriae v in Coena Domini p.468
-dominica-in-palmis-oratio | Palm Sunday oratio Omnipotens p.447
