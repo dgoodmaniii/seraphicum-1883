@@ -41,3 +41,4 @@ commune-confessoris-non-pontificis
 festa-bmv-per-annum
 commune-apostolorum-ii-vesperae
 psalmi-poenitentiales | Septem Psalmi Poenitentiales, in fine Breviarii
+psalmi-graduales | Psalmi Graduales, in fine Breviarii
