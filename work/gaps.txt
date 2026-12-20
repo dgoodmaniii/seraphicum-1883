@@ -1,0 +1,3 @@
+Source-scan defects
+- brev_01.pdf: pp. 420-421 (one leaf, De Pretiosissimo Sanguine, I Noct.) wanting; pdf 526 = p. 419, pdf 527 = p. 422.
+  From pdf 527 onward: book page = pdf - 105.
