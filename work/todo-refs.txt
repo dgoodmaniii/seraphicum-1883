@@ -42,5 +42,4 @@ festa-bmv-per-annum
 commune-apostolorum-ii-vesperae
 psalmi-poenitentiales | Septem Psalmi Poenitentiales, in fine Breviarii
 psalmi-graduales | Psalmi Graduales, in fine Breviarii
-dominica-v-post-pascha-capitulum | p. 545
-dominica-v-post-pascha-oratio | p. 545
+litaniae-sanctorum | Litaniae Sanctorum, in fine Breviarii
