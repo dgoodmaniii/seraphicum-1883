@@ -46,3 +46,19 @@ litaniae-sanctorum | Litaniae Sanctorum, in fine Breviarii
 commune-virginum-i-nocturno | Com. Virginum i Noct. p. lxxxvii
 commune-virginum-iii-nocturno | Com. Virginum iii Noct. p. xcii
 dominica-i-augusti-oratio | Oratio of Sabbato ante Dom. i Augusti "ut infra" (p. 693)
+commune-plurimorum-martyrum-ad-tertiam | R. br. Laetamini / V. Exultent, Commune p. l (from p. 841)
+commune-plurimorum-martyrum-ad-sextam | R. br. Exultent / V. Justi, Commune p. li (from p. 841)
+commune-plurimorum-martyrum-ad-nonam | R. br. Justi autem / V. Exultabunt, Commune p. li (from p. 841)
+commune-apostolorum-ad-tertiam | R. br. In omnem / V. Constitues, Commune p. xii (from p. 845)
+commune-apostolorum-ad-sextam | R. br. Constitues / V. Nimis, Commune p. xii (from p. 845)
+commune-apostolorum-ad-nonam | R. br. Nimis honorati, Commune p. xii
+commune-virginum | Commune Virginum, p. xxxiv (from p. 846)
+commune-non-virginum-iii-nocturno | Commune non Virginum, iii Noct., Homilia Simile est regnum caelorum thesauro, p. ci (from p. 847)
+hymnus-iste-confessor | Hymnus Iste Confessor (Commune Conf.), 'Meruit supremos' variant (from p. 849)
+commune-doctorum-ad-magnificat | Ant. O Doctor optime, Commune Doctorum (from p. 849)
+commune-confessoris-pontificis-i-nocturno | Lectiones Fidelis sermo, Commune Conf. Pont. i Noct., p. lvi (from p. 850)
+commune-doctorum-iii-nocturno | Homilia Vos estis sal terrae, Commune Doctorum i. loco, p. lxvii (from p. 851)
+commune-abbatum | Commune Abbatum (Ant. Euge serve bone), ~p. lxxviii (from p. 851)
+commune-abbatum-oratio | Oratio Intercessio, Commune Abbatum p. lxxviii (from p. 851)
+commune-confessoris-non-pontificis-iii-nocturno-ii | Homilia Ven. Bedae Nolite timere pusillus grex, Comm. Conf. non Pont. secundo loco, p. lxxxi (from p. 853)
+commune-confessoris-pontificis-iii-nocturno | Homilia Homo peregre, Comm. Conf. Pont. iii Noct., p. lxi (from p. 854)
