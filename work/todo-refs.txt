@@ -48,3 +48,5 @@ commune-virginum-iii-nocturno | Com. Virginum iii Noct. p. xcii
 dominica-iii-post-pentecosten-oratio | Protector in te, after last week of November lessons
 dominica-iii-post-pentecosten-homilia | Hom. Dom. iii post Pent. at end of Proprium de Tempore
 dominica-iv-post-pentecosten-oratio | Oratio Dom. iv post Pent. at end of Proprium de Tempore
+dominica-iv-post-pentecosten-homilia | Hom. Dom. iv post Pent. at end of Proprium de Tempore
+dominica-i-augusti-oratio | Oratio of Sabbato ante Dom. i Augusti "ut infra" (p. 693)
