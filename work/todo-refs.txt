@@ -72,7 +72,7 @@ commune-unius-martyris-iii-nocturno-ii | Homilia Si quis vult post me venire, Co
 commune-confessoris-non-pontificis-i-nocturno-ii | Lectiones Beatus vir, Comm. Conf. non Pont. i Noct. ii. loco (from p. 891)
 commune-confessoris-non-pontificis-iii-nocturno | Homilia Sint lumbi, Comm. Conf. non Pont., p. lxxvi (from p. 893)
 commune-apostolorum-i-nocturno | Lectiones Sic nos existimet, Comm. Apost. i Noct., p. vi (from p. 895)
-commune-confessoris-non-pontificis-lectiones-justus | Lectiones Justus, Comm. Conf. non Pont., p. lxxii (from p. 897; may be same as i-nocturno-ii)
+commune-confessoris-non-pontificis-i-nocturno | Lectiones Justus si morte, Comm. Conf. non Pont. i. Noct. (i. loco), p. lxxii (from pp. 897, 1001)
 commune-abbatum-iii-nocturno-ii | Homilia Confiteor tibi Pater, Comm. Abb. ii. loco, p. lxxxii (from p. 909)
 commune-plurimorum-martyrum-i-nocturno | Lectiones Fratres, Debitores, Comm. plur. Mart. i Noct., p. xliii (from p. 909)
 commune-confessoris-pontificis-matutinum | Antiph. Nocturnorum, Psalmi et VV., Comm. Conf. Pont., p. lv (from p. 914)
@@ -111,3 +111,4 @@ commune-virginum-ad-nonam | Comm. Virg. ad Nonam, ℟. br. Elegit eam, p. xcvi (
 commune-nec-virginum-nec-martyrum-laudes | Comm. nec Virg. nec Mart., Laudes antiphons (In odorem, Jam hiems, Ista est speciosa) (from p. 986)
 vigilia-s-mathiae-homilia | Homilia of Vigil of S. Mathias (from pp. 985, 988) — not in Proprium; check Commune (In Vigiliis Apostolorum?)
 commune-apostolorum-ii-nocturno-ii | Comm. Apost. ii. Noct. Lectiones Fundamenta ejus, ii. loco, p. xv (from p. 989)
+commune-confessoris-pontificis-i-nocturno-ii | Lectiones Laudemus viros gloriosos, Comm. Conf. Pont. ii. loco, p. lxiii (from p. 1034)
