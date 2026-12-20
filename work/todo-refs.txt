@@ -42,4 +42,6 @@ festa-bmv-per-annum
 commune-apostolorum-ii-vesperae
 psalmi-poenitentiales | Septem Psalmi Poenitentiales, in fine Breviarii
 psalmi-graduales | Psalmi Graduales, in fine Breviarii
-dominica-iii-in-quadragesima-oratio | Dom. iii Quadrag. Oratio Quaesumus p.392
+feria-v-in-coena-domini-vesperae | Vesperae Feriae v in Coena Domini p.468
+dominica-iv-in-quadragesima-capitulum | Dom. iv Quadrag. Capitulum Fratres, Scriptum est p.412
+dominica-iv-in-quadragesima-oratio | Dom. iv Quadrag. Oratio Concede p.412
