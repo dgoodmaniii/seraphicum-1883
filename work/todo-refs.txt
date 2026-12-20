@@ -35,7 +35,6 @@ hymnus-deus-tuorum-militum
 commune-apostolorum
 hymnus-exultet-orbis-gaudiis
 commune-plurimorum-martyrum
-lectiones-a-mileto
 commune-confessoris-pontificis
 commune-confessoris-non-pontificis
 festa-bmv-per-annum
@@ -93,3 +92,22 @@ commune-unius-martyris-iii-nocturno-iv | Homilia Nihil est opertum, Comm. unius 
 commune-doctorum-i-nocturno | Lectiones Sapientiam, Comm. Doct. i Noct., p. lxv (from p. 935)
 commune-nec-virginum-nec-martyrum | Commune nec Virg. nec Mart., p. xcviii (from p. 942)
 commune-nec-virginum-nec-martyrum-i-nocturno | Lectiones Mulierem fortem, p. xcix (from p. 942)
+commune-nec-virginum-nec-martyrum-iii-nocturno | Homilia Simile est regnum cœlorum thesauro, p. ci (from p. 944)
+hymnus-ave-maris-stella | Hymnus Ave maris stella, Festa BMV per annum p. cxxv (from p. 945)
+commune-confessoris-non-pontificis-iii-nocturno-ii | Homilia Nolite timere, Comm. Conf. non Pont. ii. loco, p. lxxxi (from p. 945)
+festa-bmv-per-annum-ad-tertiam | R. br. Specie, V. Adjuvabit, Festa BMV p. cxxxiv (from p. 949)
+festa-bmv-per-annum-ad-sextam | R. br. Adjuvabit, V. Elegit, p. cxxxv (from p. 949)
+festa-bmv-per-annum-ad-nonam | R. br. Elegit, V. Diffusa, p. cxxxv (from p. 949)
+commune-evangelistarum-iii-nocturno | Homilia Designavit Dominus, Comm. Evangelist., p. xviii (from p. 953)
+commune-virginum-matutinum | Invitatorium et Hymnus Comm. Virg. et Mart., p. lxxxvi (from p. 956)
+commune-psalmus-10 | Ps. In Domino confido, in Communi, p. xxvii (from p. 958)
+commune-psalmus-15 | Ps. Conserva me, Domine, in Communi, p. xlv (from p. 958)
+commune-virginum-iii-nocturno-ii | Homilia Accesserunt ad Jesum, Comm. Virg. ii. loco, p. xcviii (from p. 958)
+commune-abbatum-iii-nocturno | Comm. Abbatum, Hom. Ecce nos reliquimus, i. loco, lxxxii.
+commune-unius-martyris-r-domine-praevenisti | ℟. viii. Domine, prævenisti, Comm. unius Mart. iii. Noct. ii. loco, p. xxxii (from p. 976; p. 885 cites xxix)
+commune-virginum-ad-tertiam | Comm. Virg. ad Tertiam, ℟. br. Specie tua, p. xcv (from p. 986)
+commune-virginum-ad-sextam | Comm. Virg. ad Sextam, ℟. br. Adjuvabit eam, p. xcv (from p. 986)
+commune-virginum-ad-nonam | Comm. Virg. ad Nonam, ℟. br. Elegit eam, p. xcvi (from p. 986)
+commune-nec-virginum-nec-martyrum-laudes | Comm. nec Virg. nec Mart., Laudes antiphons (In odorem, Jam hiems, Ista est speciosa) (from p. 986)
+vigilia-s-mathiae-homilia | Homilia of Vigil of S. Mathias (from pp. 985, 988) — not in Proprium; check Commune (In Vigiliis Apostolorum?)
+commune-apostolorum-ii-nocturno-ii | Comm. Apost. ii. Noct. Lectiones Fundamenta ejus, ii. loco, p. xv (from p. 989)
