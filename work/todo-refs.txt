@@ -62,3 +62,7 @@ commune-abbatum | Commune Abbatum (Ant. Euge serve bone), ~p. lxxviii (from p. 8
 commune-abbatum-oratio | Oratio Intercessio, Commune Abbatum p. lxxviii (from p. 851)
 commune-confessoris-non-pontificis-iii-nocturno-ii | Homilia Ven. Bedae Nolite timere pusillus grex, Comm. Conf. non Pont. secundo loco, p. lxxxi (from p. 853)
 commune-confessoris-pontificis-iii-nocturno | Homilia Homo peregre, Comm. Conf. Pont. iii Noct., p. lxi (from p. 854)
+festa-bmv-per-annum-matutinum | Commune Festorum BMV per annum, Matutinum psalmi p. cxxvi (from p. 856)
+hymnus-o-gloriosa-virginum | Hymnus O gloriosa virginum, Festa BMV per annum p. cxxxiv (from p. 861)
+hymnus-caelestis-urbs-jerusalem | Hymnus Caelestis Urbs Jerusalem, Comm. Dedicationis Ecclesiae p. civ (from p. 864)
+hymnus-alto-ex-olympi-vertice | Hymnus Alto ex Olympi vertice, Comm. Dedicationis Ecclesiae p. cxii (from p. 868)
