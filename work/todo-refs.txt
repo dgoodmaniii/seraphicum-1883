@@ -43,3 +43,5 @@ commune-apostolorum-ii-vesperae
 psalmi-poenitentiales | Septem Psalmi Poenitentiales, in fine Breviarii
 psalmi-graduales | Psalmi Graduales, in fine Breviarii
 litaniae-sanctorum | Litaniae Sanctorum, in fine Breviarii
+commune-virginum-i-nocturno | Com. Virginum i Noct. p. lxxxvii
+commune-virginum-iii-nocturno | Com. Virginum iii Noct. p. xcii
