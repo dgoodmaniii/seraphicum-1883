@@ -123,3 +123,8 @@ commune-evangelistarum-i-nocturno | Lectiones Et factum est, Comm. Evang., p. xv
 commune-dedicationis-ecclesiae-matutinum | Psalmi trium Nocturnorum de Comm. Dedicationis Ecclesiæ, p. civ (from p. 1116)
 commune-confessoris-non-pontificis-matutinum | Psalmi trium Nocturnorum de Comm. Conf. non Pont., p. lxx (from p. 1122)
 commune-dedicationis-ecclesiae | Commune Dedicationis Ecclesiæ, p. civ (from p. 1127)
+commune-martyrum-tempore-paschali-ii-nocturno | Lectiones ii. Noct. Quibus ego vos laudibus, Comm. Mart. T.P. i. loco, p. xxxix (from p. 1152)
+commune-confessoris-non-pontificis-tempore-paschali | 'servetur Rubr. posita in Communi' for Conf. non Pont. intra Temp. Pasch. (from p. 1161, S. Paschalis); locate rubric in Commune Conf. non Pont. and anchor it
+commune-confessoris-non-pontificis-ad-tertiam | ℟. br. Amavit ℣. Os justi, Comm. Conf. non Pont. ad Tertiam, p. lxxviii (from p. 1167)
+commune-confessoris-non-pontificis-ad-sextam | ℟. br. Os justi ℣. Lex Dei, Comm. Conf. non Pont. ad Sextam, p. lxxix (from p. 1167)
+commune-confessoris-non-pontificis-ad-nonam | ℟. br. Lex Dei ℣. Justum, Comm. Conf. non Pont. ad Nonam, p. lxxix (from p. 1167)
