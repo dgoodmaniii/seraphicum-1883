@@ -132,3 +132,5 @@ commune-apostolorum-iii-nocturno-ii | Homilia Ecce nos reliquimus, Comm. Apost. 
 s-francisci-lectio-ix | ix. Lectio of S. Francisci, 4 Oct., for Translatio transferred (from p. 1188); anchor on Oct 4 ix. Lectio
 ss-cordis-jesu | (link to add) Kalendarium 0035.md line 41 "Feria VI. post Octavam Corporis Christi. Sacratissimi Cordis" -> office on p. 1202
 commune-doctorum | ensure anchor exists in Commune (used for "In medio Ecclesiæ" cue, p. 1237)
+commune-plurimorum-martyrum-iii-nocturno-iii | Attendite a fermento (iii. loco, p. lii), cited p. 1264
+commune-apostolorum-ad-tertiam / -ad-sextam / -ad-nonam / -ii-vesperae / -matutinum | anchors needed in Commune Apostolorum (cited pp. 1271-1272)
