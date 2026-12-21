@@ -139,3 +139,10 @@ commune-confessoris-pontificis-ad-sextam/-ad-nonam (lxiii) cited p. 1315
 festa-bmv-per-annum-iii-nocturno | Loquente Jesu homily (cxxxiii), cited p. 1318
 commune-confessoris-pontificis-oratio-exaudi | Oratio Exaudi, quaesumus, Comm. Conf. Pont. lxii (cited p. 1333)
 commune-apostolorum-vigilia | Homilia Hoc est praeceptum meum, In Vigilia Apostolorum, Commune p. i (cited p. 1335); also use for vigilia-s-mathiae-homilia
+DUPLICATE ANCHOR: commemoratio-s-pauli-oratio defined in both 1018.md and 1381.md — rename one at assembly
+DUPLICATE ANCHOR: hymnus-beate-pastor-petre in 1022.md and 1376.md
+commune-unius-martyris-hymnus-laudes | Hymnus Invicte Martyr unicum, Comm. unius Mart. p. xxx (cited p. 1360)
+commune-unius-martyris-ad-tertiam / -ad-sextam / -ad-nonam | short responsories Gloria et honore etc., p. xxxi (cited p. 1360)
+commune-unius-martyris-ii-vesperae | ii. Vesp. Comm. unius Mart. p. xxiv (cited p. 1361); note -ad-sextam/-ad-nonam also cited as xxiv on p. 1361 (vs xxxi for Tertia on p. 1360)
+festa-bmv-per-annum-ad-magnificat-i | Antiph. Beatam (Magnificat, i Vesp. Festa BMV) (cited p. 1368)
+festa-bmv-per-annum-oratio | Oratio Concede, Festa BMV p. cxxvi (cited p. 1368)
