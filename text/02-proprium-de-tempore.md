@@ -10855,7 +10855,7 @@ Qui me sanum fecit, \* ille mihi præcepit: Tolle grabatum tuum, et ambula in pa
 
 <span class="lettrine">H</span>ÆC autem, dilectissimi, laudatæ intelligentiæ celsitudo instruenda erat de inferioris substantiæ sacramento: ne Apostolica fides ad gloriam confitendæ in Christo Deitatis evecta, infirmitatis nostræ receptionem indignam impassibili Deo atque incongruam judicaret: et ita jam in Christo humanam crederet glorificatam esse naturam, ut nec supplicio posset áffici, nec morte dissolvi. Et ideo dicente Domino, quod oporteret eum ire Jerosolymam, et multa pati a senioribus, et Scribis, ac Principibus sacerdotum, et occídi, et tertia die resurgere: cum beatus Petrus, qui superno illustratus lumine, de ardentissima Filii Dei confessione fervebat, contumelias illusionum et crudelissimæ mortis opprobrium religioso, ut putabat, et libero fastidio respuisset; benigna a Jesu increpatione correptus, et ad cupiditatem participandæ cum eo passionis animatus est.
 
-℟. [Abscondite. 349.](#dominica-i-in-quadragesima-r9)
+℟. [Abscondite. 349.](#dominica-i-in-quadragesima-r9-hebdomada)
 
 <p class="center"><span class="rubric">Ad Benedictus, Antiph.</span></p>
 
@@ -19899,7 +19899,7 @@ Sis meta nostris cordibus,\
 Sis lacrymarum gaudium,\
 Sis dulce vitæ præmium. Amen.
 
-℣. Dominus in cœlo, alleluja. ℟. Paravit sedem suam, alleluja.
+<a id="versus-dominus-in-caelo-ascensionis"></a>℣. Dominus in cœlo, alleluja. ℟. Paravit sedem suam, alleluja.
 
 <p class="center"><span class="rubric">Ad Benedictus, Antiph.</span></p>
 
@@ -20276,7 +20276,7 @@ Videntibus illis.
 
 [Laudate Dominum, omnes gentes. 109.](01-psalterium.md#psalmus-116)
 
-<span class="rubric">Hymnus.</span> Salutis humanæ, <span class="rubric">et</span> ℣. [Dominus in cœlo. 557.](#hymnus-salutis-humanae-sator)
+<span class="rubric">Hymnus.</span> [Salutis humanæ,](#hymnus-salutis-humanae-sator) <span class="rubric">et</span> [℣. Dominus in cœlo. 557.](#versus-dominus-in-caelo-ascensionis)
 
 <p class="center"><span class="rubric">Ad Magnificat, Antiph.</span></p>
 
