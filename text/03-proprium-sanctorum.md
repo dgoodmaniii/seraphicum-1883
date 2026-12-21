@@ -18014,7 +18014,7 @@ Amen.
 
 <p class="center"><span class="rubric">Tract. 120. in Joan.</span></p>
 
-<span class="lettrine">V</span>IGILANTI verbo Evangelista usus est, ut non diceret: Latus ejus percussit, aut vulneravit, aut quid aliud, sed, aperuit: ut illic quodammodo vitæ ostium panderetur, unde sacramenta Ecclesiæ manaverunt, sine quibus ad vitam, quæ vera vita est, non intratur. Ille Sanguis qui fusus est in remissionem fusus est peccatorum. Aqua illa salutare temperat poculum, hæc et lavacrum præstat et potum. Hoc prænuntiabat quod Noe in latere arcæ ostium facere jussus est, qua intrarent animalia, quæ non erant diluvio peritura, quibus præfigurabatur Ecclesia. Propter hoc prima mulier facta est de latere viri dormientis, et appellata est vita, materque vivorum. Magnum quippe significavit bonum ante magnum prævaricationis malum. <span class="rubric">¶</span> Hic secundus Adam, inclinato capite, in cruce dormivit, ut inde formaretur et conjux, quæ de latere dormientis effluxit. O mors, unde mortui reviviscunt! Quid isto Sanguine mundius? Quid vulnere isto salubrius?
+<a id="pretiosissimi-sanguinis-homilia-vigilanti-verbo"></a><span class="lettrine">V</span>IGILANTI verbo Evangelista usus est, ut non diceret: Latus ejus percussit, aut vulneravit, aut quid aliud, sed, aperuit: ut illic quodammodo vitæ ostium panderetur, unde sacramenta Ecclesiæ manaverunt, sine quibus ad vitam, quæ vera vita est, non intratur. Ille Sanguis qui fusus est in remissionem fusus est peccatorum. Aqua illa salutare temperat poculum, hæc et lavacrum præstat et potum. Hoc prænuntiabat quod Noe in latere arcæ ostium facere jussus est, qua intrarent animalia, quæ non erant diluvio peritura, quibus præfigurabatur Ecclesia. Propter hoc prima mulier facta est de latere viri dormientis, et appellata est vita, materque vivorum. Magnum quippe significavit bonum ante magnum prævaricationis malum. <span class="rubric">¶</span> Hic secundus Adam, inclinato capite, in cruce dormivit, ut inde formaretur et conjux, quæ de latere dormientis effluxit. O mors, unde mortui reviviscunt! Quid isto Sanguine mundius? Quid vulnere isto salubrius?
 
 <a id="pretiosissimi-sanguinis-r7"></a>℟. Hic est, qui venit per aquam et sanguinem, Jesus Christus: \* Non in aqua solum, sed in aqua et Sanguine. ℣. In die illa erit fons patens domui David, et habitantibus Jerusalem in ablutionem peccatoris. Non.
 
@@ -18026,7 +18026,7 @@ Amen.
 
 <p class="center"><span class="rubric">Lectio ix. de Homilia Dominicæ.</span></p>
 
-<span class="rubric">¶ Si hoc Officium transferri contingat ad Feriam ii. immediate sequentem et in hac Feria non occurrat aliquod Officium ritus Simplicis ut habeatur ix. Lectio, Lectiones de Homilia S. Augustini</span> [Vigilanti verbo](#pretiosissimi-sanguinis-r7) <span class="rubric">sic dividentur: Lectio viii. incipiat a verbis:</span> Hic secundus Adam, <span class="rubric">et initium Lectionis ix. erunt verba:</span> Venit Redemptor, et dedit pretium.
+<span class="rubric">¶ Si hoc Officium transferri contingat ad Feriam ii. immediate sequentem et in hac Feria non occurrat aliquod Officium ritus Simplicis ut habeatur ix. Lectio, Lectiones de Homilia S. Augustini</span> [Vigilanti verbo](#pretiosissimi-sanguinis-homilia-vigilanti-verbo) <span class="rubric">sic dividentur: Lectio viii. incipiat a verbis:</span> Hic secundus Adam, <span class="rubric">et initium Lectionis ix. erunt verba:</span> Venit Redemptor, et dedit pretium.
 
 <a id="pretiosissimi-sanguinis-laudes"></a>
 
