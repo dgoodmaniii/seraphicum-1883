@@ -152,3 +152,8 @@ commune-confessoris-non-pontificis-oratio-adesto | Oratio Adesto, Domine, suppli
 commune-psalmus-4 | Ps. Cum invocarem, in Communi, p. xxv (from p. 1463)
 commune-psalmus-20 | Ps. Domine, in virtute tua, in Communi, p. xxviii (from p. 1463)
 officium-defunctorum-vesperae | Vesperæ Defunctorum (Ps. Dilexi), p. cxlv (from p. 1593)
+commune-dedicationis-ecclesiae-iii-nocturno | Homilia Ingressus Jesus, p. cxi (from p. 1607)
+commune-dedicationis-ecclesiae-laudes | Antiph., ℣. et Oratio ad Laudes, Comm. Dedic., p. cxiv (from p. 1607)
+commune-confessoris-pontificis-laudes | Capitulum, Hymnus et ℣. ad Laudes, Comm. Conf. Pont. (printed "xlviii", cited p. 1613)
+commune-dedicationis-ecclesiae-infra-octavam-dies-iv | Homilia Ingressus Jesus, die iv. infra Oct. Ded. Eccl., p. cxvii (from p. 1628)
+commune-unius-martyris-laudes | Capitulum, Hymnus et ℣. ad Laudes, Comm. unius Mart., p. xxx (from p. 1638)
