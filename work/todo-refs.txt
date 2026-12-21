@@ -134,3 +134,8 @@ ss-cordis-jesu | (link to add) Kalendarium 0035.md line 41 "Feria VI. post Octav
 commune-doctorum | ensure anchor exists in Commune (used for "In medio Ecclesiæ" cue, p. 1237)
 commune-plurimorum-martyrum-iii-nocturno-iii | Attendite a fermento (iii. loco, p. lii), cited p. 1264
 commune-apostolorum-ad-tertiam / -ad-sextam / -ad-nonam / -ii-vesperae / -matutinum | anchors needed in Commune Apostolorum (cited pp. 1271-1272)
+commune-confessoris-pontificis-ad-tertiam / -ad-sextam / -ad-nonam | anchors needed in Commune Conf. Pont. (lxii, cited p. 1314)
+commune-confessoris-pontificis-ad-sextam/-ad-nonam (lxiii) cited p. 1315
+festa-bmv-per-annum-iii-nocturno | Loquente Jesu homily (cxxxiii), cited p. 1318
+commune-confessoris-pontificis-oratio-exaudi | Oratio Exaudi, quaesumus, Comm. Conf. Pont. lxii (cited p. 1333)
+commune-apostolorum-vigilia | Homilia Hoc est praeceptum meum, In Vigilia Apostolorum, Commune p. i (cited p. 1335); also use for vigilia-s-mathiae-homilia
