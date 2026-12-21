@@ -17,11 +17,41 @@ This is a transcription of the *Breviarium Romano-Seraphicum* (Rome, 1883) from 
 
 ## Markup
 
-The text in `text/` is [Pandoc Markdown](https://pandoc.org/MANUAL.html#pandocs-markdown), with no HTML except comments. Rubrics, lettrines and centred lines use Pandoc's bracketed spans and fenced divs, and anchors use its attribute syntax. Render with Pandoc to see everything properly, e.g. `pandoc -s -c breviarium.css 02-proprium-de-tempore.md -o out.html`; the stylesheet is [text/breviarium.css](text/breviarium.css). GitHub's viewer does not understand this syntax and shows the `{.rubric}` and `{#id}` markers literally.
+The text in `text/` is [Pandoc Markdown](https://pandoc.org/MANUAL.html#pandocs-markdown), with no HTML except comments and no Markdown (`#`) headings. Everything is marked by meaning, with Pandoc's bracketed spans and fenced divs. Render with Pandoc to see it properly, e.g. `pandoc -s -c breviarium.css 02-proprium-de-tempore.md -o out.html`; the stylesheet is [text/breviarium.css](text/breviarium.css). GitHub's viewer does not understand this syntax and shows the `{.class}` and `{#id}` markers literally.
 
-- **Rubrics** are `[…]{.rubric}`, including when a rubric is a whole paragraph. A rubric that runs over a page break is a single span. Colour is not recorded.
-- **Lettrines** (large or decorated initials) are `[D]{.lettrine}EUS, qui…`. There are 6,221 of them.
-- **Centred lines** (titles, centred rubric headings) are fenced divs, `::: center` … `:::`; right-aligned lines are `::: right`. Line breaks within them are a backslash at the end of the line.
+- **Headings** are semantic spans inside a `::: heading` block, one per line, for example:
+
+  ```
+  ::: heading
+  [Sermo S. Joannis Chrysostomi.]{.source}
+
+  [Lectio iv.]{.lesson}
+  :::
+  ```
+
+  A heading is never also marked `.rubric`, even where it is printed in red. The classes are:
+
+  | Class | For | Example |
+  |---|---|---|
+  | `.part` | a part of the book | PROPRIUM SANCTORUM. |
+  | `.title` | other titles (bulls, decrees, rubric chapters, tables, title page) | IX. De Commemorationibus. |
+  | `.month`, `.season` | month or season groupings | FESTA JULII. |
+  | `.date` | a calendar date | DIE I. JULII. |
+  | `.day` | a liturgical day | DOMINICA I. ADVENTUS.; FERIA SECUNDA |
+  | `.feast` | the name of a feast or office | In Festo Pretiosiss. Sanguinis D. N. J. C. |
+  | `.rank` | the rite and class | Duplex ii. classis. |
+  | `.hour` | an hour of the office | Ad Laudes; In i. Vesperis; et per Horas |
+  | `.nocturn` | a nocturn | In secundo Nocturno. |
+  | `.lesson` | a lesson | Lectio iv. |
+  | `.source` | the book or author a lesson is taken from | De libro Genesis.; Homilia S. Augustini Episcopi. |
+  | `.citation` | the chapter, sermon or work cited | Cap. 19.; Tract. 120. in Joan. |
+  | `.capitulum`, `.hymn`, `.oration`, `.antiphon`, `.invitatory`, `.psalm`, `.canticle`, `.absolution`, `.blessing` | headings of those parts | Capitulum.; Ad Magnificat, Antiph.; Psalmus 92. |
+  | `.variant` | the person or case a following text is for | Pro S. Prisca.; Pro Martyre tantum. |
+
+  A line that combines several gets several spans, e.g. `[Ad Vesperas]{.hour}, [Antiph.]{.antiphon}` or `[Lectio vii.]{.lesson} [Cap. 19.]{.citation}`. Any part of a heading line that is a real instruction stays a rubric, e.g. `[Lectio ix.]{.lesson} [de Homilia Dominicæ.]{.rubric}`. Short labels at the start of a paragraph, such as `[Antiph.]{.rubric}` or `[Psalm.]{.rubric}`, are rubrics, not headings.
+- **Rubrics** (instructions) are `[…]{.rubric}`, including when a rubric is a whole paragraph. A rubric that runs over a page break is a single span. Colour is not recorded. Centred rubrics that are not headings are in `::: center` blocks.
+- **Lettrines** (large or decorated initials) are `[V]{.lettrine}`. The capitals that follow a lettrine are written in lower case as small caps: `[V]{.lettrine}[igilanti]{.smallcaps} verbo`. There are 6,221 lettrines.
+- **Other centred and right-aligned lines** that are not headings (imprints, signatures, centred instructions) are `::: center` and `::: right` blocks. Line breaks within them are a backslash at the end of the line.
 - **Anchors** (link targets) are empty spans, `[]{#id}`, at the start of the item they mark. A heading carries its id as `{#id}` at the end.
 - **Page numbers** of the printed book are not shown in `text/`: the text runs on continuously.
   - Every page start has an invisible anchor, `[]{#pg-123}`, so a printed page can be found by searching or linking. Ids: `pg-f-XXXVI` in the front matter, `pg-123` in the main body, `pg-xii` in the Commune and appendix, and `pg-suppl-…` in the supplements.

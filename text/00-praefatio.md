@@ -4,51 +4,79 @@
 
 <!-- pdf 0008 = half-title (unnumbered); pdf 0007 and 0009 blank. A faint oval library stamp on this page is not transcribed. -->
 
-::: center
-[]{#pg-f-half-title}BREVIARIUM\
-ROMANO-SERAPHICUM.
+::: heading
+[]{#pg-f-half-title}[BREVIARIUM]{.title}
 
+[ROMANO-SERAPHICUM.]{.title}
 :::
 
 <!-- pdf 0010 = title page (unnumbered); pdf 0011 blank -->
-# []{#titulus}BREVIARIUM ROMANO-SERAPHICUM {#pg-f-title}
+
+::: heading
+[]{#pg-f-title}[BREVIARIUM ROMANO-SERAPHICUM]{#titulus .part}
+
+[EX DECRETO SS. CONCILII TRIDENTINI RESTITUTUM]{.part}
+
+[S. PII V. PONTIFICIS MAXIMI]{.part}
+
+[JUSSU EDITUM]{.part}
+
+[CLEMENTIS VIII. ET URBANI VIII.]{.part}
+
+[AUCTORITATE RECOGNITUM]{.part}
+
+[OFFICIIS TRIUM ORDINUM S. P. N. FRANCISCI]{.part}
+
+[PROPRIO LOCO ASSIGNATIS, ET NOVO KALENDARIO,]{.part}
+
+[NOVISQUE RUBRICIS, LECTIONIBUS, ORATIONIBUS, ETC.]{.part}
+
+[A PIO PAPA VI. EJUSQUE SUCCESSORIBUS]{.part}
+
+[USQUE AD]{.part}
+
+[SS. D. N. LEONEM PP. XIII.]{.part}
+
+[APPROBATIS LOCUPLETATUM]{.part}
+
+[AC REVERENDISSIMI]{.part}
+
+[P. BERNARDINI A PORTU ROMATINO]{.part}
+
+[TOTIUS ORDINIS FF. MINORUM POST SERAPHICUM PATRIARCHAM]{.part}
+
+[MINISTRI GENERALIS CI. SOLLICITUDINE IMPRESSUM]{.part}
+:::
 
 ::: center
-EX DECRETO SS. CONCILII TRIDENTINI RESTITUTUM\
-S. PII V. PONTIFICIS MAXIMI\
-JUSSU EDITUM\
-CLEMENTIS VIII. ET URBANI VIII.\
-AUCTORITATE RECOGNITUM\
-OFFICIIS TRIUM ORDINUM S. P. N. FRANCISCI\
-PROPRIO LOCO ASSIGNATIS, ET NOVO KALENDARIO,\
-NOVISQUE RUBRICIS, LECTIONIBUS, ORATIONIBUS, ETC.\
-A PIO PAPA VI. EJUSQUE SUCCESSORIBUS\
-USQUE AD\
-SS. D. N. LEONEM PP. XIII.\
-APPROBATIS LOCUPLETATUM\
-AC REVERENDISSIMI\
-P. BERNARDINI A PORTU ROMATINO\
-TOTIUS ORDINIS FF. MINORUM POST SERAPHICUM PATRIARCHAM\
-MINISTRI GENERALIS CI. SOLLICITUDINE IMPRESSUM
-
 ![Vignette: a cross set in a radiant sun above clouds, with two crossed arms (the Franciscan emblem) before it](images/title-vignette.png)
+:::
 
-ROMÆ\
-EX TYPOGRAPHIA MONALDI ET SOC.\
-MDCCCLXXXIII.
+::: heading
+[ROMÆ]{.title}
 
+[EX TYPOGRAPHIA MONALDI ET SOC.]{.title}
+
+[MDCCCLXXXIII.]{.title}
 :::
 
 <!-- pdf 0012 = p. V -->
-# []{#initia-et-progressus}BREVIARII ROMANO-SERAPHICI {#pg-f-V}
+
+::: heading
+[]{#pg-f-V}[BREVIARII ROMANO-SERAPHICI]{#initia-et-progressus .part}
+:::
 
 AB APOSTOLICA S. SEDE APPROBATI
 
-## INITIA ET PROGRESSUS. {#toc-00-43}
+::: heading
+[INITIA ET PROGRESSUS.]{#toc-00-43 .title}
+:::
 
 Bulla Gregorii XI. approbans Divinum Officium, ab eodem Pontifice in Breviariis Fratrum Minorum exacta diligentia correctum, edita anno 1241.
 
-### GREGORIUS EPISCOPUS
+::: heading
+[GREGORIUS EPISCOPUS]{.title}
+:::
 
 SERVUS SERVORUM DEI.
 
@@ -62,7 +90,9 @@ Eaque propter hujusmodi formula Deo persolvendi sacras Preces, Laudes, et Gratia
 
 Hac deinde, temporum injuria aliisque de causis variatam, in pristinum statum ex Decreto Tridentinæ Synodi restituit S. Pius V. sub Rubricis præsertim, ac Ritibus, Regulisque, pro Ordine nostro a Romanis Pontificibus Nicolai III. successoribus usque tunc approbatis, et contentis in Directorio Divini Officii, prius pro Ordine nostro edito; in cujus commendationem id testatum idem Gavantus reliquit, quod innuunt ejus infrascripta verba. Paucissimi tamen erant (inquit de Rubricis appositis in reformatione Piana) earum tituli, nempe undecim tantum, in prima editione jussu Pii V., hausti e Directorio Divini Officii, composito a Ludovico Ciconiolano Regularis Observantiæ sub Paulo III., qui et Directorium approbavit. Prædictæ tamen restitutioni, seu reformationi suam operam addidere impensissimam Clemens VIII. et Urbanus VIII., prout ex eorumdem sequentibus Bullarum summariis, et ipsius formulæ contextu luculentius apparebit.
 
-### SUMMA BULLARUM SUMMORUM PONTIFICUM PRO EDITIONE BREVIARII ROMANI.
+::: heading
+[SUMMA BULLARUM SUMMORUM PONTIFICUM PRO EDITIONE BREVIARII ROMANI.]{.title}
+:::
 
 Pius V Bulla, quæ incipit Quod a nobis, data Romæ septimo Idus Julii anno 1568.
 
@@ -105,9 +135,11 @@ Verum cum editio ista, quæ Romæ primum peracta est, modo ob auctum magnopere h
 
 * * *
 
-## PIUS PAPA SEXTUS {#breve-pii-vi}
+::: heading
+[PIUS PAPA SEXTUS]{#breve-pii-vi .title}
 
-### AD PERPETUAM REI MEMORIAM.
+[AD PERPETUAM REI MEMORIAM.]{.title}
+:::
 
 [R]{.lettrine}eligiosos Ordines, quos, tamquam fertilia Agri Dominici plantaria, circumspecta Romanorum Pontificum Prædecessorum Nostrorum providentia instituit, in visceribus paternæ gerentes charitatis; Fratrum Minorum Ordinem Viris sanctitate, pietate, religione, sacrarum, eisque ancillantium bonarum litterarum scientia, ac propriæ alienæque salutis studio maxime præditis fulgentem, singularibusque in Divinam Psalmodiam, et in hanc Sanctam Sedem meritis conspicuum, peculiari Apostolicæ dilectionis affectu complectimur: proinde eidem modo in id studium incumbenti, ut Libri omnes Divini Officii ad usum Professorum ipsius Ordinis, aliorumque quam emendatissimi, et ad recentiorum Apostolicæ Sedis dispositionum normam exacti, legibusque nonnullis, et concessionibus ornati in lucem prodeant, libenter prospicimus, atque opportunæ provisionis remedium exhibemus, prout in Domino salubriter expedire conspicimus. Cum Nos alias precibus dilecti Filii Paschalis a Varisio totius Ordinis Minorum sancti Francisci Ministri Generalis Nobis humiliter porrectis annuentes, ut editio Breviarii, Diurni, Missalis, et Martyrologii Romano-Seraphici, denuo facienda juxta Kalendarium dicti Ordinis anno 1781 correctum, et a Congregatione Venerabilium Fratrum Nostrorum S. R. E. Cardinalium sacris Ritibus præpositorum approbatum, cumulate perfecta foret; dilectos Filios Nostros Antonium Eugenium Vicecomitem, Joannem Archintum, et Gregorium Salviati S. R. E. Cardinales in revisores dictorum Operum cum omnibus facultatibus necessariis et opportunis, ad hoc ut ipsi, et eorum singuli, si quæ in dictis Operibus moderanda, immutanda, et corrigenda, seu etiam expungenda reperissent, juxta datam ipsis a Domino prudentiam moderarentur, immutarent, corrigerent, et expungerent, deputaverimus; et quum priusquam operi manus imponeretur, memoratus Gregorius Cardinalis Salviati aliis curis distentus, correctioni et moderationi hujusmodi incumbere haud posset, in ejus locum dilectum itidem Filium Nostrum Joannem Carolum, S. R. E. Cardinalem Boschi nuncupat, suffecerimus; semel, ac iterum, die nempe septima Septembris anni 1784, et duodecima Maji currentis anni, memorati Cardinales Boschi, Vicecomes, et Archinto simul convenerunt, collatisque consiliis, imprimi posse statuerunt cum Breviarium, Diurnum, et Missale, tum Martyrologium, quod Romano-Seraphicum appellatur, his tamen expunctis, moderatis, immutatis, atque correctis, quæ longo, maturoque labore, ac diligentia, præmisso examine, immutanda, moderanda, corrigenda, aut etiam expungenda tunc censuerunt. Post hæc cum dictus Paschalis novum supplicem libellum Nobis porrexerit pro obtinendis Litteris Apostolicis in simili forma Brevis, quibus non solum superius relata confirmarentur, sed etiam ex constituerentur peculiares leges, facultatesque concederentur, quæ magis forent opportunæ pro usu et promulgatione cum Breviarii, Diurni, et Missalis, tum Martyrologii præfatorum; Nos cum hasce preces eisdem Cardinalibus remiserimus, at eumdem Ministrum Generalem specialibus favoribus et gratiis prosequi volentes, eumque a quibusvis excommunicationis, suspensionis, et interdicti, aliisque Ecclesiasticis sententiis, censuris et pœnis, a jure, vel ab homine quavis occasione, vel causa latis, si quibus quomodolibet innodatus existit, ad effectum præsentium dumtaxat consequendum harum serie absolventes, <!-- pdf 0015 = p. VIII -->[]{#pg-f-VIII} et absolutum fore censentes, supplicationibus ejus nomine Nobis super hoc humiliter porrectis inclinati, audita prius relatione dilecti Filii Julii Mariæ della Somaglia Congregationis dictorum S. R. E. Cardinalium sacris Ritibus præpositorum, necnon Congregationis dictorum trium Cardinalium, ut præfertur, deputatæ Secretarii, de eorumdem Cardinalium Boschi, Vicecomitis, et Archinti consilio, cum Breviarium, Diurnum, et Missale tum Martyrologium, in dictis Congregationibus dies septima Septembris anni 1784. et duodecima Maji currentis anni 1735 habitis approbata, cum omnibus, et singulis immutationibus, moderationibus, correctionibus quibuscumque, ac nonnullis in dicto Kalendario anni 1781 tunc decretis, auctoritate Apostolica tenore præsentium confirmamus et approbamus, illisque inviolabilis Apostolicæ firmitatis robur adjicimus. Præterea omnibus et singulis Superioribus, Fratribus, aliisque quibuscumque personis cujuscumque gradus et status, et quovis tempore dicto Ministro Generali pro tempore existenti quomodolibet subjectis qui, et quæ ad Horas Canonicas sive in choro, sive extra illum recitandas tenentur, et tenebuntur, in quibuscumque Provinciis, Custodiis, Conventibus, Monasteriis, et Locis tam citra, quam ultra montes et maria, universoque in Orbe degentibus, ut postquam Breviarium, Diurnum, Missale, et Martyrologium Romano-Seraphicum hujusmodi, ut præmittitur, emendata, correcta, et approbata in lucem prodierint, ac in suis respective Locis evulgata fuerint, eadem, scilicet Breviarium, Diurnum, Missale, et Martyrologium Romano-Seraphicum, ita tamen, ne Conventus, aut Religiosi oneri novarum expensarum citra necessitatem subjiciantur, ut veterum Librorum usus, donec vetustate consumpti fuerint, continuare possint, dummodo servetur novissima eorumdem Librorum forma, ideoque ea etiam recitentur omnia, quæ in eisdem correcta, vel innovata sunt, juxta impressionem, curante Ministro Generali prælato, seorsim faciendam, hujusmodi correctionum et innovationum, adhibere, iisque omnino uti, auctoritate et tenore præfatis in virtute sanctæ obedientiæ præcipimus et mandamus. Volumus insuper, ut, pristinis Martyrologiis, Kalendariis, Breviariis, Diurnis ac Missalibus in iis dumtaxat, quæ huic novissimæ ipsorum recognitioni, seu reformationi adversantur, abolitis in perpetuum, et suppressis, atque ipsorum usu interdicto, ea tamen ratione, quæ superius fuit expressa, tenor supradictorum Librorum in omnibus servetur. Sublata Monialibus, Ministro Generali hujusmodi pro tempore existenti subjectis, quæ vel jam nunc Breviario Fratrum Ordinis Minorum sancti Francisci de Observantia nuncupat. utuntur, vel illius usum imposterum sponte elegerint, facultate deinceps variandi, non obstantibus Litteris fel. rec. Benedicti PP. XIV. Prædecessoris Nostri in simili forma Brevis pro approbatione Breviarii, Missalis, Kalendarii, et Martyrologii Fratrum Ordinis Minorum sancti Francisci Conventualium nuncupat. die decima sexta Februarii anni 1742 expeditis, necnon duobus Decretis memoratæ Congregationis Cardinalium Sacris Ritibus præpositorum, die vigesima tertia Mensis Novembris anni 1686, et die trigesima Augusti anni 1687 editis, quibus auctoritate Apostolica per præsentes derogamus, iisque in ea, quæ superius disposita adversantur, derogare intendimus. Monialibus vero S. Claræ, Tertii Ordinis S. Francisci, Conceptionistis, Coletanis, de Annuntiata, aliisque peculiaris alicujus Breviarii recitationi nullo S. Sedis præcepto obstrictis, quæ vel sint Instituti conjunctionem aliquam, seu connexionem in sui origine, aut progressu cum Ordine Minorum habentis, vel Breviario alicujus Instituti Minoritici legitime utantur, sive aliquando usæ fuerint, necnon personis tertii status Tertii Ordinis S. Francisci choro non obligatis, etiam si Ministri Generalis regulari directione non subsint, Breviario, Diurno, Missali, ac Martyrologio Romano-Seraphicis, ita tamen, ut hactenus recensitæ, aliæque omnes personæ hanc facultatem habentes, vel habituræ, quæ usum illorum Librorum jam elegerant, seu eligent, ad eosdem Libros, quoad Kalendarium, Rubricas, ceterasque omnes, et singulas eorum partes, se debeant conformare, perpetuis futuris temporibus utendi plenam et amplam facultatem auctoritate et tenore prædictis confirmamus, et respective impertimur: sicuti pariter Monialibus omnibus, aliisque quibuscumque personis, quæ ex Nostro vel ex Apostolicæ Sedis vel præcepto, vel facultate iisdem Libris utuntur, aut postea utentur, ut Kalendarium respectivæ Provinciæ, seu custodiæ quod adhibent, seu adhibebunt, per omnia, etiam quoad Officia et quaslibet Officiorum partes, quæ Fratribus ipsius Provinciæ, seu Custodiæ concessa, vel concessæ fuerunt, vel imposterum concedentur, sequi libere ac licite possint et valeant, auctoritate et tenore prædictis concedimus: salva tamen semper in præmissis <!-- pdf 0016 = p. IX -->[]{#pg-f-IX} auctoritate Congregationis memoratorum Cardinalium Sacris Ritibus præpositorum. Necnon, ut nemo tam in Alma Urbe Nostra, ac universa Ecclesiastica ditione mediate, vel immediate Nobis, ac Successoribus Nostris Romanis Pontificibus subjecta, quam extra ditionem hujusmodi, Breviarium, Diurnum, Missale et Martyrologium hujusmodi sine speciali dicti Paschalis a Varisio moderni, aut pro tempore existentis Ministri Generalis totius Ordinis Minorum S. Francisci, toties, quoties imprimi contigerit, in scriptis obtenta licentia imprimere, aut alibi præterquam, ut præfertur, impressa vendere, aut venalia habere, vel proponere possit, auctoritate et tenore præfatis pariter concedimus et indulgemus. Interdicentes propterea sub pœnis canonicis contentis in Constitutionibus Apostolicis Breviario et Missali Romanis præfixis, quibuscumque personis quantumlibet speciali mentione dignis, quacumque de causa, et occasione faciant, aut fieri permittant in futuris eorumdem Librorum, ut supra approbatorum, editionibus, sine speciali licentia et approbatione S. Sedis, nullam vel minimam additionem, detractionem, mutationem, insertionem in aliquo ex iisdem Libris, et signanter in Kalendario ac Rubricis, exceptis tantummodo additionibus, mutationibus, correctionibus, et insertionibus in corpore eorumdem faciendis vi novarum Concessionum S. Sedis circa Officia, eorumve ritum, aut partem aliquam, seu aliquas, dummodo unaquæque hujusmodi innovatio consentanea procul dubio sit Concessionibus ipsis, ac respective Rubricis generalibus, vel peculiaribus talisque reapse esse judicetur a Religiosis Sacrorum Rituum peritis in Loco impressionis existentibus, atque ad id a respectivo Superiore Generali nominatim deputatis. Ceterum vero si aliquod, aut aliqua fuerint Sacrorum Rituum Congregationis præfatæ Responsa sive edita antehac, dummodo versentur, super capite aliquo, vel aliquibus, quæ in Rubricis peculiaribus decisa non sunt, sive imposterum edenda, quæ ad notitiam personarum recensitis Libris utentium necessarium, vel utile sit deduci, ne sub iisdem pœnis, nisi integra, et ad verbum in loco separato ac distincto tum a Rubricis generalibus et peculiaribus, tum a corpore respectivi Libri, in ipso autem corpore, si opus sit, suo loco dumtaxat citanda, imprimi possint, prohibemus. Inhibentes insuper quibuscumque Christifidelibus, præsertim librorum Impressoribus, et Bibliopolis, sub stricto sanctæ Obedientiæ præcepto, et, quoad personas Nobis et Apostolicæ Sedi subjectas, etiam sub pœnis Quingentorum Ducatorum auri de Camera, ac amissionis librorum, et typorum omnium Cameræ Nostræ Apostolicæ irremissibiliter applicandorum, ne Breviarium, Diurnum, Missale, et Martyrologium hujusmodi posthac perpetuis futuris temporibus sine speciali Ministri Generalis præfati pro tempore existentis licentia, toties, quoties imprimi contigerit, in scriptis obtenta, et in Libro eodem integre una cum præsentibus Nostris Literis imprimenda, typis imprimere, vel ab aliis sine ejusmodi licentia impressa vendere, aut venalia habere, vel proponere quoquo modo audeant, et præsumant. Ac propterea omnibus et singulis personis, quibus juxta prædicta alio Breviario, Diurno, et Martyrologio uti minime fas est, iisdem Libris sine præfata licentia impressis, et evulgatis, sub pœnis per Constitutiones Ordinis prædicti præscriptis, aliisque per dictum Ministrum Generalem pro tempore existentem super hoc infligendis, uti possint prohibemus. Mandantes propterea dilectis filiis Nostris, et Apostolicæ Sedis de Latere Legatis, seu eorum Vice-Legatis, ac Præsidentibus, et Gubernatoribus, Prætoribus et aliis Justitiæ Ministris Provinciarum, Civitatum, Terrarum, et Locorum Status Nostri Ecclesiastici præfati, quatenus eidem moderno et pro tempore existenti Ministro Generali in præmissis efficacis defensionis præsidio assistentes, quandocumque ab eodem Ministro Generali fuerint requisiti, pœnas prædictas contra quoscumque inobedientes irremissibiliter exequantur. Decernentes, has præsentes Litteras semper firmas, validas, et efficaces existere, et fore, suosque plenarios et integros effectus sortiri, et obtinere, ac ab illis, ad quos spectat, et spectabit quomodolibet in futurum, inviolabiliter observari: sicque in præmissis per quoscumque Judices ordinarios, et delegatos, etiam Causarum Palatii Apostolici Auditores, ac S. R. E. Cardinales, sublata eis, et eorum cuilibet quavis aliter judicandi, et interpretandi facultate et auctoritate, judicari et definiri debere; ac irritum et inane, si secus super his a quoquam quavis auctoritate scienter, vel ignoranter contigerit attentari. Non obstantibus Constitutionibus et Ordinationibus Apostolicis, ac dicti Ordinis, ac quibusvis aliis statutis, et consuetudinibus, privilegiis quoque, indultis, et Litteris Apostolicis in contrarium præmissorum quomodolibet concessis, confirmatis et innovatis, cæterisque contrariis, quibuscumque. <!-- pdf 0017 = p. X -->[]{#pg-f-X} Volumus autem, ut præsentis nostræ prohibitionis Litteræ in principio, vel in fine dictorum Breviarii, Diurni, Missalis, et Martyrologii Romano-Seraphici inserantur, et imprimantur; et ut earumdem præsentium transumptis, etiam impressis, manu alicujus Notarii publici subscriptis, et sigillo personæ in ecclesiastica dignitate constitutæ munitis, eadem prorsus fides adhibeatur, quæ adhiberetur ipsis præsentibus, si forent exhibitæ, vel ostensæ.
 
@@ -121,9 +153,11 @@ B. Mariscottus Substitutus.
 
 * * *
 
-## GENERALIA DECRETA DUO {#generalia-decreta-duo}
+::: heading
+[GENERALIA DECRETA DUO]{#generalia-decreta-duo .title}
 
-### PRIMUM, QUO DECLARATUR, QUÆNAM OFFICIA LICEAT RECITARE.
+[PRIMUM, QUO DECLARATUR, QUÆNAM OFFICIA LICEAT RECITARE.]{.title}
+:::
 
 [S]{.lettrine}acra Rituum Congregatio declaravit, et decrevit, non potuisse post Bullam Pii V. de Breviario Romano, neque posse locorum Ordinarios, tam sæculares, quam regulares, addere Kalendariis, etiam propriis, Sanctorum Officia, nisi ea dumtaxat, quæ Breviarii Romani Rubricis, vel S. Rituum Congregationis, seu Sedis Apostolicæ licentia conceduntur. Neque propria auctoritate, quovis prætextu, mutare Ritum, qui habetur in Kalendario Romano, seu Rubricis Breviarii, in altiorem Ritum: neque extendere concessa Officia de loco ad locum.
 
@@ -143,7 +177,9 @@ Loco ✠ Sigilli.
 
 T. TEGRIMIUS EPISCOPUS ASSISIEN. SECRETARIUS.
 
-### SECUNDUM, QUO MODUS PRAESCRIBITUR EVULGANDI NOVAS OFFICIORUM CONCESSIONES.
+::: heading
+[SECUNDUM, QUO MODUS PRAESCRIBITUR EVULGANDI NOVAS OFFICIORUM CONCESSIONES.]{.title}
+:::
 
 [C]{.lettrine}um in dies nonnulla Sanctorum Officia sub prætextu, quod a sacra Rituum Congregatione concessa fuerint, cum Lectionibus et Orationibus propriis, et aliquando etiam cum Hymnis, Responsoriis, et Antiphonis, et passim sub majori forsan Ritu per universam Ecclesiam, aut loca particularia recitanda, impressa conspiciantur, quamvis sacra Congregatio aut ea non concesserit, aut in aliquibus tantum peculiaribus locis, non autem in universa Ecclesia ea recitari posse indulserit:
 
@@ -165,9 +201,11 @@ J. VALLEMANUS SAC. RIT. CONGREG. SECRETARIUS.
 
 * * *
 
-## DECRETA PRO ORDINE NOSTRO DUO {#decreta-pro-ordine-nostro-duo}
+::: heading
+[DECRETA PRO ORDINE NOSTRO DUO]{#decreta-pro-ordine-nostro-duo .title}
 
-### PRIMUM QUO DECLARATUR STANDUM ESSE KALENDARIO GENERALI ORDINIS. {#decretum-ab-expositis}
+[PRIMUM QUO DECLARATUR STANDUM ESSE KALENDARIO GENERALI ORDINIS.]{#decretum-ab-expositis .title}
+:::
 
 ORDINIS MINORUM S. FRANCISCI.
 
@@ -182,7 +220,10 @@ Loco ✠ Sigilli.
 H. CAPALTI S. R. C. SECRETARIUS.
 
 <!-- pdf 0019 = p. XII -->
-### []{#decretum-de-translatione}SECUNDUM DE TRANSLATIONE FESTORUM PARTICULARIUM {#pg-f-XII}
+
+::: heading
+[]{#pg-f-XII}[SECUNDUM DE TRANSLATIONE FESTORUM PARTICULARIUM]{#decretum-de-translatione .title}
+:::
 
 ORDINIS MINORUM S. FRANCISCI
 
@@ -199,11 +240,16 @@ D. BARTOLINI S. R. C. SECRETARIUS.
 * * *
 
 <!-- pdf 0020 = p. XIII -->
-## []{#de-anno-et-ejus-partibus}DE ANNO ET EJUS PARTIBUS. {#pg-f-XIII}
+
+::: heading
+[]{#pg-f-XIII}[DE ANNO ET EJUS PARTIBUS.]{#de-anno-et-ejus-partibus .title}
+:::
 
 [A]{.lettrine}nnus menses habet duodecim, hebdomadas duas et quinquaginta, et diem unum: dies vero trecentos sexaginta quinque, et fere sex horas; tanto enim temporis intervallo Sol Zodiacum perlustrat. Quater autem sex oræ singulis quaternis annis diem constituunt: hinc annus ille intercalaris, Bissextus, vel Bissextilis dicitur.
 
-### De Anni correctione, ejusque necessitate, ac Kalendario Gregoriano. {#de-anni-correctione}
+::: heading
+[De Anni correctione, ejusque necessitate, ac Kalendario Gregoriano.]{#de-anni-correctione .source}
+:::
 
 [Q]{.lettrine}uod dictum est, annum continere trecentos, et sexaginta quinque dies, et fere sex horas, intelligendum est, sex horas non esse integras, cum ad earum complementum aliqua minuta deficiant.
 
@@ -215,15 +261,21 @@ Ut enim Æquinoctium vernum ad xii. Kalend. Aprilis restitueretur, statuit, ut d
 
 Ut autem in posterum idem error vitaretur, ne a xii. Kalend. Aprilis Æquinoctium vernum recederet, statuit idem Gregorius, Bissextum quarto quoque anno (uti mos est) continuari debere, præterquam in centesimis annis, qui quamvis Bissextiles antea semper fuerint, qualem etiam esse voluit annum 1600, anno correctionis proximum, post eum tamen, qui deinceps consequerentur centesimi, non omnes Bissextiles essent, sed in quadringentis quibusque annis primi quique tres centesimi sine Bissexto transigerentur; quartus vero quisque centesimus esset Bissextilis, ita ut anni 1700, 1800, 1900. Bissextiles non sint: anno vero 2000 more consueto dies Bissextus intercaletur Februario dies 29 continente; idemque ordo intermittendi, intercalandique Bissextum diem in quadringentis quibusque annis perpetuo conservaretur.
 
-### Quatuor Tempora. {#quatuor-tempora}
+::: heading
+[Quatuor Tempora.]{#quatuor-tempora .day}
+:::
 
 [Q]{.lettrine}uatuor Tempora celebrantur quarta, et sexta Feria, ac Sabbato post tertiam Dominicam Adventus, post primam Dominicam Quadragesimæ, post Dominicam Pentecostes, post Festum Exaltationis S. Crucis.
 
-### Nuptiæ quando celebrari non possint, juxta Decretum Concilii Tridentini {#nuptiae-quando}
+::: heading
+[Nuptiæ quando celebrari non possint, juxta Decretum Concilii Tridentini]{#nuptiae-quando .title}
+:::
 
 [A]{.lettrine} Dominica prima Adventus usque in diem Epiphaniæ, et feria iv. Cinerum usque in Octavam Paschatis inclusive, sancta Synodus solemnitates Nuptiarum prohibet. In aliis vero temporibus Nuptias solemniter celebrari permittit.
 
-### De Ciclo decennovennali Aurei numeri. {#de-cyclo-decennovennali}
+::: heading
+[De Ciclo decennovennali Aurei numeri.]{#de-cyclo-decennovennali .source}
+:::
 
 [C]{.lettrine}yclus decennovennalis Aurei numeri est revolutio numeri 19 annorum ab 1 usque ad 19, qua revolutione peracta, iterum ad unitatem reditur. Verbi gratia anno 1577 numerus Cycli decennovennalis, qui dicitur Aureus, est 1, anno sequenti 1578 est 2, et ita deinceps in sequentibus annis, uno semper amplius usque ad 19, qui Aureus numerus cadet in annum 1595; post quem iterum ad unitatem redeundum est, ita ut anno 1596 Aureus numerus sit rursus 1, et anno 1597 sit 2, etc.
 
@@ -242,7 +294,9 @@ Anno 1582 tribuatur primus numerus tabellæ, qui est 6: secundus autem, qui est 
 
 « Numero anni, de quo quæris sive Gregoriana correctione posterior sive anterior sit adde 1; summam inde conflatam divide per 19. Quod ex hac divisione superest, erit Aureus numerus 19. Exempli gratia: Anno 1558 adde 1. Summam 1559 divide per 19. Quod ex divisione superest, nempe 1 (nam numerus quotiens in hac inquisitione negligitur,) erit Aureus numerus anni 1558. Similiter anno 1804 adde 1. Summam Aureus numerus anni 1804, erit 19. »
 
-### De Epactis et Noviluniis. {#de-epactis-et-noviluniis}
+::: heading
+[De Epactis et Noviluniis.]{#de-epactis-et-noviluniis .source}
+:::
 
 [E]{.lettrine}pacta nihil aliud est, quam numerus dierum, quibus annus Solaris communis dierum 365 annum communem Lunarem dierum 354 superat: ita ut Epacta primi anni sit 11, cum hoc numero annus Solaris communis Lunarem annum communem excedat; atque adeo sequenti anno novilunia contingant 11 diebus prius, quam anno primo. Ex quo fit, Epactam secundi anni 22, cum eo anno rursum annus Solaris Lunarem annum superet 11 diebus, qui additi ad 11 dies primi anni, efficiunt 22; ac proinde, finito hoc anno, Novilunia contingere 22 diebus prius, quam primo anno; Epactam autem tertii anni esse 3, quia si rursus 11 dies ad 22 adjiciantur, sufficietur numerus 33, a quo si rejiciantur 30 dies, qui unam Lunationem Embolismalem constituunt, relinquentur 3; atque ita deinceps. Progredientur enim Epactæ omnes per continuum augmentum 11 dierum, abjectis tamen 30; quando rejici possunt. Solum quando perventum erit ad ultimam Epactam Aureo numero 19 respondentem, quæ est 29, adduntur 12, ut, abjectis 30 ex composito numero 41, habeatur rursus Epacta 11 ut in principio. Quod ideo fit, ut ultima Lunatio Embolismica, currente Aureo numero 19, sit tantum 29 dierum. Si enim 30 dies contineret, ut aliæ sex Lunationes Embolismicæ, non redirent Novilunia post 19 annos Solares ad eosdem dies; sed versus calcem mensium prolaberentur, contigerentque uno die tardius, quam ante 19 annos. De qua re plura invenies in Libro novæ rationis restituendi Kalendarii Romani. Sunt autem novemdecim Epactæ, quot et Aurei numeri; respondebantque ipsis Aureis numeris ante Kalendarii correctionem eo modo, quod in hac tabella dispositæ sunt.
 
@@ -333,7 +387,9 @@ Invenietur autem Aureus numerus vel ex antecedente canone, vel ex tabella Epacta
 
 « Quod si sit propositus annus 1788; hoc diviso per 4. nihil superest; id quod indigitat, illum fore bissextum. Quotiens autem divisionis est numerus 447; cui adde 1788; et ex summa 2235 subtrahe 6. Numerum vero 2229, qui ex hac subtractione relinquitur, divide per 7. Hujus divisionis residuum 3 indicabit in superiori tabella litteram illius anni Dominicalem e. Sed quia annus idem 1788 erit bissextus, ut dictum est; sumenda est etiam præcedens littera f. <!-- pdf 0024 = p. XVII -->[]{#pg-f-XVII} quæ monstrabit eo anno Dominicam a Januario ad 25 Februarii; littera autem e, a die 26 Februarii usque ad anni exitum. »
 
-### DE INDICTIONE. {#de-indictione}
+::: heading
+[DE INDICTIONE.]{#de-indictione .title}
+:::
 
 [I]{.lettrine}ndictio est revolutio 15 annorum ab 1 usque ad 15; qua revolutione peracta, iterum reditur ad unitatem, initiumque sumit quilibet annus hujus Cycli a Jan. in Bullis pontificiis. Et quoniam Indictionis frequens usus est in diplomatibus, et scripturis publicis, facile annum Indictionis currentem quolibet anno proposito inveniemus ex sequenti tabella, cujus usus perpetuus est; initium tamen sumit ab anno correctionis 1582.
 
@@ -350,7 +406,9 @@ Nam si anno 1582 tribuas primum numerum, qui est 10; et sequenti anno 1583 secun
 
 « Exemplum. — Anno 1112 adde 3. Summam 1115 divide per 15. Numerus 5, qui ex hac divisione relinquitur, erit Indictio anni 1112. Item si anno 1797 addas 3, et numerum inde conflatum, nempe 1800, dividas per 15; nihil supererit. Indictio ergo anni 1797, est 15. »
 
-### DE FESTIS MOBILIBUS. {#de-festis-mobilibus}
+::: heading
+[DE FESTIS MOBILIBUS.]{#de-festis-mobilibus .title}
+:::
 
 [Q]{.lettrine}uoniam ex decreto sacri Concilii Nicæni Pascha, ex quo reliqua festa mobilia pendent, celebrari debet die Dominico, qui proxime succedit xiv Lunæ primi mensis, (is vero apud Hebræos vocatur primus mensis, cujus xiv Luna vel cadit in diem verni Æquinoctii, quod die 21 mensis Martii contingit, vel propius ipsum sequitur) efficitur, ut si Epacta cujusvis anni inveniatur, et ab ea in Kalendario notata inter diem octavum Martii inclusive, et quintum Aprilis inclusive (hujus enim Epactæ xiv. Luna cadet vel in diem Æquinoctii verni, id est, in diem 21 Martii, vel eum propius sequitur) numerentur inclusive deorsum versus dies quatuordecim, proximus dies Dom. diem hunc xiv sequens (ne cum Judæis conveniamus, si forte dies xiv Lunæ caderet in diem Dominicum) sit dies Paschæ.
 
@@ -371,7 +429,10 @@ Adventus Domini celebratur semper die Dominico, qui propinquior est festo sancti
 Ad finem tandem tabularum paschalium apposita est [tabula temporaria multorum annorum](#tabula-temporaria), e regione quorum omnia festa mobilia inveniuntur: quæ quidem tabula ex tabulis paschalibus excerpta est, ex quibus infinitæ aliæ erui possunt pro quibuscumque annis.
 
 <!-- pdf 0026 = p. XIX -->
-## []{#tabula-paschalis-antiqua}TABULA PASCHALIS ANTIQUA REFORMATA. {#pg-f-XIX}
+
+::: heading
+[]{#pg-f-XIX}[TABULA PASCHALIS ANTIQUA REFORMATA.]{#tabula-paschalis-antiqua .title}
+:::
 
 | Aur. num. | | Cyclus Epactarum | Litt. Dom. | Septuag. | Dies Cin. | Pascha | Ascensio | Pentecost. | Corpus Christi | Dom. post Pent. | 1. Dom. Adv. |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -413,7 +474,10 @@ Ad finem tandem tabularum paschalium apposita est [tabula temporaria multorum an
 | | | | c | 21 | 10 | 25 | 3 | 13 | 24 | 23 | 28 |
 
 <!-- pdf 0027 = p. XX -->
-## []{#tabula-paschalis-nova}TABULA PASCHALIS NOVA REFORMATA. {#pg-f-XX}
+
+::: heading
+[]{#pg-f-XX}[TABULA PASCHALIS NOVA REFORMATA.]{#tabula-paschalis-nova .title}
+:::
 
 | Litteræ Dominicales | Cyclus Epactarum | Septuagesima | Dies Cinerum |
 |---|---|---|---|
@@ -495,7 +559,10 @@ Ad finem tandem tabularum paschalium apposita est [tabula temporaria multorum an
 | 25 April. | 3 Junii. | 13 Junii. | 24 Junii. | 23 | 28 |
 
 <!-- pdf 0029 = p. XXII -->
-## []{#tabula-temporaria}TABULA TEMPORARIA FESTORUM MOBILIUM {#pg-f-XXII}
+
+::: heading
+[]{#pg-f-XXII}[TABULA TEMPORARIA FESTORUM MOBILIUM]{#tabula-temporaria .title}
+:::
 
 | Anni Domini | Litt. Dom. | Aureus numerus | Epactæ | Septuagesima | Dies Cinerum | Pascha |
 |---|---|---|---|---|---|---|
@@ -577,11 +644,16 @@ Ad finem tandem tabularum paschalium apposita est [tabula temporaria multorum an
 | 1917 | 17 Maji. | 27 Maji. | 7 Junii. | 15 | 26 | 2 Dec. |
 
 <!-- pdf 0031 = p. XXIV -->
-## []{#kalendarium}KALENDARIUM {#pg-f-XXIV}
+
+::: heading
+[]{#pg-f-XXIV}[KALENDARIUM]{#kalendarium .title}
+:::
 
 * * *
 
-### JANUARIUS. {#kal-januarius}
+::: heading
+[JANUARIUS.]{#kal-januarius .month}
+:::
 
 | Cyclus Epactar. | Litt. Dom. | | Dies mens. | |
 |---|---|---|---|---|
@@ -625,7 +697,9 @@ Ad finem tandem tabularum paschalium apposita est [tabula temporaria multorum an
 
 Feria iii. post Dom. Septuag. De Oratione D. N. Jesu Christi in Monte Oliveti. duplex majus. [293](02-proprium-de-tempore.md#p293-de-oratione-dnjc).
 
-### FEBRUARIUS. {#kal-februarius}
+::: heading
+[FEBRUARIUS.]{#kal-februarius .month}
+:::
 
 | Cyclus Epactar. | Litt. Dom. | | Dies mens. | |
 |---|---|---|---|---|
@@ -664,7 +738,9 @@ Feria VI, post Domin. Quinquages. De SS. Spinea Corona D. N. Jesu Christi, duple
 
 In Anno bissextili Februarius est dierum 29, et Festum S. Mathiæ Apostoli celebratur die 25 Februarii, et bis dicitur sexto Kalendas, idest die 24 et die 25 <!-- pdf 0033 = p. XXVI -->[]{#pg-f-XXVI} et littera Dominicalis, quæ assumpta fuit in mense Januario, mutabitur in præcedentem: ut, si in Januario Littera Dominicalis fuerit A, mutatur in præcedentem, quæ est g, etc. et Littera f bis servit 24. et 25.
 
-### MARTIUS. {#kal-martius}
+::: heading
+[MARTIUS.]{#kal-martius .month}
+:::
 
 | Cyclus Epactar. | Litt. Dom. | | Dies mens. | |
 |---|---|---|---|---|
@@ -711,7 +787,10 @@ Feria VI. post Dom. IV. Quadrag. De Pretiosissimo Sanguine D. N. Jesu Christi, d
 Feria VI. post Dom. Passionis Septem Dolorum B. Mariæ Virg., dupl. maj. [1055](03-proprium-sanctorum.md#p1055-septem-dolorum-bmv).
 
 <!-- pdf 0034 = p. XXVII -->
-### []{#kal-aprilis}APRILIS. {#pg-f-XXVII}
+
+::: heading
+[]{#pg-f-XXVII}[APRILIS.]{#kal-aprilis .month}
+:::
 
 | Cyclus Epactar. | Litt. Dom. | | Dies mens. | |
 |---|---|---|---|---|
@@ -753,7 +832,10 @@ Dominica III. post Pascha. Patrocinii S. Joseph Sponsi B. Mariæ Virg. duplex ii
 Dominica V. post Pascha. Dedicatio Basilicæ Assisiensis S. P. N. Francisci, duplex majus. cum comm. Dominicæ. [1127](03-proprium-sanctorum.md#p1127-dedicatio-basilicae-assisiensis).
 
 <!-- pdf 0035 = p. XXVIII -->
-### []{#kal-majus}MAJUS. {#pg-f-XXVIII}
+
+::: heading
+[]{#pg-f-XXVIII}[MAJUS.]{#kal-majus .month}
+:::
 
 | Cyclus Epactar. | Litt. Dom. | | Dies mens. | |
 |---|---|---|---|---|
@@ -792,7 +874,10 @@ Dominica V. post Pascha. Dedicatio Basilicæ Assisiensis S. P. N. Francisci, dup
 Feria VI. post Octavam Corporis Christi. Sacratissimi Cordis D. N. Jesu Christi, duplex ii. Classis.
 
 <!-- pdf 0036 = p. XXIX -->
-### []{#kal-junius}JUNIUS. {#pg-f-XXIX}
+
+::: heading
+[]{#pg-f-XXIX}[JUNIUS.]{#kal-junius .month}
+:::
 
 | Cyclus Epactar. | Litt. Dom. | | Dies mens. | |
 |---|---|---|---|---|
@@ -828,7 +913,10 @@ Feria VI. post Octavam Corporis Christi. Sacratissimi Cordis D. N. Jesu Christi,
 | xxvii | f | Prid. | 30 | Commemoratio S. Pauli Apostoli, duplex minus cum comm. S. Petri Apostoli et Octavæ S. Joannis. [1272](03-proprium-sanctorum.md#p1272-commemoratio-s-pauli). |
 
 <!-- pdf 0037 = p. XXX -->
-### []{#kal-julius}JULIUS. {#pg-f-XXX}
+
+::: heading
+[]{#pg-f-XXX}[JULIUS.]{#kal-julius .month}
+:::
 
 | Cyclus Epactar. | Litt. Dom. | | Dies mens. | |
 |---|---|---|---|---|
@@ -871,7 +959,9 @@ Feria VI. post Octavam Corporis Christi. Sacratissimi Cordis D. N. Jesu Christi,
 | xxvii | A | iii | 30 | S. Camilli de Lellis Conf., duplex minus cum comm. SS. Abdon et Sennen Martyrum. [1344](03-proprium-sanctorum.md#p1344-s-camilli-de-lellis). |
 | **25.** xxvi | b | Prid. | 31 | S. Ignatii Conf., duplex minus. [1346](03-proprium-sanctorum.md#p1346-s-ignatii-loyolae). |
 
-### AUGUSTUS. {#kal-augustus}
+::: heading
+[AUGUSTUS.]{#kal-augustus .month}
+:::
 
 | Cyclus Epactar. | Litt. Dom. | | Dies mens. | |
 |---|---|---|---|---|
@@ -915,7 +1005,9 @@ Feria VI. post Octavam Corporis Christi. Sacratissimi Cordis D. N. Jesu Christi,
 | **25.** xxv | d | iii | 30 | S. Rosæ Limanæ Virg., dup. min. cum comm. SS. Felicis et Adaucti Martyrum. [1432](03-proprium-sanctorum.md#p1432-s-rosae-limanae). |
 | xxiv | e | Prid. | 31 | S. Raymundi Nonnati Conf. duplex minus. [1433](03-proprium-sanctorum.md#p1433-s-raymundi-nonnati). |
 
-### SEPTEMBER. {#kal-september}
+::: heading
+[SEPTEMBER.]{#kal-september .month}
+:::
 
 | Cyclus Epactar. | Litt. Dom. | | Dies mens. | |
 |---|---|---|---|---|
@@ -958,7 +1050,9 @@ Feria VI. post Octavam Corporis Christi. Sacratissimi Cordis D. N. Jesu Christi,
 | xxv. xxiv | f | iii | 29 | Dedicatio S. Michaelis Archangeli, duplex ii. Classis. [1507](03-proprium-sanctorum.md#p1507-dedicatio-s-michaelis). |
 | xxiii | g | Prid. | 30 | S. Hieronymi Presbyteri, Conf. et Eccl. Doct., duplex minus. [1513](03-proprium-sanctorum.md#p1513-s-hieronymi). |
 
-### OCTOBER. {#kal-october}
+::: heading
+[OCTOBER.]{#kal-october .month}
+:::
 
 | Cyclus Epactar. | Litt. Dom. | | Dies mens. | |
 |---|---|---|---|---|
@@ -1004,7 +1098,10 @@ Feria VI. post Octavam Corporis Christi. Sacratissimi Cordis D. N. Jesu Christi,
 | xxii | c | Prid. | 31 | B. Thomæ a Florentia Conf. I. Ord., semid. ad libitum et simplex de præcepto cum comm. Vigiliæ. [1585](03-proprium-sanctorum.md#p1585-b-thomae-a-florentia). |
 
 <!-- pdf 0042 = p. XXXV -->
-### []{#kal-november}NOVEMBER. {#pg-f-XXXV}
+
+::: heading
+[]{#pg-f-XXXV}[NOVEMBER.]{#kal-november .month}
+:::
 
 | Cyclus Epactar. | Litt. Dom. | | Dies mens. | |
 |---|---|---|---|---|
@@ -1047,7 +1144,9 @@ Feria VI. post Octavam Corporis Christi. Sacratissimi Cordis D. N. Jesu Christi,
 | xxii | d | iii | 29 | Omnium Sanctorum Trium Ordinum S. P. N. Francisci, duplex ii. Classis cum commem. Vigiliæ, si fit ante Adventum, ac S. Saturnini Martyris in Laud. tantum. [835](03-proprium-sanctorum.md#p835-omnium-ss-trium-ordinum). |
 | xxi | e | Prid. | 30 | S. Andreæ Apostoli, duplex ii. Classis. [841](03-proprium-sanctorum.md#p841-s-andreae). |
 
-### DECEMBER. {#kal-december}
+::: heading
+[DECEMBER.]{#kal-december .month}
+:::
 
 | Cyclus Epactar. | Litt. Dom. | | Dies mens. | |
 |---|---|---|---|---|
@@ -1092,13 +1191,18 @@ Feria VI. post Octavam Corporis Christi. Sacratissimi Cordis D. N. Jesu Christi,
 * * *
 
 <!-- pdf 0045 = p. XXXVIII -->
-## []{#rubricae-generales}RUBRICÆ GENERALES BREVIARII ROMANI {#pg-f-XXXVIII}
+
+::: heading
+[]{#pg-f-XXXVIII}[RUBRICÆ GENERALES BREVIARII ROMANI]{#rubricae-generales .title}
+:::
 
 :::: rubric
 
 Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
-### I. De Officio Duplici. {#rg-de-officio-duplici}
+::: heading
+[I. De Officio Duplici.]{#rg-de-officio-duplici .title}
+:::
 
 []{#rg-de-officio-duplici-1}[O]{.lettrine}fficium fit duplex in diebus a Feria quinta in Cœna Domini usque ad Feriam tertiam Paschæ inclusive, in Dominica in Albis, in Ascensione Domini, in Dominica Pentecostes, et duobus diebus sequentibus, in Festo SS. Trinitatis, Corporis Christi, et Dedicationis propriæ Ecclesiæ; in Festis, quibus in Kalendario apponitur hæc vox Duplex; in die octava Festi habentis octavam: in Festo Patroni unius vel plurium alicujus loci, vel Titularis Ecclesiæ; et in Festis Sanctorum, qui apud quasdam Ecclesias, Religiones vel Congregationes consueverunt solemniter celebrari, cum Officiis propriis a Sede Apostolica approbatis, aut ex ejusdem Sedis auctoritate receptis, vel recipiendis (servata tamen forma hujus Breviarii) alioquin de Comm., etiam si prædicta Festa in hoc Kalendario non sint descripta. Præterea Officium fit Dupl. pro Defunct. in Commemoratione omnium Fidelium Defunctorum, et in die obitus, seu depositionis Defuncti, ut in eodem [Officio dicitur circa finem Breviarii](05-officia-et-preces.md#officium-defunctorum).
 
@@ -1114,7 +1218,9 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rg-de-officio-duplici-7}7. Quomodo sit ordinandum Officium duplex in Vesperis, Matutino, et ceteris Horis, similiter et de Antiphonis, Responsoriis, Versibus, Capitulis, et aliis in eo dicendis, habentur inferius, de singulis propriæ Rubricæ.
 
-### II. De Officio Semiduplici. {#rg-de-officio-semiduplici}
+::: heading
+[II. De Officio Semiduplici.]{#rg-de-officio-semiduplici .title}
+:::
 
 []{#rg-de-officio-semiduplici-1}[O]{.lettrine}fficium fit Semiduplex diebus Dominicis (excepta Dominica in Albis, in qua fit Duplex) et diebus infra Octavas, item in Festis quibus in Kalendario ponitur hæc vox Semiduplex, et in Festis propriis quorumdam locorum, seu Congregationum, quæ solemnius apud illas, quam Simplicia, consueverunt celebrari.
 
@@ -1126,7 +1232,9 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rg-de-officio-semiduplici-5}5. Quomodo sit ordinandum Officium Semiduplex tam in Festis, quam in Dominicis, et infra Octavas, item et de Antiphonis, Versibus, Responsoriis, et hujusmodi aliis, et quando in Semiduplici <!-- pdf 0046 = p. XXXIX -->[]{#pg-f-XXXIX} dicuntur Preces ad Primam et Completorium, et Suffragia de Sanctis ad Vesperas et Laudes, habentur inferius de singulis propriæ Rubricæ.
 
-### III. De Officio Simplici. {#rg-de-officio-simplici}
+::: heading
+[III. De Officio Simplici.]{#rg-de-officio-simplici .title}
+:::
 
 []{#rg-de-officio-simplici-1}[O]{.lettrine}fficium fit Simplex in diebus ferialibus, quando occurrit fieri de Feria: item, in Festis quibus in Kalendario non apponitur hæc vox Duplex, vel Semiduplex, vel de Octava: item quando fit de B. Maria in Sabbato, ut in [ejus Rubrica](#rg-de-officio-s-mariae-in-sabbato) dicetur.
 
@@ -1138,7 +1246,9 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rg-de-officio-simplici-5}5. Quomodo sit ordinandum Officium Simplex ad Vesperas, Matutinum et alias Horas, item et de Antiphonis, Versibus, Responsoriis, et aliis, ac quando Preces, et Suffragia de Sanctis dicenda sint, habentur inferius propriæ Rubricæ.
 
-### IV. De Dominicis. {#rg-de-dominicis}
+::: heading
+[IV. De Dominicis.]{#rg-de-dominicis .title}
+:::
 
 []{#rg-de-dominicis-1}[D]{.lettrine}e Dominica semper fit Officium in Dominicis Adventus et in Dominicis a Septuagesima usque ad Dominicam in Albis inclusive, quocumque Festo Duplici vel Semiduplici adveniente: quia tunc Festum transfertur (ut in [Rubrica de Translatione Festorum](#rg-de-translatione-festorum) dicetur), nisi illud Festum sit de principali Titulo, vel Patrono alicujus Ecclesiæ, vel loci, aut Dedicatione propriæ Ecclesiæ: quia tunc de hujusmodi Festo fit tantum in Ecclesia, vel loco cujus est Titulus vel Patronus, vel Dedicatio, cum commemor. Dominicæ, quibusdam Dominicis exceptis, ut dicetur in [Rubrica de Commemorationibus](#rg-de-commemorationibus). In aliis Dominicis per annum fit de Dominica, quando in eis non occurrit Festum Duplex: quia tunc fit de Duplici commemoratione Dominicæ in utrisque Vesperis et Laudibus: et ad Matutinum legitur nona Lectio de Homilia Dominicæ, ut dicetur in [Rubrica de Commemorationibus](#rg-de-commemorationibus). Si Semiduplex eodem die occurrat, transfertur, ut dicetur in [Rubrica de Translatione Festorum](#rg-de-translatione-festorum).
 
@@ -1160,7 +1270,9 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rg-de-dominicis-10}10. Quomodo autem sit ordinandum ejus Officium, insuper et de Lectionibus, Responsoriis et aliis, et quomodo initia librorum Scripturæ cum sua historia sint ponenda, habentur de singulis inferius propriæ Rubricæ.
 
-### V. De Feriis. {#rg-de-feriis}
+::: heading
+[V. De Feriis.]{#rg-de-feriis .title}
+:::
 
 []{#rg-de-feriis-1}[O]{.lettrine}fficium feriale, hoc est Simplex, de Tempore occurrenti, prout in Psalterio et Proprio de Tempore habetur, fit semper in Feriis Adventus, Quadragesimæ, Quatuor Temporum, Vigiliarum, et in Feria secunda Rogationum, quando infra Hebdomadam non occurrit Festum Duplex, et Semiduplex, vel de Octava, quia tunc de hujusmodi Feriis fit commemoratio, ut dicetur in [Rubrica de Commemorationibus](#rg-de-commemorationibus). Si vero in eis occurrat Festum Simplex, de eo fit tantum commemoratio. Item per annum fit Officium de Feria illis diebus, quibus infra Hebdomadam in Kalendario non ponitur aliquod Festum Duplex, Semiduplex, vel Simplex, et non occurrit aliqua Octava, vel Officium sanctæ Mariæ in Sabbato, vel aliquod Festum solemne, aut consuetum in aliqua Ecclesia celebrari, quamvis in Kalendario hujus Breviarii non sit descriptum.
 
@@ -1172,7 +1284,9 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rg-de-feriis-5}5. Quomodo ordinandum sit Officium de Feria ad Matutinum et alias Horas, item de Lectionibus et Responsoriis, et quando dicendæ sint Preces feriales, ac de aliis quæ ad Officium feriæ pertinent, habentur inferius de singulis propriæ Rubricæ.
 
-### VI. De Vigiliis. {#rg-de-vigiliis}
+::: heading
+[VI. De Vigiliis.]{#rg-de-vigiliis .title}
+:::
 
 []{#rg-de-vigiliis-1}[D]{.lettrine}e Vigilia fit Officium in omnibus Vigiliis per annum, quæ jejunantur, ubi in Kalendario annotatur hæc vox Vigilia, nisi in die Vigiliæ occurrat Festum novem Lectionum, vel Octava, tunc enim in Officio novem Lectionum <!-- pdf 0048 = p. XLI -->[]{#pg-f-XLI} legitur nona Lectio de Homilia Vigiliæ, et fit commemoratio de ea ad Laudes tantum, cum Antiphona ad Benedictus, et ℣. Feriæ occurrentis de Psalterio, et Oratione Vigiliæ, præterquam in illis Festis majoribus, quæ inferius excipiuntur.
 
@@ -1184,7 +1298,9 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rg-de-vigiliis-5}5. Excipitur ab hoc ordinario Vigiliarum quæ jejunantur, Vigilia Pentecostes, quæ cum tribus Nocturnis sub Officio Semiduplici celebratur, uti ibi, et Vigilia Nativitatis Domini, quæ Nocturno Feriæ excepto in Laudibus et Horis habet reliquum Officium Duplex. In Vigiliis vero Epiphaniæ et Ascensionis, quæ non jejunantur, fit Officium, ut in propriis locis notatur.
 
-### VII. De Octavis. {#rg-de-octavis}
+::: heading
+[VII. De Octavis.]{#rg-de-octavis .title}
+:::
 
 []{#rg-de-octavis-1}[D]{.lettrine}e Octava fit Officium, vel saltem commemoratio, (quando aliquo Festo, vel Dominica impeditur) per octo dies continuos. Fit de Octava in Paschate Resurrectionis, in Ascensione Domini, in Pentecoste, in Festo Corporis Christi, in Festis quibus in Kalendario apponitur Octava, item in Festo Dedicationis propriæ Ecclesiæ, et in Festo principalis Patroni, et Titularis loci, vel Ecclesiæ, et in Festis aliorum Sanctorum, quæ apud quasdam Ecclesias, Congregationes, et Religiones consueverunt solemniter cum Octavis celebrari; nisi illa Festa venerint in Quadragesima, quo tempore omittitur Officium cujuscumque Octavæ. Quod si aliquod Festum, quod celebrari solet cum Octava, paulo ante Quadragesimam venerit; et jam per aliquot dies factum sit Officium de ejus Octava, adveniente Quadragesima, nihil amplius fit de ea, nec commemoratio. Et idem servetur de Octavis nondum absolutis, quando supervenit Festum Pentecostes, et dies 17 Decembris.
 
@@ -1201,7 +1317,9 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rg-de-octavis-6}6. Infra Octavas non fiunt Suffragia consueta de Sanctis, nec dicuntur Preces ad primam et Completorium, etiam si fiat Officium de Dominica, vel Festo Semiduplici. In aliis, quomodo sit ordinandum Officium de Octava, habentur inferius propriæ Rubricæ.
 
-### VIII. De Officio sanctæ Mariæ in Sabbato. {#rg-de-officio-s-mariae-in-sabbato}
+::: heading
+[VIII. De Officio sanctæ Mariæ in Sabbato.]{#rg-de-officio-s-mariae-in-sabbato .title}
+:::
 
 []{#rg-de-officio-s-mariae-in-sabbato-1}[I]{.lettrine}n omnibus Sabbatis per annum extra Adventum et Quadragesimam, ac nisi Quatuor Tempora aut Vigiliæ occurrant vel nisi fieri debeat de Feria propter Officium alicujus Dominicæ aliquando infra Hebdomadam ponendum, ut in [Rubrica de Dominicis](#rg-de-dominicis) dictum est: et nisi fiat Officium novem Lectionum, vel de Octava Paschæ et Pentecostes, semper fit Officium de sancta Maria, eo modo quo fit de Festo Simplici, quemadmodum [circa finem Breviarii](05-officia-et-preces.md#officium-parvum-bmv)<!-- no separate "Officium S. Mariæ in Sabbato" is printed in this volume; linked to the Officium parvum B. M. V. (p. cxxxvi), which supplies its parts --> disponitur. De Festo autem Simplici in Sabbato occurrente fit tantum commemoratio.
 
@@ -1213,7 +1331,9 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rg-de-officio-s-mariae-in-sabbato-5}5. Dicuntur preces Dominicales ad Primam et Completorium, et fiunt Suffragia consueta de Apostolis et Pace, et tempore Paschali sola commemoratio de Cruce, [ut in secunda Feria post Octavam Paschæ](02-proprium-de-tempore.md#commemoratio-de-cruce-paschalis). Post Nonam nihil fit de ea, nisi consueta ejus commemoratio cum aliis Suffragiis, quando dicenda sunt in Officio de Dominica.
 
-### IX. De Commemorationibus. {#rg-de-commemorationibus}
+::: heading
+[IX. De Commemorationibus.]{#rg-de-commemorationibus .title}
+:::
 
 []{#rg-de-commemorationibus-1}[C]{.lettrine}ommemorationes fiunt de Festis Simplicibus, quando in eorum diebus incidit Festum novem Lectionum, etiam translatum, vel Dominica, vel Octava, vel Sabbatum, et quando fieri debet de Feria, ut ponatur Officium alicujus Dominicæ, quæ eo anno supersit.
 
@@ -1237,7 +1357,9 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rg-de-commemorationibus-11}11. Quando contingit fieri plures commemor. servetur hic ordo. De Duplici fiat ante Dominicam, de Dominica ante Festum Semidupl., de Semidupl. ante diem infra Octav., de die infra Octav. ante ferias Advent., Quatuor Tempor., Vigiliarum, et Rogationum, et de dictis Feriis ante Festum simplex. De S. Maria (quando in secundis Vesp. Festi ix. Lectionum, quod Fer. vi. celebratum sit, de ea fieri debet commem. pro Offic. sequentis Sabbati) fiat ante Festum Simplex in Sabbato occurrens. De Festo Simplici fit commem. ante Suffragia, seu communes commemor. de Cruce, S. Maria, Apostolis, et Pace, et ante commemorat. cujuscumque Tituli, vel Patroni ecclesiæ, quæ etiam pro sui dignitate aliis Suffragiis prædictis præponeretur. De quibus Suffragiis, quomodo et quando facienda sint, habetur [inferius propria Rubrica](#rg-de-suffragiis).
 
-### X. De Festorum Translatione. {#rg-de-translatione-festorum}
+::: heading
+[X. De Festorum Translatione.]{#rg-de-translatione-festorum .title}
+:::
 
 []{#rg-de-translatione-festorum-1}[S]{.lettrine}i aliquod Festum Dupl. occurrat in Dominicis Adv., et in Dominicis a Septuages. usqne ad Dominicam in Albis inclusive, in Vigilia Nativit. Domini, in die Circumcisionis, in tota Oct. Epiphaniæ, in Feria iv. Cinerum, in tota majori Hebdomada, et infr. Oct. Paschæ, in Ascensione Domini, in diebus a Vigilia Pentecostes, usque ad Festum Trinitatis inclusive, in Festo Corporis Christi, et ejus die Oct., in Festo Assumptionis B. M. V. et omnium Sanctorum, transfertur in primam diem Festo Duplici vel Semiduplici non impeditam[^f-XLIV-1]; exceptis tamen Festis Nativit. S. Joannis Baptistæ et SS. Apostolorum Petri et Pauli, quæ in die Oct. Corporis Christi celebrantur: excepto quoque Festo quocumque solemni alicujus loci, quod in propria tantum ecclesia, etiam in aliquibus ex supradictis diebus occurrens, scilicet in Dominicis ii. iii. et iv. Advent. et Quadrag., Dominica Septuagesimæ, Sexagesimæ, et Quinquagesimæ, et diebus infra Oct. Ephiphaniæ, (ut in [Rubr. de Commemor.](#rg-de-commemorationibus) dictum est) celebratur. Si autem festum Nativitatis S. Joannis Baptistæ venerit in die Corporis Christi, transfertur in sequentem diem, cum commem. Oct., et in ii. Vesper. Corporis Christi fit tantum commem. S. Joannis: sequentibus autem diebus fit Offic. de eadem Octava Corporis Christi, cum comm. Oct. S. Joannis. Dies autem Octava S. Joannis tunc veniens in die Oct. Corporis Christi non transfertur, sed de illa eo anno fit tantum commem. in utrisque Vesp. et Laud. diei Octavæ Corporis Christi: et id semper servetur quando Festum habens Octavam transfertur; ut non ideo dies Octava transferatur, sed ipsa die de ea fit comm., quæ alias erat Octav., si Festum non fuisset translatum. Quod si Festum per totam suam Octav. transferri contigerit, illo anno celebretur sine Octava, nisi Titularis Ecclesiæ privilegio aliter fieri oporteat.
 
@@ -1261,7 +1383,9 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rg-de-translatione-festorum-nota}Nota. *Festa duplicia minora (exceptis illis Sanctorum Ecclesiæ Doctorum) et Festa semiduplicia, si occursu Dominicæ vel majoris Festi seu Officii quomodocumque impediantur, non transferuntur, sed ipso die quo cadunt, de eis fit in utrisque Vesperis et Laudibus commemoratio, cum nona lectione storica, sive una ex duabus aut tribus, si tamen hæc eo die fieri possint; secus hujusmodi festa duplicia et semiduplicia eo anno penitus omittuntur, ut de simplici cautum est in rubric. tit. IX. num. X, tit. X. num. VIII. (Constitut. SS. D. N. Leonis PP. XIII.* Nullo unquam *d. d. 28 Julii 1882).*
 
-### XI. De Concurrentia Officii. {#rg-de-concurrentia-officii}
+::: heading
+[XI. De Concurrentia Officii.]{#rg-de-concurrentia-officii .title}
+:::
 
 []{#rg-de-concurrentia-officii-1}[C]{.lettrine}oncurrentia Officii attendenda est semper in ii. Vesperis, quomodo sit ordinandum Offic. cum sequenti die. Itaque cum dicitur Offic. aliquod cum alio concurrere, intelligitur de præcedenti in ii. Vesp. cum sequenti in i. Vesperis.
 
@@ -1283,7 +1407,9 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rg-de-concurrentia-officii-10}10. Cum vero occurrit, ut Festum Simplex veniat in Feria iv. et vi. Quat. Temp., in Feria iv. Cinerum, et in Vigiliis, quæ jejunantur, Vesp. antecedentes (nisi ea die celebratum sit Festum ix. Lect.) erunt de Fer. communi per annum, non autem de sequenti, ut dictum est, cum commem. Festi Simpl. in seq. Feria occurrenti. Quod ideo non fit, quia sequens Feria habeat i. Vesperas; sed quia, cum Festum Simplex in sequenti die non habeat Officium propter Fer. prædictam in eo occurrentem, nec etiam convenit illud habere primas Vesp. in præced. die. Et eadem ratione, si Festum Simplex occurrat Feria v. in Cœna Domini, in qua de eo non debet fieri commemor. nulla etiam fiet commem. in Vesp. Feriæ iv. præcedentis.
 
-### XII. De ordinando Officio ex prædictis Rubricis. {#rg-de-ordinando-officio}
+::: heading
+[XII. De ordinando Officio ex prædictis Rubricis.]{#rg-de-ordinando-officio .title}
+:::
 
 []{#rg-de-ordinando-officio-1}[S]{.lettrine}i quis velit ex supradictis Rubricis ordinare Officium occurrentis diei videat in [Kalendario](#kalendarium) et in [Tabula Festorum Mobilium](#tabula-temporaria), de quo fiat Officium sequenti die, et ut invenerit esse faciendum, sic ordinabit illud in Vesperis, et aliis Horis nocturnis et diurnis.
 
@@ -1303,7 +1429,9 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rg-de-ordinando-officio-9}9. Sed ut hæc omnia facilius habeantur, positæ sunt sequentes Rubricæ, de singulis Horis, earumque partibus distincte cognoscendis.
 
-### XIII. De Matutino. {#rg-de-matutino}
+::: heading
+[XIII. De Matutino.]{#rg-de-matutino .title}
+:::
 
 []{#rg-de-matutino-1}[A]{.lettrine}d Matutinum hæc per ordinem regulariter dicuntur, secundum diversitatem Offic., nisi aliter in quibusdam diebus annotetur. *Pater noster*, *Ave Maria*, *Credo*, omnia secreto: deinde clara voce Hebdomadarius dicit, *Domine, labia mea, etc.* pollice signando sibi os signo Crucis: *Deus, in adjutorium, etc.* manu extensa signando se signo Crucis a fronte ad pectus, ac a sinistro humero usque ad dexterum (quod servatur in principio omnium Horarum, cum dicitur, *Deus, in adjutorium*) cum *Gloria Patri*, et aliis, ut [in principio Psalterii](01-psalterium.md#psalterium-initium). Deinde dicitur Invitatorium conveniens Officio de Temp. vel de Sancto, quod dicitur cum Psalmo, *Venite, exultemus*, eo modo, quo [in principio Psalterii](01-psalterium.md#invitatorium-venite) describitur. Dicto Psalmo, et repetito Invitatorio, dicitur Hymnus qui Officio de Tempore vel de Sancto convenit.
 
@@ -1323,7 +1451,9 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rg-de-matutino-9}9. Post singulas Lectiones in Feriis extra tempus Paschale dicitur unum Respons., ita ut dicantur tria Responsoria: temp. vero Paschali, et in Festis duo tantum Respons. dicuntur, scilicet post i. et ii. Lect. tantum. In fine ultimi Responsorii, secundi scilicet aut tertii dicitur, *Gloria Patri*, cum repetitione partis Responsor., nisi aliud notetur. Quæ Responsoria in Offic. de Sanctis sumuntur ex Communi Sanctorum, in feriali Offic. ex Dominicis, quando propria per Ferias non distribuuntur, ordine descripto in [Rubr. de Responsoriis](#rg-de-responsoriis). Quando non dicitur tertium Respons., post tertiam Lect. dicitur Hymnus. *Te Deum*.
 
-### XIV. De Laudibus. {#rg-de-laudibus}
+::: heading
+[XIV. De Laudibus.]{#rg-de-laudibus .title}
+:::
 
 []{#rg-de-laudibus-1}[A]{.lettrine}d Laudes, dicto Hymno *Te Deum*, in ultimo Responsorio, Hebdomadarius absolute dicit, *Deus in adjutorium, etc.* ut supra et dicuntur Psalmi et Canticum *Benedicite*, vel aliud, ut habetur in feriali Offic. extra tempus Pasch. cum Antiphonis Officio convenientibus. Qui Psalmi et Canticum in Dominicis per annum (exceptis Dominicis a Septuages. usque ad Dominicam Palmarum inclusive) et in feriali Offic. temporis Paschalis, ac in Festis tam novem, quam trium Lect. dicuntur de Dominica, ut in Psalt. In prædictis vere Dominicis a Septuagesima usque ad Dominicam Palmarum inclusive, dicuntur ut suis locis ponitur. In feriali Officio per annum, extra tempus Pasch., dicuntur ut in Psalterio.
 
@@ -1333,7 +1463,9 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rg-de-laudibus-4}4. Ante Orationem dicitur *Dominus vobiscum*, et *Oremus*. Post ult. Orationem repetitur *Dominus vobiscum:* deinde *Benedicamus Domino*, et Versus, *Fidelium animæ*, *Pater noster*, *Dominus det nobis suam pacem*, et Antiph. B. M. ut habetur [in fine Completorii](01-psalterium.md#antiphonae-finales-bmv), si tunc discedendum sit a Choro: alioquin in fine ultimæ Horæ, nisi sequatur Missa, vel Officium Defunct. vel Psalmi Pœnitentiales, aut Litaniæ, ut in propria Rubrica dicetur.
 
-### XV. De Prima. {#rg-de-prima}
+::: heading
+[XV. De Prima.]{#rg-de-prima .title}
+:::
 
 []{#rg-de-prima-1}[A]{.lettrine}d Primam, *Pater noster*, *Ave Maria*, *Credo*, secreto, *Deus in adjutorium, etc.* Hymnus, *Jam lucis orto sidere.* Deinde inchoatur Antiphona, quæ convenit. Sumuntur autem Antiphonæ in Festis ad omnes Horas ex Laudibus per ordinem, quarta prætermissa, ut dicetur infra in [Rubr. de Antiphonis](#rg-de-antiphonis). Postea dicuntur Psalmi, qui in Dominicis et Feriis dicuntur, ut in Psalterio. In Festis autem, et tempore Paschali, tres tantum, ut etiam ibi annotatur.
 
@@ -1341,13 +1473,17 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rg-de-prima-3}3. Post Orationem primæ, vel si dicatur Offic. B. Mariæ, post illius Orationem, dicto *Benedicamus*, in Choro, legitur Martyrologium: deinde dicitur, *Pretiosa*, cum reliquis: quæ etiam dicuntur ab iis, qui extra Chorum non legerint Martyrologium. In fine ad Absolutionem Capituli, in Festis et aliquibus diebus pro Lectione brevi dicitur Capitulum Nonæ, si adsit proprium, alioquin de Communi: alio tempore tam in Dominicis, quam Feriis, Lectio brevis Officio illius temporis in Psalterio assignata.
 
-### XVI. De Horis, Tertia, Sexta, et Nona. {#rg-de-horis}
+::: heading
+[XVI. De Horis, Tertia, Sexta, et Nona.]{#rg-de-horis .title}
+:::
 
 []{#rg-de-horis-1}[A]{.lettrine}d Tertiam, Sextam, et Nonam, ante singulas Horas dicitur, *Pater noster*, *Ave Maria*, *Deus in adjutorium*, Hymnus, et Psalmi, ut in Psalterio: Antiphonæ secundum Officii qualitatem, ordine quo supra. Dictis Psalmis et Antiphona, dicitur Capitul. et Resp. br. pro qualitate Officii, quæ in Dominicis et Feriis, quando non habentur propria in Proprio de Tempore, dicuntur ut in Psalterio. In Festis, si in Proprio Sanctorum non sint propria, sumuntur de Communi. Post Resp. breve dicitur *Dominus vobiscum*, et Oratio, quæ habetur in Proprio de Tempore; si autem fit de Sancto, ut in Proprio Sanctorum, alioquin ut in Communi.
 
 []{#rg-de-horis-2}2. Post Orationem repetitur *Dominus vobiscum*, et dicitur *Benedicamus Domino*, *Fidelium animæ*, et *Pater noster*, secreto: ut infra in [Rubricis de Oratione Dominica](#rg-de-oratione-dominica) explicatur.
 
-### XVII. De Vesperis. {#rg-de-vesperis}
+::: heading
+[XVII. De Vesperis.]{#rg-de-vesperis .title}
+:::
 
 []{#rg-de-vesperis-1}[A]{.lettrine}d Vesperas, *Pater noster*, *Ave Maria*, *Deus in adjutorium etc.* Deinde dicuntur quinque Psalmi cum quinque Antiph. ut in Proprio, aut Communi Sanctorum signantur. In Dominicis autem et Feriis Antiphonæ et Psalmi semper dicuntur, ut in Psalter. (ubi etiam Temp. Pasch. Psalmi dicuntur sub una Antiph. *Allel.*) nisi aliæ propriæ Antiphonæ vel Psalmi (ut in Dominicis Adventus et ante Pascha) assignentur.
 
@@ -1355,19 +1491,25 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rg-de-vesperis-3}3. Preces quando dicendæ sunt, dicuntur ante Orationem, Commemorationes vero de Cruce, S. Maria, Apostolis, Patrono, et Pace post Orationem, ut in propriis Rubricis habetur. Terminantur autem Offic. Vesperar. ut in aliis Horis.
 
-### XVIII. De Completorio. {#rg-de-completorio}
+::: heading
+[XVIII. De Completorio.]{#rg-de-completorio .title}
+:::
 
 []{#rg-de-completorio-1}[A]{.lettrine}d Completorium absolute dicitur Lectio brevis ut in Psalterio, deinde *Pater noster*, *Confiteor*, *Misereatur*, *Indulgentiam*, *Converte*, *Deus in adjutorium*, Antiphona, Psalmi, Hymnus, Capitulum, Responsor. breve, Canticum cum Antiphona, omnia ut [in fine Psalterii](01-psalterium.md#completorium-psalterii): et post Antiphonam in Duplicibus, et infra octav. dicitur Oratio: in alio autem Officio ante Orationem dicitur, *Kyrie eleison*, cum reliquis Precibus, ut ibidem in Psalterio.
 
 []{#rg-de-completorio-2}2. Post Versum, *Benedicat, et custodiat nos, etc.* dicitur una ex [Antiphonis B. Mariæ](01-psalterium.md#antiphonae-finales-bmv) cum Versiculo et Oratione, ut ibidem: et dicto Versu, *Divinum auxilium*, dicitur secreto, *Pater noster*, *Ave Maria*, et *Credo*.
 
-### XIX. De Invitatorio. {#rg-de-invitatorio}
+::: heading
+[XIX. De Invitatorio.]{#rg-de-invitatorio .title}
+:::
 
 []{#rg-de-invitatorio-1}[I]{.lettrine}nvitatorium semper dicitur in omni Officio ad Matutinum, cum Psalmo *Venite exultemus*, ordine [in principio Psalt.](01-psalterium.md#invitatorium-venite) descripto, sed variatur pro Officii qualitate, ut in Psalt. et Proprio de Tempore, ac in Proprio et Communi Sanctorum.
 
 []{#rg-de-invitatorio-2}2. Non dicitur in die Epiphan., nec in triduo ante Pascha, ut suis locis notatur: nec in Officio Defunct. per annum, excepto de Commemorationis omnium fidelium Defunctor. ac in die obitus, seu depositionis Defuncti, et quandocumque dicuntur tres Nocturni.
 
-### XX. De Hymnis. {#rg-de-hymnis}
+::: heading
+[XX. De Hymnis.]{#rg-de-hymnis .title}
+:::
 
 []{#rg-de-hymnis-1}[H]{.lettrine}ymni semper dicuntur in qualibet Hora, præterquam a triduo ante Pascha, usque ad Vesperas Sabbati in Albis exclusive, et præterquam in Officio Defunctorum.
 
@@ -1386,7 +1528,9 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rg-de-hymnis-8}8. In Transfiguratione Domini dicitur, *Jesu, tibi sit gloria, Qui te revelas parvulis.* Aliis temporibus terminantur Hymni, ut suis locis ponitur.
 
-### XXI. De Antiphonis. {#rg-de-antiphonis}
+::: heading
+[XXI. De Antiphonis.]{#rg-de-antiphonis .title}
+:::
 
 []{#rg-de-antiphonis-1}[A]{.lettrine}d omnes Horas Nocturnas et diurnas semper cum Psalmis dicuntur Antiphonæ, vel una. vel plures pro diversitate Officii et Horarum.
 
@@ -1408,7 +1552,9 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rg-de-antiphonis-10}10. Antiphonæ S. Mariæ positæ in [fine Completorii](01-psalterium.md#antiphonae-finales-bmv), dicuntur ut inferius [in propria Rubrica](#rg-de-antiphonis-bmv) disponitur.
 
-### XXII. De Psalmis. {#rg-de-psalmis}
+::: heading
+[XXII. De Psalmis.]{#rg-de-psalmis .title}
+:::
 
 []{#rg-de-psalmis-1}[P]{.lettrine}salmi in Officio de Temp. per omnes Horas in Dominicis, et Feriis dicuntur eo modo, quo distributi sunt in Psalterio, nisi aliquando aliter in Proprio de Temp. signentur. In Festis autem dicuntur, ut in propriis locis signantur: alioquin, ut in Communi Sanctorum.
 
@@ -1426,7 +1572,9 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rg-de-psalmis-8}8. Ut sacræ Vulgatæ editionis puritas inconfusa, et illibata servetur, etiam quoad interpunctiones et distinctiones in sacris Bibliis appositas, additus est Asteriscus \*, ut sit nota musicæ partitionis in medio Versu.
 
-### XXIII. De Canticis. {#rg-de-canticis}
+::: heading
+[XXIII. De Canticis.]{#rg-de-canticis .title}
+:::
 
 []{#rg-de-canticis-1}[C]{.lettrine}antica dicuntur in Officio de Tempore, tam de Dominicis, quam Feriis, ad Laudes, Vesperas, et Completorium, ut in Psalt. distribuuntur.
 
@@ -1434,7 +1582,9 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rg-de-canticis-3}3. Cantica *Benedictus*, *Magnificat*, et *Nunc dimittis*, semper dicuntur suo loco, ut in Psalterio.
 
-### XXIV. De Versibus. {#rg-de-versibus}
+::: heading
+[XXIV. De Versibus.]{#rg-de-versibus .title}
+:::
 
 []{#rg-de-versibus-1}[V]{.lettrine}ersus semper dicuntur ad Matutinum post ultimum Psalmum, et Antiphonam Nocturnorum, sive in Officio dicantur tres Nocturni, sive unus. Ad Laudes, et Vesperas Versus dicitur post Hymnum: ad Horas dicitur in Responsorio brevi post repetitionem partis Responsorii, dicto *Gloria Patri*.
 
@@ -1449,7 +1599,9 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rg-de-versibus-6}6. Versus positi in Psalt. ad Laud. et Vesp. semper dicuntur, quando alii proprii non assignantur in Proprio de Tempore.
 
-### XXV. De Absolutionibus, et Benedictionibus ante Lectiones. {#rg-de-absolutionibus-et-benedictionibus}
+::: heading
+[XXV. De Absolutionibus, et Benedictionibus ante Lectiones.]{#rg-de-absolutionibus-et-benedictionibus .title}
+:::
 
 []{#rg-de-absolutionibus-et-benedictionibus-1}[A]{.lettrine}bsolutiones, et Benedictiones dicuntur per ordinem in Offic. ix. Lectionum ante Lectiones, ut ponuntur, [infra in principio Brev. ante Psalt.](#absolutiones-benedictiones); scilicet post Versum, dicto *Pater noster*, *Et ne nos*, dicitur Absolutio, et Benedictiones, ut ibi, præterquam in Matutinis tenebrarum majoris Hebdom. et in Offic. Defunct. in quibus Absolutio et Benedictiones non dicuntur.
 
@@ -1459,7 +1611,9 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 4 Quando fit Officium sanctæ Mariæ in Sabbato, Absolutio et Benedictiones dicuntur, ut habentur in ejus [Officio parvo circa finem Breviarii](05-officia-et-preces.md#officium-parvum-bmv-absolutio).
 
-### [XXVI.] De Lectionibus. {#rg-de-lectionibus}
+::: heading
+[[XXVI.] De Lectionibus.]{#rg-de-lectionibus .title}
+:::
 
 []{#rg-de-lectionibus-1}[L]{.lettrine}ectiones leguntur ad Matut. dictis Psalmis Nocturnorum cum Antiphonis, Versibus, Absolutionibus quoque et Benedictionibus ut supra. In Duplicibus et Semidupl. dicuntur novem Lect. idest, in quolibet Nocturno tres: in Feriis et Festis Simplicibus leguntur tantum tres Lectiones.
 
@@ -1484,7 +1638,9 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rg-de-lectionibus-11}11. In fine cujusque Lectionis dicitur, *Tu autem, Domine, miserere nobis:* et respondetur, *Deo gratias.* Quod etiam fit in Lect. brevibus in principio Complet. et in fine Primæ post *Pretiosa*, præterquam in triduo majoris Hebdom. ante Pascha, et in Offic. Defunct. ut suis locis ponitur.
 
-### XXVII. De Responsoriis post Lectiones. {#rg-de-responsoriis}
+::: heading
+[XXVII. De Responsoriis post Lectiones.]{#rg-de-responsoriis .title}
+:::
 
 []{#rg-de-responsoriis-1}[R]{.lettrine}esponsoria dicuntur ad Matutinum post Lectiones, idest, post quamlibet Lectionem dicitur unum Responsorium, ut infra.
 
@@ -1502,7 +1658,9 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rg-de-responsoriis-8}8. Tempore Paschali in fine Responsorii ante Versum additur *Alleluja*.
 
-### XXVIII. De Responsoriis brevibus Horarum. {#rg-de-responsoriis-brevibus}
+::: heading
+[XXVIII. De Responsoriis brevibus Horarum.]{#rg-de-responsoriis-brevibus .title}
+:::
 
 []{#rg-de-responsoriis-brevibus-1}[R]{.lettrine}esponsoria brevia dicuntur post Capitulum ad Primam, Tertiam, Sextam, et Nonam, et ad Completorium, præterquam in triduo ante Pascha usque ad Nonam Sabbati in Albis inclusive, quibus diebus non dicuntur. Ad Primam, et Complet. semper dicuntur eodem modo, ut in Psalterio. In aliis Horis quando fit Offic. de Dominica, vel Feria per annum, dicuntur, ut habentur in Psalterio. In Adv. autem, Quadrag., tempore Passionis et Paschali, ut suis locis habentur propria. In Festis similiter, quando non habentur propria, dicuntur ut in Communi Sanctorum.
 
@@ -1514,7 +1672,9 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rg-de-responsoriis-brevibus-5}5. Tempore Paschali a Dominica in Octava Pasch. usque ad Sabbatum post Pentec. inclusive, in fine Respons. brevis ante primum Versum dicuntur duo *Allel.*, quæ etiam post dictum primum Versum repetuntur pro parte Respons.; et in fine secundi Versus unum tantum *Allel.*, tam in Offic. de Temp., quam de Sanctis, ut dicitur in [Rubr., quæ est in Sabb. in Albis](02-proprium-de-tempore.md#rubrica-sabbato-in-albis). Extra tempus Pasch., quamvis in aliquibus Festis ad Tertiam, Sextam. et Nonam Responsoriis brevibus addantur *Alleluja*, non ideo adduntur ad Primam, et Completorium.
 
-### XXIX. De Capitulis. {#rg-de-capitulis}
+::: heading
+[XXIX. De Capitulis.]{#rg-de-capitulis .title}
+:::
 
 []{#rg-de-capitulis-1}[C]{.lettrine}apitula semper dicuntur præterquam a Feria quinta in Cœna Domini, usque ad Vesp. Sabbati in Albis exclusive, et præterquam in Offic. Defunct. ad Vesperas, Laudes, et alias Horas, dictis Psalmis et Antiphonis; ad Completorium vero, dicto etiam Hymno.
 
@@ -1524,7 +1684,9 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rg-de-capitulis-4}4. In Feriis tempore Paschali ad Primam dicitur Capitulum, *Regi sæculorum*, sicut in Dominicis, et in Festis. Post Capitulum semper respondetur, *Deo gratias*,
 
-### XXX. De Oratione. {#rg-de-oratione}
+::: heading
+[XXX. De Oratione.]{#rg-de-oratione .title}
+:::
 
 []{#rg-de-oratione-1}[O]{.lettrine}ratio in Vesperis et Laudibus dicitur post Antiphonas ad *Magnificat*, et *Benedictus* immediate, nisi quando dicendæ sunt preces, quæ dicuntur post Antiphonam, et in fine illarum Oratio. Ad Primam et alias Horas Oratio dicitur post Responsorium breve, nisi dicendæ sint Preces: tunc enim Oratio dicitur post Preces. Ad Completorium Oratio dicitur post Antiphonam. *Salva nos*, nisi dicendæ sint Preces, et tunc dicitur post illas.
 
@@ -1536,7 +1698,9 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rg-de-oratione-5}5. Quando plures Orationes dicuntur, prima tantum dicitur sub sua conclusione, *Per Dominum*, vel aliter ut supra. Aliæ non concluduntur, nisi in ultima Oratione, sed unicuique Orationi semper præponitur *Oremus*, præterquam in Offic. Defunct. in quo alio modo quam ut supra, Orationes dicuntur: item in Litaniis Orationes omnes dicuntur conjunctim sub uno Oremus, ut suis locis habetur.
 
-### XXXI. De Hymno, Te Deum. {#rg-de-hymno-te-deum}
+::: heading
+[XXXI. De Hymno, Te Deum.]{#rg-de-hymno-te-deum .title}
+:::
 
 []{#rg-de-hymno-te-deum-1}[H]{.lettrine}ymnus *Te Deum*, dicitur in omnibus Festis per annum, tam trium quam novem Lectionum, et per eorum Octavas, excepto festo SS. Innocentium, nisi venerit in Dominica; dicitur tamen in ejus die Octava. Dicitur etiam in omnibus Dominicis a Pascha Resurrectionis inclusive, usque ad Advent. exclusive; et a Nativit. Domini inclusive, usque ad Septuages. exclusive; et in omnibus Feriis temporis Paschalis, scilicet a Dominica in Albis, usque ad Ascens., excepta Feria ii. Rogationum, in qua non dicitur.
 
@@ -1546,7 +1710,9 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rg-de-hymno-te-deum-4}4. Cum non dicitur, ejus loco ponitur nonum, vel tertium Responsorium, quo dicto, statim inchoantur Laudes. Similiter quando dicitur, *Te Deum*, eo Hymno dicto statim inchoantur Laudes, præterquam in nocte Nativitatis Domini, quia tunc dicitur Oratio, præmisso et repetito *Dominus vobiscum.* et *Benedicamus Domino*, et *Deo gratias*, postea celebratur Missa, ut suo loco notatur.
 
-### XXXII. De Oratione Dominica, et Salutatione Angelica. {#rg-de-oratione-dominica}
+::: heading
+[XXXII. De Oratione Dominica, et Salutatione Angelica.]{#rg-de-oratione-dominica .title}
+:::
 
 []{#rg-de-oratione-dominica-1}[O]{.lettrine}ratio Dominica *Pater noster*, et Salutatio Angelica *Ave Maria*, semper dicitur secreto ante omnes Horas, præterquam ad Complet. in cujus principio post Lectionem brevem, *Fratres, Sobrii*, dicto Versu, *Adjutorium nostrum*, dicitur tantum *Pater noster*, secreto, et in fine Completorii statim post Orat. B. M. dicitur *Pater noster*, *Ave Maria*, et *Credo*, totum similiter secreto. Finitis Horis, dicto Versu, et *Fidelium animæ*, dicitur, similiter secreto, *Pater noster* tantum, nisi sequatur Offic. B. M., quia tunc post illud dicitur, *Pater noster*, ut supra et nisi alia Hora subsequatur: tunc enim dicitur semel tantum, *Pater noster*, cum *Ave Maria*, pro principio sequentis Horæ, qua finita dicitur, *Pater noster*, ita ut semper dicatur in fine ultimæ Horæ. Si autem post Vesperas immediate sequatur Complet., dicto *Fidelium animæ.* incipitur Versus, *Jube, domne, benedicere.*
 
@@ -1555,13 +1721,18 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 []{#rg-de-oratione-dominica-3}3. Salutatio Angelica semper dicitur ante Officium beatæ Mariæ, quando non conjungitur cum Officio Domini, quia tunc sufficit dixisse eam in principio cum Oratione Dominica.
 
 <!-- pdf 0064 = p. LVII -->
-### []{#rg-de-symbolo}XXXIII. De Symbolo Apostolorum, et Symbolo S. Athanasii. {#pg-f-LVII}
+
+::: heading
+[]{#pg-f-LVII}[XXXIII. De Symbolo Apostolorum, et Symbolo S. Athanasii.]{#rg-de-symbolo .title}
+:::
 
 []{#rg-de-symbolo-1}[S]{.lettrine}ymbolum Apostolorum semper dicitur ante Matutinum et Primam, et finito Completorio post Orationem Angelicam, totum secreto, etiam si ad Primam, et Complet. iterum dicendum sit cum Precibus. Quando vero dicitur cum Precibus ad Primam et Complet., clara voce profertur *Credo in Deum*, et in fine, *Carnis resurrectionem*, reliquum dicitur secreto, alias totum secreto dicitur, ut supra.
 
 []{#rg-de-symbolo-2}2. Symbolum S. Athanasii dicitur ad Primam post Psalmum, *Retribue*, in omnibus Dominicis per Annum, quando Offic. fit de Dominica, exceptis Dominicis infra Octavas Nativ. Domini, Epiphaniæ, Ascens. et Corporis Christi, ac Dominica Resurrectionis et Pentecostes, in quibus dicuntur tantum tres Psalmi consueti, ut in Festis. In Dominicis infra alias Octavas, et in Dominica Trinitatis dicitur, alias numquam, neque si aliquod Festum Duplex celebretur in Dominica. Et in fine illius dicitur *Gloria Patri.*
 
-### XXXIV. De Precibus. {#rg-de-precibus}
+::: heading
+[XXXIV. De Precibus.]{#rg-de-precibus .title}
+:::
 
 []{#rg-de-precibus-1}[P]{.lettrine}reces sunt aliquot Versus, qui aliquando dicuntur ante Orationem, incipientes a *Kyrie, eleison*, vel a *Pater noster.*
 
@@ -1575,7 +1746,9 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rg-de-precibus-6}6. Psalmus, *Miserere*, dicitur cum Precibus ad Vesperas tantum. et Psalmus, *De profundis*, ad Laudes. In Officio Defunctorum dicuntur Psalmi, qui in eo Officio designantur.
 
-### XXXV. De Commemorationibus, seu Suffragiis Sanctorum. {#rg-de-suffragiis}
+::: heading
+[XXXV. De Commemorationibus, seu Suffragiis Sanctorum.]{#rg-de-suffragiis .title}
+:::
 
 []{#rg-de-suffragiis-1}[C]{.lettrine}ommemorationes communes, seu Suffragia de Sanctis, quæ habentur [in Psalter. post Vesper Sabbati](01-psalterium.md#suffragia-sanctorum), dicuntur in fine Vesper. et Laudum, ab Oct. Epiph. usque ad Dominicam Passionis exclusive, et ab Oct. Pentec. usque ad Adventum exclusive: in Dominicis, Feriis, et Festis (nisi Officium sit Duplex, vel infra Octavas, etiamsi de Dominica, vel Semidupl. infra eas fiat) et illis adjungitur commem. de Patrono, vel Titulo Ecclesiæ, ante, vel post commem. de S. Maria, et de Apostolis, pro dignitate illius; ita tamen, ut semper ultimo loco ponatur commem. de Pace: et ante illas in feriali Officio, fit commem. de Cruce, quæ habetur [in Psalt. post Laudes Feriæ ii.](01-psalterium.md#commemoratio-de-cruce)
 
@@ -1585,7 +1758,9 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rg-de-suffragiis-4}4. Commemoratio de S. Maria, non fit cum aliis, quando dicitur ejus Officium parvum, nec quandocumque fit Officium de ea.
 
-### XXXVI. De Antiphonis B. Mariæ in fine Officii. {#rg-de-antiphonis-bmv}
+::: heading
+[XXXVI. De Antiphonis B. Mariæ in fine Officii.]{#rg-de-antiphonis-bmv .title}
+:::
 
 []{#rg-de-antiphonis-bmv-1}[A]{.lettrine}ntiphonæ B. Mariæ positæ in [fine Psalterii post Completorium](01-psalterium.md#antiphonae-finales-bmv), singulæ dicuntur pro temporis diversitate, ut ibi annotatur, præterquam in triduo majoris Hebdomadæ ante Pascha.
 
@@ -1594,7 +1769,9 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rg-de-antiphonis-bmv-3}3. Numquam vero dicuntur post aliquam Horam, quando subsequitur cum Officio diei Officium Defunctorum, vel Septem Psalmi Pœnitentiales, aut Litaniæ, præterquam post Completorium. in quo semper dicuntur, etiamsi prædicta subsequantur; neque etiam dicuntur, quando post aliquam Horam immediate subsequitur Missa. Dicuntur autem flexis genibus (præterquam in diebus Dominicis, a primis Vesperis Sabbati, et toto tempore Paschali), Hebdomadario tamen ad Orationem surgente.
 
-### XXXVII. De Officio parvo B. Mariæ, et aliis. {#rg-de-officio-parvo}
+::: heading
+[XXXVII. De Officio parvo B. Mariæ, et aliis.]{#rg-de-officio-parvo .title}
+:::
 
 []{#rg-de-officio-parvo-1}[D]{.lettrine}e Officio parvo B. Mariæ, de Officio Defunctorum, de Septem Psalmis Pœnitentialibus, et Litaniis, et de Psalmis Gradualibus, quando, et quomodo, tam in Choro, quam extra Chorum, dicenda sint, habentur suis locis propriæ [Rubricæ circa finem Breviarii](05-officia-et-preces.md#officium-parvum-bmv-rubrica). [[ed.: [Off. parvum](05-officia-et-preces.md#officium-parvum-bmv-rubrica) · [Off. Defunct.](05-officia-et-preces.md#officium-defunctorum-rubrica) · [Ps. Pœnit. et Litaniæ](05-officia-et-preces.md#psalmi-poenitentiales-rubrica) · [Ps. Graduales](05-officia-et-preces.md#psalmi-graduales-rubrica)]]{.editorial}
 
@@ -1603,15 +1780,22 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 ::::
 
 <!-- pdf 0066 = p. LIX -->
-## []{#rubricae-peculiares}RUBRICÆ PECULIARES BREVIARII ROMANO-SERAPHICI IN TITULOS RUBRICARUM GENERALIUM DISTRIBUTÆ {#pg-f-LIX}
+
+::: heading
+[]{#pg-f-LIX}[RUBRICÆ PECULIARES BREVIARII ROMANO-SERAPHICI IN TITULOS RUBRICARUM GENERALIUM DISTRIBUTÆ]{#rubricae-peculiares .title}
+:::
 
 :::: rubric
 
-#### Monitum. {#rp-monitum}
+::: heading
+[Monitum.]{#rp-monitum .title}
+:::
 
 [Q]{.lettrine}uum ex his Rubricis nonnullæ peculiaribus concessionibus, declarationibus, et laudabilibus consuetudinibus innitantur; ne quis forte arbitretur, ex iisdem trahi argumenta posse, quibus, inconsulta sacra Rit. Congregatione, quidquam fiat, quod a Rubricis Breviarii Romani sit, aut videatur quoquo modo alienum; declaratur, præfatas nostras Rubricas haberi numquam vel debere, vel posse tamquam Canones, quorum ope declarari, et explicari queant Breviarii Romani Generales Rubricæ: sed solum tamquam Regulas quasdam peculiaribus ante dictis titulis consonas, ideoque ab illis tantum Personis tenendas, atque servandas, quæ Breviario nostro ex Apostolicæ Sedis vel præcepto, vel facultate utuntur.
 
-#### Ad Tit. I. [De Offic. Dupl.](#rg-de-officio-duplici) Num. 1. {#rp-ad-tit-i}
+::: heading
+[Ad Tit. I. [De Offic. Dupl.](#rg-de-officio-duplici) Num. 1.]{#rp-ad-tit-i .title}
+:::
 
 []{#rp-1}[Q]{.lettrine}uoniam celebrandis communiter Dedicationibus Ecclesiarum omnium Ordinis S. P. N. Francisci, quæ consecratæ sunt, et consecrabuntur deinceps, assignata nunc est dies 4 Jul.; nullibi fieri poterit alia die Officium Dedicationis suæ peculiaris Ecclesiæ. Poterit nihilominus ubique in pristina Officii die exterior solemnitas, si quæ adhibebatur, retineri, ac Missa etiam de Dedicatione cantari in modum Votivæ solemnis diebus non exceptis per Gen. Rubr. Missal. Tit. VI.; Missa tamen Conventuali minime prætermissa, prout in peculiar. Rubr. Missal. ad Rubr. procœmium.
 
@@ -1673,7 +1857,9 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rp-28}28. Ita vero supradicta Officia permittuntur, ut et modo in Kalendariorum instauratione (de qua [num. 104](#rp-104) et seqq.), et quandocumque progressu temporis; liberum omnino sit Capitulis et Congregationibus Generalibus, itemque Patri Ministro Generali, et Patribus Commissariis Generalibus, Familiæ solummodo et Nationum, statuere, ut Officia eadem (etsi fuerint concessa sine clausula *Ad libitum*) a Personis sibi respective subjectis, in perpetuum etiam, omittantur, ubi id expedire judicaverint, ac præsertim si ab Officiis illis Officia impediantur, de quibus supra ([a num. 2, ad num. 26.](#rp-2)) Hæc eadem dicta sint de peculiaribus Officiis aliis, quorum recitandorum facultas, ad formam Rubricæ [num. præc. in fin.](#rp-27) indulgeatur in posterum; etiam si hæc pariter sine clausula *Ad libitum* indulta fuerint, fuerintque admissa, seu accepta. Quibus vero Annis Officia hujusmodi præsentia et futura retinebuntur; debebunt omnia (exceptis mobilibus, et ad libitum, juxta [num. 117](#rp-117) et seqq.) comprehensa censeri in iis omnibus, quæ Officiis ex præcepto recitandis competunt.
 
-#### Ad eumdem [Num. 1. in fin.](#rg-de-officio-duplici) {#rp-ad-tit-i-num-1-in-fin}
+::: heading
+[Ad eumdem [Num. 1. in fin.](#rg-de-officio-duplici)]{#rp-ad-tit-i-num-1-in-fin .title}
+:::
 
 []{#rp-29}29. [I]{.lettrine}n Officio Defunct., licet unicum Nocturnum dicatur, duplicantur etiam Antiph. i. in die ab obitu tertio, septimo, trigesimo, anniversario, et in die quasi obitus, id est, in Officio, quod dicitur, cum primum accipitur de obitu notitia; etsi in diebus prædictis (aliisve subrogatis in casu translationis juxta [num. 227](#rp-227) et seqq.) Officium sine Missa, et sine cantu, ac privatim quoque, voce nempe submissa, ex quocumque titulo recitetur. II. In Officiis aliis; licet sine cantu, ac privatis etiam, ut supra; sed Missam cum cantu de Requie annexam habentibus, in qua juxta gener. et pecul. Rubricas Missalis unica adhibeatur Oratio: tametsi Officium sejungatur a Missa, et hæc suppleatur per Missam de die juxta [num. 228](#rp-228), ac seqq., et Rubricas Missalis ibi citatas.
 
@@ -1682,11 +1868,16 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 []{#rp-31}31. Quotiescumque autem unicum Nocturnum ritu dupl. dicitur, dicetur primum, nisi ex voluntate Testatorum, aliorumve committentium, secundum, vel tertium dicendum sit.
 
 <!-- pdf 0070 = p. LXIII -->
-#### []{#rp-ad-tit-i-num-3}Ad [Num. 3.](#rg-de-officio-duplici-3) {#pg-f-LXIII}
+
+::: heading
+[]{#pg-f-LXIII}[Ad [Num. 3.](#rg-de-officio-duplici-3)]{#rp-ad-tit-i-num-3 .title}
+:::
 
 []{#rp-32}32. [Q]{.lettrine}uando pro Officio aliquo reperitur concessus ritus duplex sine *majoris* vel *minoris* expressione: concessio de dupl. minori debet intelligi.
 
-#### Ad Tit. II. [De Offic. Semidupl. Num. 1.](#rg-de-officio-semiduplici-1) {#rp-ad-tit-ii}
+::: heading
+[Ad Tit. II. [De Offic. Semidupl. Num. 1.](#rg-de-officio-semiduplici-1)]{#rp-ad-tit-ii .title}
+:::
 
 []{#rp-33}33. [S]{.lettrine}ex votiva Officia sub ritu semid. nobis concessa sunt: I. Sacratiss. Corporis Christi qualibet Feria v. non impedita; a S. Pio V. 8 Januar. 1569: II. Immacul. Concept. Virginis Dei Matris quolibet Sabbato non impedito; a Paulo V. 19 Januar. 1609, vivæ vocis oraculo, et postea ab Urbano VIII. per Decr. S. R. C. 11 Nov. 1641: III. Sacr. Stigmatum S. P. N. Francisci prima cujusvis Mensis die non impedita; a S. R. C. 12 Mart. 1618: IV. S. M. Claræ semel (uti et sequentia duo) quolibet mense in die aliqua non impedita; a Clemente X., per Decretum ejusdem S. R. C. 23 Sept. 1673: V. S. Antonii Patavini, ab eodem Pontifice per Decr. ejusdem S. R. C. 25 Nov. ejusdem anni: VI. S. Bonaventuræ Doctoris Seraphici, ab ipsa S. R. C. 13 Jun. 1693.
 
@@ -1694,23 +1885,31 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rp-35}35. Quod ad prælationem attinet postremorum quatuor Officiorum; nulla obligatio est attendendi in iis ordinem dignitatis. Nihilominus ad uniformitatem inter nos, quoad fieri potest, in illis quoque servandam, præferri poterunt hoc ordine. I. Officium Sacr. Stigmatum. II. S. Bonaventuræ. III. S. Antonii. IV. S. Claræ. Ita tamen, ut æque vicissim de omnibus fiat, non de uno pluries, neglectis ceteris. Alia, quæ ad hæc pertinent Officia, habentur infra in propriis Rubr. (num. [121](#rp-121), [162](#rp-162), [166](#rp-166) et seq. [174](#rp-174), [198](#rp-198) et seq.)
 
-#### Ad Tit. IV. [De Dom. Num. 6.](#rg-de-dominicis-6) {#rp-ad-tit-iv}
+::: heading
+[Ad Tit. IV. [De Dom. Num. 6.](#rg-de-dominicis-6)]{#rp-ad-tit-iv .title}
+:::
 
 []{#rp-36}36. [C]{.lettrine}um in Dominicam secundam post Epiph. incidit Septuagesima; si dies illa sit 20 Januarii, erit a nobis præcedenti die 19 agendum de Feria, prout in [Rubr. Breviar. ante Domin. i. post Epiph:](02-proprium-de-tempore.md#rubrica-dom-ii-post-epiph) cum commem. sine 9 Lect. SS. Marii et Sociorum. Officium autem S. Canuti transferetur ad præscriptum ejusdem Rubricæ[^f-LXIII-1]. Hoc tamen jus in Semiduplex ex præcepto recitandum, quale illud est apud nos, sola sibi vindicat laudata Dominica, aliis similiter anticipandis Dominicis minime tribuendum, quæ translatis quoque Semiduplicibus cedunt.
 
 []{#rp-37}37. At si die illa 19 Januar. alicubi Festum duplex occurrat (nam translatum, cujuscumque sit ritus, est ulterius transferendum); aut in eam ipsam diem 19, vel 18: Dominica eadem simul, et Septuagesima incidant: tunc in Officio Festi dupl., quod die 19 in primo casu, et in secundo casu die respective præcedenti occurrit, legenda est nona Lectio de Homilia ipsius Dominicæ secundæ, cum ejusdem commem. in Laudibus.
 
-#### Ad [Num 7.](#rg-de-dominicis-7) {#rp-ad-tit-iv-num-7}
+::: heading
+[Ad [Num 7.](#rg-de-dominicis-7)]{#rp-ad-tit-iv-num-7 .title}
+:::
 
 []{#rp-38}38. [I]{.lettrine}n Concessionibus Officiorum pro Dominica 1, vel 2, etc. alicujus Mensis; ea debet intelligi prima Mensis Dominica, quæ vel in Kalendis, vel proxime post Kalendas; non quæ proxime ante illas occurrit.
 
-#### Ad Tit. V. [De Fer. Num. 1](#rg-de-feriis-1) {#rp-ad-tit-v}
+::: heading
+[Ad Tit. V. [De Fer. Num. 1](#rg-de-feriis-1)]{#rp-ad-tit-v .title}
+:::
 
 []{#rp-39}39. [O]{.lettrine}fficium Feriæ vi. post Octavam Ascensionis Officio cuilibet 9 Lectionum cedit (præterquam Officio ad libitum, ac diei infra Octavam Festi cujusvis, etiam Domini), sive illud sit occurrens, sive etiam translatum. De hoc idcirco ea die agendum erit, cum secundis quoque Vesp. integris, licet idem sit semiduplex, secundum consuetudinem Patriarchalium etiam Ecclesiarum Urbis. In hoc autem Officio commemoratio fiet ipsius Feriæ tum in Laudibus (nisi Officium idem sit dupl. 1. Class.), cum Antiphonis, ℣., et Oratione Dominicæ præc.
 
 []{#rp-40}40. In Feriis quoque Adventus a die 17 Decembris inclus., usque ad Vigiliam Nativ. Domini exclus., fieri potest, ideoque debet, de quocumque Officio dupl., vel semidupl. (exceptis tantum Octavis, ut [num. 48](#rp-48), et seqq.), etiam translato.
 
-#### Ad Tit. VI. [De Vigil. Num. 1.](#rg-de-vigiliis-1) {#rp-ad-tit-vi}
+::: heading
+[Ad Tit. VI. [De Vigil. Num. 1.](#rg-de-vigiliis-1)]{#rp-ad-tit-vi .title}
+:::
 
 []{#rp-41}41. [Q]{.lettrine}uod hic in Rubr. gen. præscribitur de nona Lect. Vigiliæ, locum pariter habet in Officio de die infra Octavam, ac de die Octava Corporis Christi.
 
@@ -1718,7 +1917,9 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 [^f-LXIII-1]: Vide [notam in Rubr. Gen. post tit. X.](#rg-de-translatione-festorum-nota) <!-- pdf 0071 = p. LXIV -->[]{#pg-f-LXIV} cipatur Vigilia, Officium agitur, quod cum ea commune Evangelium habeat; de Vigilia, etsi diversam habeat Homiliam, sola commemoratio fit: quod ipsum dictum sit de alia qualibet Feria Homiliam habente. Legetur autem in Officio illo Homilia, quæ Officio ipsi, non quæ Vigiliæ, vel Feriæ assignata est: præterquam in Officio Expectationis Partus B. M. V., de quo extat [specialis Rubrica ad diem 18 Decembris](03-proprium-sanctorum.md#p886-expectatio-partus).
 
-#### <!-- numeral not visible in scan (red ink); context indicates Num. 2 -->Ad [Num.](#rg-de-vigiliis-2) {#rp-ad-tit-vi-num-2}
+::: heading
+<!-- numeral not visible in scan (red ink); context indicates Num. 2 -->[Ad [Num.](#rg-de-vigiliis-2)]{#rp-ad-tit-vi-num-2 .title}
+:::
 
 []{#rp-43}43. [Q]{.lettrine}uod in Rubr. gen. hic initio dicitur, servari quoque debet in Vigilia S. P. N. Francisci. Servandum est pariter, si in Dominicam cadant Vigilia simul. et Festum primæ Classis tametsi Vigiliæ, et Festi hujus perpetuus sit occursus.
 
@@ -1726,7 +1927,9 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rp-45}45. Quod in [Rubr. gen. hoc num. 2](#rg-de-vigiliis-2), in fine dicitur de adventu, etc., id locum perinde habet, quamvis tunc in Officium 9 Lectionum agatur.
 
-#### Ad Tit. VII. [De Oct. Num. 1.](#rg-de-octavis-1) {#rp-ad-tit-vii}
+::: heading
+[Ad Tit. VII. [De Oct. Num. 1.](#rg-de-octavis-1)]{#rp-ad-tit-vii .title}
+:::
 
 []{#rp-46}46. [U]{.lettrine}bi Festum S. Margaritæ Cort. Octavam habet, illic in anno bissexto dies Oct. celebranda est die 29 et ultima Febr. (servatis quidem iis, quæ præscribuntur [num. 49](#rp-49) et seq.). Quare si die illa 29 aliud ibi Festum occurrat juxta [n. 138](#rp-138); agendum erit, ut [num. 76.](#rp-76)
 
@@ -1738,7 +1941,9 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rp-50}50. Quando vero apud privilegiatos prædictos in Dominicam aliquam Quadrag., <!-- pdf 0072 = p. LXV -->[]{#pg-f-LXV} vel in Pentec. Dominicam, aut in Fer. 2, vel 3. hujus Festi, dies ipsa Octava incidit; tunc desinit Octava ad Nonam Sabbati præcedentis. Ac similiter ad Nonam desinit præcedentis diei, si Octava dies vel apud eosdem privilegiatos, ceterosque cadat in Feriam IV. Ciner.; vel apud eos, qui privilegio carent, in Vigilia Pentec., aut in 17 Decembr. occurrat. Quomodo autem præcedentis supradictæ diei Vesperæ ordinentur, dicetur suo loco ([num. 135](#rp-135) et seq.)
 
-#### Ad [Num. 3.](#rg-de-octavis-3) {#rp-ad-tit-vii-num-3}
+::: heading
+[Ad [Num. 3.](#rg-de-octavis-3)]{#rp-ad-tit-vii-num-3 .title}
+:::
 
 []{#rp-51}51. [I]{.lettrine}n diebus infra Oct. non privilegiatas, in quibus de infra Oct. agendum esset, fit de Duplicibus quibuscumque e quacumque die translatis. De translatis vero Semiduplicibus fit solum in tribus casibus juxta [num. 78.](#rp-78) Excipienda dies illa infra Octav. Omnium Sanctorum, in qua Fidelium omnium defunctorum eo anno Commemoratio agitur. In ea enim translatum nullum, ne semiduplex quidem, multoque minus altioris cujuscumque ritus, reponi potest. In die commemorationis omnium Fidelium Defunctorum fit de Sanctis accidentaliter translatis, dummodo non excedant ritum duplicis minoris; quia si reponendum esset Officium altioris ritus, tunc fieret de ii. die infra Octavam, Missæ vero omnes (præter Conventualem de Sancto cum commem. Oct.) celebrandæ erunt de Requiem.
 
@@ -1746,11 +1951,15 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rp-53}53. Ceterum, quod ad alias Octavas pertinet simili privilegio destitutas; si Festorum duorum dies infra Octavam; vel dies ipse Octavæ simul occurrant; est celebrandum Officium de infra Oct., seu de die Octava illius Festi, quod secundum communes occurrentiæ leges (infra [num. 80](#rp-80), [81](#rp-81) et seq.) alteri Festo præfertur.
 
-#### Ad Tit. VIII. [de Offic. S. M. in Sabbato.](#rg-de-officio-s-mariae-in-sabbato) {#rp-ad-tit-viii}
+::: heading
+[Ad Tit. VIII. [de Offic. S. M. in Sabbato.](#rg-de-officio-s-mariae-in-sabbato)]{#rp-ad-tit-viii .title}
+:::
 
 []{#rp-54}54. [O]{.lettrine}fficium S. Mariæ in Sabbato apud nos omittitur ob causam quæ innotescit ex [num. 35.](#rp-35)
 
-#### Ad Tit. IX. [de Commem. Num. 1, 4, 5, 6.](#rg-de-commemorationibus) {#rp-ad-tit-ix}
+::: heading
+[Ad Tit. IX. [de Commem. Num. 1, 4, 5, 6.](#rg-de-commemorationibus)]{#rp-ad-tit-ix .title}
+:::
 
 []{#rp-55}55. [D]{.lettrine}e uno eodemque, sub diversis quoque mysteriis, titulis, qualitatibus, non potest in ead. Officii parte, ut puta in Vesperis, fieri Officium, et commemoratio, vel duplex commemoratio, nominatim scilicet et expresse. Nam de eodem Officium fieri universim dumtaxat, confuseque cum aliis, commemorationem autem nominatim, vel e contra: aut duplicem similiter commemorationem fieri, id omnino, et licet, et debet. Hinc in i. Vesp. Festi Omnium SS. Trium Ordinum commemoratio agenda est Jacobi Piceni. Contra autem, si alicubi ob multitudinem peculiarium Officiorum aliquando contingeret, ut Festum idem nostrorum SS. Omnium, ac Festum Translationis S. P. N. Francisci in dies 19 et 20 Decembris transferrentur: nulla de hoc altera facienda commemoratio esset in 2. Vesp. Festi illius, quod in honorem seraphici Patris, simul quidem cum Sanctis filiis suis, sed tamen expresse institutum est, ut ex Oratione apparet.
 
@@ -1764,7 +1973,9 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rp-60}60. Fieri autem eorumdem commemoratio debet ad instar commemorationum (de quibus hic in Rubr. gen. [num. 4](#rg-de-commemorationibus-4), [5](#rg-de-commemorationibus-5), [6](#rg-de-commemorationibus-6), [7](#rg-de-commemorationibus-7), in fin., ac [Tit. XI.](#rg-de-concurrentia-officii)) diei Octavæ, et Dominicæ per annum, tam in occursu quam in concursu. Nimirum in concursu fieri debet ad instar impeditæ diei Octavæ, si in respectivo Kalendario Sancti illi sint ritus dupl., ad instar impeditæ Dominicæ, si semidup. In occursu vero, sive sint ritus dupl., sive semid., in utrisque Vesp. et Laudibus peragenda de iis commemoratio est.
 
-#### Ad [Num. 8.](#rg-de-commemorationibus-8) {#rp-ad-tit-ix-num-8}
+::: heading
+[Ad [Num. 8.](#rg-de-commemorationibus-8)]{#rp-ad-tit-ix-num-8 .title}
+:::
 
 []{#rp-61}61. [S]{.lettrine}i Festum S. Thomæ, Doctoris Angelici, in diem 13 Martii transferatur; in Vesp. diei 12 pro commem. S. Gregorii Magni usurpabitur Antiphona, *Dum esset summus Pontifex.* Ac similiter in similibus fiet.
 
@@ -1778,7 +1989,9 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rp-66}66. Ubi Festum S. Petri ad Vincula vel alterutrius Cathedræ celebratur cum Octava; etiam si de infra Octav. non Officium, sed sola commemoratio fiat, distincta commemoratio fieri debet de S. Paulo, prout in diebus ipsis prædictorum Festorum; non unica communis per Antiph. *Petrus Apostolus: Gloriosi Principes terræ.* Hoc idem dictum sit de commem. S. Petri, ubi Conversio S. Pauli Octavam habet.
 
-#### Ad [Num. 11.](#rg-de-commemorationibus-11) {#rp-ad-tit-ix-num-11}
+::: heading
+[Ad [Num. 11.](#rg-de-commemorationibus-11)]{#rp-ad-tit-ix-num-11 .title}
+:::
 
 []{#rp-67}67. [E]{.lettrine}x duobus impeditis Officiis de illo prius, si simul occurrant, agenda commemoratio est, quod impedimento secluso, recitaretur. Ac si concurrant de illo prius, de quo, si impedimentum abesset, recitarentur Vesperæ integræ, vel Capitulum, vel dimidiæ.
 
@@ -1792,7 +2005,9 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rp-72}72. Commemorationes peculiares, quæ in Officio fiunt non accidentario, seu ratione diei, qua illud celebratur, sed ratione ipsius Officii, cui sunt conjunctæ, quodque inseparabiliter sequuntur, quacumque die celebretur; qualis est commemoratio S. Joseph in Officio Despons. B. M. V., aliæque omnes id generis; præferendæ sunt semper in utrisque Vesperis et Laudibus, quibusvis diei commemorationibus, etiam Festi duplicis, ac Dominicæ.
 
-#### Ad Tit. X. [De Transl. Fest. num. 1.](#rg-de-translatione-festorum-1) {#rp-ad-tit-x}
+::: heading
+[Ad Tit. X. [De Transl. Fest. num. 1.](#rg-de-translatione-festorum-1)]{#rp-ad-tit-x .title}
+:::
 
 []{#rp-73}73. [D]{.lettrine}ies Oct. Corporis Christi solis, et omnibus cedit occurrentibus Duplicibus primæ Classis: contra ac dies Octava tum Nativit. Domini, tum Epiphaniæ, quæ nullis cedunt.
 
@@ -1800,17 +2015,23 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rp-75}75. Quod si perpetua immutatio illa per speciales Apostolicas Literas, aut speciale Decretum facta fuerit vel fiat; Festum retinet Octavam integram, a die, in quam immutatum est, computandam. Hoc ipsum dicendum de Festo, quod accidentariam (vi proinde similium Litterarum, Decretive specialis) immutationem subeat: si immutetur tam quoad Chorum, et Forum simul, uti Annuntiationis Festum infr. [num. 98.](#rp-98)
 
-#### <!-- numeral not visible in scan (red ink); context indicates Num. 2 -->Ad [Num.](#rg-de-translatione-festorum-2) {#rp-ad-tit-x-num-2}
+::: heading
+<!-- numeral not visible in scan (red ink); context indicates Num. 2 -->[Ad [Num.](#rg-de-translatione-festorum-2)]{#rp-ad-tit-x-num-2 .title}
+:::
 
 []{#rp-76}76. [D]{.lettrine}ies Octava (tribus privileg. exceptis, ut [n. 73](#rp-73)) cedit occurrentibus Festis tum 1, tum 2. Class., ac talium vim habentibus, quale est apud nos Festum Dedicationis S. Mariæ Angelorum [2 Augusti](03-proprium-sanctorum.md#p1353-portiuncula). Ceterum pellit alia Festa omnia, duplicia quoque majora, licet Festa Domini sint; quacumque solemnitate, et concursu populi eadem celebrentur.
 
 []{#rp-77}77. Eximitur solum hac lege Festum SS. Nominis B. M. V., incidens in Octavam diem Nativitatis ejusdem. Tunc enim ejus Festi Officium celebratur, omissa quoque, secundum [num. 56](#rp-56), in utrisque Vesperis et Laudibus Octavæ commemoratione. At si Festum idem alii cuilibet diei Octavæ occurrat (ut et si occurrat Festo paris ritus, sed dignitatis majoris, quale est Domini Festum Exaltationis S. Crucis); debet et ipsum cedere, ac transferri.
 
-#### Ad [Num. 5.](#rg-de-translatione-festorum-5) {#rp-ad-tit-x-num-5}
+::: heading
+[Ad [Num. 5.](#rg-de-translatione-festorum-5)]{#rp-ad-tit-x-num-5 .title}
+:::
 
 []{#rp-78}78. [Q]{.lettrine}uæ hic Rubrica gen. præcipit de Semid. occurrente in Dominica infra Oct. non privilegiatam; ea observanda sunt quoque in Semid., quod occurrat vel in Festo ipso <!-- pdf 0075 = p. LXVIII -->[]{#pg-f-LXVIII} Octavam ejusmodi habente, vel in Festo duplici infra similem Octavam cadente. His namque casibus tribus, Semiduplex transfertur in diem proxime sequentem, si in ea de infra Octavam agendum foret, protracto ad aliam diem Officio; etiam primæ Class. prius translato. Verum si die sequenti prædicta Festum quodpiam duplex, vel semiduplex occurrat: Semiduplex, de quo sermo est, transferri post Octavam debet, servatis communibus repositionum legibus[^f-LXVIII-1].
 
-#### Ad [Num. 6.](#rg-de-translatione-festorum-6) {#rp-ad-tit-x-num-6}
+::: heading
+[Ad [Num. 6.](#rg-de-translatione-festorum-6)]{#rp-ad-tit-x-num-6 .title}
+:::
 
 []{#rp-79}79. [E]{.lettrine}xceptis diebus Octavis (ut supr. [n. 76](#rp-76)); nec non Dominicis, Festis et Feriis, de quibus in Rubr. gen. ([hoc Tit. num. 1](#rg-de-translatione-festorum-1), et [post Tab. Occurr. num. 1](#tabula-occurrentiae-1)), privilegium in occursu habentibus supra Festa ut ibi, etiam si hæc sint respective altioris ritus, vel digniora, etc., quæ idcirco alias præferenda forent; in ceteris omnibus (dummodo non sint ad libitum, de quibus [num. 120](#rp-120), et seqq.) eæ ipsæ qualitates tres, quæ prælationem tribuunt in concursu (infra [nnm. 125](#rp-125), ac seq., et [130](#rp-130)), multo magis tribuunt in occursu. Tum vero eamdem tribuunt aliæ qualitates nonnullæ. Singulæ autem eo ipso ordine, quo sequuntur.
 
@@ -1838,7 +2059,9 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rp-89}89. Quod autem hic, et alibi in Rubr. gen. dicitur de transferendis seu reponendis impeditis Festis; intelligendum est intra annum communem, qui in 31 Decembris desinit. Nam quæ Festa propter impedimentum sive accidentarium, sive perpetuum intra annum communem celebrari nequeunt, in sequentem annum transferri non possunt, tametsi in ipso Mense Decembri, ejusque fine occurrant, ac sint ritus duplicis etiam majoris: sed de illis sola in diebus propriis fieri commemoratio debet, ut [num. 59.](#rp-59)
 
-#### Ad [Num. 7.](#rg-de-translatione-festorum-7) {#rp-ad-tit-x-num-7}
+::: heading
+[Ad [Num. 7.](#rg-de-translatione-festorum-7)]{#rp-ad-tit-x-num-7 .title}
+:::
 
 []{#rp-90}90. [P]{.lettrine}riorem etiam repositionem Festis translatis attribuunt eæ ipsæ qualitates tres, quæ in concursu integritatem tribuunt Vesperarum; et quidem sine discrimine ullo, ita ut omnia, quæ a [num. 125](#rp-125) ad [130](#rp-130) dicuntur (exceptis iis, quæ pertinent ad dies Octavas, et infr. Oct., in quibus repositionum leges locum non habent), hic dicta esse putanda sint.
 
@@ -1894,7 +2117,9 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rp-115}115. Quoties vero nec a S. Sede dies præfinita sit, nec nota sit natalitia dies; assignabitur Officio dies aliqua fixa non impedita, quæ non sit ea dies, in qua vel Sanctus, vel Beatus in hanc mortalem vitam ingressus est, vel alterius Sancti, seu Beati ejusdem nominis memoria in Kalendario ritu simplici recolitur, aut in Martyrologio cum quo possit ille processu temporis per errorem confundi. Consultius autem erit seligere diem Translationis, Inventionis, Ordinationis, Elevationis, etc. ejusdem Sancti seu Beati: vel hac impedita, proximam post eamdem ut supra: nisi alia commodior suppetat, celebrandoque Festo magis idonea.
 
-#### Ad [Num. 8.](#rg-de-translatione-festorum-8) {#rp-ad-tit-x-num-8}
+::: heading
+[Ad [Num. 8.](#rg-de-translatione-festorum-8)]{#rp-ad-tit-x-num-8 .title}
+:::
 
 []{#rp-116}116. [Q]{.lettrine}uæ de translatione tum accidentaria, tum perpetua dicta sunt, intelligi debent de solis Festis, et quidem 9. Lectionum. Itaque Festo simplici, etsi illius commemoratio quoque, et in perpetuum etiam, impediatur, dies alia assignari non potest; sed est illud vel eo anno, vel semper, si semper impediatur, prætermittendum.
 
@@ -1914,7 +2139,9 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rp-124}124. Quoties Festum ad libitum vel necessario, vel sponte omittitur, ritu simplici, sicut alia per se Simplicia, de quibus in Rubr. gen. hic, et alibi agitur, celebrari debet, si ritum hunc ex præcepto habeat, ut Officium S. Remigii [1 Octobris](03-proprium-sanctorum.md#p1516-b-ludovicae-a-sabaudia). Quod si non habet, omnino prætermittatur.
 
-#### Ad Tit. XI. [de Concurr. Offic. Num. 2 ad 7.](#rg-de-concurrentia-officii-2) {#rp-ad-tit-xi}
+::: heading
+[Ad Tit. XI. [de Concurr. Offic. Num. 2 ad 7.](#rg-de-concurrentia-officii-2)]{#rp-ad-tit-xi .title}
+:::
 
 []{#rp-125}125. [A]{.lettrine}lterutri ex concurrentibus Officiis integras Vesperas solæ tres qualitates tribuunt: quarum duo postremæ non attenduntur, nisi secundum regulam traditam [num. 88.](#rp-88) I. Ritus altior, exceptis tantum quatuor diebus Octavis in Rubr. gen. recensitis ([hic num. 7](#rg-de-concurrentia-officii-7), et [post Tab. Concurr. num. 1](#tabula-concurrentiae-1) et seq.); quæ etsi sunt ritus duplicis minoris tantum, privilegio tamen gaudent ibidem expresso (vid. simul supra [num. 57 post med.](#rp-57)). Ritum autem non attollit Octava, qua ex duobus Duplicibus 2 Classis unum gaudeat, careat alterum.
 
@@ -1936,13 +2163,17 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rp-134}134. Leges hactenus explicatæ (quod etiam dicendum de legibus occurrentiæ, et repositionis) in quibuscumque Officiis æque servari debent; etiamsi Officia, quæ secundum illas posthabenda sint, sint Officia Patronorum, vel Titularium, quæ in propriis locis, vel Ecclesiis celebrantur, aut aliud Officium quodcumque.
 
-#### Ad [Num. 5.](#rg-de-concurrentia-officii-5) [et 10.](#rg-de-concurrentia-officii-10) {#rp-ad-tit-xi-num-5}
+::: heading
+[Ad [Num. 5.](#rg-de-concurrentia-officii-5) [et 10.](#rg-de-concurrentia-officii-10)]{#rp-ad-tit-xi-num-5 .title}
+:::
 
 []{#rp-135}135. [C]{.lettrine}um dies Octava occurrit in Dominica privileg., in Fer. IV. Ciner., in Vigilia Pentec., in die 17 Decemb., tunc in præcedenti die (nisi die hoc recitatum sit de Officio duplici, vel semiduplici a die septima infra Octav. diverso) Vesperæ dici debent in 1 casu de Sabbato, ut in Psalter., a Capit. de Dominica; in 2 integræ de Feria III.; in 3 integræ de Feria VI.; in 4 integræ de [S. Eusebio](03-proprium-sanctorum.md#p883-s-eusebii), vel si Duplex, aut Semiduplex sequatur, secundum concurrentiæ leges.
 
 []{#rp-136}136. Nullo autem ex his casibus fieri de Octava commemoratio potest: præterquam si in primo casu occurrat eadem in aliqua ex tribus privilegiatis Dominicis ante Quadrages., aut in Dominica Adventus prima, vel secunda, vel tertia cadente ante diem 17 Decembris. Nam tunc in utrisque Vesp. et Laudibus debet Octavæ commemoratio fieri. Ac si vi aut specialis dispositionis S. Sedis, aut consuetudinis, de qua [num. 48](#rp-48), privilegium habeatur celebrandi Octavam aliquam, seu aliquas temporibus vetitis; fieri pariter eodem modo Octavæ commemoratio debet in Dominica tertia. in quamlibet diem incidat, et in quarta Adventus: necnon in Vesp. Feriæ VI. in tertio casu: in quarto autem Vesperæ erunt de Octava.
 
-#### Ad Tit. XII. [de ord. Offic. etc. Num. 1.](#rg-de-ordinando-officio-1) {#rp-ad-tit-xii}
+::: heading
+[Ad Tit. XII. [de ord. Offic. etc. Num. 1.](#rg-de-ordinando-officio-1)]{#rp-ad-tit-xii .title}
+:::
 
 []{#rp-137}137. [A]{.lettrine}d rite ordinandum quotidianum Officium haberi præ oculis debent I. præmissum [Kalendarium Ordinis](#kalendarium) una cum Appendicis respectivæ Provinciæ, et Conventus ad Kalendarium idem: necnon [Tabula Festorum mobilium](#tabula-temporaria). II. Hæ nostræ Rubricæ, quæ omnino ut jacent servari debebunt, suppletis dumtaxat iis, quæ in ipsis desint, ex Rubricis generalibus, Decretisque Sac. Rit. Congregationis hucusque editis, et ex Rubric. pecul. anni 1696, ut infra [num. 157](#rp-157). III. Ejusdem Sac. Congr. Decreta posthac edenda. Quorum si forte aliquod alicui ex nostris Rubricis adversari videatur, expendendum diligenter erit, num illud re ipsa secundum Juris principia particulari eidem Rubricæ deroget. VI. Rubricæ, quæ in hoc Breviario suis locis insertæ leguntur.
 
@@ -1986,19 +2217,25 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rp-157}157. Quod tandem pertinet ad Interdicti suspensionem in Festis specialibus nostri Ordinis, attendantur Rubricæ nostræ approbatæ anno 1696: quæ in reliquis etiam in omnibus in quibus his præsentibus non adversantur, debent in suo robore permanere, ideoque in Chronologia Historico-legali Ordinis, una cum adnotationibus in has novissimas imprimentur.
 
-#### <!-- printed "Num. 3"; the Confiteor is treated in num. 2 of that title -->Ad Tit. XV. [de Prima Num. 3.](#rg-de-prima-2) {#rp-ad-tit-xv}
+::: heading
+<!-- printed "Num. 3"; the Confiteor is treated in num. 2 of that title -->[Ad Tit. XV. [de Prima Num. 3.](#rg-de-prima-2)]{#rp-ad-tit-xv .title}
+:::
 
 []{#rp-158}158. [O]{.lettrine}mnibus hoc Breviario utentibus licitum est in *Confiteor* ad Primam, et Completorium, et Missam, post nomina SS. Apostolorum, addere nomen *beati Patris nostri Francisci.* Eaque *Patris nostri* appellatio licet iisdem pariter in ℣. *Ora pro nobis, etc.* et in Orationibus seu Breviarii, seu Missalis, in quibus seraphicus idem Patriarcha nominatur.
 
 []{#rp-159}159. Præter additiones modo dictas, ac præter detractiones, mutationesque a Rubricis hic, vel alibi approbatas; aliud nihil vel minime potest vel interseri, vel detrahi, vel immutari in iis, quæ in unaquaque Hora Canonica ex præcepto dicenda sunt. Itaque Moniales quoque debent in *Confiteor* dicere, *vobis Fratres*, *tibi Pater, etc.*, ut in Breviario. Atque is, qui solus recitat, dicere et ipse debet non, *jube Domine* ut in Missa, sed *jube Domne.* Quo pariter modo celebrans quilibet, Lectionem in Matutino etiam solemni cantaturus, petere, ac recipere benedictionem debet, exceptis quidem Superioribus Generalibus, Provincialibus, et Custodialibus Regiminis appellatis, prout in Cæremoniali Ordinis edito anno 1640.
 
-#### Ad Tit. XX. [De Hymn. Num. 3 in fin.](#rg-de-hymnis-3) {#rp-ad-tit-xx}
+::: heading
+[Ad Tit. XX. [De Hymn. Num. 3 in fin.](#rg-de-hymnis-3)]{#rp-ad-tit-xx .title}
+:::
 
 []{#rp-160}160. [E]{.lettrine}tsi alias in Officio Confessoris, a vera die obitus ad aliam sive accidentario, sive in perpetuum translato, debet in Hymno Vesperarum dici *Meruit supremos;* attamen si alterutra translatio fiat in diem, quæ veram obitus diem proxime sequitur, et in primis Vesperis de ipso fiat saltem a Capitulo; dici in utrisque Vesperis, ac Matutino debet, *Meruit beatas:* secus autem si de eo sola in primis Vesperis commemoratio fiat.
 
 []{#rp-161}161. At si festum ejusmodi Octavam habeat; etiam si ultra sequentem diem (dummodo non ultra Octavam ipsam) accidentario, vel perpetuo transferatur; dici debet, *Meruit beatas*, per reliquos etiam Octavæ dies, qui forte supersint.
 
-#### Ad [Num. 4 et seq.](#rg-de-hymnis-4) {#rp-ad-tit-xx-num-4}
+::: heading
+[Ad [Num. 4 et seq.](#rg-de-hymnis-4)]{#rp-ad-tit-xx-num-4 .title}
+:::
 
 []{#rp-162}162. [Q]{.lettrine}uod hic num. 4 a Rubr. gen. præscribitur, locum non habet in Festo SS. Cordis Jesu. Locum vero habet in votivis quoque Officiis SS. Corporis Christi, et Immacul. Concept., Tempore etiam Paschali. Sive autem in his votivis, sive in Officio cujuscumque Festi, habente conclusionem propriam ad omnes Horas, propria eadem conclusio omittitur (ultra casum, de quo [num. seq. in fin.](#rp-163)) in omnibus, et solis casibus, qui sequuntur. 1. Ad Vesp. nempe; primo in Hymno Officii sequent., vel præcedent., vel utriusque, qui sit metri diversi. 2. In Hymno Officii ejusdem alterutrius, vel utriusque, qui suam habeat conclusionem propriam. 3. In Hymno insuper sequentis Officii, si hoc tale sit, ut Officii, de quo sermo est, in iisdem Vesp. commemorationem excludat. Ad Completorium autem omittitur in hoc 3 casu: ac præterea in casu secundo, si propria conclusio in Officio ibi memorato Hymnis pariter omnibus sit communis, insuperque Officium idem Vesperas habuerit integras, seu potiorem earum partem, scilicet a Capitulo.
 
@@ -2008,22 +2245,30 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rp-165}165. Ceterum extra casus prædictos conclusio Octavæ seu Temporis semper est adhibenda, etiam si in occurrente, vel concurrente Officio commemoratio nulla de Octava (exceptis casibus, de quibus [num. 135](#rp-135) et [136 init.](#rp-136)), seu de Tempore fieri possit. Multo autem magis usurpari eadem debet, cum de Octava (ut in casibus ejusdem [num. 136, post init.](#rp-136)) seu de Tempore commemoratio fit.
 
-#### Ad Tit. XXI. [de Antiph. Num. 6.](#rg-de-antiphonis-6) {#rp-ad-tit-xxi}
+::: heading
+[Ad Tit. XXI. [de Antiph. Num. 6.](#rg-de-antiphonis-6)]{#rp-ad-tit-xxi .title}
+:::
 
 []{#rp-166}166. [O]{.lettrine}fficia etiam votiva Paschali tempore recitanda sunt ritu Paschali, de quo hic in Rubr. gen. ac [Tit. præc. num. 6](#rg-de-hymnis-6) (juncto tamen [num. 4](#rg-de-hymnis-4), de quo supra dictum est), [Tit. XXIV. num. 4](#rg-de-versibus-4), [XXVII. num. 8](#rg-de-responsoriis-8) et [XXVIII. num. 5](#rg-de-responsoriis-brevibus-5). Extra tempus Paschale autem recitare illa debemus (Officium quoque SS. Sacramenti ex titulo nobis speciali, aut Immaculatæ Conceptionis, excepto Versiculo, de quo mox), prout eadem jacent, proindeque cum *Alleluja*, ubi est, vel sunt (præterquam a Septuagesima, ut hic in Rubric. gen.) et cum octava etiam Benedictione ut ibi.
 
-#### Ad Tit. XXIV. [De Vers. Num. 1.](#rg-de-versibus-1) {#rp-ad-tit-xxiv}
+::: heading
+[Ad Tit. XXIV. [De Vers. Num. 1.](#rg-de-versibus-1)]{#rp-ad-tit-xxiv .title}
+:::
 
 []{#rp-167}167. [I]{.lettrine}n i. Vesp. Officii per Annum Immaculatæ Conceptionis dici post Hymnum debet:
 
 ℣. Immaculata Conceptio tua Dei Genitrix Virgo.\
 ℟. Gaudium annuntiavit in universo mundo.
 
-#### Ad [Num. 3.](#rg-de-versibus-3) {#rp-ad-tit-xxiv-num-3}
+::: heading
+[Ad [Num. 3.](#rg-de-versibus-3)]{#rp-ad-tit-xxiv-num-3 .title}
+:::
 
 []{#rp-168}168. [S]{.lettrine}i commemoratio, et Officii pars in qua commemoratio ipsa fieri debet eumdem Versum habeant; in illa (cujuscumque demum ea commemoratio sit), non autem in Officio debet Versus mutari. Quoties vero in commemoratione S. P. N. Francisci mutandus est Versus, *Ora pro nobis etc.:* huic subrogandus est alter, *Signasti, Domine, etc.*
 
-#### Ad Tit. XXVI. [De Lect. Num. 2](#rg-de-lectionibus-2) [et 9](#rg-de-lectionibus-9) {#rp-ad-tit-xxvi}
+::: heading
+[Ad Tit. XXVI. [De Lect. Num. 2](#rg-de-lectionibus-2) [et 9](#rg-de-lectionibus-9)]{#rp-ad-tit-xxvi .title}
+:::
 
 []{#rp-169}169. [L]{.lettrine}ectiones i. Noct. non in Officio solum classico, et in dupl. majori, ex ejusd. Officii Communi sumendæ omnino sunt, nisi ex Concessione habeantur propriæ. In aliis vero Officiis (nisi occurrant, vel reponantur in Feria aliqua solam Homiliam habente, ut hic in [Rubr. gen. num. 9](#rg-de-lectionibus-9)) usurpandæ sunt illæ, de quibus hic in iisdem [Rubr. num. 1 init.](#rg-de-lectionibus-1) Neque ex eo, quod Festum aliquod duplex minus, vel semiduplex in aliquo Loco festivitatem habeat ex præcepto Ecclesiæ, vel ex devotione (id quod ritum non elevat), variari potest hæc Rubricarum præscriptio.
 
@@ -2037,7 +2282,9 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rp-174}174. In Officiis votivis Lect. i. Nocturni erunt semper de Scriptura occurrente. Lectiones autem ii. ac iii. Noct., ut in propriis Festis. Ac si forsitan quandoque contingat, ut hujusmodi Officiorum aliquod, vel aliqua pluries fieri infra annum possint; recitentur (ubi suppetunt) Lectiones ii. ac iii. Noct. dierum Octavæ, suo quidem ordine. Excipitur Officium votivum SS. Corporis Christi, in quo servabitur distributio illa, quæ in Breviario habetur infra Octavam Festi ejusdem Sacratiss. Corporis. Ubi vero Lectiones Octavæ, quæ in hoc Breviario sunt, non sufficiant, vel in eo non suppetant, nisi Lectiones Festi, hæ ipsæ iterentur.
 
-#### Ad [Num. 3.](#rg-de-lectionibus-3) {#rp-ad-tit-xxvi-num-3}
+::: heading
+[Ad [Num. 3.](#rg-de-lectionibus-3)]{#rp-ad-tit-xxvi-num-3 .title}
+:::
 
 []{#rp-175}175. [D]{.lettrine}e Sanctis, ac Beatis, seu per se, seu per accidens simplicibus (si tamen habeant Lectiones ii. Noct. proprias de vita, et gestis suis, vel unam saltem), recitanda est diebus eorum propriis nona Lectio in Officio occurrente (conflata ex omnibus, si plures sunt, ante dictis Lectionibus propriis in modum unius). Quæ præscriptio servanda semper est, dummodo Officium occurrens 1. sit novem Lectionum. 2. Nono careat Responsorio. 3. Non recitetur idem ea die, in qua dicenda sit nona Lectio Dominicæ, vel Vigiliæ, aut alterius Feriæ. 4. Ejusmodi sit, ut illorum respective commemorationem, saltem in Laudibus, patiatur. Quæ autem Officia commemorationem patiantur Simplicium per accidens, dictum est [num. 50](#rp-50): quæ vero per se Simplicium, habetur in Rubr. gen. ([Tit. IX. num. 4](#rg-de-commemorationibus-4) et seq.)
 
@@ -2047,7 +2294,9 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rp-178}178. Cum dicenda est nona Lectio de Simplici, ut supra, vel de Dominica, de Vigilia, aliave Feria; nona Lectio occurrentis Officii aut Octavæ jungitur in modum unius, aut prorsus omittitur, prout magis libuerit. Convenientius quidem est jungere in casu, de quo [num. 41](#rp-41), et quandocumque in nona illa occurrentis Officii Lectione de Mysterio, seu Sancto eodem, cujus illud Officium est, laus aliqua continetur, aliove modo de ipso nominatim agitur. Verumtamen si secus fiat, id improbandum nullo modo est.
 
-#### Ad [Num. 6.](#rg-de-lectionibus-6) {#rp-ad-tit-xxvi-num-6}
+::: heading
+[Ad [Num. 6.](#rg-de-lectionibus-6)]{#rp-ad-tit-xxvi-num-6 .title}
+:::
 
 []{#rp-179}179. [I]{.lettrine}nitia Librorum Sac. Scripturæ, sive occurrentia in Dominicis (exceptis iis, de quibus [num. 192](#rp-192), et [195](#rp-195)), sive occurrentia infra Hebdomadam, nullo umquam casu reponi possunt vel ultra, vel citra limites illius Hebdomadæ, vel Hebdomadarum, in qua, vel quibus de eo Libro legitur.
 
@@ -2059,7 +2308,9 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rp-183}183. Lectiones i. Noct. Dominicarum dumtaxat Sexages., Quinquages., II., III. et IV. Quadrages., ac Martyrii Machabæorum Domin. V. Octobris, duarumque Feriarum sequentium; quanquam Initia non sunt; nihilominus, in diebus propriis impedita, transferri pariter debent. Non tamen ultra, vel citra propriam Hebdomadam (Lectionibus Machabæorum exceptis in casu, de quo [num. 192](#rp-192)). Nec nisi in diem liberam, ut supra [num. 180.](#rp-180) Alias prætermittuntur.
 
-#### Ad [Num. 7.](#rg-de-lectionibus-7) {#rp-ad-tit-xxvi-num-7}
+::: heading
+[Ad [Num. 7.](#rg-de-lectionibus-7)]{#rp-ad-tit-xxvi-num-7 .title}
+:::
 
 []{#rp-184}184. [I]{.lettrine}nitium quodlibet infra Hebdomadam occurrens, si die sua impediatur, est reponendum deinceps in prima die, quæ juxta [num. 180](#rp-180) impedita non sit; sed ante diem proxime sequentis Initii.
 
@@ -2077,7 +2328,9 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rp-191}191. Liberum vero cuique est in prædictis casibus, Initiorum illius diei Lectiones omnes tripartitas legere (partitione quidem congrua, ita ut pro Lectione una non dicatur ultima præcedentis, <!-- pdf 0088 = p. LXXXI -->[]{#pg-f-LXXXI} et prima subsequentis Initii). Eademque omittendarum, ac dicendarum Lectionum conjunctio libera item est unicuique in casibus, de quibus [num. 183](#rp-183) et [194](#rp-194) aliisque similibus, juxta [Rubric. gen. hoc Tit. num. 6 ad calcem](#rg-de-lectionibus-6). Sed tamen in omnibus prædictis casibus non arbitrarium onus, sed necessarium tantum in Kalendariis notari licet, et in Choro persolvere.
 
-#### Ad [Num. 8.](#rg-de-lectionibus-8) {#rp-ad-tit-xxvi-num-8}
+::: heading
+[Ad [Num. 8.](#rg-de-lectionibus-8)]{#rp-ad-tit-xxvi-num-8 .title}
+:::
 
 []{#rp-192}192. [Q]{.lettrine}uod privilegium anticipationis Libro Ester et Historiæ Martyrii Machabæorum, propria cessante Hebdomada, tribuitur in Rubricis [Feriæ V. Hebdomadæ IV. Septemb.](02-proprium-de-tempore.md#rubrica-fer-v-hebd-iv-sept) et [Hebdomadæ IV. Octob.](02-proprium-de-tempore.md#rubrica-fer-v-hebd-iv-oct); illud nullo casu ampliari quicquam citra Feriam V. vel ultra Sabbatum potest.
 
@@ -2087,29 +2340,41 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rp-195}195. Quoties aliqua ex Dominicis post Epiphaniam anticipatur per solam commemorationem; si Festum, quod in Sabbato illo ante Septuages. occurrit, careat Lectionibus i. Nocturni tum propriis, tum de Communi assignatis, tunc in i. Nocturno ipsius Festi poni debent Lectiones Initii ex Dominica ipsa anticipata. Nisi vero occurrat in eodem Sabbato Initium aliud: nam tunc istud legi debet; illud autem omittitur.
 
-#### Ad Tit. XXVII. [De Resp. post Lect. Num. 2.](#rg-de-responsoriis-2) {#rp-ad-tit-xxvii}
+::: heading
+[Ad Tit. XXVII. [De Resp. post Lect. Num. 2.](#rg-de-responsoriis-2)]{#rp-ad-tit-xxvii .title}
+:::
 
 []{#rp-196}196. [R]{.lettrine}esponsorium ultimum in Officio tantum unius Martyris, qui interiit non effuso Sanguine, esse debet *Domine, prævenisti* in Officio autem plurium Martyrum fratrum (sive fratres fuerint secundum carnem sive nostræ Religionis filii) *Hæc est vera fraternitas.* Utrumque in respectivo Officio semper dicitur extra Tempus Paschale, licet Officio eidem, eo quod Paschali Tempore occurrat, Responsorium illud in Breviario assignatum non sit.
 
-#### <!-- "V" not legible in scan -->Ad Tit. XX[V]III, [De Resp. br. Hor. Num. 2.](#rg-de-responsoriis-brevibus-2) {#rp-ad-tit-xxviii}
+::: heading
+<!-- "V" not legible in scan -->[Ad Tit. XX[V]III, [De Resp. br. Hor. Num. 2.](#rg-de-responsoriis-brevibus-2)]{#rp-ad-tit-xxviii .title}
+:::
 
 []{#rp-197}197. [I]{.lettrine}n Completorio Sabbati ante Domin. Passionis, vel Palmarum omitti debet in Resp. br. Versus *Gloria Patri*, si ea die recitatum sit de Festo semiduplex, secus autem si de duplici. Non est vero prætermittendus in Resp. Completorii Dominicæ Passionis, si in seq. Feria II. de Festo fiat, etiam semiduplici. Nec pariter, si infra Hebdomadam Passionis de Festo aliquo, licet semiduplex, fiat, et sequenti die de Feria, vel e contra.
 
-#### Ad [Num. 3.](#rg-de-responsoriis-brevibus-3) {#rp-ad-tit-xxviii-num-3}
+::: heading
+[Ad [Num. 3.](#rg-de-responsoriis-brevibus-3)]{#rp-ad-tit-xxviii-num-3 .title}
+:::
 
 []{#rp-198}198. [Q]{.lettrine}uæ quoad [num. 4 et seqq. Tituli XX.](#rg-de-hymnis-4) supra de propriis Hymnorum conclusionibus præscripta sunt ([num. 162 init.](#rp-162), et [num. 163 init.](#rp-163) circa casum occurrentis Officii, quod habeat conclusionem propriam, ac [num. 164](#rp-164) et seq.); eadem pariter quoad hunc [num. 3, Tituli XXVIII](#rg-de-responsoriis-brevibus-3), dicta censeri debent de propriis Versibus Responsorii brevis ad Primam.
 
-#### Ad Tit. XXX. [de Orationibus Num. 1.](#rg-de-oratione-1) {#rp-ad-tit-xxx}
+::: heading
+[Ad Tit. XXX. [de Orationibus Num. 1.](#rg-de-oratione-1)]{#rp-ad-tit-xxx .title}
+:::
 
 []{#rp-199}199. [I]{.lettrine}n Offic. vot. S. Antonii, et S. Claræ mutanda sunt in Orationibus verba, *Solemnitas* et *Natalitia*, in *Commemoratio* et *Commemorationem.* Itemque in Suffragiis, quæ juxta [num. 207](#rp-207) et seq. de iisdem Sanctis fiant. In Suffragio autem S. Joannis Baptistæ adhibenda erit Oratio Vigiliæ Nativitatis ejusdem, vel Festi Decollationis, mutato in hac verbo *Festivitas*, in *Commemoratio.*
 
 []{#rp-200}200. In Orationibus locum habere solummodo possunt Sanctorum, et Beatorum nomina propria, sive hæc simplicia sint, sive duplicia, ut *Petrus Cœlestinus*, *Joanna Francisca*, etc., tum etiam dignitas *Præcursoris*, *Baptistæ*, *Apostol.* *Evangelistæ*, *Martyris*, *Pontificis*, *Confessoris*, *Virginis*, atque etiam *Regis*, *Reginæ.* Ceterum, quacumque consuetudine non obstante, quæ, licet Bulla Piana antiquior, abusus est; expungi I. debent ab Orationibus <!-- pdf 0089 = p. LXXXII -->[]{#pg-f-LXXXII} <!-- sic: printed "ab Oratio-" (p. LXXXI) | "nibus Patriæ" (p. LXXXII), completed as "Orationibus"; the sentence appears defective as printed (words seem to be wanting before "Patriæ") -->Patriæ, (*S. Mariæ Magdalenæ* Oratione excepta); uti *de Cortona*, *de Paula*, *Nepomucenus*, *a Capistrano*, etc. itemque Regnorum nomina, quibus Sancti, dum viverent, imperarunt; ut *Danorum*, *Scotorum*, etc. II. Cognomina (late sumpto vocabulo hoc), ut puta *de Matha*, *Nolascus* *Quintus* (in Oratione S. Pii) *a S. Facundo*, *Gualbertus*, *Benitius*, *Nonnatus a Cruce*, etc. Quapropter omnia prædictorum generum additamenta tum in Breviariis, Missalibus, etc. in posterum imprimendis omitti debent, tum ex jam impressis deleri, neque alias ullatenus in Orationibus usurpari.
 
-#### Ad Tit. XXXIII. [De Symb. Num. 2.](#rg-de-symbolo-2) {#rp-ad-tit-xxxiii}
+::: heading
+[Ad Tit. XXXIII. [De Symb. Num. 2.](#rg-de-symbolo-2)]{#rp-ad-tit-xxxiii .title}
+:::
 
 []{#rp-201}201. [U]{.lettrine}bi Festum SS. Trinitatis Octavam habet: Symbolum S. Athanasii recitare non licet, nisi in ipso die Festo, et in die Octava.
 
-#### Ad Tit. XXXIV. [De Precibus Num. 2.](#rg-de-precibus-2) {#rp-ad-tit-xxxiv}
+::: heading
+[Ad Tit. XXXIV. [De Precibus Num. 2.](#rg-de-precibus-2)]{#rp-ad-tit-xxxiv .title}
+:::
 
 []{#rp-202}202. [Q]{.lettrine}uod in Rubr. gen. hoc num. de *Duplicibus* dicitur, intelligi debet (ut in [Tit. seq. num. 1](#rg-de-suffragiis-1)), si Officium ipsum diei sit duplex; non autem in casu, de quo [num. 59.](#rp-59) Quod autem dicitur (hic, et in [cit. Tit. seq. num. 1](#rg-de-suffragiis-1)) de Officio Dominicæ infra Octavas; intelligendum est de illis etiam Privilegiatis Dominicis, in quibus juxta [num. 136](#rp-136) de die Oct., et infra Oct. fieri commem. debet. Limitandum vero est non modo quoad Domin. Quadrag., ac diem Ciner. ut [num. 49](#rp-49); sed et quoad Officium anticipatum Dominicæ ii. post Epiphan., et alterius cujuslibet anticipatæ, in quo utpote feriali Officio, dicendæ semper sunt Preces (Dominicales quidem, nisi forte Officium istud anticipetur in Vigilia, juxta Rubr. gen. hic [num. 3](#rg-de-precibus-3) [et 5](#rg-de-precibus-5)), itemque Suffragia, ceteraque ad præscriptum earumdem Rubr. gen. ([Tit. seq.](#rg-de-suffragiis) ac [XXXVII.](#rg-de-officio-parvo)) omissa occurr., si quæ sit, die infra Oct. comm. in Laudibus.
 
@@ -2117,11 +2382,15 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rp-204}204. In casibus [num. 135](#rp-135) enumeratis, in quibus juxta [num. 136](#rp-136) fieri de Oct. commemoratio nequit, dici debent in ii. Vesp. Suffragia, et in sequenti Completorio Dominicales Preces, quando ratio temporis secundum Rubr. gen. ([hoc num. 2](#rg-de-precibus-2), ac [Tit. seq.](#rg-de-suffragiis)) illa vel istas, vel utraque patitur. Quod servari debet in quarto etiam ex iisdem in Completorio, si Vesperæ fuerint dimidiæ, aut etiam integræ de S. Eusebio, quamquam in ejus Officio ad primam, ratione diei infra Octav., de qua ibi, non fuerunt recitatæ preces.
 
-#### Ad [Num. 5.](#rg-de-precibus-5) {#rp-ad-tit-xxxiv-num-5}
+::: heading
+[Ad [Num. 5.](#rg-de-precibus-5)]{#rp-ad-tit-xxxiv-num-5 .title}
+:::
 
 []{#rp-205}205. [I]{.lettrine}n secundo ex casibus [num. præc.](#rp-204) memoratis, et alias, quando in Feria III. ante Cineres Vesperæ de ipsa Feria III. dicuntur; si ea die occurrat Vigilia, dicendæ sunt in illis Vesperis juxta Rubr. gen. hic [num. 3](#rg-de-precibus-3) [et 5](#rg-de-precibus-5) (etiam si non jejunetur), feriales Preces, ultra Suffragia; et ad Completor. consuetæ Preces flexis pariter genibus.
 
-#### Ad Tit. XXXV. [De Commem. seu Suffr. Sanctorum Num 1.](#rg-de-suffragiis-1) {#rp-ad-tit-xxxv}
+::: heading
+[Ad Tit. XXXV. [De Commem. seu Suffr. Sanctorum Num 1.](#rg-de-suffragiis-1)]{#rp-ad-tit-xxxv .title}
+:::
 
 []{#rp-206}206. [C]{.lettrine}ommemorationibus communibus, quæ in Rubricis gener., et hic infra exprimuntur, alia nulla adjici potest.
 
@@ -2137,13 +2406,17 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rp-212}212. Ordinarium pariter de SS. Apost. Petro et Paulo Suffragium unicum adhibendum est in Ecclesiis, quarum, uter vel alteruter, licet sub ratione aliqua peculiari (puta S. Petri ad Vincula, Conversionis S. Pauli, etc.) Titularis est. Quod idem dictum sit de Suffragio S. P. N. Francisci in Ecclesiis in ejus honorem, ipsiusve Sacror. Stigmatum Deo dicatis.
 
-#### Ad [Num. 4.](#rg-de-suffragiis-4) {#rp-ad-tit-xxxv-num-4}
+::: heading
+[Ad [Num. 4.](#rg-de-suffragiis-4)]{#rp-ad-tit-xxxv-num-4 .title}
+:::
 
 []{#rp-213}213. [S]{.lettrine}uffragium supradictum de S. Maria omitti debet in Sabbato quo Officium votivum Immaculatæ Conceptionis recitetur. Hoc ipsum dicendum de Suffragio Sancti cujuslibet in casu simili. Sic Suffragium S. P. N. Francisci omittitur, dum fit Officium votivum Sacror. Stigmatum. Itemque Suffragium Omnium Sanctorum omittitur in Ecclesia in eorumdem honorem dicata, quoties in ea Ecclesia de ipsorum Vigilia recitatur Officium: ut et quoties in eadem de eadem Vigilia in Officio semiduplici commemoratio fit. Utroque autem casu hoc (sicut etiam cum alias in eadem Titulari Ecclesia agitur de Omnibus Sanctis Suffragium) non ideo reliqua consueta Suffragia omitti possunt.
 
 De aliis quibusdam ad hunc Titulum pertinentibus, vide supra [ad Tit. præcedentem.](#rp-ad-tit-xxxiv)
 
-#### Ad Tit. XXXVII. [De Officio parvo B. Mariæ et aliis Num. 1.](#rg-de-officio-parvo-1) {#rp-ad-tit-xxxvii}
+::: heading
+[Ad Tit. XXXVII. [De Officio parvo B. Mariæ et aliis Num. 1.](#rg-de-officio-parvo-1)]{#rp-ad-tit-xxxvii .title}
+:::
 
 []{#rp-214}214. [P]{.lettrine}ræter Officia Defunctorum; quæ hic in Rubr. gen. innuuntur, quatuor a Nostratibus Officia generalia pro Defunctis debent quotannis fieri. Tria pro universis Fratribus, eorumque, et nostris Propinquis, et Benefactoribus. Quartum pro Patribus et Matribus Fratrum omnium, qui sunt et fuerunt: exceptis, quod spectat ad hoc postremum, Provinciis illis in quibus Officium idem fieri non consuevit; nisi et ipsæ se velint, ut hortantur, in hoc magno Christianæ pietatis actu ad ceteras Provincias conformare. His addendum generalissimum aliud pro Fratribus, et Sororibus omnium Statuum trium Ordinum; pro eorum, earumque, ac viventium Fratrum, et Sororum Patribus, Matribus, et Benefactoribus; ac pro iis omnibus, qui in cœmeteriis eorumdem Ordinum sunt sepulti.
 
@@ -2195,7 +2468,9 @@ De aliis quibusdam ad hunc Titulum pertinentibus, vide supra [ad Tit. præcedent
 
 []{#rp-238}238. In [Litaniis peculiaribus Trium Ordinum S. P. N. Francisci](05-officia-et-preces.md#litaniae-trium-ordinum) servanda semper est forma, quæ in iisdem ad calcem recentis Breviarii positis conspicitur. Nihil nempe in iis prætermittendum est Litaniarum universalis Ecclesiæ. Solummodo trium Ordinum prædictorum, dum in humanis degerent, professores, qui in præmisso Kalendario Ordinis titulo Sanctorum gaudent, vel ex Apostolicæ Sedis auctoritate gaudebunt posthac, adjungendi sunt suo loco secundum dignitatem uniuscujusque, de qua [num. 86.](#rp-86) Nec privilegii cujusvis prætextu fas est in iisdem eos ponere, qui solo potiuntur titulo Beatorum.
 
-#### Ad [Num. 2.](#rg-de-officio-parvo-2) {#rp-ad-tit-xxxvii-num-2}
+::: heading
+[Ad [Num. 2.](#rg-de-officio-parvo-2)]{#rp-ad-tit-xxxvii-num-2 .title}
+:::
 
 []{#rp-239}239. [O]{.lettrine}fficium parvum B. M. V. quovis Tempore dicitur omnino, ut jacet; iis tantum exceptis, quorum immutatio in ejusdem Officii Rubricis expresse præscribitur. Itaque nec Tempore Passionis variationem subit omissionis *Gloria Patri* in Invitator., ac tertio Respons.; nec Tempore Pasch. circa numerum Antiphonarum, et additionem *Alleluja* ad Invitator., etc., ut hic in Rubr. gen.
 
@@ -2203,7 +2478,9 @@ De aliis quibusdam ad hunc Titulum pertinentibus, vide supra [ad Tit. præcedent
 
 []{#rp-241}241. Excipitur quoque Hymnus *Veni creator Spiritus*: qui etsi conclusionem, *Deo Patri*, etc. *Et Filio, qui a mortuis* ratione Temporis Pasch. in Officio Pentec. habet; cum eadem tamen conclusione extra Divinum Offic. (ut in Capitulis, in Congregat., in induendis Novitiis, etc.) dicitur; sed toto eodem Tempore Pasch. dumtaxat. Alias vero nec ista, nec alia conclusio etiam infra Octavas habentes conclusionem propriam, adhibetur, sed hæc: *Deo Patri sit gloria, Ejusque soli Filio, Cum Spiritu Paraclito, Nunc, et per omne sæculum.*
 
-#### Ad [Tabell. Occurr. Num. 8.](#tabula-occurrentiae-8) {#rp-ad-tabell-occurr-num-8}
+::: heading
+[Ad [Tabell. Occurr. Num. 8.](#tabula-occurrentiae-8)]{#rp-ad-tabell-occurr-num-8 .title}
+:::
 
 []{#rp-242}242. [Q]{.lettrine}uæ hic habentur in Rubr. gen. intelligenda sunt de principalibus tum Titularibus, tum Patronis, de quibus, ubi talibus, ritu duplici primæ Class. respectivis Conventibus, Provinciis, Congregationibus Officium celebratur juxta dicta a [num. 12 ad 22.](#rp-12) Horum aliquis si eadem die in Kalendario Ordinis, vel respectivo commune cum Sanctis aliis Officium habeat vel (1) sub ritu duplici i. aut ii. Class., vel (2) sub ritu duplici per annum, aut semiduplici; vel (3) sub ritu simpl.: quolibet ex his tribus casibus est a Sociis separandus, ac de solo ipso in die illa agendum.
 
@@ -2225,37 +2502,44 @@ De aliis quibusdam ad hunc Titulum pertinentibus, vide supra [ad Tit. præcedent
 
 ::: center
 O. A. M. D. G.
-
 :::
 
 ::::
 
 <!-- pdf 0095 = p. [LXXXVIII] (unnumbered) -->
-## []{#decretum-ministri-generalis}DECRETUM RMI P. MINISTRI GENERALIS {#pg-f-LXXXVIII}
+
+::: heading
+[]{#pg-f-LXXXVIII}[DECRETUM RMI P. MINISTRI GENERALIS]{#decretum-ministri-generalis .title}
+:::
 
 * * *
 
-::: center
-FR. BERNARDINUS A PORTU ROMATINO\
-STRICTIORIS OBSERVANTIAE\
-JAM S. THEOLOGIAE LECTOR, VENETAE PROVINCIAE EX-MINISTER\
-EX-PROCURATOR REFORMATORUM\
-S. R. C. CONSULTOR\
-TOTIUS ORDINIS MINORUM MINISTER GENERALIS\
-ET HUMILIS IN DOMINO SERVUS
+::: heading
+[FR. BERNARDINUS A PORTU ROMATINO]{.title}
 
+[STRICTIORIS OBSERVANTIAE]{.title}
+
+[JAM S. THEOLOGIAE LECTOR, VENETAE PROVINCIAE EX-MINISTER]{.title}
+
+[EX-PROCURATOR REFORMATORUM]{.title}
+
+[S. R. C. CONSULTOR]{.feast}
+
+[TOTIUS ORDINIS MINORUM MINISTER GENERALIS]{.title}
+
+[ET HUMILIS IN DOMINO SERVUS]{.title}
+
+[DECRETUM.]{.title}
 :::
-
-### DECRETUM.
 
 Ex variis Ordinis nostri Provinciis anno elapso quamplurimas accepimus litteras, in quibus Ministri Provinciales vel Calendaristæ Nobis exposuerunt, ob nova officia recitanda magnas difficultates in conficiendo annuo Calendario ortas esse, et ob penuriam dierum in Calendario Ordinis vacuorum in non paucis locis Calendarium annuum secundum Rubricarum regulas deinceps confici non posse. Quæ difficultates adhuc augebantur ob quinque nova officia a S. Sede pro Ecclesia universa præscripta necnon ob officium B. Hugolini Confessoris tertii Ordinis nuper a S. Sede Ordini nostro concessum.
 
 Præfatis difficultatibus ut opportune occurreretur, de adhibendo remedio pro muneris Nostri debito serio cogitavimus ac propterea totum negotium in pleno congressu Definitorii Nostri Generalis deliberandum proposuimus. Hac re diu et mature perpensa atque discussa, Patres unanimiter convenerunt in sententiam implorandi Apostolicum Indultum, quo supramemoratæ difficultates amoverentur, quin tamen tales mutationes in Ordinis Breviario fieri deberent, quæ usum impressorum Breviariorum difficilem aut inutilem redderent. In hunc finem pronum erat petere facultatem, qua festa perpetuo impedita in dies a festis semiduplicibus occupatos fixe reponere et de ipsis semiduplicibus sub ritu simplici agere possemus. Verum rescientes ex una parte, S. Rituum Congregationem tale privilegium nobis vix fore concessuram, ejusque intentionem potius esse, ut aliqui ex Beatis Ordinis nostri ad ritum simplicem redigerentur; et ex altera parte festa nostra, in quantum fieri posset, conservare cupientes; supplices preces sequentis tenoris S. Rituum Congregationi porreximus, et hoc Rescriptum obtinuimus:
 
-::: center
-ORDINIS MINORUM\
-SANCTI FRANCISCI.
+::: heading
+[ORDINIS MINORUM]{.title}
 
+[SANCTI FRANCISCI.]{.feast}
 :::
 
 Rmus Pater Fr. Bernardinus a Portu Romatino, Minister Generalis totius Ordinis Minorum, Sanctissimo Domino Nostro Leoni Papæ XIII humiliter exposuit: Præter festa in Calendario præfati Ordinis descripta, ab Alumnis ejusdem Ordinis varia alia Officia præceptive sunt celebranda, v. g. de Titulo sive Patrono Ecclesiæ Cathedralis, de Patrono civitatis, de Dedicatione Ecclesiæ Cathedralis, de Patrono tum Provinciæ regularis, tum propriæ respective Ecclesiæ. In multis locis insuper alia officia celebrari debent ex speciali Sanctæ Sedis mandato vel privilegio. Hinc fit ut, ob perpetuam dictorum officiorum occurrentiam cum festis in Calendario descriptis, alterutrum eorum in alium diem fixe reponi debeat. In Calendario autem Ordinis ipsius nunc duo tantum dies liberi extant, in quibus ejusmodi Festa perpetuo impedita fixe reponi possunt, et isti duo dies pro multis Ordinis Provinciis minime sufficiunt, ut omnia Festa perpetuo impedita fixe reponi valeant. Propterea in conficiendis Calendariis annuis fere ubique non paucæ oriuntur difficultates. Hac re ab Oratore in pleno congressu Definitorii Generalis proposita, et omnibus diu matureque perpensis atque discussis, Patres unanimiter venerunt in sententiam implorandi insequentia Apostolica Indulta, nimirum:
@@ -2330,11 +2614,10 @@ Ex Min. Prov. et Secretarius Gen. Ordinis
 
 * * *
 
-## INDEX RUBRICARUM TUM GENERALIUM TUM PECULIARIUM {#index-rubricarum}
+::: heading
+[INDEX RUBRICARUM TUM GENERALIUM TUM PECULIARIUM]{#index-rubricarum .title}
 
-::: center
-PRIMUS NUMERUS GENERALES INDICAT, ALTER PECULIARES.
-
+[PRIMUS NUMERUS GENERALES INDICAT, ALTER PECULIARES.]{.title}
 :::
 
 | | | Generales | Peculiares |
@@ -2386,7 +2669,9 @@ PRIMUS NUMERUS GENERALES INDICAT, ALTER PECULIARES.
 
 * * *
 
-## DUÆ TABELLÆ EX SUPERIORIBUS RUBRICIS EXCERPTÆ {#duae-tabellae}
+::: heading
+[DUÆ TABELLÆ EX SUPERIORIBUS RUBRICIS EXCERPTÆ]{#duae-tabellae .title}
+:::
 
 :::: rubric
 
@@ -2402,7 +2687,6 @@ Exempli gratia. Quadrangulus, in quo sibi invicem occurrunt Duplex primæ Classi
 
 ::: center
 1\. [Translatio de primo, Officium de secundo.](#tabula-occurrentiae-1)
-
 :::
 
 Id est, Duplex primæ Classis prædictum transferatur, et Officium fit de Dominica primæ Classis: quia cum in his Regulis dicitur, De primo, seu præcedenti, intelligitur de Festo in superiori parte Tabellæ apposito, ut Duplex prædictum, cum de secundo vel sequenti, de Festo in inferiori parte sub numeris apposito, ut Dominica prædicta.
@@ -2411,7 +2695,9 @@ In aliquibus autem Quadrangulis nullus occursus, neque concursus esse potest, ve
 
 Scire tamen oportet, quæ sint Duplicia primæ, et secundæ Classis, et majora per annum, et quæ Dominicæ et Feriæ majores dicantur.
 
-### DUPLICIA PRIMÆ CLASSIS. {#tabella-festorum-dupl-i-classis}
+::: heading
+[DUPLICIA PRIMÆ CLASSIS.]{#tabella-festorum-dupl-i-classis .rank}
+:::
 
 In quibus nulla fit commemoratio quorumcumque Festorum, nisi prout supra in Rubricis tam generalibus, quam particularibus.
 
@@ -2442,7 +2728,9 @@ In quibus nulla fit commemoratio quorumcumque Festorum, nisi prout supra in Rubr
 - Titularis Ecclesiæ Conventus juxta [cit. Rubr. num. 12.](#rp-12)
 - Titularis Ecclesiæ Cathedralis, seu quasi Cathedralis, in cujus Diœcesi Conventus existit, juxta [eamdem Rubr. num. 13.](#rp-13)
 
-### DUPLICIA SECUNDÆ CLASSIS. {#tabella-festorum-dupl-ii-classis}
+::: heading
+[DUPLICIA SECUNDÆ CLASSIS.]{#tabella-festorum-dupl-ii-classis .rank}
+:::
 
 In quibus de Simplicibus fit commemoratio in Laudibus tantum.
 
@@ -2495,18 +2783,20 @@ In quibus de Simplicibus fit commemoratio in Laudibus tantum.
 - Dedicatio Basilicæ Sanctissimi Salvatoris (Romæ et in tota Romana Provincia).
 - S. Philippi Nerii Conf. (Romæ et in tota Romana Provincia.)
 
-### DOMINICÆ MAJORES. {#tabella-dominicae-majores}
+::: heading
+[DOMINICÆ MAJORES.]{#tabella-dominicae-majores .day}
+:::
 
 ::: center
 Dividuntur in duas Classes.
-
 :::
 
-#### DOMINICÆ PRIMÆ CLASSIS.
+::: heading
+[DOMINICÆ PRIMÆ CLASSIS.]{.day}
+:::
 
 ::: center
 Quæ numquam omittuntur.
-
 :::
 
 - Prima Adventus.
@@ -2518,7 +2808,9 @@ Quæ numquam omittuntur.
 - Pentecostes.
 - SSmæ Trinitatis.
 
-#### DOMINICÆ SECUNDÆ CLASSIS.
+::: heading
+[DOMINICÆ SECUNDÆ CLASSIS.]{.day}
+:::
 
 Quæ non omittuntur, nisi occurrente Patrono, vel Titulari Ecclesiæ, et ejusdem Dedicatione: et tunc de iis fit semper commemor. in utrisque Vesperis, et Laudibus.
 
@@ -2527,11 +2819,13 @@ Quæ non omittuntur, nisi occurrente Patrono, vel Titulari Ecclesiæ, et ejusdem
 - Secunda, Tertia, Quarta } Quadragesimæ. <!-- braces as in the original -->
 
 <!-- pdf 0100 = p. XCIII -->
-### []{#tabella-duplicia-majora}DUPLICIA MAJORA PER ANNUM {#pg-f-XCIII}
+
+::: heading
+[]{#pg-f-XCIII}[DUPLICIA MAJORA PER ANNUM]{#tabella-duplicia-majora .rank}
+:::
 
 ::: center
 Quæ duplicibus minoribus præferuntur.
-
 :::
 
 - Dedicationis Basil. Assisiens. S. P. N. Francisci.
@@ -2578,11 +2872,10 @@ Quæ duplicibus minoribus præferuntur.
 - S. Agnetis V. et M., apud Moniales S. Claræ.
 - SS. Ursulæ et Soc. Virg. et Mart. apud Moniales easdem.
 
-### FERIÆ MAJORES {#tabella-feriae-majores}
+::: heading
+[FERIÆ MAJORES]{#tabella-feriae-majores .day}
 
-::: center
-De quibus semper fit commemoratio.
-
+[De quibus semper fit commemoratio.]{.source}
 :::
 
 - Adventus.
@@ -2591,7 +2884,10 @@ De quibus semper fit commemoratio.
 - Secunda Rogationum.
 
 <!-- pdf 0101 = p. XCIV -->
-### []{#tabula-occurrentiae}SI OCCURRAT EODEM DIE {#pg-f-XCIV}
+
+::: heading
+[]{#pg-f-XCIV}[SI OCCURRAT EODEM DIE]{#tabula-occurrentiae .title}
+:::
 
 | | Vigilia. | Feria major. | S. Maria in Sabbato. | Simplex. | Semiduplex. | Dies Octavæ. | Dies infra Octavam. | Duplex per annum. | Duplex ii. classis. | Duplex i. classis. | Dominica per annum. | Dominica ii. classis. | Dominica i. classis. |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -2637,7 +2933,9 @@ De quibus semper fit commemoratio.
 
 * * *
 
-### QUANDO CONCURRIT {#tabula-concurrentiae}
+::: heading
+[QUANDO CONCURRIT]{#tabula-concurrentiae .title}
+:::
 
 | | Sancta Maria in Sabbato. | Die infra Octavam. | Die Octavæ. | Simplici. | Semiduplici. | Duplici per annum minore. | Duplici per annum majore. | Patrono, seu Titulo Ecclesiæ. | Duplici secundæ Classis. | Duplici primæ Classis. | Dominica quacumque. |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -2674,7 +2972,9 @@ De quibus semper fit commemoratio.
 
 * * *
 
-## OBSERVANDA IN PERSOLVENDO DIVINO OFFICIO, ET IN INITIO AC FINE CUJUSLIBET HORÆ, SEU RECITATIONIS IPSIUS. {#observanda}
+::: heading
+[OBSERVANDA IN PERSOLVENDO DIVINO OFFICIO, ET IN INITIO AC FINE CUJUSLIBET HORÆ, SEU RECITATIONIS IPSIUS.]{#observanda .title}
+:::
 
 :::: rubric
 
@@ -2688,7 +2988,9 @@ Ut igitur ferventius ad hanc <!-- pdf 0104 = p. XCVII -->[]{#pg-f-XCVII} devotio
 
 ::::
 
-### [Laudes, et Orationes dicendæ pro præparatione, ad recitationem cujusvis partis Officii Divini.]{.rubric} {#laudes-s-francisci}
+::: heading
+[Laudes, et Orationes dicendæ pro præparatione, ad recitationem cujusvis partis Officii Divini.]{#laudes-s-francisci .title}
+:::
 
 [S]{.lettrine}anctus, Sanctus, Sanctus Dominus Deus noster omnipotens: qui est, et qui erat, et qui venturus est.\
 Et laudemus, et superexaltemus eum in sæcula.
@@ -2714,9 +3016,8 @@ Et laudemus, et superexaltemus eum in sæcula.
 Sicut erat in principio, et nunc et semper, et in sæcula sæculorum. Amen.\
 Et laudemus, et superexaltemus eum in sæcula.
 
-::: center
-[Oratio.]{.rubric}
-
+::: heading
+[Oratio.]{.oration}
 :::
 
 [O]{.lettrine}mnipotens, Sanctissime, Altissime, et Summe Deus, summum bonum, omne bonum, totum bonum, qui solus es bonus, tibi reddamus omnem laudem, omnem gloriam, omnem honorem, omnem benedictionem, et omnia bona tibi referamus semper. Amen.
@@ -2739,29 +3040,31 @@ Magnus, et admirabilis Dominus Deus meus omnipotens, pius et misericors Salvator
 
 <!-- pdf 0105 = p. XCVIII -->
 
-::: center
-[]{#pg-f-XCVIII}[Oratio.]{.rubric}
-
+::: heading
+[]{#pg-f-XCVIII}[Oratio.]{.oration}
 :::
 
 [O]{.lettrine}mnipotens, æterne, juste, et misericors Deus, da nobis miseris, propter temetipsum semper facere quod scimus te velle, et semper velle quod tibi placet, ut interius mundati, et illuminati, et igne sancti Spiritus accensi, possimus sequi vestigia dilectissimi Filii tui Domini nostri Jesu Christi, et ad te, Altissime, sola tua gratia feliciter pervenire, qui in Trinitate perfecta, et unitate simplici vivis, et regnas, et gloriaris Deus omnipotens, in sæcula sæculorum. Amen.
 
-::: center
-[Oratio ad Virginem Mariam.]{.rubric}
-
+::: heading
+[Oratio ad Virginem Mariam.]{.oration}
 :::
 
 [A]{.lettrine}ve Domina sancta, Regina sanctissima, Dei genitrix Maria: quæ es perpetua virgo electa a sanctissimo Patre de cœlo: quam consecravit cum sanctissimo Filio et dilecto, ac Spiritu sancto Paraclito: in qua est, et fuit omnis plenitudo gratiæ, et omne bonum: Ave ejus palatium: Ave tabernaculum ejus: Ave domus ejus: Ave vestimentum ejus: Ave Filia, et Ancilla Altissimi Regis Patris cœlestis, Mater sanctissima Domini nostri Jesu Christi, Sponsa Spiritus sancti: Et te precamur, ut digneris orare pro nobis, cum sancto Michaele Archangelo, et omnibus Virtutibus cœlorum, et omnibus Sanctis, tuum dilectissimum Filium Dominum nostrum, et Magistrum: Qui cum eodem Patre, et Spiritu sancto vivit, et regnat in sæcula sæculorum. Amen.
 
 [Hucusque sanctus P. N. Franc]{.rubric} <!-- printed thus, without final stop -->
 
-### ORATIO [DICENDA ANTE DIVINUM OFFIC.]{.rubric} {#oratio-ante-officium}
+::: heading
+[ORATIO DICENDA ANTE DIVINUM OFFIC.]{#oratio-ante-officium .oration}
+:::
 
 [A]{.lettrine}peri, Domine, os meum ad benedicendum nomen sanctum tuum: munda quoque cor meum ab omnibus vanis, perversis, et alienis cogitationibus: intellectum illumina, affectum inflamma; ut digne, attente, ac devote hoc Officium recitare valeam, et exaudiri merear ante conspectum divinæ Majestatis tuæ. Per Christum Dominum nostrum. ℟. Amen.
 
 Domine, in unione illius divinæ intentionis, qua ipse in terris laudes Deo persolvisti, has tibi horas persolvo.
 
-### [Laudes ad terminandam recitationem cujusvis partis Divini Officii.]{.rubric} {#laudes-post-officium}
+::: heading
+[Laudes ad terminandam recitationem cujusvis partis Divini Officii.]{#laudes-post-officium .title}
+:::
 
 :::: rubric
 
@@ -2781,18 +3084,20 @@ Domine, in unione illius divinæ intentionis, qua ipse in terris laudes Deo pers
 * * *
 
 <!-- pdf 0107 = p. [C] (unnumbered) -->
-## []{#absolutiones-benedictiones}ABSOLUTIONES ET BENEDICTIONES DICENDÆ ANTE LECT. IN OFFICIO NOVEM ET TRIUM LECT. {#pg-f-C}
 
-::: center
-[In primo Nocturno, et pro secunda et quinta Feria.]{.rubric}
+::: heading
+[]{#pg-f-C}[ABSOLUTIONES ET BENEDICTIONES DICENDÆ ANTE LECT. IN OFFICIO NOVEM ET TRIUM LECT.]{#absolutiones-benedictiones .title}
 
+[In primo Nocturno]{.nocturn}, [et pro secunda et quinta Feria.]{.rubric}
+
+[ABSOLUTIO.]{#absolutio-exaudi .absolution}
 :::
-
-#### ABSOLUTIO. {#absolutio-exaudi}
 
 [E]{.lettrine}xaudi, Domine Jesu Christe, preces servorum tuorum, et miserere nobis: qui cum Patre et Spiritu sancto vivis et regnas in sæcula sæculorum. ℟. Amen.
 
-#### BENEDICTIONES.
+::: heading
+[BENEDICTIONES.]{.blessing}
+:::
 
 []{#benedictio-1}1. Benedictione perpetua benedicat nos Pater æternus. ℟. Amen.
 
@@ -2800,16 +3105,17 @@ Domine, in unione illius divinæ intentionis, qua ipse in terris laudes Deo pers
 
 []{#benedictio-3}3. Spiritus sancti gratia illuminet sensus et corda nostra. ℟. Amen.
 
-::: center
-[In secundo Nocturno, et pro tertia et sexta Feria.]{.rubric}
+::: heading
+[In secundo Nocturno]{.nocturn}, [et pro tertia et sexta Feria.]{.rubric}
 
+[ABSOLUTIO.]{#absolutio-ipsius .absolution}
 :::
-
-#### ABSOLUTIO. {#absolutio-ipsius}
 
 [I]{.lettrine}psius pietas et misericordia nos adjuvet, qui cum Patre et Spiritu sancto vivit et regnat in sæcula sæculorum. ℟. Amen.
 
-#### BENEDICTIONES.
+::: heading
+[BENEDICTIONES.]{.blessing}
+:::
 
 []{#benedictio-4}4 Deus Pater omnipotens sit nobis propitius et clemens. ℟. Amen.
 
@@ -2817,16 +3123,17 @@ Domine, in unione illius divinæ intentionis, qua ipse in terris laudes Deo pers
 
 []{#benedictio-6}6. Ignem sui amoris accendat Deus in cordibus nostris. ℟. Amen.
 
-::: center
-[In tertio Nocturno, et pro Feria quarta et Sabbato.]{.rubric}
+::: heading
+[In tertio Nocturno]{.nocturn}, [et pro Feria quarta et Sabbato.]{.rubric}
 
+[ABSOLUTIO.]{#absolutio-a-vinculis .absolution}
 :::
-
-#### ABSOLUTIO. {#absolutio-a-vinculis}
 
 [A]{.lettrine} vinculis peccatorum nostrorum absolvat nos omnipotens et misericors Dominus. ℟. Amen.
 
-#### BENEDICTIONES.
+::: heading
+[BENEDICTIONES.]{.blessing}
+:::
 
 []{#benedictio-7}7. Evangelica lectio sit nobis salus et protectio. ℟. Amen.
 

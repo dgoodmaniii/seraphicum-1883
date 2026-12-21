@@ -14,7 +14,12 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from to_pandoc import convert  # noqa: E402
+from to_pandoc import convert as to_pandoc  # noqa: E402
+from semantic import convert as to_semantic  # noqa: E402
+
+
+def convert(text):
+    return to_semantic(to_pandoc(text))
 
 ROOT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(__file__), '..')
 PAGES = os.path.join(ROOT, 'work', 'pages')
@@ -255,7 +260,11 @@ def main():
         for level, t, hid in toc[fn]:
             c.append(('  ' if level == 2 else '') + f'- [{t}]({fn}#{hid})')
         c.append('')
-    open(os.path.join(OUT, 'README.md'), 'w', encoding='utf-8').write('\n'.join(c))
+    # contents page: headings as semantic spans too
+    contents = '\n'.join(c)
+    contents = re.sub(r'^# (.*)$', lambda m: f'::: heading\n[{m.group(1)}]{{.title}}\n:::', contents, flags=re.M)
+    contents = re.sub(r'^## (.*)$', lambda m: f'::: heading\n[{m.group(1)}]{{.part}}\n:::', contents, flags=re.M)
+    open(os.path.join(OUT, 'README.md'), 'w', encoding='utf-8').write(contents)
     print('wrote', len(SECTIONS), 'files;', len(where), 'ids')
 
 

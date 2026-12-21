@@ -1,10 +1,26 @@
-/* Optional stylesheet for rendering text/*.md as HTML (e.g. pandoc -c breviarium.css). */
+/* Stylesheet for rendering text/*.md with Pandoc, e.g. pandoc -s -c breviarium.css 03-proprium-sanctorum.md -o out.html */
+body       { max-width: 42em; margin: auto; font-family: Georgia, serif; line-height: 1.45; }
 .rubric    { color: #b00000; font-style: italic; }
 .lettrine  { font-size: 1.8em; font-weight: bold; line-height: 1; }
-.pagenum   { color: #888; font-size: .75em; font-family: sans-serif; }
 .center    { text-align: center; }
 .right     { text-align: right; }
 .editorial { color: #666; font-size: .85em; font-family: sans-serif; }
-.manuscript{ font-family: cursive; border-left: 3px solid #ccc; padding-left: 1em; }
 .nav       { font-family: sans-serif; font-size: .85em; }
 div.rubric { color: #b00000; }
+
+/* headings: a ::: heading block holds one or more semantic spans */
+div.heading            { text-align: center; margin: 1.2em 0 .6em; }
+div.heading p          { margin: .15em 0; }
+.part                  { display: block; font-size: 1.6em; font-weight: bold; letter-spacing: .05em; }
+.title                 { font-size: 1.15em; font-weight: bold; }
+.month, .season        { display: block; font-size: 1.3em; font-weight: bold; letter-spacing: .08em; }
+.date, .day            { font-size: 1.2em; font-weight: bold; }
+.feast                 { font-size: 1.1em; color: #b00000; }
+.rank                  { font-style: italic; color: #b00000; }
+.hour                  { font-size: 1.1em; font-weight: bold; color: #b00000; }
+.nocturn               { font-weight: bold; color: #b00000; }
+.lesson, .capitulum, .hymn, .oration, .antiphon, .invitatory,
+.responsory, .versicle, .psalm, .canticle, .absolution, .blessing { color: #b00000; }
+.source                { font-style: normal; }
+.citation              { font-style: italic; color: #b00000; font-size: .9em; }
+.variant               { font-style: italic; color: #b00000; }

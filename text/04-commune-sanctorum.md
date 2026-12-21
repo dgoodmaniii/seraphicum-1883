@@ -3,60 +3,62 @@
 [← 03-proprium-sanctorum.md](03-proprium-sanctorum.md) | [Contents](README.md) | [05-officia-et-preces.md →](05-officia-et-preces.md)
 
 <!-- pdf 1762 = p. i (page number not printed) -->
-# []{#commune-sanctorum}COMMUNE SANCTORUM. {#pg-i}
+
+::: heading
+[]{#pg-i}[COMMUNE SANCTORUM.]{#commune-sanctorum .part}
+:::
 
 * * *
 
-## []{#commune-apostolorum-vigilia}IN VIGILIIS APOSTOLORUM. {#commune-in-vigiliis-apostolorum}
+::: heading
+[]{#commune-apostolorum-vigilia}[IN VIGILIIS APOSTOLORUM.]{#commune-in-vigiliis-apostolorum .day}
+:::
 
 [Officium fit de Feria, ut dictum est in Rubricis generalibus exceptis Lectionibus, et Oratione, quæ in propriis locis notantur. Ubi vero non sunt propriæ Lectiones, legitur Evangelium cum Homilia sequenti.]{.rubric}
 
-::: center
-Lectio sancti Evang. secundum Joannem.
+::: heading
+[Lectio sancti Evang. secundum Joannem.]{.source}
 
-[Lectio i.]{.rubric} [Cap. 15. b]{.rubric}
-
+[Lectio i.]{.lesson} [Cap. 15. b]{.citation}
 :::
 
-[I]{.lettrine}N illo tempore: Dixit Jesus discipulis suis: Hoc est præceptum meum, ut diligatis invicem, sicut dilexi vos. Et reliqua.
+[I]{.lettrine}[n]{.smallcaps} illo tempore: Dixit Jesus discipulis suis: Hoc est præceptum meum, ut diligatis invicem, sicut dilexi vos. Et reliqua.
 
-::: center
-[]{#commune-in-vigiliis-apostolorum-homilia}Homilia sancti Gregorii Papæ.
+::: heading
+[]{#commune-in-vigiliis-apostolorum-homilia}[Homilia sancti Gregorii Papæ.]{.source}
 
-[Homilia 27. in Evangelia.]{.rubric}
-
+[Homilia 27. in Evangelia.]{.citation}
 :::
 
-[C]{.lettrine}UM cuncta sacra eloquia dominicis plena sint præceptis, quid est quod de dilectione, quasi de singulari mandato, Dominus dicit: Hoc est præceptum meum, ut diligatis invicem; nisi quia omne mandatum de sola dilectione est et omnia unum præceptum sunt? Quia quidquid præcipitur, in sola charitate solidatur. Ut enim multi arboris rami ex una radice prodeunt: sic multæ virtutes ex una charitate generantur. Nec habet aliquid viriditatis ramus boni operis, si non manet in radice charitatis.
+[C]{.lettrine}[um]{.smallcaps} cuncta sacra eloquia dominicis plena sint præceptis, quid est quod de dilectione, quasi de singulari mandato, Dominus dicit: Hoc est præceptum meum, ut diligatis invicem; nisi quia omne mandatum de sola dilectione est et omnia unum præceptum sunt? Quia quidquid præcipitur, in sola charitate solidatur. Ut enim multi arboris rami ex una radice prodeunt: sic multæ virtutes ex una charitate generantur. Nec habet aliquid viriditatis ramus boni operis, si non manet in radice charitatis.
 
 [Responsoria de Feria pro tempore.]{.rubric}
 
-::: center
-[Lectio ii.]{.rubric}
-
+::: heading
+[Lectio ii.]{.lesson}
 :::
 
-[P]{.lettrine}RÆCEPTA ergo dominica et multa sunt, et unum: multa per diversitatem operis, unum in radice dilectionis. Qualiter autem ista dilectio tenenda sit, ipse insinuat qui in plerisque Scripturæ suæ sententiis, et amicos jubet diligi in se, et inimicos propter se. Ille enim veraciter charitatem habet, qui et amicum diligit in Deo, et inimicum diligit propter Deum. Nam sunt nonnulli, qui diligunt proximos, sed per affectum cognationis et carnis: quibus tamen in hac dilectione sacra eloquia non contradicunt; sed aliud est quod sponte impenditur naturæ, aliud quod præceptis dominicis ex charitate debetur obedientiæ.
+[P]{.lettrine}[ræcepta]{.smallcaps} ergo dominica et multa sunt, et unum: multa per diversitatem operis, unum in radice dilectionis. Qualiter autem ista dilectio tenenda sit, ipse insinuat qui in plerisque Scripturæ suæ sententiis, et amicos jubet diligi in se, et inimicos propter se. Ille enim veraciter charitatem habet, qui et amicum diligit in Deo, et inimicum diligit propter Deum. Nam sunt nonnulli, qui diligunt proximos, sed per affectum cognationis et carnis: quibus tamen in hac dilectione sacra eloquia non contradicunt; sed aliud est quod sponte impenditur naturæ, aliud quod præceptis dominicis ex charitate debetur obedientiæ.
 
-::: center
-[Lectio iii.]{.rubric}
-
+::: heading
+[Lectio iii.]{.lesson}
 :::
 
-[H]{.lettrine}I nimirum et proximum diligunt et tamen illa sublimia dilectionis præmia non assequuntur, quia amorem suum non spiritaliter sed carnaliter impendunt. Proinde cum Dominus diceret: Hoc est præceptum meum, ut diligatis invicem; protinus addidit: Sicut dilexi vos: ac si aperte dicat: Ad hoc amate, ad quod amavi vos. Qua in re, fratres charissimi, solerter intuendum est, quod antiquus hostis, dum mentem nostram ad rerum temporalium <!-- pdf 1763 = p. ii -->[]{#pg-ii} dilectionem trahit, infirmiorem contra nos proximum excitat, qui ea ipsa, quæ diligimus, auferre moliatur.
+[H]{.lettrine}[i]{.smallcaps} nimirum et proximum diligunt et tamen illa sublimia dilectionis præmia non assequuntur, quia amorem suum non spiritaliter sed carnaliter impendunt. Proinde cum Dominus diceret: Hoc est præceptum meum, ut diligatis invicem; protinus addidit: Sicut dilexi vos: ac si aperte dicat: Ad hoc amate, ad quod amavi vos. Qua in re, fratres charissimi, solerter intuendum est, quod antiquus hostis, dum mentem nostram ad rerum temporalium <!-- pdf 1763 = p. ii -->[]{#pg-ii} dilectionem trahit, infirmiorem contra nos proximum excitat, qui ea ipsa, quæ diligimus, auferre moliatur.
 
-## COMMUNE APOSTOLORUM ET EVANGELISTARUM EXTRA TEMPUS PASCHALE. {#commune-apostolorum}
+::: heading
+[COMMUNE APOSTOLORUM ET EVANGELISTARUM EXTRA TEMPUS PASCHALE.]{#commune-apostolorum .title}
 
-### IN I. VESPERIS. {#commune-apostolorum-i-vesperae}
+[IN I. VESPERIS.]{#commune-apostolorum-i-vesperae .hour}
+:::
 
 [Antiph.]{.rubric} Hoc est præceptum meum \* ut diligatis invicem sicut dilexi vos.
 
-::: center
-[Psalmus 109]{.rubric}
-
+::: heading
+[Psalmus 109]{.psalm}
 :::
 
-[D]{.lettrine}IXIT Dominus Domino meo: \* sede a dextris meis.
+[D]{.lettrine}[ixit]{.smallcaps} Dominus Domino meo: \* sede a dextris meis.
 
 Donec ponam inimicos tuos, \* scabellum pedum tuorum.
 
@@ -76,12 +78,11 @@ De torrente in via bibet: \* propterea exaltabit caput.
 
 [Antiph.]{.rubric} Majorem charitatem \* nemo habet, ut animam suam ponat quis pro amicis suis.
 
-::: center
-[Psalmus 110.]{.rubric}
-
+::: heading
+[Psalmus 110.]{.psalm}
 :::
 
-[C]{.lettrine}ONFITEBOR tibi, Domine, in toto corde meo: \* in consilio justorum, et congregatione.
+[C]{.lettrine}[onfitebor]{.smallcaps} tibi, Domine, in toto corde meo: \* in consilio justorum, et congregatione.
 
 Magna opera Domini: \* exquisita in omnes voluntates ejus.
 
@@ -105,12 +106,11 @@ Intellectus bonus omnibus facientibus eum: \* laudatio ejus manet in sæculum s�
 
 [Antiph.]{.rubric} Vos amici mei estis, \* si feceritis, quæ præcipio vobis, dicit Dominus.
 
-::: center
-[Psalmus 111]{.rubric}
-
+::: heading
+[Psalmus 111]{.psalm}
 :::
 
-[B]{.lettrine}EATUS vir, qui timet Dominum: \* in mandatis ejus volet nimis.
+[B]{.lettrine}[eatus]{.smallcaps} vir, qui timet Dominum: \* in mandatis ejus volet nimis.
 
 Potens in terra erit semen ejus: \* generatio rectorum benedicetur.
 
@@ -133,12 +133,11 @@ Peccator videbit, et irascetur, dentibus suis fremet et tabescet: \* desiderium 
 
 [Antiph.]{.rubric} Beati pacifici, \* beati mundo corde: quoniam ipsi Deum videbunt.
 
-::: center
-[Psalmus 112.]{.rubric}
-
+::: heading
+[Psalmus 112.]{.psalm}
 :::
 
-[L]{.lettrine}AUDATE, pueri, Dominum: \* laudate nomen Domini.
+[L]{.lettrine}[audate]{.smallcaps}, pueri, Dominum: \* laudate nomen Domini.
 
 Sit nomen Domini benedictum: \* ex hoc nunc, et usque in sæculum.
 
@@ -158,30 +157,27 @@ Qui habitare facit sterilem in domo, \* matrem filiorum lætantem.
 
 [Antiph.]{.rubric} In patientia vestra \* possidebitis animas vestras.
 
-::: center
-[Psalmus 116.]{.rubric}
-
+::: heading
+[Psalmus 116.]{.psalm}
 :::
 
-[L]{.lettrine}AUDATE Dominum, omnes gentes: \* laudate eum, omnes populi.
+[L]{.lettrine}[audate]{.smallcaps} Dominum, omnes gentes: \* laudate eum, omnes populi.
 
 Quoniam confirmata est super nos misericordia ejus: \* et veritas Domini manet in æternum.
 
 [Antiph.]{.rubric} In patientia vestra possidebitis animas vestras.
 
-::: center
-[]{#commune-apostolorum-capitulum}[Capitulum.]{.rubric} [Ephes. 2. d.]{.rubric}
-
+::: heading
+[]{#commune-apostolorum-capitulum}[Capitulum.]{.capitulum} [Ephes. 2. d.]{.citation}
 :::
 
-[F]{.lettrine}RATRES, Jam non estis hospites, et advenæ, sed estis cives sanctorum, et domestici Dei: superædificati super fundamentum Apostolorum et Prophetarum, ipso summo angulari lapide Christo Jesu. ℟. Deo gratias.
+[F]{.lettrine}[ratres]{.smallcaps}, Jam non estis hospites, et advenæ, sed estis cives sanctorum, et domestici Dei: superædificati super fundamentum Apostolorum et Prophetarum, ipso summo angulari lapide Christo Jesu. ℟. Deo gratias.
 
-::: center
-[Hymnus.]{.rubric}
-
+::: heading
+[Hymnus.]{.hymn}
 :::
 
-[]{#hymnus-exultet-orbis-gaudiis}[E]{.lettrine}XULTET orbis gaudiis: \
+[]{#hymnus-exultet-orbis-gaudiis}[E]{.lettrine}[xultet]{.smallcaps} orbis gaudiis: \
 Cœlum resultet laudibus: \
 Apostolorum gloriam \
 Tellus, et astra concinunt.
@@ -222,12 +218,11 @@ Amen.
 
 []{#commune-apostolorum-matutinum}[Ad Matutinum. Invitatorium.]{.rubric} Regem Apostolorum Dominum. \* Venite, adoremus [Ps.]{.rubric} [Venite. 1.](01-psalterium.md#invitatorium-venite)
 
-::: center
-[Hymnus.]{.rubric}
-
+::: heading
+[Hymnus.]{.hymn}
 :::
 
-[]{#hymnus-aeterna-christi-munera}[Æ]{.lettrine}TERNA Christi munera, \
+[]{#hymnus-aeterna-christi-munera}[Æ]{.lettrine}[terna]{.smallcaps} Christi munera, \
 Apostolorum gloriam, \
 Palmas et hymnos debitos \
 Lætis canamus mentibus.
@@ -253,19 +248,17 @@ Sicut fuit, sit jugiter \
 Sæclum per omne gloria. \
 Amen.
 
-::: center
-[]{#commune-apostolorum-i-nocturno-psalmi}[In primo Nocturno.]{.rubric}
-
+::: heading
+[]{#commune-apostolorum-i-nocturno-psalmi}[In primo Nocturno.]{.nocturn}
 :::
 
 [Antiph.]{.rubric} In omnem terram \* exivit sonus eorum, et in fines orbis terræ verba eorum.
 
-::: center
-[]{#commune-psalmus-18}[Psalmus 18.]{.rubric}
-
+::: heading
+[]{#commune-psalmus-18}[Psalmus 18.]{.psalm}
 :::
 
-[C]{.lettrine}ŒLI enarrant gloriam Dei, \* et opera manuum ejus annuntiat firmamentum.
+[C]{.lettrine}[œli]{.smallcaps} enarrant gloriam Dei, \* et opera manuum ejus annuntiat firmamentum.
 
 Dies diei eructat verbum, \* et nox nocti indicat scientiam.
 
@@ -301,12 +294,11 @@ Domine, adjutor meus, \* et Redemptor meus.
 
 [Antiph.]{.rubric} Clamaverunt \* justi, et Dominus exaudivit eos.
 
-::: center
-[]{#commune-psalmus-33}[Psalmus 33.]{.rubric}
-
+::: heading
+[]{#commune-psalmus-33}[Psalmus 33.]{.psalm}
 :::
 
-[B]{.lettrine}ENEDICAM Dominum in omni tempore: \* semper laus ejus in ore meo.
+[B]{.lettrine}[enedicam]{.smallcaps} Dominum in omni tempore: \* semper laus ejus in ore meo.
 
 In Domino laudabitur anima mea: \* audiant mansueti, et lætentur.
 
@@ -354,12 +346,11 @@ Rédimet Dominus animas servorum suorum: \* et non delinquent omnes, qui sperant
 
 [Antiph.]{.rubric} Constitues eos principes \* super omnem terram: memores erunt nominis tui, Domine.
 
-::: center
-[]{#commune-psalmus-44}[Psalmus 44.]{.rubric}
-
+::: heading
+[]{#commune-psalmus-44}[Psalmus 44.]{.psalm}
 :::
 
-[E]{.lettrine}RUCTAVIT cor meum verbum bonum: \* dico ego opera mea Regi.
+[E]{.lettrine}[ructavit]{.smallcaps} cor meum verbum bonum: \* dico ego opera mea Regi.
 
 Lingua mea calamus scribæ, \* velociter scribentis.
 
@@ -408,55 +399,50 @@ Pater noster [Absolutio.]{.rubric} Exaudi, Domine. ℣. Jube, domne, benedicere.
 
 [Lectiones de Scriptura, positæ in Communi Sanctorum, leguntur quando annotantur in Proprio Sanctorum per Annum, et quando contingit fieri Officium de aliquo Sancto illis diebus, in quibus in Officio Feriæ non ponuntur Lectiones de Scriptura, sed tantum de Homilia, et quando aliquod Festum solemniter celebratur in propria Ecclesia.]{.rubric}
 
-::: center
-[]{#commune-apostolorum-i-nocturno}De Epistola prima beati Pauli Apostoli ad Corinthios.
+::: heading
+[]{#commune-apostolorum-i-nocturno}[De Epistola prima beati Pauli Apostoli ad Corinthios.]{.source}
 
-[Lectio j.]{.rubric} [Cap. 4.]{.rubric}
-
+[Lectio j. Cap. 4.]{.citation}
 :::
 
-[S]{.lettrine}IC nos existimet homo ut ministros Christi, et dispensatores mysteriorum Dei. Hic jam quæritur inter dispensatores, ut fidelis quis inveniatur. Mihi autem pro minimo est, ut a vobis judicer, aut ab humano die: sed neque meipsum judico. Nihil enim mihi conscius sum: sed non in hoc justificatus sum: qui autem judicat me, Dominus est. Itaque nolite ante tempus judicare, quoadusque veniat Dominus: qui et illuminabit abscondita tenebrarum, et manifestabit consilia cordium: et tunc laus erit unicuique a Deo.
+[S]{.lettrine}[ic]{.smallcaps} nos existimet homo ut ministros Christi, et dispensatores mysteriorum Dei. Hic jam quæritur inter dispensatores, ut fidelis quis inveniatur. Mihi autem pro minimo est, ut a vobis judicer, aut ab humano die: sed neque meipsum judico. Nihil enim mihi conscius sum: sed non in hoc justificatus sum: qui autem judicat me, Dominus est. Itaque nolite ante tempus judicare, quoadusque veniat Dominus: qui et illuminabit abscondita tenebrarum, et manifestabit consilia cordium: et tunc laus erit unicuique a Deo.
 
 []{#commune-apostolorum-r1}℟. Ecce ego mitto vos sicut oves in medio luporum, dicit Dominus: \* Estote ergo prudentes sicut serpentes, et simplices sicut columbæ.<!-- asterisk not visible in scan --> \
 ℣. Dum lucem habetis, credite in lucem, ut filii lucis sitis. Estote.
 
 [Benedictio.]{.rubric} Unigenitus Dei Filius.
 
-::: center
-[Lectio ii.]{.rubric}
-
+::: heading
+[Lectio ii.]{.lesson}
 :::
 
-[H]{.lettrine}ÆC autem, fratres, transfiguravi in me et Apollo propter vos: ut in nobis discatis, ne supra quam scriptum est, unus adversus alterum infletur pro alio. Quis enim te discernit? Quid autem habes, quod non accepisti? Si autem accepisti, quid gloriaris quasi non acceperis? Jam saturati estis, jam divites facti estis, sine nobis regnatis: et utinam regnetis, ut et nos vobiscum regnemus. Puto enim quod Deus nos Apostolos novissimos ostendit, tamquam morti <!-- pdf 1768 = p. vii -->[]{#pg-vii} destinatos: quia spectaculum facti sumus mundo, et Angelis, et hominibus.
+[H]{.lettrine}[æc]{.smallcaps} autem, fratres, transfiguravi in me et Apollo propter vos: ut in nobis discatis, ne supra quam scriptum est, unus adversus alterum infletur pro alio. Quis enim te discernit? Quid autem habes, quod non accepisti? Si autem accepisti, quid gloriaris quasi non acceperis? Jam saturati estis, jam divites facti estis, sine nobis regnatis: et utinam regnetis, ut et nos vobiscum regnemus. Puto enim quod Deus nos Apostolos novissimos ostendit, tamquam morti <!-- pdf 1768 = p. vii -->[]{#pg-vii} destinatos: quia spectaculum facti sumus mundo, et Angelis, et hominibus.
 
 []{#commune-apostolorum-r2}℟.<!-- sic: printed as ℣. (faint) --> Tollite jugum meum super vos, dicit Dominus, et discite a me, quia mitis sum et humilis corde: \* Jugum enim meum suave est et onus meum leve. \
 ℣. Et invenietis requiem animabus vestris. Jugum.
 
 [Benedictio.]{.rubric} Spiritus sancti.
 
-::: center
-[Lectio iii.]{.rubric}
-
+::: heading
+[Lectio iii.]{.lesson}
 :::
 
-[N]{.lettrine}OS stulti propter Christum, vos autem prudentes in Christo: nos infirmi, vos autem fortes: vos nobiles, nos autem ignobiles. Usque in hanc horam et esurímus, et sitímus, et nudi sumus, et colaphis cædimur, et instabiles sumus, et laboramus operantes manibus nostris: maledicimur, et benedicimus: persecutionem patimur, et sustinemus: blasphemamur, et obsecramus: tamquam purgamenta hujus mundi facti sumus, omnium peripséma usque adhuc. Non ut confundam vos hæc scribo, sed ut filios meos charissimos moneo. Nam si decem millia pædagogorum habeatis in Christo, sed non multos patres. Nam in Christo Jesu per Evangelium ego vos genui.
+[N]{.lettrine}[os]{.smallcaps} stulti propter Christum, vos autem prudentes in Christo: nos infirmi, vos autem fortes: vos nobiles, nos autem ignobiles. Usque in hanc horam et esurímus, et sitímus, et nudi sumus, et colaphis cædimur, et instabiles sumus, et laboramus operantes manibus nostris: maledicimur, et benedicimus: persecutionem patimur, et sustinemus: blasphemamur, et obsecramus: tamquam purgamenta hujus mundi facti sumus, omnium peripséma usque adhuc. Non ut confundam vos hæc scribo, sed ut filios meos charissimos moneo. Nam si decem millia pædagogorum habeatis in Christo, sed non multos patres. Nam in Christo Jesu per Evangelium ego vos genui.
 
 []{#commune-apostolorum-r3}℟. Dum steteritis ante reges et præsides, nolite cogitare quomodo, aut quid loquamini: \* Dabitur enim vobis in illa hora, quid loquamini: \
 ℣. Non enim vos estis qui loquimini, sed Spiritus Patris vestri qui loquitur in vobis. Dabitur. Gloria Patri. Dabitur.
 
-::: center
-[]{#commune-apostolorum-ii-nocturno}[In secundo Nocturno.]{.rubric}
-
+::: heading
+[]{#commune-apostolorum-ii-nocturno}[In secundo Nocturno.]{.nocturn}
 :::
 
 [Antiph.]{.rubric} Principes \* populorum congregati sunt cum Deo Abraham.
 
-::: center
-[]{#commune-psalmus-46}[Psalmus 46.]{.rubric}
-
+::: heading
+[]{#commune-psalmus-46}[Psalmus 46.]{.psalm}
 :::
 
-[O]{.lettrine}MNES gentes, plaudite manibus: \* jubilate Deo in voce exultationis.
+[O]{.lettrine}[mnes]{.smallcaps} gentes, plaudite manibus: \* jubilate Deo in voce exultationis.
 
 Quoniam Dominus excelsus, terribilis: \* Rex magnus super omnem terram.
 
@@ -478,12 +464,11 @@ Principes populorum congregati sunt cum Deo Abraham: \* quoniam dii fortes terr�
 
 [Antiph.]{.rubric} Dedisti \* hæreditatem timentibus nomen tuum, Domine<!-- stop not visible in scan -->
 
-::: center
-[]{#commune-psalmus-60}[Psalmus 60.]{.rubric}
-
+::: heading
+[]{#commune-psalmus-60}[Psalmus 60.]{.psalm}
 :::
 
-[E]{.lettrine}XAUDI, Deus, deprecationem meam: \* intende orationi meæ.
+[E]{.lettrine}[xaudi]{.smallcaps}, Deus, deprecationem meam: \* intende orationi meæ.
 
 A finibus terræ ad te clamavi: \* dum anxiaretur cor meum, in petra exaltasti me.
 
@@ -503,12 +488,11 @@ Sic psalmum dicam nomini tuo in sæculum sæculi: \* ut reddam vota mea de die i
 
 [Antiph.]{.rubric} Annuntiaverunt opera Dei, et facta ejus intellexerunt.
 
-::: center
-[]{#commune-psalmus-63}[Psalmus 63.]{.rubric}
-
+::: heading
+[]{#commune-psalmus-63}[Psalmus 63.]{.psalm}
 :::
 
-[E]{.lettrine}XAUDI, Deus, orationem meam, cum déprecor: \* a timore inimici eripe animam meam.
+[E]{.lettrine}[xaudi]{.smallcaps}, Deus, orationem meam, cum déprecor: \* a timore inimici eripe animam meam.
 
 Protexisti me a conventu malignantium: \* a multitudine operantium iniquitatem.
 
@@ -537,57 +521,52 @@ Lætabitur justus in Domino, et sperabit in eo, \* et laudabuntur omnes recti co
 
 Pater noster [Absolutio.]{.rubric} Ipsius pietas. ℣. Jube, domne [Benedictio.]{.rubric} Deus Pater omnipotens.
 
-::: center
-[]{#commune-apostolorum-ii-nocturno-lectiones}Sermo sancti Gregorii Papæ.
+::: heading
+[]{#commune-apostolorum-ii-nocturno-lectiones}[Sermo sancti Gregorii Papæ.]{.source}
 
-[Lectio iv.]{.rubric}
+[Lectio iv.]{.lesson}
 
-[Hom. 30. in Evang. post. med.]{.rubric}
-
+[Hom. 30. in Evang. post. med.]{.citation}
 :::
 
-[S]{.lettrine}CRIPTUM est: Spiritus Domini ornavit cœlos. Ornamenta enim cælorum<!-- sic --> sunt virtutes prædicantium. Quæ videlicet ornamenta Paulus enumerat, dicens: Alii datur per Spiritum sermo sapientiæ, alii sermo scientiæ secundum eumdem Spiritum, alteri fides in eodem Spiritu, alii gratia sanitatum in uno Spiritu, alii operatio virtutum, alii prophetia, alii discretio spirituum, alii genera linguarum, alii interpretatio sermonum. Hæc autem omnia operatur unus, atque idem Spiritus, dividens singulis prout vult.
+[S]{.lettrine}[criptum]{.smallcaps} est: Spiritus Domini ornavit cœlos. Ornamenta enim cælorum<!-- sic --> sunt virtutes prædicantium. Quæ videlicet ornamenta Paulus enumerat, dicens: Alii datur per Spiritum sermo sapientiæ, alii sermo scientiæ secundum eumdem Spiritum, alteri fides in eodem Spiritu, alii gratia sanitatum in uno Spiritu, alii operatio virtutum, alii prophetia, alii discretio spirituum, alii genera linguarum, alii interpretatio sermonum. Hæc autem omnia operatur unus, atque idem Spiritus, dividens singulis prout vult.
 
 []{#commune-apostolorum-r4}℟. Vidi conjunctos viros habentes splendidas vestes, et Angelus Domini locutus est ad me, dicens: \* Isti sunt viri sancti facti amici Dei.<!-- asterisk not visible in scan --> \
 ℣. Vidi Angelum Dei fortem, volantem per medium cœlum, voce magna clamantem, et dicentem. Isti.
 
 [Benedictio.]{.rubric} Christus perpetuæ.
 
-::: center
-[Lectio v.]{.rubric}
-
+::: heading
+[Lectio v.]{.lesson}
 :::
 
-[Q]{.lettrine}UOT ergo sunt bona prædicantium, tot sunt ornamenta cœlorum. Hinc rursus scriptum est: Verbo Domini cœli firmati sunt. Verbum enim Domini Filius est Patris. Sed eosdem cœlos, videlicet sanctos Apostolos, ut tota simul sancta Trinitas ostendatur operata, repente <!-- pdf 1770 = p. ix -->[]{#pg-ix} de sancti Spiritus divinitate adjungitur: Et Spiritu oris ejus omnis virtus eorum. Cœlorum ergo virtus de Spiritu sumpta est: quia mundi hujus potestatibus contraíre non præsumerent, nisi eos sancti Spiritus fortitudo solidasset. Quales namque doctores sanctæ Ecclesiæ ante adventum hujus Spiritus fuerint, scimus: et post adventum illius, cujus fortitudinis facti sint, conspicimus.
+[Q]{.lettrine}[uot]{.smallcaps} ergo sunt bona prædicantium, tot sunt ornamenta cœlorum. Hinc rursus scriptum est: Verbo Domini cœli firmati sunt. Verbum enim Domini Filius est Patris. Sed eosdem cœlos, videlicet sanctos Apostolos, ut tota simul sancta Trinitas ostendatur operata, repente <!-- pdf 1770 = p. ix -->[]{#pg-ix} de sancti Spiritus divinitate adjungitur: Et Spiritu oris ejus omnis virtus eorum. Cœlorum ergo virtus de Spiritu sumpta est: quia mundi hujus potestatibus contraíre non præsumerent, nisi eos sancti Spiritus fortitudo solidasset. Quales namque doctores sanctæ Ecclesiæ ante adventum hujus Spiritus fuerint, scimus: et post adventum illius, cujus fortitudinis facti sint, conspicimus.
 
 []{#commune-apostolorum-r5}℟. Beati estis, cum maledixerint vobis homines, et persecuti vos fuerint, et dixerint omne malum adversum vos, mentientes, propter me: \* Gaudete, et exultate, quoniam merces vestra copiosa est in cœlis. \
 ℣. Cum vos oderint homines, et cum separaverint vos, et exprobraverint, et ejecerint nomen vestrum tamquam malum propter Filium hominis. Gaudete.
 
 [Benedictio.]{.rubric} Ignem sui amoris.
 
-::: center
-[Lectio vi.]{.rubric}
-
+::: heading
+[Lectio vi.]{.lesson}
 :::
 
-[C]{.lettrine}ERTE iste ipse pastor Ecclesiæ, ad cujus sacratissimum corpus sedemus, quantæ debilitatis, quantæque formidinis ante adventum Spiritus fuerit, ancilla ostiaria requisita dicat. Una enim mulieris voce perculsus, dum mori timuit, vitam negavit. Et pensandum, quia eum comprehensum Petrus negavit in terra, quem suspensum latro confessus est in cruce. Sed vir iste tantæ formidinis, qualis post adventum Spiritus existat, audiamus. Fit conventus magistratus, atque seniorum, cæsis denuntiatur Apostolis, ne in nomine Jesu loqui debeant. Petrus magna auctoritate respondet: Obedire oportet Deo magis, quam hominibus.
+[C]{.lettrine}[erte]{.smallcaps} iste ipse pastor Ecclesiæ, ad cujus sacratissimum corpus sedemus, quantæ debilitatis, quantæque formidinis ante adventum Spiritus fuerit, ancilla ostiaria requisita dicat. Una enim mulieris voce perculsus, dum mori timuit, vitam negavit. Et pensandum, quia eum comprehensum Petrus negavit in terra, quem suspensum latro confessus est in cruce. Sed vir iste tantæ formidinis, qualis post adventum Spiritus existat, audiamus. Fit conventus magistratus, atque seniorum, cæsis denuntiatur Apostolis, ne in nomine Jesu loqui debeant. Petrus magna auctoritate respondet: Obedire oportet Deo magis, quam hominibus.
 
 []{#commune-apostolorum-r6}℟. Isti sunt triumphatores, et amici Dei, qui contemnentes jussa principum, meruerunt præmia æterna: \* Modo coronantur, et accipiunt palmam.<!-- asterisk not visible in scan --> \
 ℣. Isti sunt, qui venerunt ex magna tribulatione, et laverunt stolas suas in sanguine Agni. Modo. Gloria Patri. Modo.
 
-::: center
-[]{#commune-apostolorum-iii-nocturno-psalmi}[In tertio Nocturno.]{.rubric}
-
+::: heading
+[]{#commune-apostolorum-iii-nocturno-psalmi}[In tertio Nocturno.]{.nocturn}
 :::
 
 [Antiph.]{.rubric} Exaltabuntur \* cornua justi, alleluja.
 
-::: center
-[]{#commune-psalmus-74}[Psalmus 74.]{.rubric}
-
+::: heading
+[]{#commune-psalmus-74}[Psalmus 74.]{.psalm}
 :::
 
-[C]{.lettrine}ONFITEBIMUR tibi Deus: \* confitebimur, et invocabimus nomen tuum.
+[C]{.lettrine}[onfitebimur]{.smallcaps} tibi Deus: \* confitebimur, et invocabimus nomen tuum.
 
 Narrabimus mirabilia tua: \* cum accepero tempus, ego justitias judicabo.
 
@@ -611,12 +590,11 @@ Et omnia cornua peccatorum confringam: \* et exaltabuntur cornua justi.
 
 [Antiph.]{.rubric} Lux orta est justo, \* <!-- pdf 1771 = p. x -->[]{#pg-x} alleluja: rectis corde lætitia, alleluja.
 
-::: center
-[]{#commune-psalmus-96}[Psalmus 96.]{.rubric}
-
+::: heading
+[]{#commune-psalmus-96}[Psalmus 96.]{.psalm}
 :::
 
-[D]{.lettrine}OMINUS regnavit, exultet terra: \* lætentur insulæ multæ.
+[D]{.lettrine}[ominus]{.smallcaps} regnavit, exultet terra: \* lætentur insulæ multæ.
 
 Nubes, et caligo in circuitu ejus: \* justitia, et judicium correctio sedis ejus.
 
@@ -646,12 +624,11 @@ Lætamini justi, in Domino: \* et confitemini memoriæ sanctificationis ejus.
 
 [Antiph.]{.rubric} Custodiebant \* testimonia ejus, et præcepta ejus, alleluja.
 
-::: center
-[]{#commune-psalmus-98}[Psalmus 98.]{.rubric}
-
+::: heading
+[]{#commune-psalmus-98}[Psalmus 98.]{.psalm}
 :::
 
-[D]{.lettrine}OMINUS regnavit, irascantur populi: \* qui sedet super Cherubim, moveatur terra.
+[D]{.lettrine}[ominus]{.smallcaps} regnavit, irascantur populi: \* qui sedet super Cherubim, moveatur terra.
 
 Dominus in Sion magnus: \* et excelsus super omnes populos.
 
@@ -678,56 +655,52 @@ Exaltate Dominum Deum nostrum, et adorate in monte sancto ejus: \* quoniam sanct
 
 Pater noster. [Absolutio.]{.rubric} A vinculis. ℣. Jube domne. [Benedictio.]{.rubric} Evangelica lectio.
 
-::: center
-[]{#commune-apostolorum-iii-nocturno}Lectio sancti Evangelii secundum Matthæum.
+::: heading
+[]{#commune-apostolorum-iii-nocturno}[Lectio sancti Evangelii secundum Matthæum.]{.source}
 
-[Lectio vii.]{.rubric} [Cap. 19. d.]{.rubric}
-
+[Lectio vii.]{.lesson} [Cap. 19. d.]{.citation}
 :::
 
-[I]{.lettrine}N illo tempore: Dixit Petrus ad Jesum: Ecce nos reliquimus <!-- pdf 1772 = p. xi -->[]{#pg-xi} omnia, et secuti sumus te: quid ergo erit nobis? Et reliqua.
+[I]{.lettrine}[n]{.smallcaps} illo tempore: Dixit Petrus ad Jesum: Ecce nos reliquimus <!-- pdf 1772 = p. xi -->[]{#pg-xi} omnia, et secuti sumus te: quid ergo erit nobis? Et reliqua.
 
-::: center
-Homilia sancti Hieronymi Presbyteri.
+::: heading
+[Homilia sancti Hieronymi Presbyteri.]{.source}
 
-[Lib. 3. in Matth. cap. 19.]{.rubric}
-
+[Lib. 3. in Matth. cap. 19.]{.citation}
 :::
 
-[G]{.lettrine}RANDIS fiducia! Petrus piscator erat, dives non fuerat, cibos manu et arte quærebat: et tamen loquitur confidenter: Reliquimus omnia. Et quia non sufficit tantum relinquere, jungit quod perfectum est: Et secuti sumus te. Fecimus quod jussisti: quid igitur nobis dabis præmii? Jesus autem dixit illis: Amen dico vobis, quod vos, qui secuti estis me, in regeneratione, cum sederit Filius hominis in sede majestatis suæ, sedebitis et vos super sedes duodecim judicantes duodecim tribus Israel. Non dixit: Qui reliquistis omnia: hoc enim et Crates fecit philosophus, et multi alii divitias contempserunt; sed: Qui secuti estis me: quod proprie Apostolorum est, atque credentium.
+[G]{.lettrine}[randis]{.smallcaps} fiducia! Petrus piscator erat, dives non fuerat, cibos manu et arte quærebat: et tamen loquitur confidenter: Reliquimus omnia. Et quia non sufficit tantum relinquere, jungit quod perfectum est: Et secuti sumus te. Fecimus quod jussisti: quid igitur nobis dabis præmii? Jesus autem dixit illis: Amen dico vobis, quod vos, qui secuti estis me, in regeneratione, cum sederit Filius hominis in sede majestatis suæ, sedebitis et vos super sedes duodecim judicantes duodecim tribus Israel. Non dixit: Qui reliquistis omnia: hoc enim et Crates fecit philosophus, et multi alii divitias contempserunt; sed: Qui secuti estis me: quod proprie Apostolorum est, atque credentium.
 
 []{#commune-apostolorum-r7}℟. Isti sunt qui viventes in carne, plantaverunt Ecclesiam sanguine suo: \* Calicem Domini biberunt, et amici Dei facti sunt. \
 ℣. In omnem terram exivit sonus eorum, et in fines orbis terræ verba eorum. Calicem.
 
 [Benedictio.]{.rubric} Cujus, vel Quorum festum colimus.
 
-::: center
-[Lectio viii.]{.rubric}
-
+::: heading
+[Lectio viii.]{.lesson}
 :::
 
-[I]{.lettrine}N regeneratione, cum sederit Filius hominis in sede majestatis suæ, (quando et mortui de corruptione resurgent incorrupti) sedebitis et vos in soliis judicantium, condemnantes duodecim tribus Israel; quia vobis credentibus, illi credere noluerunt. Et omnis qui reliquerit domum, vel fratres, aut sorores, aut patrem, aut matrem, aut uxorem, aut filios, aut agros propter nomen meum, centuplum accipiet, et vitam æternam possidebit. Locus iste cum illa sententia congruit, in qua Salvator loquitur: Non veni pacem mittere, sed gladium. Veni enim separare hominem a patre suo, et matrem a filia et nurum a socru, et inimici hominis domestici ejus. Qui ergo propter fidem Christi et prædicationem Evangelii omnes affectus contempserint, atque divitias, et sæculi voluptates; isti centuplum recipient, et vitam æternam possidebunt.
+[I]{.lettrine}[n]{.smallcaps} regeneratione, cum sederit Filius hominis in sede majestatis suæ, (quando et mortui de corruptione resurgent incorrupti) sedebitis et vos in soliis judicantium, condemnantes duodecim tribus Israel; quia vobis credentibus, illi credere noluerunt. Et omnis qui reliquerit domum, vel fratres, aut sorores, aut patrem, aut matrem, aut uxorem, aut filios, aut agros propter nomen meum, centuplum accipiet, et vitam æternam possidebit. Locus iste cum illa sententia congruit, in qua Salvator loquitur: Non veni pacem mittere, sed gladium. Veni enim separare hominem a patre suo, et matrem a filia et nurum a socru, et inimici hominis domestici ejus. Qui ergo propter fidem Christi et prædicationem Evangelii omnes affectus contempserint, atque divitias, et sæculi voluptates; isti centuplum recipient, et vitam æternam possidebunt.
 
 []{#commune-apostolorum-r8}℟. Isti sunt viri sancti, quos elegit Dominus in charitate non ficta, et dedit illis gloriam sempiternam. \* Quorum doctrina fulget Ecclesia, ut sole luna.<!-- asterisk not visible in scan --> \
 ℣. Sancti per fidem vicerunt regna, operati sunt justitiam. Quorum. Gloria Patri. Quorum.
 
 [Benedictio.]{.rubric} Ad societatem.
 
-::: center
-[]{#commune-apostolorum-lectio-ix}[Lectio ix.]{.rubric}
-
+::: heading
+[]{#commune-apostolorum-lectio-ix}[Lectio ix.]{.lesson}
 :::
 
-[E]{.lettrine}X occasione hujus sententiæ quidam introducunt mille annos post resurrectionem, dicentes, tunc nobis centuplum omnium rerum, quas dimisimus, et vitam æternam esse reddendam: non intelligentes, quod si in cæteris digna sit repromissio, in uxoribus appareat turpitudo: ut qui unam pro Domino dimiserit, centum recipiat in futuro. Sensus ergo iste est: Qui carnalia pro Salvatore dimiserit, spiritualia recipiet, quæ comparatione, et merito sui ita erunt, quasi si parvo numero centenarius numerus comparetur.
+[E]{.lettrine}[x]{.smallcaps} occasione hujus sententiæ quidam introducunt mille annos post resurrectionem, dicentes, tunc nobis centuplum omnium rerum, quas dimisimus, et vitam æternam esse reddendam: non intelligentes, quod si in cæteris digna sit repromissio, in uxoribus appareat turpitudo: ut qui unam pro Domino dimiserit, centum recipiat in futuro. Sensus ergo iste est: Qui carnalia pro Salvatore dimiserit, spiritualia recipiet, quæ comparatione, et merito sui ita erunt, quasi si parvo numero centenarius numerus comparetur.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
 <!-- pdf 1773 = p. xii -->
-### []{#commune-apostolorum-laudes}AD LAUDES, {#pg-xii}
 
-::: center
-[et per Horas, Antiph.]{.rubric}
+::: heading
+[]{#pg-xii}[AD LAUDES,]{#commune-apostolorum-laudes .hour}
 
+[et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
 1. Hoc est præceptum meum, \* ut diligatis invicem, sicut dilexi vos. [Ps.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
@@ -736,20 +709,18 @@ Homilia sancti Hieronymi Presbyteri.
 4. Beati pacifici, \* beati mundo corde: quoniam ipsi Deum videbunt.<!-- asterisk not visible in scan -->
 5. In patientia vestra \* possidebitis animas vestras.
 
-::: center
-[]{#commune-apostolorum-capitulum-laudes}[Capitulum.]{.rubric} [Ephes. 2. d.]{.rubric}
-
+::: heading
+[]{#commune-apostolorum-capitulum-laudes}[Capitulum.]{.capitulum} [Ephes. 2. d.]{.citation}
 :::
 
-[F]{.lettrine}RATRES: Jam non estis hospites, et advenæ: sed estis cives sanctorum, et domestici Dei: superædificati super fundamentum Apostolorum, et Prophetarum, ipso summo angulari lapide Christo Jesu. \
+[F]{.lettrine}[ratres]{.smallcaps}: Jam non estis hospites, et advenæ: sed estis cives sanctorum, et domestici Dei: superædificati super fundamentum Apostolorum, et Prophetarum, ipso summo angulari lapide Christo Jesu. \
 ℟. Deo gratias.
 
-::: center
-[Hymnus.]{.rubric}
-
+::: heading
+[Hymnus.]{.hymn}
 :::
 
-[]{#hymnus-exultet-orbis-gaudiis-laudes}[E]{.lettrine}XULTET orbis gaudiis: \
+[]{#hymnus-exultet-orbis-gaudiis-laudes}[E]{.lettrine}[xultet]{.smallcaps} orbis gaudiis: \
 Cœlum resultet laudibus: \
 Apostolorum gloriam \
 Tellus, et astra concinunt.
@@ -796,12 +767,11 @@ Amen.
 
 []{#commune-apostolorum-ad-sextam}[Ad Sextam, Antiph.]{.rubric} Vos amici mei estis.
 
-::: center
-[Capitulum.]{.rubric} [Act. 5. b.]{.rubric}
-
+::: heading
+[Capitulum.]{.capitulum} [Act. 5. b.]{.citation}
 :::
 
-[P]{.lettrine}ER manus autem Apostolorum fiebant signa et prodigia multa in plebe.
+[P]{.lettrine}[er]{.smallcaps} manus autem Apostolorum fiebant signa et prodigia multa in plebe.
 
 ℟. [br.]{.rubric} Constitues eos principes \* Super omnem terram. Constitues. \
 ℣. Memores erunt nominis tui, Domine. Super. Gloria Patri. Constitues. \
@@ -810,12 +780,11 @@ Amen.
 
 []{#commune-apostolorum-ad-nonam}[Ad Nonam, Antiph.]{.rubric} In patientia vestra.
 
-::: center
-[Capitulum.]{.rubric} [Act. 5. g.]{.rubric}
-
+::: heading
+[Capitulum.]{.capitulum} [Act. 5. g.]{.citation}
 :::
 
-[I]{.lettrine}BANT Apostoli gaudentes a conspectu concilii, quoniam digni habiti sunt pro nomine Jesu contumeliam pati.
+[I]{.lettrine}[bant]{.smallcaps} Apostoli gaudentes a conspectu concilii, quoniam digni habiti sunt pro nomine Jesu contumeliam pati.
 
 ℟. [br.]{.rubric} Nimis honorati sunt \* Amici tui, Deus. Nimis. \
 ℣. Nimis confortatus est principatus eorum. Amici. Gloria Patri. Nimis. \
@@ -823,16 +792,18 @@ Amen.
 ℟. Et facta ejus intellexerunt.
 
 <!-- pdf 1774 = p. xiii -->
-### []{#commune-apostolorum-ii-vesperae}IN II. VESPERIS. {#pg-xiii}
+
+::: heading
+[]{#pg-xiii}[IN II. VESPERIS.]{#commune-apostolorum-ii-vesperae .hour}
+:::
 
 [Antiph.]{.rubric} Juravit Dominus, \* et non pœnitebit eum: Tu es sacerdos in æternum.
 
-::: center
-[Psalmus 109.]{.rubric}
-
+::: heading
+[Psalmus 109.]{.psalm}
 :::
 
-[D]{.lettrine}IXIT Dominus Domino meo: \* Sede a dextris meis.
+[D]{.lettrine}[ixit]{.smallcaps} Dominus Domino meo: \* Sede a dextris meis.
 
 Donec ponam inimicos tuos, \* scabellum pedum tuorum.
 
@@ -852,12 +823,11 @@ De torrente in via bibet: \* propterea exaltabit caput.
 
 [Antiph.]{.rubric} Collocet eum \* Dominus cum principibus populi sui.
 
-::: center
-[Psalmus 112.]{.rubric}
-
+::: heading
+[Psalmus 112.]{.psalm}
 :::
 
-[L]{.lettrine}AUDATE, pueri, Dominum: \* laudate nomen Domini.
+[L]{.lettrine}[audate]{.smallcaps}, pueri, Dominum: \* laudate nomen Domini.
 
 Sit nomen Domini benedictum, \* ex hoc nunc, et usque in sæculum.
 
@@ -877,12 +847,11 @@ Qui habitare facit sterilem in domo, \* matrem filiorum lætantem.
 
 [Antiph.]{.rubric} Dirupisti Domine, \* vincula mea, tibi sacrificabo hostiam laudis.
 
-::: center
-[Psalmus 115.]{.rubric}
-
+::: heading
+[Psalmus 115.]{.psalm}
 :::
 
-[C]{.lettrine}REDIDI propter quod locutus sum: \* Ego autem humiliatus sum nimis.
+[C]{.lettrine}[redidi]{.smallcaps} propter quod locutus sum: \* Ego autem humiliatus sum nimis.
 
 Ego dixi in excessu meo: \* Omnis homo mendax.
 
@@ -902,12 +871,11 @@ Vota mea Domino reddam in conspectu omnis populi ejus: \* in atriis domus Domini
 
 [Antiph.]{.rubric} Euntes ibant, \* et flebant, mittentes semina sua.
 
-::: center
-[Psalmus 125.]{.rubric}
-
+::: heading
+[Psalmus 125.]{.psalm}
 :::
 
-[I]{.lettrine}N convertendo Dominus captivitatem Sion: \* facti sumus sicut consolati.
+[I]{.lettrine}[n]{.smallcaps} convertendo Dominus captivitatem Sion: \* facti sumus sicut consolati.
 
 Tunc repletum est gaudio os <!-- pdf 1775 = p. xiv -->[]{#pg-xiv} nostrum: \* et lingua nostra exultatione.
 
@@ -927,12 +895,11 @@ Venientes autem venient cum exultatione, \* portantes manipulos suos.
 
 [Antiph.]{.rubric} Confortatus est \* principatus eorum, et honorati sunt amici tui, Deus.
 
-::: center
-[Psalmus 138.]{.rubric}
-
+::: heading
+[Psalmus 138.]{.psalm}
 :::
 
-[D]{.lettrine}OMINE, probasti me, et cognovisti me: \* tu cognovisti sessionem meam, et resurrectionem meam.
+[D]{.lettrine}[omine]{.smallcaps}, probasti me, et cognovisti me: \* tu cognovisti sessionem meam, et resurrectionem meam.
 
 Intellexisti cogitationes meas de longe: \* semitam meam et funiculum meum investigasti.
 
@@ -987,208 +954,192 @@ Et vide, si via iniquitatis in me est: \* et deduc me in via æterna.
 
 []{#commune-apostolorum-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.rubric} Estote fortes in bello, \* et pugnate cum antiquo serpente: et accipietis regnum æternum, alleluja.
 
-::: center
-[]{#commune-apostolorum-aliae-lectiones}[II.]{.rubric} ALIÆ LECTIONES PRO APOSTOLIS.
+::: heading
+[]{#commune-apostolorum-aliae-lectiones}[II.]{.title} [ALIÆ LECTIONES PRO APOSTOLIS.]{.title}
 
-[]{#commune-apostolorum-ii-nocturno-ii}[In secundo Nocturno.]{.rubric}
+[]{#commune-apostolorum-ii-nocturno-ii}[In secundo Nocturno.]{.nocturn}
 
-De Expositione sancti Augustini Episcopi super Psalmum octogesimum sextum.
+[De Expositione sancti Augustini Episcopi super Psalmum octogesimum sextum.]{.source}
 
-[Lectio iv.]{.rubric} [Ante med.]{.rubric}
-
+[Lectio iv.]{.lesson} [Ante med.]{.citation}
 :::
 
-[F]{.lettrine}UNDAMENTA ejus in montibus sanctis: diligit Dominus portas Sion. Quare sunt fundamenta Apostoli, et Prophetæ? Quia eorum auctoritas portat infirmitatem nostram. Quare sunt portæ? Quia per ipsos intramus ad regnum Dei. Prædicant enim nobis: et cum per ipsos intramus, per Christum intramus. Ipse est enim janua. Et cum dicuntur duodecim portæ Jerusalem, et una porta Christus, et duodecim portæ Christus: quia in duodecim portis Christus: et ideo duodenarius numerus Apostolorum. Sacramentum magnum hujus duodenarii significatio est numeri. Sedebitis, inquit, super duodecim sedes, judicantes duodecim tribus Israel.
+[F]{.lettrine}[undamenta]{.smallcaps} ejus in montibus sanctis: diligit Dominus portas Sion. Quare sunt fundamenta Apostoli, et Prophetæ? Quia eorum auctoritas portat infirmitatem nostram. Quare sunt portæ? Quia per ipsos intramus ad regnum Dei. Prædicant enim nobis: et cum per ipsos intramus, per Christum intramus. Ipse est enim janua. Et cum dicuntur duodecim portæ Jerusalem, et una porta Christus, et duodecim portæ Christus: quia in duodecim portis Christus: et ideo duodenarius numerus Apostolorum. Sacramentum magnum hujus duodenarii significatio est numeri. Sedebitis, inquit, super duodecim sedes, judicantes duodecim tribus Israel.
 
 ℟. [Vidi conjunctos. viii.](#commune-apostolorum-r4)
 
-::: center
-[Lectio v]{.rubric}<!-- stop not visible in scan -->
-
+::: heading
+[Lectio v]{.lesson} <!-- stop not visible in scan -->
 :::
 
-[S]{.lettrine}I duodecim sellæ ibi sunt, non est ubi sedeat tertius decimus Paulus Apostolus, et non erit quomodo judicet: et ipse se judicaturum dixit, non homines tantum, sed et Angelos. Quos Angelos, nisi apostatas angelos? Nescítis inquit, quia Angelos judicabimus? Respondéret ergo turba: Quid te jactas judicaturum? Ubi sedebis? Duodecim sedes dixit Dominus duodecim Apostolos: unus cécidit Judas, in locum ipsius sanctus Mathías ordinatus est: impletus est duodenarius numerus sedium. Primo locum inveni ubi sedeas, et sic te minare judicaturum. Duodecim ergo sedes quid sibi velint, videamus. Sacramentum est cujusdam universitatis, quia per totum orbem terrarum futura erat Ecclesia: unde vocatur hoc ædificium ad Christi compagem.
+[S]{.lettrine}[i]{.smallcaps} duodecim sellæ ibi sunt, non est ubi sedeat tertius decimus Paulus Apostolus, et non erit quomodo judicet: et ipse se judicaturum dixit, non homines tantum, sed et Angelos. Quos Angelos, nisi apostatas angelos? Nescítis inquit, quia Angelos judicabimus? Respondéret ergo turba: Quid te jactas judicaturum? Ubi sedebis? Duodecim sedes dixit Dominus duodecim Apostolos: unus cécidit Judas, in locum ipsius sanctus Mathías ordinatus est: impletus est duodenarius numerus sedium. Primo locum inveni ubi sedeas, et sic te minare judicaturum. Duodecim ergo sedes quid sibi velint, videamus. Sacramentum est cujusdam universitatis, quia per totum orbem terrarum futura erat Ecclesia: unde vocatur hoc ædificium ad Christi compagem.
 
 ℟. [Beati estis. ix.](#commune-apostolorum-r5)
 
-::: center
-[Lectio vi.]{.rubric}
-
+::: heading
+[Lectio vi.]{.lesson}
 :::
 
-[E]{.lettrine}T ideo, quia undique venítur ad judicandum, duodecim sedes sunt: sicut quia undique intratur in illam civitatem, duodecim portæ sunt. Non solum ergo illi duodecim, et Apostolus Paulus, sed quotquot judicaturi sunt, propter significationem universitatis ad sedes duodecim pertinent: quemadmodum quotquot intrabunt, ad duodecim portas pertinent. Partes enim mundi quatuor sunt. Oriens, Occidens, Aquilo, et Meridies. Istæ quatuor partes assidue nominantur in Scripturis. Ab istis quatuor ventis sicut dicit Dominus in Evangelio, a quatuor ventis se collecturum electos suos, ab omnibus ergo istis quatuor ventis vocatur Ecclesia. Quomodo vocatur? Undique in Trinitate vocatur. Non vocatur nisi per baptismum in nomine Patris, et Filii, et Spiritus sancti. Quatuor ergo ter ducta duodecim inveniuntur.
+[E]{.lettrine}[t]{.smallcaps} ideo, quia undique venítur ad judicandum, duodecim sedes sunt: sicut quia undique intratur in illam civitatem, duodecim portæ sunt. Non solum ergo illi duodecim, et Apostolus Paulus, sed quotquot judicaturi sunt, propter significationem universitatis ad sedes duodecim pertinent: quemadmodum quotquot intrabunt, ad duodecim portas pertinent. Partes enim mundi quatuor sunt. Oriens, Occidens, Aquilo, et Meridies. Istæ quatuor partes assidue nominantur in Scripturis. Ab istis quatuor ventis sicut dicit Dominus in Evangelio, a quatuor ventis se collecturum electos suos, ab omnibus ergo istis quatuor ventis vocatur Ecclesia. Quomodo vocatur? Undique in Trinitate vocatur. Non vocatur nisi per baptismum in nomine Patris, et Filii, et Spiritus sancti. Quatuor ergo ter ducta duodecim inveniuntur.
 
 ℟. [Isti sunt triumphatores. ix.](#commune-apostolorum-r6)
 
 <!-- pdf 1777 = p. xvi -->
 []{#pg-xvi}
 
-::: center
-[]{#commune-apostolorum-iii-nocturno-ii}[In tertio Nocturno.]{.rubric}
+::: heading
+[]{#commune-apostolorum-iii-nocturno-ii}[In tertio Nocturno.]{.nocturn}
 
-Lectio sancti Evangelii secundum Matthæum.
+[Lectio sancti Evangelii secundum Matthæum.]{.source}
 
-[Lectio vii.]{.rubric} [Cap. 19. d]{.rubric}
-
+[Lectio vii.]{.lesson} [Cap. 19. d]{.citation}
 :::
 
-[I]{.lettrine}N illo tempore: Dixit Petrus ad Jesum: Ecce nos reliquimus omnia, et secuti sumus te: quid ergo erit nobis? Et reliqua.
+[I]{.lettrine}[n]{.smallcaps} illo tempore: Dixit Petrus ad Jesum: Ecce nos reliquimus omnia, et secuti sumus te: quid ergo erit nobis? Et reliqua.
 
-::: center
-Homilia venerabilis Bedæ Presbyteri.
+::: heading
+[Homilia venerabilis Bedæ Presbyteri.]{.source}
 
-[Hom. in Natali S. Bened.]{.rubric}
-
+[Hom. in Natali S. Bened.]{.citation}
 :::
 
-[P]{.lettrine}ERFECTUS ille est, qui abiens vendit omnia quæ habet, et dat pauperibus, ac veniens sequitur Christum: habebit enim thesaurum non deficientem in cælis.<!-- sic --> Unde bene, interrogante Petro, dixit talibus Jesus: Amen dico vobis, quod vos, qui secuti estis me, in regeneratione, cum sederit Filius hominis in sede majestatis suæ, sedebitis et vos super sedes duodecim, judicantes duodecim tribus Israel. In hac quippe vita pro ejus nomine laborantes, in alia præmium sperare docuit: id est, in regeneratione, cum videlicet in vitam immortalem fuerimus resurgendo regenerati, qui in vitam caducam mortaliter eramus geniti.
+[P]{.lettrine}[erfectus]{.smallcaps} ille est, qui abiens vendit omnia quæ habet, et dat pauperibus, ac veniens sequitur Christum: habebit enim thesaurum non deficientem in cælis.<!-- sic --> Unde bene, interrogante Petro, dixit talibus Jesus: Amen dico vobis, quod vos, qui secuti estis me, in regeneratione, cum sederit Filius hominis in sede majestatis suæ, sedebitis et vos super sedes duodecim, judicantes duodecim tribus Israel. In hac quippe vita pro ejus nomine laborantes, in alia præmium sperare docuit: id est, in regeneratione, cum videlicet in vitam immortalem fuerimus resurgendo regenerati, qui in vitam caducam mortaliter eramus geniti.
 
 ℟. [Isti sunt qui. xi.](#commune-apostolorum-r7)
 
-::: center
-[Lectio viii.]{.rubric}
-
+::: heading
+[Lectio viii.]{.lesson}
 :::
 
-[E]{.lettrine}T justa prorsus retributio, ut qui hic pro Christo humanæ gloriam celsitudinis neglexerunt, illic a Christo judices glorificati singulariter cum eo assideant, qui a sequendis ejus vestigiis nulla ratione poterant avelli. Nemo autem putet, duodecim tantum Apostolos, quia pro Juda prævaricante Mathías electus est, tunc esse judicaturos: sicut nec duodecim solæ sunt tribus Israel judicandæ: alioquin tribus Levi, quæ tertiadecima est, injudicata recédet.
+[E]{.lettrine}[t]{.smallcaps} justa prorsus retributio, ut qui hic pro Christo humanæ gloriam celsitudinis neglexerunt, illic a Christo judices glorificati singulariter cum eo assideant, qui a sequendis ejus vestigiis nulla ratione poterant avelli. Nemo autem putet, duodecim tantum Apostolos, quia pro Juda prævaricante Mathías electus est, tunc esse judicaturos: sicut nec duodecim solæ sunt tribus Israel judicandæ: alioquin tribus Levi, quæ tertiadecima est, injudicata recédet.
 
 ℟. [Isti sunt viri. xi.](#commune-apostolorum-r8)
 
-::: center
-[]{#commune-apostolorum-lectio-ix-ii}[Lectio ix.]{.rubric}
-
+::: heading
+[]{#commune-apostolorum-lectio-ix-ii}[Lectio ix.]{.lesson}
 :::
 
-[E]{.lettrine}T Paulus, qui tertius decimus est Apostolus, judicandi sorte privabitur, cum ipse dicat: Nescitis quoniam angelos judicabimus, quanto magis sæcularia? Sciendum namque est, omnes qui ad exemplum Apostolorum sua reliquerunt omnia, et secuti sunt Christum, judices cum eo venturos: sicut etiam omne mortalium genus esse judicandum. Quia enim duodenario sæpe numero solet in Scripturis universitas designari, per duodecim sedes Apostolorum, omnium numerositas judicantium; et per duodecim tribus Israel, universitas eorum, qui judicandi sunt, ostenditur.
+[E]{.lettrine}[t]{.smallcaps} Paulus, qui tertius decimus est Apostolus, judicandi sorte privabitur, cum ipse dicat: Nescitis quoniam angelos judicabimus, quanto magis sæcularia? Sciendum namque est, omnes qui ad exemplum Apostolorum sua reliquerunt omnia, et secuti sunt Christum, judices cum eo venturos: sicut etiam omne mortalium genus esse judicandum. Quia enim duodenario sæpe numero solet in Scripturis universitas designari, per duodecim sedes Apostolorum, omnium numerositas judicantium; et per duodecim tribus Israel, universitas eorum, qui judicandi sunt, ostenditur.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-## PRO EVANGELISTIS. {#commune-evangelistarum}
+::: heading
+[PRO EVANGELISTIS.]{#commune-evangelistarum .variant}
 
-::: center
-[LECTIONES.]{.rubric}
+[LECTIONES.]{.lesson}
 
-[]{#commune-evangelistarum-i-nocturno}[In primo Nocturno.]{.rubric}
+[]{#commune-evangelistarum-i-nocturno}[In primo Nocturno.]{.nocturn}
 
-Incipit liber Ezechielis Prophetæ.
+[Incipit liber Ezechielis Prophetæ.]{.source}
 
-[Lectio i.]{.rubric} [Cap. 1.]{.rubric}
-
+[Lectio i.]{.lesson} [Cap. 1.]{.citation}
 :::
 
-[E]{.lettrine}T factum est in trigesimo anno, in quarto, in quinta mensis, cum essem in medio captivorum juxta fluvium Chobar, aperti sunt cœli, et vidi visiones Dei. In quinta mensis, ipse est annus quintus transmigrationis regis Joachim, factum est verbum Domini ad Ezechielem filium Buzi sacerdotem in terra Chaldæorum secus flumen Chobar: et facta est super eum ibi manus Domini. Et vidi, et ecce ventus turbinis veniebat ab Aquilone, et nubes magna, et ignis involvens, et splendor in circuitu ejus: et de <!-- pdf 1778 = p. xvii -->[]{#pg-xvii} medio ejus quasi species electri, id est de medio ignis.
+[E]{.lettrine}[t]{.smallcaps} factum est in trigesimo anno, in quarto, in quinta mensis, cum essem in medio captivorum juxta fluvium Chobar, aperti sunt cœli, et vidi visiones Dei. In quinta mensis, ipse est annus quintus transmigrationis regis Joachim, factum est verbum Domini ad Ezechielem filium Buzi sacerdotem in terra Chaldæorum secus flumen Chobar: et facta est super eum ibi manus Domini. Et vidi, et ecce ventus turbinis veniebat ab Aquilone, et nubes magna, et ignis involvens, et splendor in circuitu ejus: et de <!-- pdf 1778 = p. xvii -->[]{#pg-xvii} medio ejus quasi species electri, id est de medio ignis.
 
 ℟. Ecce ego mitto vos sicut oves in medio luporum, dicit Dominus: \* Estote ergo prudentes sicut serpentes, et simplices sicut columbæ. \
 ℣. Dum lucem habetis, credite in lucem, ut filii lucis sitis. Estote.
 
-::: center
-[Lectio ij.]{.rubric}
-
+::: heading
+[Lectio ij.]{.lesson}
 :::
 
-[E]{.lettrine}T in medio ejus similitudo quatuor animalium: et hic aspectus eorum, similitudo hominis in eis. Quatuor facies uni et quatuor pennæ uni. Pedes eorum pedes recti, et planta pedis eorum quasi planta pedis vituli, et scintillæ quasi aspectus æris candentis. Et manus hominis sub pennis eorum in quatuor partibus, et facies, et pennas per quatuor partes habebant: junctæque erant pennæ eorum alterius ad alterum. Non revertebantur cum incederent: sed unumquodque ante faciem suam gradiebatur.
+[E]{.lettrine}[t]{.smallcaps} in medio ejus similitudo quatuor animalium: et hic aspectus eorum, similitudo hominis in eis. Quatuor facies uni et quatuor pennæ uni. Pedes eorum pedes recti, et planta pedis eorum quasi planta pedis vituli, et scintillæ quasi aspectus æris candentis. Et manus hominis sub pennis eorum in quatuor partibus, et facies, et pennas per quatuor partes habebant: junctæque erant pennæ eorum alterius ad alterum. Non revertebantur cum incederent: sed unumquodque ante faciem suam gradiebatur.
 
 ℟. Tollite jugum meum super vos, dicit Dominus, et discite a me, quia mitis sum, et humilis corde: \* Jugum enim meum suave est, et onus meum leve. \
 ℣. Et invenietis requiem animabus vestris. Jugum.
 
-::: center
-[Lectio iij.]{.rubric}
-
+::: heading
+[Lectio iij.]{.lesson}
 :::
 
-[S]{.lettrine}IMILITUDO autem vultus eorum: facies hominis, et facies leonis a dextris ipsorum quatuor: facies autem bovis a sinistris ipsorum quatuor, et facies aquilæ desuper ipsorum quatuor. Facies eorum, et pennæ eorum extentæ désuper: duæ pennæ singulorum jungebantur, et duæ tegebant corpora eorum: et unumquodque eorum coram facie sua ambulabat: ubi erat impetus spiritus, illuc gradiebantur, nec revertebantur cum ambularent.
+[S]{.lettrine}[imilitudo]{.smallcaps} autem vultus eorum: facies hominis, et facies leonis a dextris ipsorum quatuor: facies autem bovis a sinistris ipsorum quatuor, et facies aquilæ desuper ipsorum quatuor. Facies eorum, et pennæ eorum extentæ désuper: duæ pennæ singulorum jungebantur, et duæ tegebant corpora eorum: et unumquodque eorum coram facie sua ambulabat: ubi erat impetus spiritus, illuc gradiebantur, nec revertebantur cum ambularent.
 
 ℟. Dum steteritis ante reges, et præsides, nolite cogitare quomodo, aut quid loquamini: \* Dabitur enim vobis in illa hora, quid loquamini. \
 ℣. Non enim vos estis qui loquimini: sed Spiritus Patris vestri, qui loquitur in vobis. Dabitur. Gloria Patri. Dabitur.
 
-::: center
-[]{#commune-evangelistarum-ii-nocturno}[In secundo Nocturno]{.rubric}<!-- stop not visible in scan -->
+::: heading
+[]{#commune-evangelistarum-ii-nocturno}[In secundo Nocturno]{.nocturn} <!-- stop not visible in scan -->
 
-De Expositione S. Gregorii Papæ super Ezechielem Prophetam.
+[De Expositione S. Gregorii Papæ super Ezechielem Prophetam.]{.source}
 
-[Lectio iv.]{.rubric} [Hom 3. lib.]{.rubric}<!-- sic -->
-
+[Lectio iv.]{.lesson} [Hom 3. lib.]{.citation} <!-- sic -->
 :::
 
-[S]{.lettrine}ANCTA quatuor animalia, quæ prophetiæ spiritu futura prævidentur, subtili narratione describuntur, cum dicitur: Quatuor facies uni, et quatuor pennæ uni. Quid per faciem, nisi notitia: et quid per pennas, nisi volatus exprimitur? Per faciem quippe unusquisque cognoscitur: per pennas vero in altum avium corpora sublevantur. Facies itaque ad fidem pertinet, penna ad contemplationem. Per fidem namque ab omnipotenti Deo cognoscimur: sicut ipse de suis ovibus dicit: Ego sum pastor bonus, et cognosco oves meas, et cognoscunt me meæ. Qui rursus ait: Ego scio quos elegerim. Per contemplationem vero, qua super nosmetipsos tollimur, quasi in aera levamur.
+[S]{.lettrine}[ancta]{.smallcaps} quatuor animalia, quæ prophetiæ spiritu futura prævidentur, subtili narratione describuntur, cum dicitur: Quatuor facies uni, et quatuor pennæ uni. Quid per faciem, nisi notitia: et quid per pennas, nisi volatus exprimitur? Per faciem quippe unusquisque cognoscitur: per pennas vero in altum avium corpora sublevantur. Facies itaque ad fidem pertinet, penna ad contemplationem. Per fidem namque ab omnipotenti Deo cognoscimur: sicut ipse de suis ovibus dicit: Ego sum pastor bonus, et cognosco oves meas, et cognoscunt me meæ. Qui rursus ait: Ego scio quos elegerim. Per contemplationem vero, qua super nosmetipsos tollimur, quasi in aera levamur.
 
 ℟. Vidi conjunctos viros habentes splendidas vestes, et Angelus Domini locutus est ad me, dicens: \* Isti sunt viri sancti facti amici Dei. \
 ℣. Vidi Angelum Dei fortem, volantem per medium cœlum, voce magna clamantem, et dicentem. Isti.
 
 <!-- pdf 1779 = p. xviii -->
 
-::: center
-[]{#pg-xviii}[Lectio v.]{.rubric}
-
+::: heading
+[]{#pg-xviii}[Lectio v.]{.lesson}
 :::
 
-[Q]{.lettrine}UATUOR ergo facies uni sunt: quia si requiras quid Matthæus de incarnatione Domini sentiat; hoc nimirum sentit quod Marcus, Lucas, et Joannes. Si quæras quid Joannes sentiat; hoc proculdubio, quod Lucas, Marcus et Matthæus. Si quæras quid Marcus; hoc quod Matthæus, Joannes, et Lucas. Si quæras quid Lucas; hoc quod Joannes, Matthæus, et Marcus sentit. Quatuor ergo facies uni sunt: quia notitia fidei, qua cognoscuntur a Deo, ipsa est in uno, quæ est simul in quatuor. Quidquid enim in uno inveneris, hoc in omnibus simul quatuor cognosces.
+[Q]{.lettrine}[uatuor]{.smallcaps} ergo facies uni sunt: quia si requiras quid Matthæus de incarnatione Domini sentiat; hoc nimirum sentit quod Marcus, Lucas, et Joannes. Si quæras quid Joannes sentiat; hoc proculdubio, quod Lucas, Marcus et Matthæus. Si quæras quid Marcus; hoc quod Matthæus, Joannes, et Lucas. Si quæras quid Lucas; hoc quod Joannes, Matthæus, et Marcus sentit. Quatuor ergo facies uni sunt: quia notitia fidei, qua cognoscuntur a Deo, ipsa est in uno, quæ est simul in quatuor. Quidquid enim in uno inveneris, hoc in omnibus simul quatuor cognosces.
 
 ℟. Beati estis, cum maledixerint vobis homines, et persecuti vos fuerint, et dixerint omne malum adversum vos, mentientes, propter me: \* Gaudete, et exultate, quoniam merces vestra copiosa est in cœlis. \
 ℣. Cum vos óderint homines, et cum separaverint vos, et exprobraverint, et ejecerint nomen vestrum tamquam malum propter Filium hominis. Gaudete.
 
-::: center
-[Lectio vi.]{.rubric}
-
+::: heading
+[Lectio vi.]{.lesson}
 :::
 
-[E]{.lettrine}T quatuor pennæ uni: quia Dei omnipotentis Filium Dominum nostrum Jesum Christum simul omnes concorditer prædicant: et ad divinitatem ejus mentis oculos levantes, penna contemplationis volant. Evangelistarum ergo facies ad humanitatem Domini pertinet, penna ad divinitatem: quia in eum, quem corporeum aspiciunt, quasi facies intendunt: sed dum hunc esse incircumscriptum, atque incorporeum ex divinitate annuntiant, per contemplationis pennam quasi in aera levantur. Quia itaque una est fides incarnationis ejus in omnibus, et par contemplatio divinitatis ejus in singulis, recte nunc dicitur: Quatuor facies uni, et quatuor pennæ uni.
+[E]{.lettrine}[t]{.smallcaps} quatuor pennæ uni: quia Dei omnipotentis Filium Dominum nostrum Jesum Christum simul omnes concorditer prædicant: et ad divinitatem ejus mentis oculos levantes, penna contemplationis volant. Evangelistarum ergo facies ad humanitatem Domini pertinet, penna ad divinitatem: quia in eum, quem corporeum aspiciunt, quasi facies intendunt: sed dum hunc esse incircumscriptum, atque incorporeum ex divinitate annuntiant, per contemplationis pennam quasi in aera levantur. Quia itaque una est fides incarnationis ejus in omnibus, et par contemplatio divinitatis ejus in singulis, recte nunc dicitur: Quatuor facies uni, et quatuor pennæ uni.
 
 ℟. Isti sunt triumphatores, et amici Dei, qui contemnentes jussa principum, meruerunt præmia æterna: \* Modo coronantur, et accipiunt palmam. \
 ℣. Isti sunt, qui venerunt ex magna tribulatione, et laverunt stolas suas in sanguine Agni. Modo. Gloria Patri. Modo.
 
-::: center
-[]{#commune-evangelistarum-iii-nocturno}[In tertio Nocturno.]{.rubric}
+::: heading
+[]{#commune-evangelistarum-iii-nocturno}[In tertio Nocturno.]{.nocturn}
 
-Lectio sancti Evangelii secundum Lucam.
+[Lectio sancti Evangelii secundum Lucam.]{.source}
 
-[Lectio vij.]{.rubric} [Cap. 10.]{.rubric}
-
+[Lectio vi]{.lesson}[j. Cap. 10.]{.citation}
 :::
 
-[I]{.lettrine}N illo tempore: Designavit Dominus et alios septuaginta duos: et misit illos binos ante faciem suam, in omnem civitatem, et locum, quo erat ipse venturus. Et reliqua.
+[I]{.lettrine}[n]{.smallcaps} illo tempore: Designavit Dominus et alios septuaginta duos: et misit illos binos ante faciem suam, in omnem civitatem, et locum, quo erat ipse venturus. Et reliqua.
 
-::: center
-Homilia sancti Gregorii Papæ.
+::: heading
+[Homilia sancti Gregorii Papæ.]{.source}
 
-[Homilia 17. in Evang.]{.rubric}
-
+[Homilia 17. in Evang.]{.citation}
 :::
 
-[D]{.lettrine}OMINUS, et Salvator noster, fratres charissimi, aliquando nos sermonibus, aliquando vero operibus ádmonet. Ipsa etenim facta ejus, præcepta sunt: quia dum aliquid tacitus facit, quid agere debeamus, innotescit. Ecce enim binos in prædicationem discipulos mittit: quia duo sunt præcepta charitatis, Dei videlicet amor et proximi: et minus quam inter duos, charitas haberi non potest. Nemo enim proprie ad semetipsum habere charitatem dicitur: sed dilectio in alterum tendit, ut charitas esse possit.
+[D]{.lettrine}[ominus]{.smallcaps}, et Salvator noster, fratres charissimi, aliquando nos sermonibus, aliquando vero operibus ádmonet. Ipsa etenim facta ejus, præcepta sunt: quia dum aliquid tacitus facit, quid agere debeamus, innotescit. Ecce enim binos in prædicationem discipulos mittit: quia duo sunt præcepta charitatis, Dei videlicet amor et proximi: et minus quam inter duos, charitas haberi non potest. Nemo enim proprie ad semetipsum habere charitatem dicitur: sed dilectio in alterum tendit, ut charitas esse possit.
 
 ℟. Isti sunt, qui viventes in carne, plantaverunt Ecclesiam sanguine suo: \* Calicem Domini <!-- pdf 1780 = p. xix -->[]{#pg-xix} biberunt, et amici Dei facti sunt. \
 ℣. In omnem terram exivit sonus eorum, et in fines orbis terræ verba eorum. Calicem.
 
-::: center
-[Lectio viij.]{.rubric}
-
+::: heading
+[Lectio viij.]{.lesson}
 :::
 
-[E]{.lettrine}CCE enim binos ad prædicandum discipulos Dominus mittit: quatenus hoc nobis tacitus innuat, quia qui charitatem erga alterum non habet, prædicationis officium suscipere nullatenus debet. Bene autem dicitur, quia misit eos ante faciem suam in omnem civitatem et locum, quo erat ipse venturus. Prædicatores enim suos Dominus sequitur: quia prædicatio prævenit, et tunc ad mentis nostræ habitaculum Dominus venit, quando verba exhortationis præcurrunt: atque per hoc veritas in mente suscipitur.
+[E]{.lettrine}[cce]{.smallcaps} enim binos ad prædicandum discipulos Dominus mittit: quatenus hoc nobis tacitus innuat, quia qui charitatem erga alterum non habet, prædicationis officium suscipere nullatenus debet. Bene autem dicitur, quia misit eos ante faciem suam in omnem civitatem et locum, quo erat ipse venturus. Prædicatores enim suos Dominus sequitur: quia prædicatio prævenit, et tunc ad mentis nostræ habitaculum Dominus venit, quando verba exhortationis præcurrunt: atque per hoc veritas in mente suscipitur.
 
 ℟. Isti sunt viri sancti, quos elegit Dominus in charitate non ficta, et dedit illis gloriam sempiternam: \* Quorum doctrina fulget Ecclesia, ut sole luna.<!-- asterisk not visible in scan --> \
 ℣. Sancti per fidem vicerunt regna, operati sunt justitiam. Quorum. Gloria Patri. Quorum.
 
-::: center
-[]{#commune-evangelistarum-lectio-ix}[Lectio ix.]{.rubric}
-
+::: heading
+[]{#commune-evangelistarum-lectio-ix}[Lectio ix.]{.lesson}
 :::
 
-[H]{.lettrine}INC namque eisdem prædicatoribus Isaias dicit: Parate viam Domini, rectas facite semitas Dei nostri. Hinc illis Psalmista ait: Iter facite ei, qui ascendit super occasum. Super occasum namque Dominus ascendit: quia unde in passione occubuit, inde majorem suam gloriam resurgendo manifestavit. Super occasum videlicet ascendit, quia mortem, quam pertulit, resurgendo calcavit. Ei ergo, qui ascendit super occasum, iter facimus; cum nos ejus gloriam vestris mentibus prædicamus, ut eas et ipse post veniens, per amoris sui præsentiam illustret.
+[H]{.lettrine}[inc]{.smallcaps} namque eisdem prædicatoribus Isaias dicit: Parate viam Domini, rectas facite semitas Dei nostri. Hinc illis Psalmista ait: Iter facite ei, qui ascendit super occasum. Super occasum namque Dominus ascendit: quia unde in passione occubuit, inde majorem suam gloriam resurgendo manifestavit. Super occasum videlicet ascendit, quia mortem, quam pertulit, resurgendo calcavit. Ei ergo, qui ascendit super occasum, iter facimus; cum nos ejus gloriam vestris mentibus prædicamus, ut eas et ipse post veniens, per amoris sui præsentiam illustret.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-## COMMUNE APOSTOLORUM ET EVANGELISTARUM, TEMPORE PASCHALI. {#commune-apostolorum-tempore-paschali}
+::: heading
+[COMMUNE APOSTOLORUM ET EVANGELISTARUM, TEMPORE PASCHALI.]{#commune-apostolorum-tempore-paschali .title}
+:::
 
 []{#commune-apostolorum-tempore-paschali-i-vesperae}[Ad Vesperas, Ant. et Capitulum de Laudibus.]{.rubric} [xvi.](#commune-apostolorum-tempore-paschali-laudes)<!-- sic: Lauds are on p. xxi --> [Psalm.]{.rubric} [Dixit Dominus, [cum reliquis ut in i. Vesperis Apost.]{.rubric} i.](#commune-apostolorum-i-vesperae)
 
-::: center
-[Hymnus.]{.rubric}
-
+::: heading
+[Hymnus.]{.hymn}
 :::
 
-[]{#hymnus-tristes-erant-apostoli}[T]{.lettrine}RISTES erant Apostoli \
+[]{#hymnus-tristes-erant-apostoli}[T]{.lettrine}[ristes]{.smallcaps} erant Apostoli \
 De Christi acerbo funere, \
 Quem morte crudelissima \
 Servi necarant impii.
@@ -1238,9 +1189,8 @@ In sempiterna sæcula. Amen.
 
 [Hymnus.]{.rubric} [Tristes erant, [ut supra.]{.rubric} xix.](#hymnus-tristes-erant-apostoli)
 
-::: center
-[In primo Nocturno.]{.rubric}
-
+::: heading
+[In primo Nocturno.]{.nocturn}
 :::
 
 [Antiph.]{.rubric} Stabunt justi \* in magna constantia adversus eos, qui se angustiaverunt, alleluja.
@@ -1269,9 +1219,8 @@ Pater noster. [Absolutio.]{.rubric} Exaudi, Domine. ℣. Jube, domne. [Benedicti
 []{#commune-apostolorum-tempore-paschali-r3}℟. [iii.]{.rubric} Pretiosa in conspectu Domini, alleluja. \* Mors sanctorum ejus, alleluja. \
 ℣. Custodit Dominus omnia ossa eorum, unum ex his non conteretur. Mors. Gloria Patri. Mors.
 
-::: center
-[In secundo Nocturno.]{.rubric}
-
+::: heading
+[In secundo Nocturno.]{.nocturn}
 :::
 
 [Antiph.]{.rubric} Ecce quomodo computati sunt \* inter filios Dei, et inter sanctos sors illorum est, alleluja.
@@ -1296,9 +1245,8 @@ Pater noster. [Absolutio.]{.rubric} Ipsius pietas. ℣. Jube, domne. [Benedictio
 []{#commune-apostolorum-tempore-paschali-r6}℟. [vi.]{.rubric} Isti sunt agni novelli, qui annuntiaverunt, alleluja: modo venerunt ad fontes, \* Repleti sunt claritate, alleluja, alleluja. \
 ℣. In conspectu Agni amicti sunt stolis albis, et palmæ in manibus eorum. Repleti. Gloria Patri. Repleti.
 
-::: center
-[In tertio Nocturno.]{.rubric}
-
+::: heading
+[In tertio Nocturno.]{.nocturn}
 :::
 
 [Antiph.]{.rubric} Lux perpetua lucebit sanctis tuis, Domine, et æternitas temporum, alleluja.
@@ -1320,11 +1268,10 @@ Pater noster, [Absolutio.]{.rubric} A vinculis. ℣. Jube, domne. [Benedictio.]{
 
 [Benedictio.]{.rubric} Ad societatem.
 
-### AD LAUDES, {#commune-apostolorum-tempore-paschali-laudes}
+::: heading
+[AD LAUDES,]{#commune-apostolorum-tempore-paschali-laudes .hour}
 
-::: center
-[et per Horas, Antiph.]{.rubric}
-
+[et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
 1. Sancti tui, Domine, \* florebunt sicut lilium, alleluja: et sicut odor balsami erunt ante te, alleluja. [Ps.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
@@ -1333,19 +1280,17 @@ Pater noster, [Absolutio.]{.rubric} A vinculis. ℣. Jube, domne. [Benedictio.]{
 4. Spiritus, et animæ \* justorum, hymnum dicite Deo nostro, alleluja, alleluja.
 5. Fulgebunt justi \* sicut sol in conspectu Dei, alleluja.
 
-::: center
-[]{#commune-apostolorum-tempore-paschali-capitulum}[Capitulum.]{.rubric} [Sap. 5.]{.rubric}
-
+::: heading
+[]{#commune-apostolorum-tempore-paschali-capitulum}[Capitulum.]{.capitulum} [Sap. 5.]{.citation}
 :::
 
-[S]{.lettrine}TABUNT justi in magna constantia adversus eos, qui se angustiaverunt, et qui abstulerunt labores eorum.
+[S]{.lettrine}[tabunt]{.smallcaps} justi in magna constantia adversus eos, qui se angustiaverunt, et qui abstulerunt labores eorum.
 
-::: center
-[Hymnus.]{.rubric}
-
+::: heading
+[Hymnus.]{.hymn}
 :::
 
-[]{#hymnus-paschale-mundo-gaudium}[P]{.lettrine}ASCHALE mundo gaudium \
+[]{#hymnus-paschale-mundo-gaudium}[P]{.lettrine}[aschale]{.smallcaps} mundo gaudium \
 Sol nuntiat formosior, \
 Cum luce fulgentem nova \
 Jesum vident Apostoli.
@@ -1388,12 +1333,11 @@ In sempiterna sæcula. Amen.
 
 []{#commune-apostolorum-tempore-paschali-ad-sextam}[Ad Sextam, Antiph.]{.rubric} In velamento.
 
-::: center
-[Capitulum.]{.rubric} [Sap. 5.]{.rubric}
-
+::: heading
+[Capitulum.]{.capitulum} [Sap. 5.]{.citation}
 :::
 
-[E]{.lettrine}CCE quomodo computati sunt inter filios Dei, et inter sanctos sors illorum est.
+[E]{.lettrine}[cce]{.smallcaps} quomodo computati sunt inter filios Dei, et inter sanctos sors illorum est.
 
 ℟. [br.]{.rubric} Lux perpetua lucebit sanctis tuis, Domine. \* Alleluja, alleluja. Lux. \
 ℣. Et æternitas temporum. Alleluja, alleluja. Gloria Patri. Lux. \
@@ -1402,12 +1346,11 @@ In sempiterna sæcula. Amen.
 
 []{#commune-apostolorum-tempore-paschali-ad-nonam}[Ad Nonam, Antiph.]{.rubric} Fulgebunt justi.
 
-::: center
-[Capitulum.]{.rubric} [Rom. 8. e]{.rubric}
-
+::: heading
+[Capitulum.]{.capitulum} [Rom. 8. e]{.citation}
 :::
 
-[S]{.lettrine}CIMUS, quoniam diligentibus Deum omnia cooperantur in bonum, iis qui secundum propositum vocati sunt sancti.
+[S]{.lettrine}[cimus]{.smallcaps}, quoniam diligentibus Deum omnia cooperantur in bonum, iis qui secundum propositum vocati sunt sancti.
 
 ℟. [br.]{.rubric} Lætitia sempiterna super capita eorum. \* Alleluja, alleluja. Lætitia. \
 ℣. Gaudium, et exultationem obtinebunt. Alleluja, alleluja. Gloria Patri. Lætitia. \
@@ -1423,16 +1366,17 @@ In sempiterna sæcula. Amen.
 
 []{#commune-apostolorum-tempore-paschali-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.rubric} Sancti et justi, \* in Domino gaudete, alleluja: vos elegit Deus in hæreditatem sibi, alleluja.
 
-## COMMUME<!-- sic --> UNIUS MARTYRIS EXTRA TEMPUS PASCHALE {#commune-unius-martyris}
+::: heading
+[COMMUME<!-- sic --> UNIUS MARTYRIS EXTRA TEMPUS PASCHALE]{#commune-unius-martyris .title}
+:::
 
 []{#commune-unius-martyris-i-vesperae}[Ad Vesperas, Antiph. et Capitulum]{.rubric} [[de Laudibus.]{.rubric} xxx.](#commune-unius-martyris-laudes) [Psalm.]{.rubric} [Dixit Dominus, [cum reliquis ut in i. Vesperis Apost.]{.rubric} ij.](#commune-apostolorum-i-vesperae)
 
-::: center
-[Hymnus.]{.rubric}
-
+::: heading
+[Hymnus.]{.hymn}
 :::
 
-[]{#hymnus-deus-tuorum-militum}[D]{.lettrine}EUS, tuorum militum \
+[]{#hymnus-deus-tuorum-militum}[D]{.lettrine}[eus]{.smallcaps}, tuorum militum \
 Sors, et corona, præmium, \
 Laudes canentes Martyris \
 Absolve nexu criminis.
@@ -1468,9 +1412,8 @@ In sempiterna sæcula. Amen.
 
 [Hymnus.]{.rubric} [Deus, tuorum, [ut supra.]{.rubric}](#hymnus-deus-tuorum-militum)
 
-::: center
-[]{#commune-unius-martyris-i-nocturno-psalmi}[In primo Nocturno.]{.rubric}
-
+::: heading
+[]{#commune-unius-martyris-i-nocturno-psalmi}[In primo Nocturno.]{.nocturn}
 :::
 
 [Antiph.]{.rubric} In lege Domini \* fuit voluntas ejus die ac nocte.
@@ -1478,12 +1421,11 @@ In sempiterna sæcula. Amen.
 <!-- pdf 1784 = p. xxiii -->
 []{#pg-xxiii}
 
-::: center
-[]{#commune-psalmus-1}[Psalmus 1.]{.rubric}
-
+::: heading
+[]{#commune-psalmus-1}[Psalmus 1.]{.psalm}
 :::
 
-[B]{.lettrine}EATUS vir, qui non abiit in consilio impiorum, et in via peccatorum non stetit, \* et in cathedra pestilentiæ non sedit:
+[B]{.lettrine}[eatus]{.smallcaps} vir, qui non abiit in consilio impiorum, et in via peccatorum non stetit, \* et in cathedra pestilentiæ non sedit:
 
 Sed in lege Domini voluntas ejus, \* et in lege ejus meditabitur die ac nocte.
 
@@ -1501,12 +1443,11 @@ Quoniam novit Dominus viam justorum: \* et iter impiorum peribit.
 
 [Antiph.]{.rubric} Prædicans \* præceptum Domini, constitutus est in monte sancto ejus.
 
-::: center
-[]{#commune-psalmus-2}[Psalmus 2.]{.rubric}
-
+::: heading
+[]{#commune-psalmus-2}[Psalmus 2.]{.psalm}
 :::
 
-[Q]{.lettrine}UARE fremuerunt gentes, \* et populi meditati sunt inania?
+[Q]{.lettrine}[uare]{.smallcaps} fremuerunt gentes, \* et populi meditati sunt inania?
 
 Astiterunt reges terræ, et principes convenerunt in unum: \* adversus Dominum, et adversus Christum ejus.
 
@@ -1536,12 +1477,11 @@ Cum exarserit in brevi ira ejus, \* beati omnes, qui confidunt in eo.
 
 [Antiph.]{.rubric} Voce mea \* ad Dominum clamavi: et exaudivit me de monte sancto suo.
 
-::: center
-[]{#commune-psalmus-3}[Psalmus 3.]{.rubric}
-
+::: heading
+[]{#commune-psalmus-3}[Psalmus 3.]{.psalm}
 :::
 
-[D]{.lettrine}OMINE, quid multiplicati sunt qui tribulant me? \* multi insurgunt adversum me.
+[D]{.lettrine}[omine]{.smallcaps}, quid multiplicati sunt qui tribulant me? \* multi insurgunt adversum me.
 
 Multi dicunt animæ meæ: \* Non est salus ipsi in Deo ejus.
 
@@ -1566,26 +1506,24 @@ Pater noster. [Absolutio.]{.rubric} Exaudi, Domine. ℣. Jube domne. [Benedictio
 
 [Lectiones sequentes. i. Nocturni leguntur in Festo Mart. et Pont. In Festo autem Mart. non Pont. leguntur quæ inferius positæ sunt in]{.rubric} [[communi plur. Mart.]{.rubric}](#commune-plurimorum-martyrum-i-nocturno)
 
-::: center
-[]{#commune-unius-martyris-i-nocturno}De Actibus Apostolorum.
+::: heading
+[]{#commune-unius-martyris-i-nocturno}[De Actibus Apostolorum.]{.source}
 
-[Lectio i.]{.rubric} [Cap. 20. d]{.rubric}
-
+[Lectio i.]{.lesson} [Cap. 20. d]{.citation}
 :::
 
-[A]{.lettrine} MILETO Paulus mittens Ephesum, vocavit majores natu Ecclesiæ. Qui cum venissent ad eum, et simul essent, dixit eis: Vos scitis a prima die, qua ingressus sum in Asiam, qualiter vobiscum per omne tempus fuerim, serviens Domino cum omni humilitate, et lacrymis, et tentationibus, quæ mihi acciderunt ex insidiis Judæorum: quomodo nihil subtraxerim utilium, quo minus annuntiarem vobis, et docerem vos publice et per domos, testificans Judæis atque gentilibus in Deum pœnitentiam, et fidem in Dominum nostrum Jesum Christum. Et nunc ecce alligatus ego spiritu, vado in Jerusalem, quæ in ea ventura sint mihi, ignorans: nisi quod Spiritus sanctus per omnes civitates mihi protestatur, dicens: Quoniam vincula, et tribulationes Jerosolymis me manent. Sed nihil horum vereor, nec facio animam meam pretiosiorem quam me: dummodo consummem cursum meum, et ministerium verbi, quod accepi a Domino Jesu, testificari Evangelium gratiæ Dei.
+[A]{.lettrine} [mileto]{.smallcaps} Paulus mittens Ephesum, vocavit majores natu Ecclesiæ. Qui cum venissent ad eum, et simul essent, dixit eis: Vos scitis a prima die, qua ingressus sum in Asiam, qualiter vobiscum per omne tempus fuerim, serviens Domino cum omni humilitate, et lacrymis, et tentationibus, quæ mihi acciderunt ex insidiis Judæorum: quomodo nihil subtraxerim utilium, quo minus annuntiarem vobis, et docerem vos publice et per domos, testificans Judæis atque gentilibus in Deum pœnitentiam, et fidem in Dominum nostrum Jesum Christum. Et nunc ecce alligatus ego spiritu, vado in Jerusalem, quæ in ea ventura sint mihi, ignorans: nisi quod Spiritus sanctus per omnes civitates mihi protestatur, dicens: Quoniam vincula, et tribulationes Jerosolymis me manent. Sed nihil horum vereor, nec facio animam meam pretiosiorem quam me: dummodo consummem cursum meum, et ministerium verbi, quod accepi a Domino Jesu, testificari Evangelium gratiæ Dei.
 
 []{#commune-unius-martyris-r1}℟. Iste sanctus pro lege Dei sui certavit usque ad mortem, et a verbis impiorum non timuit: \* Fundatus enim erat supra firmam petram. \
 ℣. Iste est qui contempsit vitam mundi, et pervenit ad cœlestia regna. Fundatus.
 
 [Benedictio.]{.rubric} Unigenitus Dei Filius.
 
-::: center
-[Lectio ii.]{.rubric}
-
+::: heading
+[Lectio ii.]{.lesson}
 :::
 
-[E]{.lettrine}T nunc ecce ego scio, quia amplius non videbitis faciem meam, vos omnes, per quos transivi prædicans regnum Dei. Quapropter contestor vos hodierna die, quia mundus sum a sanguine omnium. Non enim subterfugi, quo minus annuntiarem omne consilium Dei vobis. Attendite vobis, et universo gregi, in quo vos Spiritus sanctus posuit Episcopos regere Ecclesiam Dei, quam acquisivit sanguine suo. Ego scio quoniam intrabunt post discessionem meam lupi rapaces in vos, non parcentes gregi. Et ex vobis ipsis exurgent viri loquentes perversa, ut abducant discipulos post se. Propter quod vigilate, memoria retinentes quoniam per triennium nocte et die non cessavi, cum lacrymis monens unumquemque vestrum.
+[E]{.lettrine}[t]{.smallcaps} nunc ecce ego scio, quia amplius non videbitis faciem meam, vos omnes, per quos transivi prædicans regnum Dei. Quapropter contestor vos hodierna die, quia mundus sum a sanguine omnium. Non enim subterfugi, quo minus annuntiarem omne consilium Dei vobis. Attendite vobis, et universo gregi, in quo vos Spiritus sanctus posuit Episcopos regere Ecclesiam Dei, quam acquisivit sanguine suo. Ego scio quoniam intrabunt post discessionem meam lupi rapaces in vos, non parcentes gregi. Et ex vobis ipsis exurgent viri loquentes perversa, ut abducant discipulos post se. Propter quod vigilate, memoria retinentes quoniam per triennium nocte et die non cessavi, cum lacrymis monens unumquemque vestrum.
 
 []{#commune-unius-martyris-r2}℟. Justus germinabit sicut lilium: \* Et florebit in æternum ante Dominum. \
 ℣. Plantatus in domo Domini, in atriis domus Dei nostri. Et.
@@ -1593,29 +1531,26 @@ Pater noster. [Absolutio.]{.rubric} Exaudi, Domine. ℣. Jube domne. [Benedictio
 <!-- pdf 1786 = p. xxv -->
 []{#pg-xxv}[Benedictio.]{.rubric} Spiritus sancti gratia.
 
-::: center
-[Lectio iii.]{.rubric}
-
+::: heading
+[Lectio iii.]{.lesson}
 :::
 
-[E]{.lettrine}T nunc commendo vos Deo, et verbo gratiæ ipsius, qui potens est ædificare, et dare hæreditatem in sanctificatis omnibus. Argentum, et aurum, aut vestem nullius concupivi, sicut ipsi scitis: quoniam ad ea, quæ mihi opus erant, et his qui mecum sunt, ministraverunt manus istæ. Omnia ostendi vobis, quoniam sic laborantes, oportet suscipere infirmos, ac meminisse verbi Domini Jesu, quoniam ipse dixit: Beatius est magis dare, quam accipere. Et cum hæc dixisset, positis genibus suis, oravit cum omnibus illis. Magnus autem fletus factus est omnium: et procumbentes super collum Pauli, osculabantur eum, dolentes maxime in verbo, quod dixerat, quoniam amplius faciem ejus non essent visuri. Et deducebant eum ad navem.
+[E]{.lettrine}[t]{.smallcaps} nunc commendo vos Deo, et verbo gratiæ ipsius, qui potens est ædificare, et dare hæreditatem in sanctificatis omnibus. Argentum, et aurum, aut vestem nullius concupivi, sicut ipsi scitis: quoniam ad ea, quæ mihi opus erant, et his qui mecum sunt, ministraverunt manus istæ. Omnia ostendi vobis, quoniam sic laborantes, oportet suscipere infirmos, ac meminisse verbi Domini Jesu, quoniam ipse dixit: Beatius est magis dare, quam accipere. Et cum hæc dixisset, positis genibus suis, oravit cum omnibus illis. Magnus autem fletus factus est omnium: et procumbentes super collum Pauli, osculabantur eum, dolentes maxime in verbo, quod dixerat, quoniam amplius faciem ejus non essent visuri. Et deducebant eum ad navem.
 
 []{#commune-unius-martyris-r3}℟. Iste cognovit justitiam, et vidit mirabilia magna, et exoravit Altissimum: \* Et inventus est in numero sanctorum. \
 ℣. Iste est, qui contempsit vitam mundi, et pervenit ad cœlestia regna. Et. Gloria Patri. Et.
 
-::: center
-[]{#commune-unius-martyris-ii-nocturno}[In secundo Nocturno.]{.rubric}
-
+::: heading
+[]{#commune-unius-martyris-ii-nocturno}[In secundo Nocturno.]{.nocturn}
 :::
 
 [Antiph]{.rubric}<!-- stop not visible in scan --> Filii hominum, \* scitote quia Dominus sanctum suum mirificavit.
 
-::: center
-[]{#commune-psalmus-4}[Psalmus 4.]{.rubric}
-
+::: heading
+[]{#commune-psalmus-4}[Psalmus 4.]{.psalm}
 :::
 
-[C]{.lettrine}UM invocarem exaudivit me Deus justitiæ meæ: \* in tribulatione dilatasti mihi.
+[C]{.lettrine}[um]{.smallcaps} invocarem exaudivit me Deus justitiæ meæ: \* in tribulatione dilatasti mihi.
 
 Miserere mei, \* et exaudi orationem meam.
 
@@ -1639,12 +1574,11 @@ Quoniam tu, Domine, singulariter in spe \* constituisti me.
 
 [Antiph.]{.rubric} Scuto bonæ voluntatis \* tuæ coronasti eum, Domine.
 
-::: center
-[]{#commune-psalmus-5}[Psalmus 5.]{.rubric}
-
+::: heading
+[]{#commune-psalmus-5}[Psalmus 5.]{.psalm}
 :::
 
-[V]{.lettrine}ERBA mea auribus percipe, Domine, \* intellige clamorem meum.
+[V]{.lettrine}[erba]{.smallcaps} mea auribus percipe, Domine, \* intellige clamorem meum.
 
 Intende voci orationis meæ: \* Rex meus, et Deus meus.
 
@@ -1679,12 +1613,11 @@ Domine, ut scuto bonæ voluntatis tuæ \* coronasti nos.
 
 [Antiph.]{.rubric} In universa terra \* gloria et honore coronasti eum.
 
-::: center
-[]{#commune-psalmus-8}[Psalmus 8.]{.rubric}
-
+::: heading
+[]{#commune-psalmus-8}[Psalmus 8.]{.psalm}
 :::
 
-[D]{.lettrine}OMINE Dominus noster, \* quam admirabile est nomen tuum in universa terra!
+[D]{.lettrine}[omine]{.smallcaps} Dominus noster, \* quam admirabile est nomen tuum in universa terra!
 
 Quoniam elevata est magnificentia tua, \* super cœlos.
 
@@ -1709,57 +1642,52 @@ Domine Dominus noster, \* quam admirabile est nomen tuum in universa terra!
 
 Pater noster [Absolutio]{.rubric} Ipsius pietas. ℣. Jube, domne. [Benedictio.]{.rubric} Deus Pater omnipotens.
 
-::: center
-[]{#commune-unius-martyris-ii-nocturno-lectiones}Sermo S. Augustini Episcopi.
+::: heading
+[]{#commune-unius-martyris-ii-nocturno-lectiones}[Sermo S. Augustini Episcopi.]{.source}
 
-[Lectio iv.]{.rubric}
+[Lectio iv.]{.lesson}
 
-[Serm. 44. de Sanctis]{.rubric}
-
+[Serm. 44. de Sanctis]{.citation}
 :::
 
-[T]{.lettrine}RIUMPHALIS beati Martyris N. dies hodie nobis anniversaria celebritate recurrit: cujus glorificatione sicut congaudet Ecclesia, sic ejus proponit sequenda vestigia. Si enim compatimur, et conglorificabimur. In cujus glorioso agone duo nobis præcipue consideranda sunt, indurata videlicet tortóris sævitia, et Martyris invicta patientia. Sævitia tortóris, ut eam detestemur: patientia Martyris, ut eam imitemur. Audi Psalmistam adversus malitiam increpantem: Noli æmulari in malignantibus, quoniam tamquam fœnum velociter arescent. Quod autem adversus malignantes patientia exhibenda sit, audi Apostolum suadentem: Patientia vobis necessaria est, ut reportetis promissiones.
+[T]{.lettrine}[riumphalis]{.smallcaps} beati Martyris N. dies hodie nobis anniversaria celebritate recurrit: cujus glorificatione sicut congaudet Ecclesia, sic ejus proponit sequenda vestigia. Si enim compatimur, et conglorificabimur. In cujus glorioso agone duo nobis præcipue consideranda sunt, indurata videlicet tortóris sævitia, et Martyris invicta patientia. Sævitia tortóris, ut eam detestemur: patientia Martyris, ut eam imitemur. Audi Psalmistam adversus malitiam increpantem: Noli æmulari in malignantibus, quoniam tamquam fœnum velociter arescent. Quod autem adversus malignantes patientia exhibenda sit, audi Apostolum suadentem: Patientia vobis necessaria est, ut reportetis promissiones.
 
 []{#commune-unius-martyris-r4}℟. Honestum fecit illum Dominus <!-- pdf 1788 = p. xxvii -->[]{#pg-xxvii} et custodivit eum ab inimicis, et a seductoribus tutavit illum: \* Et dedit illi claritatem æternam. \
 ℣. Descenditque cum illo in foveam: et in vinculis non dereliquit eum. Et dedit.
 
 [Benedictio.]{.rubric} Christus perpetuæ.
 
-::: center
-[Lectio v.]{.rubric}
-
+::: heading
+[Lectio v.]{.lesson}
 :::
 
-[C]{.lettrine}ORONATA itaque est beati Martyris patientia, mancipata est æternis cruciatibus tortóris incorrecta malitia. Hoc attendens in agone suo gloriosus Christi athleta, non exhorruit carcerem. Ad imitationem capitis sui toleravit probra, sustinuit irrisiones, flagella non timuit: et quot ante mortem pro Christo pertulit supplicia, tot ei de se obtulit sacrificia. Quod enim propinante Apostolo biberat, alte retinebat: Quia non sunt condignæ passiones hujus temporis ad futuram gloriam, quæ revelabitur in nobis: et quia momentaneum hoc et leve nostræ tribulationis, æternum gloriæ pondus operatur in cœlis. Hujus promissionis amore a terrenis suspensus, et prægustata supernæ suavitatis dulcedine ineffabiliter affectus, dicebat cum Psalmista: Quid mihi est in cœlo, et a te quid volui super terram? Defecit caro mea, et cor meum: Deus cordis mei, et pars mea Deus in æternum.
+[C]{.lettrine}[oronata]{.smallcaps} itaque est beati Martyris patientia, mancipata est æternis cruciatibus tortóris incorrecta malitia. Hoc attendens in agone suo gloriosus Christi athleta, non exhorruit carcerem. Ad imitationem capitis sui toleravit probra, sustinuit irrisiones, flagella non timuit: et quot ante mortem pro Christo pertulit supplicia, tot ei de se obtulit sacrificia. Quod enim propinante Apostolo biberat, alte retinebat: Quia non sunt condignæ passiones hujus temporis ad futuram gloriam, quæ revelabitur in nobis: et quia momentaneum hoc et leve nostræ tribulationis, æternum gloriæ pondus operatur in cœlis. Hujus promissionis amore a terrenis suspensus, et prægustata supernæ suavitatis dulcedine ineffabiliter affectus, dicebat cum Psalmista: Quid mihi est in cœlo, et a te quid volui super terram? Defecit caro mea, et cor meum: Deus cordis mei, et pars mea Deus in æternum.
 
 []{#commune-unius-martyris-r5}℟. Desiderium animæ ejus tribuisti ei, Domine: \* Et voluntate labiorum ejus non fraudasti eum. \
 ℣. Quoniam prævenisti eum in benedictionibus dulcedinis; posuisti in capite ejus coronam de lapide pretioso. Et.
 
 [Benedictio.]{.rubric} Ignem sui amoris.
 
-::: center
-[Lectio vi.]{.rubric}
-
+::: heading
+[Lectio vi.]{.lesson}
 :::
 
-[C]{.lettrine}ONTEMPLABATUR enim quantum in ænigmate infirmitas humana oculum mentis in æternitate figere potest, quanta sint supernæ civitatis gaudia: et ea enarrare non sufficiens, admirando clamabat: Quid mihi est in cœlo? Quasi diceret: Excedit vires meas, excedit facultatem eloquentiæ meæ, transcendit capacitatem intelligentiæ meæ illud decus, illa gloria, illa celsitudo, qua nobis, a conturbatione hominum remotis, in abscondito faciei suæ Jesus Christus Dominus noster reformabit corpus humilitatis nostræ configuratum corpori claritatis suæ. Hujus perfectæ libertatis contemplatione nullum vitabat periculum, nullum horrebat supplicium, etsi millies posset mori, non putabat se hanc digne posse aliqua ratione promereri.
+[C]{.lettrine}[ontemplabatur]{.smallcaps} enim quantum in ænigmate infirmitas humana oculum mentis in æternitate figere potest, quanta sint supernæ civitatis gaudia: et ea enarrare non sufficiens, admirando clamabat: Quid mihi est in cœlo? Quasi diceret: Excedit vires meas, excedit facultatem eloquentiæ meæ, transcendit capacitatem intelligentiæ meæ illud decus, illa gloria, illa celsitudo, qua nobis, a conturbatione hominum remotis, in abscondito faciei suæ Jesus Christus Dominus noster reformabit corpus humilitatis nostræ configuratum corpori claritatis suæ. Hujus perfectæ libertatis contemplatione nullum vitabat periculum, nullum horrebat supplicium, etsi millies posset mori, non putabat se hanc digne posse aliqua ratione promereri.
 
 []{#commune-unius-martyris-r6}℟. Stola jucunditatis induit eum Dominus: \* Et coronam pulchritudinis posuit super caput ejus. \
 ℣. Cibavit illum Dominus pane vitæ, et intellectus: et aqua sapientiæ salutaris potavit illum. Et. Gloria Patri. Et.
 
-::: center
-[]{#commune-unius-martyris-iii-nocturno-psalmi}[In tertio Nocturno.]{.rubric}
-
+::: heading
+[]{#commune-unius-martyris-iii-nocturno-psalmi}[In tertio Nocturno.]{.nocturn}
 :::
 
 [Antiph.]{.rubric} Justus Dominus, \* et justitiam dilexit: æquitatem vidit vultus ejus.
 
-::: center
-[]{#commune-psalmus-10}[Psalmus 10.]{.rubric}
-
+::: heading
+[]{#commune-psalmus-10}[Psalmus 10.]{.psalm}
 :::
 
-[I]{.lettrine}N Domino confido: quomodo dicitis animæ meæ: \* Transmigra in montem sicut passer?
+[I]{.lettrine}[n]{.smallcaps} Domino confido: quomodo dicitis animæ meæ: \* Transmigra in montem sicut passer?
 
 Quoniam ecce peccatores intenderunt arcum, paraverunt sagittas suas in pharetra, \* ut sagittent in obscuro rectos corde.
 
@@ -1779,12 +1707,11 @@ Quoniam justus Dominus, et justitias dilexit: \* æquitatem vidit vultus ejus<!-
 
 [Antiph.]{.rubric} Habitabit \* in tabernaculo tuo: requiescet in monte sancto tuo.
 
-::: center
-[]{#commune-psalmus-14}[Psalmus 14.]{.rubric}
-
+::: heading
+[]{#commune-psalmus-14}[Psalmus 14.]{.psalm}
 :::
 
-[D]{.lettrine}OMINE, quis habitabit in tabernaculo tuo? \* aut quis requiescet in monte sancto tuo?
+[D]{.lettrine}[omine]{.smallcaps}, quis habitabit in tabernaculo tuo? \* aut quis requiescet in monte sancto tuo?
 
 Qui ingreditur sine macula, \* et operatur justitiam.
 
@@ -1802,12 +1729,11 @@ Qui facit hæc, \* non movebitur in æternum.
 
 [Antiph.]{.rubric} Posuisti, Domine, \* super caput ejus coronam de lapide pretioso.
 
-::: center
-[]{#commune-psalmus-20}[Psalmus 20.]{.rubric}
-
+::: heading
+[]{#commune-psalmus-20}[Psalmus 20.]{.psalm}
 :::
 
-[D]{.lettrine}OMINE, in virtute tua lætabitur rex: \* et super salutare tuum exultabit vehementer.
+[D]{.lettrine}[omine]{.smallcaps}, in virtute tua lætabitur rex: \* et super salutare tuum exultabit vehementer.
 
 Desiderium cordis ejus tribuisti ei \* et voluntate labiorum ejus non fraudasti eum.
 
@@ -1840,35 +1766,32 @@ Exaltare, Domine, in virtute <!-- pdf 1790 = p. xxix -->[]{#pg-xxix} tua: \* can
 
 Pater noster. [Absolutio.]{.rubric} A vinculis. ℣. Jube, domne. [Benedictio.]{.rubric} Evangelica lectio.
 
-::: center
-[]{#commune-unius-martyris-iii-nocturno}Lectio sancti Evangelii secundum Lucam.
+::: heading
+[]{#commune-unius-martyris-iii-nocturno}[Lectio sancti Evangelii secundum Lucam.]{.source}
 
-[Lectio vii.]{.rubric} [Cap. 14. f]{.rubric}
-
+[Lectio vii.]{.lesson} [Cap. 14. f]{.citation}
 :::
 
-[I]{.lettrine}N illo tempore: Dixit Jesus turbis: Si quis venit ad me, et non odit patrem suum, et matrem, et uxorem, et filios, et fratres, et sorores, adhuc autem et animam suam, non potest meus esse discipulus. Et reliqua.
+[I]{.lettrine}[n]{.smallcaps} illo tempore: Dixit Jesus turbis: Si quis venit ad me, et non odit patrem suum, et matrem, et uxorem, et filios, et fratres, et sorores, adhuc autem et animam suam, non potest meus esse discipulus. Et reliqua.
 
-::: center
-Homilia sancti Gregorii Papæ.
+::: heading
+[Homilia sancti Gregorii Papæ.]{.source}
 
-[Hom. 37. in Evang.]{.rubric}
-
+[Hom. 37. in Evang.]{.citation}
 :::
 
-[S]{.lettrine}I consideremus, fratres charissimi, quæ et quanta sunt, quæ nobis promittuntur in cœlis, vilescunt animo omnia quæ habentur in terris. Terrena namque substantia supernæ felicitati comparata, pondus est, non subsidium. Temporalis vita æternæ vitæ comparata, mors est potius dicenda, quam vita. Ipse enim quotidianus defectus corruptionis quid est aliud, quam quædam prolixitas mortis? Quæ autem lingua dicere, vel quis intellectus capere sufficit, illa supernæ civitatis quanta sint gaudia: Angelorum choris interesse, cum beatissimis spiritibus gloriæ Conditoris assistere, præsentem Dei vultum cernere, incircumscriptum lumen videre, nullo mortis metu affici, incorruptionis perpetuæ munere lætari?
+[S]{.lettrine}[i]{.smallcaps} consideremus, fratres charissimi, quæ et quanta sunt, quæ nobis promittuntur in cœlis, vilescunt animo omnia quæ habentur in terris. Terrena namque substantia supernæ felicitati comparata, pondus est, non subsidium. Temporalis vita æternæ vitæ comparata, mors est potius dicenda, quam vita. Ipse enim quotidianus defectus corruptionis quid est aliud, quam quædam prolixitas mortis? Quæ autem lingua dicere, vel quis intellectus capere sufficit, illa supernæ civitatis quanta sint gaudia: Angelorum choris interesse, cum beatissimis spiritibus gloriæ Conditoris assistere, præsentem Dei vultum cernere, incircumscriptum lumen videre, nullo mortis metu affici, incorruptionis perpetuæ munere lætari?
 
 []{#commune-unius-martyris-r7}℟. Corona aurea super caput ejus \* Expressa signo sanctitatis, gloria honoris, et opus fortitudinis. \
 ℣. Quoniam prævenisti eum in benedictionibus dulcedinis, posuisti in capite ejus coronam de lapide pretioso. Expressa.
 
 [Benedictio.]{.rubric} Cujus festum colimus.
 
-::: center
-[Lectio viii.]{.rubric}
-
+::: heading
+[Lectio viii.]{.lesson}
 :::
 
-[S]{.lettrine}ED ad hæc audita inardescit animus: jamque illic cupit assistere, ubi se sperat sine fine gaudere. Sed ad magna præmia perveniri non potest, nisi per magnos labores. Unde et Paulus egregius prædicator dicit: Non coronabitur, nisi qui legitime certaverit. Delectet ergo mentem magnitudo præmiorum, sed non deterreat certamen laborum. Unde ad se venientibus Veritas dicit: Si quis venit ad me, et non odit patrem suum, et matrem, et uxorem, et filios, et fratres, et sorores, adhuc autem et animam suam, non potest meus esse discipulus.
+[S]{.lettrine}[ed]{.smallcaps} ad hæc audita inardescit animus: jamque illic cupit assistere, ubi se sperat sine fine gaudere. Sed ad magna præmia perveniri non potest, nisi per magnos labores. Unde et Paulus egregius prædicator dicit: Non coronabitur, nisi qui legitime certaverit. Delectet ergo mentem magnitudo præmiorum, sed non deterreat certamen laborum. Unde ad se venientibus Veritas dicit: Si quis venit ad me, et non odit patrem suum, et matrem, et uxorem, et filios, et fratres, et sorores, adhuc autem et animam suam, non potest meus esse discipulus.
 
 []{#commune-unius-martyris-r8}℟. Hic est vere Martyr, qui pro Christi nomine sanguinem suum fudit: \* Qui minas judicum non timuit, nec terrenæ dignitatis gloriam quæsivit, sed ad cœlestia regna pervénit. \
 ℣. Justum deduxit Dominus per vias rectas, et ostendit illi regnum Dei. Qui<!-- stop not visible in scan --> Gloria Patri. Qui.
@@ -1880,20 +1803,18 @@ Homilia sancti Gregorii Papæ.
 
 [Benedictio.]{.rubric} Ad societatem.
 
-::: center
-[]{#commune-unius-martyris-lectio-ix}[Lectio ix.]{.rubric}
-
+::: heading
+[]{#commune-unius-martyris-lectio-ix}[Lectio ix.]{.lesson}
 :::
 
-[S]{.lettrine}ED percontari libet, quomodo parentes, et carnaliter propinquos præcipimur odisse, qui jubemur et inimicos diligere? Et certe Veritas de uxore dicit: Quod Deus conjunxit, homo non séparet. Et Paulus ait: Viri, diligite uxores vestras, sicut et Christus Ecclesiam. Ecce, discipulus uxorem diligendam prædicat, cum Magister dicat: Qui uxorem non odit, non potest meus esse discipulus. Numquid aliud judex nuntiat, aliud præco clamat? An simul et odisse possumus, et diligere? Sed si vim præcepti perpendimus, utrumque agere per discretionem valemus: ut uxorem, et eos, qui nobis carnis cognatione conjuncti sunt, et quos proximos novimus, diligamus: et quos adversarios in via Dei patimur, odiendo et fugiendo nesciamus.
+[S]{.lettrine}[ed]{.smallcaps} percontari libet, quomodo parentes, et carnaliter propinquos præcipimur odisse, qui jubemur et inimicos diligere? Et certe Veritas de uxore dicit: Quod Deus conjunxit, homo non séparet. Et Paulus ait: Viri, diligite uxores vestras, sicut et Christus Ecclesiam. Ecce, discipulus uxorem diligendam prædicat, cum Magister dicat: Qui uxorem non odit, non potest meus esse discipulus. Numquid aliud judex nuntiat, aliud præco clamat? An simul et odisse possumus, et diligere? Sed si vim præcepti perpendimus, utrumque agere per discretionem valemus: ut uxorem, et eos, qui nobis carnis cognatione conjuncti sunt, et quos proximos novimus, diligamus: et quos adversarios in via Dei patimur, odiendo et fugiendo nesciamus.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-### AD LAUDES, {#commune-unius-martyris-laudes}
+::: heading
+[AD LAUDES,]{#commune-unius-martyris-laudes .hour}
 
-::: center
-[et per Horas, Antiph.]{.rubric}
-
+[et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
 1. Qui me confessus fuerit \* coram hominibus, confitebor et ego eum coram Patre meo. [Ps.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
@@ -1902,19 +1823,17 @@ Homilia sancti Gregorii Papæ.
 4. Si quis mihi ministraverit, \* honorificabit eum Pater meus, qui est in cœlis, dicit Dominus.
 5. Volo, Pater, \* ut ubi ego sum, illic sit et minister meus.
 
-::: center
-[]{#commune-unius-martyris-capitulum}[Capitulum.]{.rubric} [Jac. 1. b.]{.rubric}
-
+::: heading
+[]{#commune-unius-martyris-capitulum}[Capitulum.]{.capitulum} [Jac. 1. b.]{.citation}
 :::
 
-[B]{.lettrine}EATUS vir, qui suffert tentationem: quoniam cum probatus fuerit, accipiet coronam vitæ, quam repromisit Deus diligentibus se.
+[B]{.lettrine}[eatus]{.smallcaps} vir, qui suffert tentationem: quoniam cum probatus fuerit, accipiet coronam vitæ, quam repromisit Deus diligentibus se.
 
-::: center
-[Hymnus.]{.rubric}
-
+::: heading
+[Hymnus.]{.hymn}
 :::
 
-[]{#hymnus-invicte-martyr}[]{#commune-unius-martyris-hymnus-laudes}[I]{.lettrine}NVICTE Martyr, unicum \
+[]{#hymnus-invicte-martyr}[]{#commune-unius-martyris-hymnus-laudes}[I]{.lettrine}[nvicte]{.smallcaps} Martyr, unicum \
 Patris secutus Filium, \
 Victis triumphas hostibus, \
 Victor fruens cœlestibus.
@@ -1942,26 +1861,24 @@ Amen.
 
 [Pro Martyre et Pontifice, Oratio.]{.rubric}
 
-[]{#commune-unius-martyris-oratio}[I]{.lettrine}NFIRMITATEM nostram respice, omnipotens Deus: et quia pondus propriæ actionis gravat, beati N., Martyris tui atque Pontificis, intercessio gloriosa nos protegat. Per Dominum.
+[]{#commune-unius-martyris-oratio}[I]{.lettrine}[nfirmitatem]{.smallcaps} nostram respice, omnipotens Deus: et quia pondus propriæ actionis gravat, beati N., Martyris tui atque Pontificis, intercessio gloriosa nos protegat. Per Dominum.
 
-::: center
-[Alia Oratio.]{.rubric}
-
+::: heading
+[Alia Oratio.]{.oration}
 :::
 
-[]{#commune-unius-martyris-oratio-alia}[D]{.lettrine}EUS, qui nos beati N., Martyris tui atque Pontificis, annua solemnitate lætificas: concede propitius; ut, cujus natalitia colimus, de ejusdem etiam protectione gaudeamus. Per Dominum.
+[]{#commune-unius-martyris-oratio-alia}[D]{.lettrine}[eus]{.smallcaps}, qui nos beati N., Martyris tui atque Pontificis, annua solemnitate lætificas: concede propitius; ut, cujus natalitia colimus, de ejusdem etiam protectione gaudeamus. Per Dominum.
 
 <!-- pdf 1792 = p. xxxi -->
 []{#pg-xxxi}[Pro Martyre tantum, Oratio]{.rubric}<!-- stop not visible in scan -->
 
-[]{#commune-unius-martyris-oratio-martyr}[P]{.lettrine}RÆSTA, quæsumus omnipotens Deus: ut qui beati N., Martyris tui, natalitia colimus, intercessione ejus in tui nominis amore roboremur. Per Dominum.
+[]{#commune-unius-martyris-oratio-martyr}[P]{.lettrine}[ræsta]{.smallcaps}, quæsumus omnipotens Deus: ut qui beati N., Martyris tui, natalitia colimus, intercessione ejus in tui nominis amore roboremur. Per Dominum.
 
-::: center
-[Alia Oratio.]{.rubric}
-
+::: heading
+[Alia Oratio.]{.oration}
 :::
 
-[]{#commune-unius-martyris-oratio-martyr-alia}[P]{.lettrine}RÆSTA, quæsumus omnipotens Deus: ut, intercedente beato N., Martyre tuo, et a cunctis adversitatibus liberemur in corpore, et a pravis cogitationibus mundemur in mente. Per Dominum.
+[]{#commune-unius-martyris-oratio-martyr-alia}[P]{.lettrine}[ræsta]{.smallcaps}, quæsumus omnipotens Deus: ut, intercedente beato N., Martyre tuo, et a cunctis adversitatibus liberemur in corpore, et a pravis cogitationibus mundemur in mente. Per Dominum.
 
 []{#commune-unius-martyris-ad-tertiam}[Ad Tertiam, Antiph.]{.rubric} Qui sequitur me.
 
@@ -1974,12 +1891,11 @@ Amen.
 
 []{#commune-unius-martyris-ad-sextam}[Ad Sextam, Antiph.]{.rubric} Qui mihi ministrat.
 
-::: center
-[Capitulum.]{.rubric} [Eccli. 15.]{.rubric}
-
+::: heading
+[Capitulum.]{.capitulum} [Eccli. 15.]{.citation}
 :::
 
-[C]{.lettrine}IBAVIT illum pane vitæ et intellectus, et aqua sapientiæ salutaris potavit illum Dominus Deus noster.
+[C]{.lettrine}[ibavit]{.smallcaps} illum pane vitæ et intellectus, et aqua sapientiæ salutaris potavit illum Dominus Deus noster.
 
 ℟. [br.]{.rubric} Posuisti, Domine, \* Super caput ejus. Posuisti. \
 ℣. Coronam de lapide pretioso. Super. Gloria Patri. Posuisti. \
@@ -1988,12 +1904,11 @@ Amen.
 
 []{#commune-unius-martyris-ad-nonam}[Ad Nonam, Antiph.]{.rubric} Volo, Pater.
 
-::: center
-[Capitulum.]{.rubric} [Eccli. 39.]{.rubric}
-
+::: heading
+[Capitulum.]{.capitulum} [Eccli. 39.]{.citation}
 :::
 
-[J]{.lettrine}USTUS cor suum tradidit ad vigilandum diluculo ad Dominum, qui fecit illum, et in conspectu Altissimi deprecabitur.
+[J]{.lettrine}[ustus]{.smallcaps} cor suum tradidit ad vigilandum diluculo ad Dominum, qui fecit illum, et in conspectu Altissimi deprecabitur.
 
 ℟. [br.]{.rubric} Magna est gloria ejus \* In salutari tuo. Magna. \
 ℣. Gloriam, et magnum decorem impones super eum. In. Gloria Patri. Magna. \
@@ -2009,178 +1924,164 @@ Amen.
 
 []{#commune-unius-martyris-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.rubric} Qui vult venire post me, \* ábneget semetipsum, et tollat crucem suam et sequatur me.
 
-::: center
-[]{#commune-unius-martyris-aliae-lectiones}[II]{.rubric}<!-- stop not visible in scan --> ALIÆ LECTIONES PRO UNO MARTYRE.
+::: heading
+[]{#commune-unius-martyris-aliae-lectiones}[II]{.title} [ALIÆ LECTIONES PRO UNO MARTYRE.]{.title} <!-- stop not visible in scan -->
 
-[]{#commune-unius-martyris-ii-nocturno-ii}[In secundo Nocturno.]{.rubric}
+[]{#commune-unius-martyris-ii-nocturno-ii}[In secundo Nocturno.]{.nocturn}
 
-De expositione sancti Ambrosii Episcopi in Psalmum centesimum decimum octavum.
+[De expositione sancti Ambrosii Episcopi in Psalmum centesimum decimum octavum.]{.source}
 
-[Lectio iv.]{.rubric} [Serm. 21]{.rubric}
-
+[Lectio iv.]{.lesson} [Serm. 21]{.citation}
 :::
 
-[P]{.lettrine}RINCIPES persecuti sunt me gratis: et a verbis tuis trepidavit cor meum. Bene hoc Martyr dicit, quod injuste persecutionum tormenta sustineat: qui nihil rapuerit, nullum violentus oppresserit, nullius sanguinem fuderit, nullius torum putaverit esse violandum: qui nihil legibus debeat, et graviora latronum sustinere cogatur supplicia: qui loquatur juste, et non audiatur: qui loquatur plena salutis, et impugnetur, ut possit dicere: Cum loquebar illis, impugnabant me gratis. Gratis igitur persecutionem patitur, qui impugnatur sine crimine: impugnatur ut noxius, cum sit in tali confessione laudabilis: impugnatur quasi veneficus, qui in nomine Domini gloriatur, cum pietas virtutum omnium fundamentum sit.
+[P]{.lettrine}[rincipes]{.smallcaps} persecuti sunt me gratis: et a verbis tuis trepidavit cor meum. Bene hoc Martyr dicit, quod injuste persecutionum tormenta sustineat: qui nihil rapuerit, nullum violentus oppresserit, nullius sanguinem fuderit, nullius torum putaverit esse violandum: qui nihil legibus debeat, et graviora latronum sustinere cogatur supplicia: qui loquatur juste, et non audiatur: qui loquatur plena salutis, et impugnetur, ut possit dicere: Cum loquebar illis, impugnabant me gratis. Gratis igitur persecutionem patitur, qui impugnatur sine crimine: impugnatur ut noxius, cum sit in tali confessione laudabilis: impugnatur quasi veneficus, qui in nomine Domini gloriatur, cum pietas virtutum omnium fundamentum sit.
 
 ℟. [Honestum fecit. xxvi.](#commune-unius-martyris-r4)<!-- sic: on pp. xxvi-xxvii -->
 
 <!-- pdf 1793 = p. xxxii -->
 
-::: center
-[]{#pg-xxxii}[Lectio v.]{.rubric}
-
+::: heading
+[]{#pg-xxxii}[Lectio v.]{.lesson}
 :::
 
-[V]{.lettrine}ERE frustra impugnatur qui apud impios, et infídos impietatis arcéssitur, cum fidei sit magister. Verum qui gratis impugnatur, fortis debet esse et constans. Quomodo ergo subtexuit: Et a verbis tuis trepidavit cor meum? Trepidare infirmitatis est, timoris, atque formidinis. Sed est etiam infirmitas ad salutem, est etiam timor sanctorum: Timete Dominum, omnes sancti ejus, et: Beatus vir, qui timet Dominum. Qua ratione beatus? Quia in mandatis ejus cupit nimis.
+[V]{.lettrine}[ere]{.smallcaps} frustra impugnatur qui apud impios, et infídos impietatis arcéssitur, cum fidei sit magister. Verum qui gratis impugnatur, fortis debet esse et constans. Quomodo ergo subtexuit: Et a verbis tuis trepidavit cor meum? Trepidare infirmitatis est, timoris, atque formidinis. Sed est etiam infirmitas ad salutem, est etiam timor sanctorum: Timete Dominum, omnes sancti ejus, et: Beatus vir, qui timet Dominum. Qua ratione beatus? Quia in mandatis ejus cupit nimis.
 
 ℟. [Desiderium animæ, xxvii.](#commune-unius-martyris-r5)
 
-::: center
-[Lectio vi.]{.rubric}
-
+::: heading
+[Lectio vi.]{.lesson}
 :::
 
-[P]{.lettrine}ONE ergo Martyrem inter pericula constitutum, cum inde immanitas bestiarum ad incutiendum terrorem ínfremat, aliunde stridor candentium laminarum, et flamma fornacis ardentis exæstuet, ex parte alia personent tractus gravium catenarum, hinc carnifex cruentus assistat: pone, inquam, circumspectantem omnia plena suppliciis, deinde cogitantem mandata divina, illum ignem perpetuum, illud sine fine incendium perfidorum, illam pœnæ recrudescentis ærumnam: trepidare corde, ne, dum præsentibus cedat, perpetuis se dedat exitiis: perturbari animo, dum futuri judicii rhomphæam illam terribilem quadam conspectus specie contuetur. Nonne ad hanc trepidationem fiduciæ viri constantis, æqualis in eumdem concurrit effectum confidentia cupientis æterna, et divina trepidantis?
+[P]{.lettrine}[one]{.smallcaps} ergo Martyrem inter pericula constitutum, cum inde immanitas bestiarum ad incutiendum terrorem ínfremat, aliunde stridor candentium laminarum, et flamma fornacis ardentis exæstuet, ex parte alia personent tractus gravium catenarum, hinc carnifex cruentus assistat: pone, inquam, circumspectantem omnia plena suppliciis, deinde cogitantem mandata divina, illum ignem perpetuum, illud sine fine incendium perfidorum, illam pœnæ recrudescentis ærumnam: trepidare corde, ne, dum præsentibus cedat, perpetuis se dedat exitiis: perturbari animo, dum futuri judicii rhomphæam illam terribilem quadam conspectus specie contuetur. Nonne ad hanc trepidationem fiduciæ viri constantis, æqualis in eumdem concurrit effectum confidentia cupientis æterna, et divina trepidantis?
 
 <!-- ℟. sign not printed --> [Stola jucunditatis. xxvii.](#commune-unius-martyris-r6)
 
-::: center
-[]{#commune-unius-martyris-iii-nocturno-ii}[In tertio Nocturno.]{.rubric}
+::: heading
+[]{#commune-unius-martyris-iii-nocturno-ii}[In tertio Nocturno.]{.nocturn}
 
-Lectio sancti Evangelii secundum Matthæum.
+[Lectio sancti Evangelii secundum Matthæum.]{.source}
 
-[Lectio vii.]{.rubric} [Cap. 16. d]{.rubric}
-
+[Lectio vii.]{.lesson} [Cap. 16. d]{.citation}
 :::
 
-[I]{.lettrine}N illo tempore: Dixit Jesus discipulis suis: Si quis vult post me venire, ábneget semetipsum, et tollat crucem suam, et sequatur me. Et reliqua.
+[I]{.lettrine}[n]{.smallcaps} illo tempore: Dixit Jesus discipulis suis: Si quis vult post me venire, ábneget semetipsum, et tollat crucem suam, et sequatur me. Et reliqua.
 
-::: center
-Homilia sancti Gregorii Papæ.
+::: heading
+[Homilia sancti Gregorii Papæ.]{.source}
 
-[Homilia 32. in Evangelia.]{.rubric}
-
+[Homilia 32. in Evangelia.]{.citation}
 :::
 
-[Q]{.lettrine}UIA Dominus, ac Redemptor noster novus homo venit in mundum, nova præcepta dedit mundo. Vitæ etenim nostræ veteri in vitiis enutritæ contrarietatem opposuit novitatis suæ. Quid enim vetus, quid carnalis homo noverat, nisi sua retinere, aliena rapere, si posset; concupiscere, si non posset? Sed cœlestis medicus singulis quibusque vitiis obviantia adhibet medicamenta. Nam sicut arte medicinæ calida frigidis, frigida calidis curantur: ita Dominus noster contraria opposuit medicamenta peccatis, ut lubricis continentiam, tenacibus largitatem, iracundis mansuetudinem, elatis præciperet humilitatem.
+[Q]{.lettrine}[uia]{.smallcaps} Dominus, ac Redemptor noster novus homo venit in mundum, nova præcepta dedit mundo. Vitæ etenim nostræ veteri in vitiis enutritæ contrarietatem opposuit novitatis suæ. Quid enim vetus, quid carnalis homo noverat, nisi sua retinere, aliena rapere, si posset; concupiscere, si non posset? Sed cœlestis medicus singulis quibusque vitiis obviantia adhibet medicamenta. Nam sicut arte medicinæ calida frigidis, frigida calidis curantur: ita Dominus noster contraria opposuit medicamenta peccatis, ut lubricis continentiam, tenacibus largitatem, iracundis mansuetudinem, elatis præciperet humilitatem.
 
 ℟. [Corona aurea. xxix.](#commune-unius-martyris-r7)
 
-::: center
-[Lectio viii.]{.rubric}
-
+::: heading
+[Lectio viii.]{.lesson}
 :::
 
-[C]{.lettrine}ERTE, cum se sequentibus nova mandata proponeret, dixit: Nisi quis renuntiaverit omnibus quæ possidet, non potest meus esse discipulus. Ac si aperte dicat: Qui per vitam veterem aliena concupiscitis, per novæ conversationis studium et vestra largimini. Quid vero in hac lectione dicat, audiamus: Qui vult post me venire, ábneget semetipsum. Ibi dicitur, ut abnegemus nostra: hic dicitur ut abnegemus nos.
+[C]{.lettrine}[erte]{.smallcaps}, cum se sequentibus nova mandata proponeret, dixit: Nisi quis renuntiaverit omnibus quæ possidet, non potest meus esse discipulus. Ac si aperte dicat: Qui per vitam veterem aliena concupiscitis, per novæ conversationis studium et vestra largimini. Quid vero in hac lectione dicat, audiamus: Qui vult post me venire, ábneget semetipsum. Ibi dicitur, ut abnegemus nostra: hic dicitur ut abnegemus nos.
 
 <!-- pdf 1794 = p. xxxiii -->
 []{#pg-xxxiii}Et fortasse laboriosum non est homini relinquere sua; sed valde laboriosum est relinquere semetipsum. Minus quippe est abnegare quod habet: valde autem multum est, abnegare quod est.
 
 ℟. [Hic est vere Martyr. xxix.](#commune-unius-martyris-r8)
 
-::: center
-[]{#commune-unius-martyris-lectio-ix-ii}[Lectio ix.]{.rubric}
-
+::: heading
+[]{#commune-unius-martyris-lectio-ix-ii}[Lectio ix.]{.lesson}
 :::
 
-[A]{.lettrine}D se autem nobis venientibus Dominus præcepit, ut renuntiemus nostris: quia quicumque ad fidei agonem venimus, luctamen contra malignos spiritus sumimus. Nihil autem maligni spiritus in hoc mundo proprium possident: nudi ergo cum nudis luctari debemus. Nam si vestitus quisque cum nudo luctatur, citius ad terram dejicitur, quia habet unde teneatur. Quid enim sunt terrena omnia, nisi quædam corporis indumenta? Qui ergo contra diabolum ad certamen properat, vestimenta abjiciat, ne succumbat.
+[A]{.lettrine}[d]{.smallcaps} se autem nobis venientibus Dominus præcepit, ut renuntiemus nostris: quia quicumque ad fidei agonem venimus, luctamen contra malignos spiritus sumimus. Nihil autem maligni spiritus in hoc mundo proprium possident: nudi ergo cum nudis luctari debemus. Nam si vestitus quisque cum nudo luctatur, citius ad terram dejicitur, quia habet unde teneatur. Quid enim sunt terrena omnia, nisi quædam corporis indumenta? Qui ergo contra diabolum ad certamen properat, vestimenta abjiciat, ne succumbat.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-::: center
-[III.]{.rubric} ALIA HOMILIA PRO UNO MARTYRE.
+::: heading
+[III.]{.title} [ALIA HOMILIA PRO UNO MARTYRE.]{.title}
 
-[]{#commune-unius-martyris-iii-nocturno-iii}[In tertio Nocturno.]{.rubric}
+[]{#commune-unius-martyris-iii-nocturno-iii}[In tertio Nocturno.]{.nocturn}
 
-Lectio sancti Evangelii secundum Matthæum.
+[Lectio sancti Evangelii secundum Matthæum.]{.source}
 
-[Lectio vii.]{.rubric} [Cap. 10. d]{.rubric}
-
+[Lectio vii.]{.lesson} [Cap. 10. d]{.citation}
 :::
 
-[I]{.lettrine}N illo tempore: Dixit Jesus discipulis suis: Nolite arbitrari, quia pacem venerim mittere in terram: non veni pacem mittere, sed gladium. Et reliqua.
+[I]{.lettrine}[n]{.smallcaps} illo tempore: Dixit Jesus discipulis suis: Nolite arbitrari, quia pacem venerim mittere in terram: non veni pacem mittere, sed gladium. Et reliqua.
 
-::: center
-Homilia S. Hilarii Episcopi.
+::: heading
+[Homilia S. Hilarii Episcopi.]{.source}
 
-[Cap. 10.]{.rubric}
-
+[Cap. 10.]{.citation}
 :::
 
-[Q]{.lettrine}UÆ ista divisio est? inter prima enim legis præcepta accepimus, Honora patrem tuum, et matrem tuam; et ipse Dominus ait: Pacem meam do vobis, pacem meam relinquo vobis. Quid sibi vult missus potius gladius in terram, et separatus a patre filius, et filia a matre, et nurus adversus socrum, et hominis domestici ejus inimici? Igitur exinde publica auctoritas impietati præferetur. Ubique odia, ubique bella, et gladius Domini inter patrem et filium, et inter filiam matremque desæviens.
+[Q]{.lettrine}[uæ]{.smallcaps} ista divisio est? inter prima enim legis præcepta accepimus, Honora patrem tuum, et matrem tuam; et ipse Dominus ait: Pacem meam do vobis, pacem meam relinquo vobis. Quid sibi vult missus potius gladius in terram, et separatus a patre filius, et filia a matre, et nurus adversus socrum, et hominis domestici ejus inimici? Igitur exinde publica auctoritas impietati præferetur. Ubique odia, ubique bella, et gladius Domini inter patrem et filium, et inter filiam matremque desæviens.
 
 ℟. [Corona aurea. xxix.](#commune-unius-martyris-r7)
 
-::: center
-[Lectio viii.]{.rubric}
-
+::: heading
+[Lectio viii.]{.lesson}
 :::
 
-[G]{.lettrine}LADIUS telorum omnium telum acutissimum est, in quo sit jus potestatis, et judicii severitas, et animadversio peccatorum. Et hujus quidem teli nomine novi Evangelii prædicationem appellatam frequens in Prophetis auctoritas est. Dei igitur verbum nuncupatum meminerimus in gladio, qui gladius missus in terram est, id est, prædicatio ejus hominum cordibus infusa. Fitque gravis in domo una dissensio, et domestica novo homini erunt inimica: quia ille per verbum Dei divisus ab illis, manere et interior, et exterior, id est, et corpus, et anima, in spiritus novitate gaudebit.
+[G]{.lettrine}[ladius]{.smallcaps} telorum omnium telum acutissimum est, in quo sit jus potestatis, et judicii severitas, et animadversio peccatorum. Et hujus quidem teli nomine novi Evangelii prædicationem appellatam frequens in Prophetis auctoritas est. Dei igitur verbum nuncupatum meminerimus in gladio, qui gladius missus in terram est, id est, prædicatio ejus hominum cordibus infusa. Fitque gravis in domo una dissensio, et domestica novo homini erunt inimica: quia ille per verbum Dei divisus ab illis, manere et interior, et exterior, id est, et corpus, et anima, in spiritus novitate gaudebit.
 
 ℟. [Hic est vere Martyr. xxix.](#commune-unius-martyris-r8)
 
-::: center
-[]{#commune-unius-martyris-lectio-ix-iii}[Lectio ix.]{.rubric}
-
+::: heading
+[]{#commune-unius-martyris-lectio-ix-iii}[Lectio ix.]{.lesson}
 :::
 
-[P]{.lettrine}ERGIT deinde eodem præceptorum et intelligentiæ decursu. Nam, posteaquam relinquenda omnia, quæ in sæculo charissima sunt, imperaverat, adjecit: Qui non accipit crucem suam, et sequitur me, non est me dignus: quia qui Christi sunt, crucifixerunt corpus cum vitiis, et concupiscentia. Et indignus est Christo, qui non crucem suam, in qua compátimur, commórimur, cónsepelimur, conresurgimus, accipiens, <!-- pdf 1795 = p. xxxiv -->[]{#pg-xxxiv} Dominum sit secutus, in hoc sacramento fidei spiritus novitate victurus.
+[P]{.lettrine}[ergit]{.smallcaps} deinde eodem præceptorum et intelligentiæ decursu. Nam, posteaquam relinquenda omnia, quæ in sæculo charissima sunt, imperaverat, adjecit: Qui non accipit crucem suam, et sequitur me, non est me dignus: quia qui Christi sunt, crucifixerunt corpus cum vitiis, et concupiscentia. Et indignus est Christo, qui non crucem suam, in qua compátimur, commórimur, cónsepelimur, conresurgimus, accipiens, <!-- pdf 1795 = p. xxxiv -->[]{#pg-xxxiv} Dominum sit secutus, in hoc sacramento fidei spiritus novitate victurus.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-::: center
-[IV.]{.rubric} ALIA HOMILIA PRO UNO MARTYRE.
+::: heading
+[IV.]{.title} [ALIA HOMILIA PRO UNO MARTYRE.]{.title}
 
-[]{#commune-unius-martyris-iii-nocturno-iv}[In tertio Nocturno.]{.rubric}
+[]{#commune-unius-martyris-iii-nocturno-iv}[In tertio Nocturno.]{.nocturn}
 
-Lectio sancti Evangelii secundum Matthæum.
+[Lectio sancti Evangelii secundum Matthæum.]{.source}
 
-[Lectio vii.]{.rubric} [Cap. 10. c]{.rubric}
-
+[Lectio vii.]{.lesson} [Cap. 10. c]{.citation}
 :::
 
-[I]{.lettrine}N illo tempore: Dixit Jesus discipulis suis: Nihil est opertum quod non revelabitur; et occultum, quod non scietur. Et reliqua.
+[I]{.lettrine}[n]{.smallcaps} illo tempore: Dixit Jesus discipulis suis: Nihil est opertum quod non revelabitur; et occultum, quod non scietur. Et reliqua.
 
-::: center
-Homilia sancti Hilarii Episc.
+::: heading
+[Homilia sancti Hilarii Episc.]{.source}
 
-[Com. in Matth. cap. 10. post. med.]{.rubric}
-
+[Com. in Matth. cap. 10. post. med.]{.citation}
 :::
 
-[D]{.lettrine}OMINUS diem judicii ostendit, quæ abstrusam voluntatis nostræ conscientiam prodet: et ea quæ nunc occulta existimantur, luce cognitionis publicæ déteget. Igitur non minas, non consilia, non potestates insectantium monet esse metuendas: quia dies judicii nulla hæc fuisse, atque inania revelabit. Et quod dico vobis in tenebris, dicite in lumine: et quod in aure auditis, prædicate super tecta. Non legimus Dominum solitum fuisse noctibus sermocinari, et doctrinam in tenebris tradidisse: sed quia omnis sermo ejus carnalibus tenebræ sunt, et verbum ejus infidelibus nox est.
+[D]{.lettrine}[ominus]{.smallcaps} diem judicii ostendit, quæ abstrusam voluntatis nostræ conscientiam prodet: et ea quæ nunc occulta existimantur, luce cognitionis publicæ déteget. Igitur non minas, non consilia, non potestates insectantium monet esse metuendas: quia dies judicii nulla hæc fuisse, atque inania revelabit. Et quod dico vobis in tenebris, dicite in lumine: et quod in aure auditis, prædicate super tecta. Non legimus Dominum solitum fuisse noctibus sermocinari, et doctrinam in tenebris tradidisse: sed quia omnis sermo ejus carnalibus tenebræ sunt, et verbum ejus infidelibus nox est.
 
 ℟. [Corona aurea. xxix.](#commune-unius-martyris-r7)
 
-::: center
-[Lectio viii.]{.rubric}
-
+::: heading
+[Lectio viii.]{.lesson}
 :::
 
-[I]{.lettrine}TAQUE id quod a se dictum est, cum libertate fidei et confessionis vult esse loquendum. Idcirco quæ in tenebris dicta sunt, prædicari jussit in lumine, ut quæ secreto aurium commissa sunt, super tecta, id est, excelso loquentium præconio, audiantur. Constanter enim Dei ingerenda cognitio est, et profundum doctrinæ evangelicæ secretum in lumine prædicationis apostolicæ revelandum; non timentes eos, quibus cum sit licentia in corpora, tamen in animam jus nullum est: sed timentes potius Deum, cui perdendæ, in gehenna et animæ, et corporis sit potestas.
+[I]{.lettrine}[taque]{.smallcaps} id quod a se dictum est, cum libertate fidei et confessionis vult esse loquendum. Idcirco quæ in tenebris dicta sunt, prædicari jussit in lumine, ut quæ secreto aurium commissa sunt, super tecta, id est, excelso loquentium præconio, audiantur. Constanter enim Dei ingerenda cognitio est, et profundum doctrinæ evangelicæ secretum in lumine prædicationis apostolicæ revelandum; non timentes eos, quibus cum sit licentia in corpora, tamen in animam jus nullum est: sed timentes potius Deum, cui perdendæ, in gehenna et animæ, et corporis sit potestas.
 
 ℟. [Hic est vere. xxix.](#commune-unius-martyris-r8)
 
-::: center
-[]{#commune-unius-martyris-lectio-ix-iv}[Lectio ix]{.rubric}<!-- stop not visible in scan -->
-
+::: heading
+[]{#commune-unius-martyris-lectio-ix-iv}[Lectio ix]{.lesson} <!-- stop not visible in scan -->
 :::
 
-[N]{.lettrine}OLITE timere eos qui occidunt corpus. Nullus igitur corporum nostrorum casus est pertimescendus, neque ullus interimendæ carnis admittendus est dolor: quando pro naturæ suæ atque originis conditione resoluta, in substantiam spiritualis animæ refundatur. Et quia doctrinis talibus confirmatos oportet liberam confitendi Dei habere constantiam, etiam conditionem, qua teneremur, adjecit: negaturum se eum Patri in cœlis, qui se hominibus in terra negasset: eum porro, qui confessus coram hominibus se fuisset, a se in cœlis confitendum: qualesque nos nominis sui testes hominibus fuissemus, tali nos apud Deum Patrem testimonio ejus usuros.
+[N]{.lettrine}[olite]{.smallcaps} timere eos qui occidunt corpus. Nullus igitur corporum nostrorum casus est pertimescendus, neque ullus interimendæ carnis admittendus est dolor: quando pro naturæ suæ atque originis conditione resoluta, in substantiam spiritualis animæ refundatur. Et quia doctrinis talibus confirmatos oportet liberam confitendi Dei habere constantiam, etiam conditionem, qua teneremur, adjecit: negaturum se eum Patri in cœlis, qui se hominibus in terra negasset: eum porro, qui confessus coram hominibus se fuisset, a se in cœlis confitendum: qualesque nos nominis sui testes hominibus fuissemus, tali nos apud Deum Patrem testimonio ejus usuros.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-## COMMUNE MARTYRUM TEMPORE PASCHALI. {#commune-martyrum-tempore-paschali}
+::: heading
+[COMMUNE MARTYRUM TEMPORE PASCHALI.]{#commune-martyrum-tempore-paschali .title}
+:::
 
 []{#commune-martyrum-tempore-paschali-i-vesperae}[Ad Vesperas, Antiph. et Capitulum]{.rubric} [[de Laudibus.]{.rubric} xxxviii.](#commune-martyrum-tempore-paschali-laudes) [Psalm]{.rubric}<!-- stop not visible in scan --> [Dixit Dominus, [cum reliquis ut in i. Vesperis Apost.]{.rubric} ii.](#commune-apostolorum-i-vesperae)
 
-::: center
-[Hymnus pro uno Martyre.]{.rubric}
-
+::: heading
+[Hymnus]{.hymn} [pro uno Martyre.]{.variant}
 :::
 
-[]{#hymnus-deus-tuorum-militum-tp}[D]{.lettrine}EUS, tuorum militum \
+[]{#hymnus-deus-tuorum-militum-tp}[D]{.lettrine}[eus]{.smallcaps}, tuorum militum \
 Sors, et corona, præmium, \
 Laudes canentes Martyris \
 Absolve nexu criminis.
@@ -2216,7 +2117,7 @@ In sempiterna sæcula. Amen.
 
 [Pro pluribus Martyribus dicitur hymnus.]{.rubric}<!-- partly illegible in scan -->
 
-[]{#hymnus-rex-gloriose-martyrum}[R]{.lettrine}EX gloriose Martyrum, \
+[]{#hymnus-rex-gloriose-martyrum}[R]{.lettrine}[ex]{.smallcaps} gloriose Martyrum, \
 Corona confitentium, \
 Qui respuentes terrea \
 Perdúcis ad cœlestia:
@@ -2247,12 +2148,11 @@ In sempiterna sæcula. Amen.
 
 [Hymnus pro uno Martyre,]{.rubric} [Deus tuorum, [ut supra.]{.rubric} xxxiv.](#hymnus-deus-tuorum-militum-tp)
 
-::: center
-[Pro pluribus Martyribus, Hymnus.]{.rubric}
-
+::: heading
+[Pro pluribus Martyribus, Hymnus.]{.variant}
 :::
 
-[]{#hymnus-christo-profusum-sanguinem}[C]{.lettrine}HRISTO profusum sanguinem \
+[]{#hymnus-christo-profusum-sanguinem}[C]{.lettrine}[hristo]{.smallcaps} profusum sanguinem \
 Et Martyrum victorias, \
 Dignamque cœlo lauream \
 Lætis sequamur vocibus.
@@ -2279,9 +2179,8 @@ In sempiterna sæcula. Amen.
 
 [Sic semper terminandus est Hymnus prædictus.]{.rubric}
 
-::: center
-[In primo Nocturno.]{.rubric}
-
+::: heading
+[In primo Nocturno.]{.nocturn}
 :::
 
 [Antiph.]{.rubric} Stabunt justi \* in magna constantia adversus eos, qui se angustiaverunt, alleluja.
@@ -2307,9 +2206,8 @@ In sempiterna sæcula. Amen.
 []{#commune-martyrum-tempore-paschali-r3}℟. [iii.]{.rubric} Pretiosa in conspectu Domini, alleluja: \* Mors sanctorum ejus, alleluja. \
 ℣. Custodit Dominus omnia ossa eorum, unum ex his non conteretur. Mors. Gloria Patri. Mors.
 
-::: center
-[]{#commune-martyrum-tempore-paschali-ii-nocturno}[In secundo Nocturno.]{.rubric}
-
+::: heading
+[]{#commune-martyrum-tempore-paschali-ii-nocturno}[In secundo Nocturno.]{.nocturn}
 :::
 
 [Antiph.]{.rubric} Ecce quomodo \* computati sunt inter filios Dei, et inter sanctos sors illorum est, alleluja.
@@ -2323,41 +2221,37 @@ In sempiterna sæcula. Amen.
 
 Pater noster. [Absolutio.]{.rubric} Ipsius pietas. ℣. Jube domne benedicere. [Benedictio.]{.rubric} Deus Pater omnipotens.
 
-::: center
-[]{#commune-martyrum-tempore-paschali-ii-nocturno-lectiones}Sermo sancti Ambrosii Episcopi.
+::: heading
+[]{#commune-martyrum-tempore-paschali-ii-nocturno-lectiones}[Sermo sancti Ambrosii Episcopi.]{.source}
 
-[Lectio iv]{.rubric}<!-- stop not visible in scan --> [Serm. 22.]{.rubric}
-
+[Lectio iv]{.lesson} [Serm. 22.]{.citation} <!-- stop not visible in scan -->
 :::
 
-[D]{.lettrine}IGNUM et congruum est, fratres, ut post lætitiam Paschæ quam in Ecclesia celebravimus, gaudia nostra cum sanctis Martyribus conferamus: et iis annuntiemus Dominicæ resurrectionis gloriam, qui consortes sunt Dominicæ passionis. Qui enim socii sunt contumeliæ, debent et participes esse lætitiæ. Ita enim dicit beatus Apostolus: Sicut socii passionum estis, et resurrectionis eritis, si tolerabimus, inquit, et conregnabimus. Qui ergo toleraverunt mala propter Christum, debent et gloriam habere cum Christo.
+[D]{.lettrine}[ignum]{.smallcaps} et congruum est, fratres, ut post lætitiam Paschæ quam in Ecclesia celebravimus, gaudia nostra cum sanctis Martyribus conferamus: et iis annuntiemus Dominicæ resurrectionis gloriam, qui consortes sunt Dominicæ passionis. Qui enim socii sunt contumeliæ, debent et participes esse lætitiæ. Ita enim dicit beatus Apostolus: Sicut socii passionum estis, et resurrectionis eritis, si tolerabimus, inquit, et conregnabimus. Qui ergo toleraverunt mala propter Christum, debent et gloriam habere cum Christo.
 
 []{#commune-martyrum-tempore-paschali-r4}℟. Lux perpetua lucebit sanctis tuis, Domine, \* Et æternitas temporum, alleluja, alleluja.<!-- asterisk not visible in scan --> \
 ℣. Lætitia sempiterna erit super capita eorum: gaudium et exultationem obtinebunt. Et.
 
-::: center
-[Lectio v.]{.rubric}
-
+::: heading
+[Lectio v.]{.lesson}
 :::
 
-[A]{.lettrine}NNUNTIEMUS, inquam, sanctis Martyribus Dominicæ Paschæ gratiam: ut dum sepulturæ illius prædicamus reserata claustra, et horum sepulchra reserentur; dum corpus illius mortuum dicimus tepentibus venis subito viguisse, horum quoque membra jam frigida immortalitatis calore foveantur. Eadem enim ratio Martyres suscitat, quæ et Dominum suscitavit. Nam sicut viam passionis ejus experti sunt, ita experientur et vitæ. Scriptum est enim in Psalmo: Notas mihi fecisti vias vitæ. Hoc utique in resurrectione ex persona dicitur Salvatoris: ut qui dum post mortem ab inferis redit ad superos, incipiat notam <!-- pdf 1798 = p. xxxvii -->[]{#pg-xxxvii} habere viam vitæ quæ ante habebatur ignota.
+[A]{.lettrine}[nnuntiemus]{.smallcaps}, inquam, sanctis Martyribus Dominicæ Paschæ gratiam: ut dum sepulturæ illius prædicamus reserata claustra, et horum sepulchra reserentur; dum corpus illius mortuum dicimus tepentibus venis subito viguisse, horum quoque membra jam frigida immortalitatis calore foveantur. Eadem enim ratio Martyres suscitat, quæ et Dominum suscitavit. Nam sicut viam passionis ejus experti sunt, ita experientur et vitæ. Scriptum est enim in Psalmo: Notas mihi fecisti vias vitæ. Hoc utique in resurrectione ex persona dicitur Salvatoris: ut qui dum post mortem ab inferis redit ad superos, incipiat notam <!-- pdf 1798 = p. xxxvii -->[]{#pg-xxxvii} habere viam vitæ quæ ante habebatur ignota.
 
 []{#commune-martyrum-tempore-paschali-r5}℟. In servis suis, alleluja, \* Consolabitur Deus, alleluja. \
 ℣. Judicabit Dominus populum suum, et in servis suis. Consolabitur.
 
-::: center
-[Lectio vi.]{.rubric}
-
+::: heading
+[Lectio vi.]{.lesson}
 :::
 
-[I]{.lettrine}GNOTA enim erat ante Christi adventum via vitæ, quæ nullius adhuc resurgentis fuerat temerata vestigio. At ubi Dominus resurrexit, nota facta, solo attrita est plurimorum. De quibus sanctus Evangelista ait: Multorum corpora sanctorum surrexerunt cum eo, et introierunt in sanctam civitatem. Unde cum Dominus in resurrectione sua dixerit: Notas mihi fecisti vias vitæ: possumus et nos jam dicere Domino: Notas fecisti nobis vias vitæ. Ipse enim nobis notas fecit vias vitæ, qui nobis semitam manifestavit ad vitam. Notas enim mihi fecit vias vitæ, cum me docuit fidem, misericordiam, justitiam, castitatem. His enim pervenítur itineribus ad salutem.
+[I]{.lettrine}[gnota]{.smallcaps} enim erat ante Christi adventum via vitæ, quæ nullius adhuc resurgentis fuerat temerata vestigio. At ubi Dominus resurrexit, nota facta, solo attrita est plurimorum. De quibus sanctus Evangelista ait: Multorum corpora sanctorum surrexerunt cum eo, et introierunt in sanctam civitatem. Unde cum Dominus in resurrectione sua dixerit: Notas mihi fecisti vias vitæ: possumus et nos jam dicere Domino: Notas fecisti nobis vias vitæ. Ipse enim nobis notas fecit vias vitæ, qui nobis semitam manifestavit ad vitam. Notas enim mihi fecit vias vitæ, cum me docuit fidem, misericordiam, justitiam, castitatem. His enim pervenítur itineribus ad salutem.
 
 []{#commune-martyrum-tempore-paschali-r6}℟. Filiæ Jerusalem, venite, et videte Martyres cum coronis, quibus coronavit eos Dominus \* In die solemnitatis, et lætitiæ, alleluja. \
 ℣. Quoniam confortavit seras portarum tuarum, benedixit filios tuos in te. In. Gloria Patri. In.
 
-::: center
-[]{#commune-martyrum-tempore-paschali-iii-nocturno-psalmi}[In tertio Nocturno.]{.rubric}
-
+::: heading
+[]{#commune-martyrum-tempore-paschali-iii-nocturno-psalmi}[In tertio Nocturno.]{.nocturn}
 :::
 
 [Antiph.]{.rubric} Lux perpetua \* lucebit sanctis tuis, Domine, et æternitas temporum, alleluja.
@@ -2371,53 +2265,48 @@ Pater noster. [Absolutio.]{.rubric} Ipsius pietas. ℣. Jube domne benedicere. [
 
 Pater noster. [Absolutio.]{.rubric} A vinculis. ℣. Jube, domne, benedicere. [Benedictio.]{.rubric} Evangelica lectio.
 
-::: center
-[]{#commune-martyrum-tempore-paschali-iii-nocturno}Lectio sancti Evang. secundum Joannem.
+::: heading
+[]{#commune-martyrum-tempore-paschali-iii-nocturno}[Lectio sancti Evang. secundum Joannem.]{.source}
 
-[Lectio vii.]{.rubric} [Cap. 15 c.]{.rubric}
-
+[Lectio vii.]{.lesson} [Cap. 15 c.]{.citation}
 :::
 
-[I]{.lettrine}N illo tempore: Dixit Jesus discipulis suis: Ego sum vitis vera, et Pater meus agricola est. Et reliqua.
+[I]{.lettrine}[n]{.smallcaps} illo tempore: Dixit Jesus discipulis suis: Ego sum vitis vera, et Pater meus agricola est. Et reliqua.
 
-::: center
-Homilia S. Augustini Episcopi.
+::: heading
+[Homilia S. Augustini Episcopi.]{.source}
 
-[Tract 80 in Joannem.]{.rubric}
-
+[Tract 80 in Joannem.]{.citation}
 :::
 
-[I]{.lettrine}STE locus evangelicus, fratres, ubi se dicit Dominus vitem, et discipulos suos palmites, secundum hoc dicit, quod est caput Ecclesiæ, nosque membra ejus, mediator Dei et hominum, homo Christus Jesus. Unius quippe naturæ sunt vitis, et palmites. Propter quod cum esset Deus, cujus naturæ non sumus, factus est homo, ut in illo esset vitis humana natura, cujus et nos homines palmites esse possemus.
+[I]{.lettrine}[ste]{.smallcaps} locus evangelicus, fratres, ubi se dicit Dominus vitem, et discipulos suos palmites, secundum hoc dicit, quod est caput Ecclesiæ, nosque membra ejus, mediator Dei et hominum, homo Christus Jesus. Unius quippe naturæ sunt vitis, et palmites. Propter quod cum esset Deus, cujus naturæ non sumus, factus est homo, ut in illo esset vitis humana natura, cujus et nos homines palmites esse possemus.
 
 []{#commune-martyrum-tempore-paschali-r7}℟. Ego sum vitis vera, et vos palmites: \* Qui manet in me, et ego in eo, hic fert fructum multum, alleluja, alleluja. \
 ℣. Sicut dilexit me Pater, et ego dilexi vos. Qui.
 
 [Benedictio.]{.rubric} Cujus, vel Quorum festum.
 
-::: center
-[Lectio viii.]{.rubric}
-
+::: heading
+[Lectio viii.]{.lesson}
 :::
 
-[Q]{.lettrine}UID ergo est, Ego sum vitis vera? Numquid ut adderet, vera, hoc ad eam vitem retulit, unde ista similitudo translata est? Sic enim dicitur vitis per similitudinem, <!-- pdf 1799 = p. xxxviii -->[]{#pg-xxxviii} non per proprietatem: quemadmodum dicitur ovis, agnus, leo, petra, lapis angularis, et cetera hujusmodi, quæ magis ipsa sunt vera, ex quibus ducuntur istæ similitudines, non proprietates. Sed cum dicit: Ego sum vitis vera, ab illa se utique discernit cui dicitur: Quomodo conversa es in amaritudinem, vitis aliena? Nam quo pacto est vitis vera, quæ expectata est ut faceret uvam, fecit autem spinas?
+[Q]{.lettrine}[uid]{.smallcaps} ergo est, Ego sum vitis vera? Numquid ut adderet, vera, hoc ad eam vitem retulit, unde ista similitudo translata est? Sic enim dicitur vitis per similitudinem, <!-- pdf 1799 = p. xxxviii -->[]{#pg-xxxviii} non per proprietatem: quemadmodum dicitur ovis, agnus, leo, petra, lapis angularis, et cetera hujusmodi, quæ magis ipsa sunt vera, ex quibus ducuntur istæ similitudines, non proprietates. Sed cum dicit: Ego sum vitis vera, ab illa se utique discernit cui dicitur: Quomodo conversa es in amaritudinem, vitis aliena? Nam quo pacto est vitis vera, quæ expectata est ut faceret uvam, fecit autem spinas?
 
 []{#commune-martyrum-tempore-paschali-r8}℟. Candidi facti sunt Nazaræi ejus, alleluja: splendorem Deo dederunt, alleluja: \* Et sicut lac coagulati sunt, alleluja, alleluja. \
 ℣. Candidiores nive, nitidiores lacte, rubicundiores ébore antiquo, sapphiro pulchriores. Et. Gloria Patri. Et.
 
-::: center
-[]{#commune-martyrum-tempore-paschali-lectio-ix}[Lectio ix.]{.rubric}
-
+::: heading
+[]{#commune-martyrum-tempore-paschali-lectio-ix}[Lectio ix.]{.lesson}
 :::
 
-[E]{.lettrine}GO sum, inquit, vitis vera, et Pater meus agricola est. Numquid unum sunt agricola et vitis? Secundum hoc ergo vitis Christus, secundum quod ait: Pater major me est. Secundum autem id, quod ait: Ego et Pater unum sumus: et ipse agricola est: nec talis, quales sunt, qui extrinsecus operando exhibent ministerium; sed talis, ut det etiam intrinsecus incrementum. Nam neque qui plantat est aliquid, neque qui rigat, sed qui incrementum dat, Deus. Sed utique Deus est Christus; quia Deus erat Verbum: unde ipse et Pater unum sunt; et, si Verbum caro factum est, quod non erat, manet quod erat.
+[E]{.lettrine}[go]{.smallcaps} sum, inquit, vitis vera, et Pater meus agricola est. Numquid unum sunt agricola et vitis? Secundum hoc ergo vitis Christus, secundum quod ait: Pater major me est. Secundum autem id, quod ait: Ego et Pater unum sumus: et ipse agricola est: nec talis, quales sunt, qui extrinsecus operando exhibent ministerium; sed talis, ut det etiam intrinsecus incrementum. Nam neque qui plantat est aliquid, neque qui rigat, sed qui incrementum dat, Deus. Sed utique Deus est Christus; quia Deus erat Verbum: unde ipse et Pater unum sunt; et, si Verbum caro factum est, quod non erat, manet quod erat.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-### AD LAUDES. {#commune-martyrum-tempore-paschali-laudes}
+::: heading
+[AD LAUDES.]{#commune-martyrum-tempore-paschali-laudes .hour}
 
-::: center
-[et per Horas, Antiph.]{.rubric}
-
+[et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
 1. Sancti tui \* Domine, florebunt sicut lilium, alleluja: et sicut odor balsami erunt ante te, alleluja. [Psalm.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
@@ -2426,19 +2315,17 @@ Homilia S. Augustini Episcopi.
 4. Spiritus et animæ \* justorum, hymnum dicite Deo nostro, alleluja, alleluja.
 5. Fulgebunt justi \* sicut sol in conspectu Dei, alleluja.
 
-::: center
-[]{#commune-martyrum-tempore-paschali-capitulum}[Capitulum.]{.rubric} [Sap. 5.]{.rubric}
-
+::: heading
+[]{#commune-martyrum-tempore-paschali-capitulum}[Capitulum.]{.capitulum} [Sap. 5.]{.citation}
 :::
 
-[S]{.lettrine}TABUNT justi in magna constantia adversus eos, qui se angustiaverunt, et qui abstulerunt labores eorum.
+[S]{.lettrine}[tabunt]{.smallcaps} justi in magna constantia adversus eos, qui se angustiaverunt, et qui abstulerunt labores eorum.
 
-::: center
-[]{#hymnus-invicte-martyr-tp}[Hymnus pro uno Martyre.]{.rubric}
-
+::: heading
+[]{#hymnus-invicte-martyr-tp}[Hymnus]{.hymn} [pro uno Martyre.]{.variant}
 :::
 
-[I]{.lettrine}NVICTE Martyr, unicum \
+[I]{.lettrine}[nvicte]{.smallcaps} Martyr, unicum \
 Patris secutus Filium: \
 Victis triumphas hostibus, \
 Victor fruens cœlestibus.
@@ -2463,18 +2350,16 @@ In sempiterna sæcula. Amen.
 ℣. Pretiosa in conspectu Domini, alleluja. \
 ℟. Mors sanctorum ejus, alleluja.
 
-::: center
-[]{#commune-martyrum-tempore-paschali-ad-benedictus}[Ad Benedictus, Antiph.]{.rubric}
-
+::: heading
+[]{#commune-martyrum-tempore-paschali-ad-benedictus}[Ad Benedictus, Antiph.]{.antiphon}
 :::
 
 Filiæ Jerusalem, \* venite, et videte Martyres cum coronis, quibus coronavit eos Dominus in die solemnitatis et lætitiæ, alleluja, alleluja.
 
 [Ad Primam, in ℟. br. a Feria ii. post Dominicam in Albis <!-- pdf 1800 = p. xxxix -->[]{#pg-xxxix} usque ad Ascensionem exclusive, dicitur]{.rubric} ℣. Qui surrexisti a mortuis. [Et ab Ascensione usque ad Pentecosten dicatur]{.rubric} ℣. Qui scandis super sidera.
 
-::: center
-[]{#commune-martyrum-tempore-paschali-ad-tertiam}[Ad Tertiam, Antiph.]{.rubric}
-
+::: heading
+[]{#commune-martyrum-tempore-paschali-ad-tertiam}[Ad Tertiam]{.hour}, [Antiph.]{.antiphon}
 :::
 
 In cœlestibus regnis.
@@ -2486,38 +2371,34 @@ In cœlestibus regnis.
 ℣. Lux perpetua lucebit sanctis tuis, Domine, alleluja. \
 ℟. Et æternitas temporum, alleluja.
 
-::: center
-[]{#commune-martyrum-tempore-paschali-ad-sextam}[Ad Sextam, Antiph.]{.rubric}
-
+::: heading
+[]{#commune-martyrum-tempore-paschali-ad-sextam}[Ad Sextam]{.hour}, [Antiph.]{.antiphon}
 :::
 
 In velamento.
 
-::: center
-[Capitulum.]{.rubric} [Sap. 5]{.rubric}<!-- stop not visible in scan -->
-
+::: heading
+[Capitulum.]{.capitulum} [Sap. 5]{.citation} <!-- stop not visible in scan -->
 :::
 
-[E]{.lettrine}CCE quomodo computati sunt inter filios Dei, et inter sanctos sors illorum est.
+[E]{.lettrine}[cce]{.smallcaps} quomodo computati sunt inter filios Dei, et inter sanctos sors illorum est.
 
 ℟. [br.]{.rubric} Lux perpetua lucebit sanctis tuis, Domine, \* Alleluja, alleluja. Lux perpetua. ℣. Et æternitas temporum, alleluja, alleluja. Gloria Patri. Lux.
 
 ℣. Lætitia sempiterna super capita eorum, alleluja. \
 ℟. Gaudium, et exultationem obtinebunt, alleluja.
 
-::: center
-[]{#commune-martyrum-tempore-paschali-ad-nonam}[Ad Nonam, Antiph.]{.rubric}
-
+::: heading
+[]{#commune-martyrum-tempore-paschali-ad-nonam}[Ad Nonam]{.hour}, [Antiph.]{.antiphon}
 :::
 
 Fulgebunt justi.
 
-::: center
-[Capitulum.]{.rubric} [Rom. 8. c]{.rubric}<!-- stop not visible in scan -->
-
+::: heading
+[Capitulum.]{.capitulum} [Rom. 8. c]{.citation} <!-- stop not visible in scan -->
 :::
 
-[S]{.lettrine}CIMUS quoniam diligentibus Deum omnia cooperantur in bonum, iis, qui secundum propositum vocati sunt sancti.
+[S]{.lettrine}[cimus]{.smallcaps} quoniam diligentibus Deum omnia cooperantur in bonum, iis, qui secundum propositum vocati sunt sancti.
 
 ℟. [br.]{.rubric} Lætitia sempiterna super capita eorum. \* Alleluja, alleluja. Lætitia. ℣. Gaudium, et exultationem obtinebunt. Alleluja, alleluja. Gloria Patri. Lætitia.
 
@@ -2526,9 +2407,8 @@ Fulgebunt justi.
 
 []{#commune-martyrum-tempore-paschali-ii-vesperae}[In ii. Vesperis Antiph. et Capit. de Laudibus.]{.rubric} [xxxviii.](#commune-martyrum-tempore-paschali-laudes) [Psalmi de Dominica.]{.rubric} [105](01-psalterium.md#psalterium-vesperae) [et loco ultimi, Ps.]{.rubric} [Credidi. 108.](01-psalterium.md#psalmus-115)
 
-::: center
-[Hymnus pro uno Martyre.]{.rubric}
-
+::: heading
+[Hymnus]{.hymn} [pro uno Martyre.]{.variant}
 :::
 
 [Deus, tuorum militum. xxxiv.](#hymnus-deus-tuorum-militum-tp)
@@ -2538,92 +2418,84 @@ Fulgebunt justi.
 ℣. Pretiosa in conspectu Domini, alleluja. \
 ℟. Mors sanctorum ejus, alleluja.
 
-::: center
-[]{#commune-martyrum-tempore-paschali-ad-magnificat-ii}[Ad Magnificat. Antiph.]{.rubric}
-
+::: heading
+[]{#commune-martyrum-tempore-paschali-ad-magnificat-ii}[Ad Magnificat. Antiph.]{.antiphon}
 :::
 
 Sancti et justi, \* in Domino gaudete, alleluja: vos elegit Deus in hæreditatem sibi, allel.
 
-::: center
-[]{#commune-martyrum-tempore-paschali-aliae-lectiones}[II.]{.rubric} ALIÆ LECTIONES\
-PRO MARTYRIBUS TEMP. PASCH.
+::: heading
+[]{#commune-martyrum-tempore-paschali-aliae-lectiones}[II.]{.title} [ALIÆ LECTIONES]{.title}
 
-[]{#commune-martyrum-tempore-paschali-ii-nocturno-ii}[In secundo Nocturno.]{.rubric}
+[PRO MARTYRIBUS TEMP. PASCH.]{.variant}
 
-De Epistola sancti Cypriani Episcopi et Martyris, ad Martyres et Confessores.
+[]{#commune-martyrum-tempore-paschali-ii-nocturno-ii}[In secundo Nocturno.]{.nocturn}
 
-[Lectio iv.]{.rubric} [Lib. 2. Ep. 6.]{.rubric}
+[De Epistola sancti Cypriani Episcopi et Martyris, ad Martyres et Confessores.]{.source}
 
+[Lectio iv.]{.lesson} [Lib. 2. Ep. 6.]{.citation}
 :::
 
-[Q]{.lettrine}UIBUS ego vos laudibus prædicem, fortissimi Martyres? robur pectoris vestri, et perseverantiam fidei, quo præconio vocis exornem? Tolerastis usque ad consummationem gloriæ durissimam quæstionem: nec cessistis suppliciis, sed vobis potius supplicia cesserunt. Finem doloribus, quem tormenta non dabant, coronæ dederunt. Laniéna gravior ad hoc diu perseveravit, non ut stantem fidem dejiceret, sed ut homines Dei ad Deum velocius mitteret.
+[Q]{.lettrine}[uibus]{.smallcaps} ego vos laudibus prædicem, fortissimi Martyres? robur pectoris vestri, et perseverantiam fidei, quo præconio vocis exornem? Tolerastis usque ad consummationem gloriæ durissimam quæstionem: nec cessistis suppliciis, sed vobis potius supplicia cesserunt. Finem doloribus, quem tormenta non dabant, coronæ dederunt. Laniéna gravior ad hoc diu perseveravit, non ut stantem fidem dejiceret, sed ut homines Dei ad Deum velocius mitteret.
 
 ℟. [Lux perpetua. xxxvi.](#commune-martyrum-tempore-paschali-r4)
 
-::: center
-[Lectio v]{.rubric}<!-- stop not visible in scan -->
-
+::: heading
+[Lectio v]{.lesson} <!-- stop not visible in scan -->
 :::
 
-[V]{.lettrine}IDIT admirans præsentium multitudo cœleste certamen, certamen Dei, certamen spiritale, prælium Christi: stetisse servos ejus voce libera, mente incorrupta, virtute divina, telis quidem sæcularibus nudos, sed armis fidei ardentis armatos. Steterunt torti torquentibus fortiores; et pulsantes ac laniantes ungulas, pulsata ac laniata membra vicerunt. Inexpugnabilem <!-- pdf 1801 = p. xl -->[]{#pg-xl} fidem superare non potuit sæviens diu plaga repetita, quamvis rupta compage viscerum torquerentur in servis Dei jam non membra, sed vulnera. Fluebat sanguis qui incendium persecutionis extingueret, qui flammas et ignes gehennæ glorioso cruore sopiret.
+[V]{.lettrine}[idit]{.smallcaps} admirans præsentium multitudo cœleste certamen, certamen Dei, certamen spiritale, prælium Christi: stetisse servos ejus voce libera, mente incorrupta, virtute divina, telis quidem sæcularibus nudos, sed armis fidei ardentis armatos. Steterunt torti torquentibus fortiores; et pulsantes ac laniantes ungulas, pulsata ac laniata membra vicerunt. Inexpugnabilem <!-- pdf 1801 = p. xl -->[]{#pg-xl} fidem superare non potuit sæviens diu plaga repetita, quamvis rupta compage viscerum torquerentur in servis Dei jam non membra, sed vulnera. Fluebat sanguis qui incendium persecutionis extingueret, qui flammas et ignes gehennæ glorioso cruore sopiret.
 
 ℟. [In servis suis. xxxvii.](#commune-martyrum-tempore-paschali-r5)
 
-::: center
-[Lectio vi.]{.rubric}
-
+::: heading
+[Lectio vi.]{.lesson}
 :::
 
-[O]{.lettrine} QUALE illud fuit spectaculum Domino! quam sublime, quam magnum, quam Dei oculis sacramento ac devotione militis ejus acceptum! Sicut scriptum est in Psalmis, Spiritu sancto loquente ad nos pariter et monente: Pretiosa est in conspectu Domini mors justorum ejus. Pretiosa mors hæc est, quæ emit immortalitatem pretio sui sanguinis, quæ accepit coronam de consummatione virtutis. Quam lætus illic Christus fuit, quam libens in talibus servis suis, et pugnavit, et vicit protector fidei, dans credentibus tantum quantum se credit capere qui sumit: certamini suo adfuit, præliatores atque assertores sui nominis erexit, corroboravit, animavit. Et qui pro nobis mortem semel vicit, semper vincit in nobis.
+[O]{.lettrine} [quale]{.smallcaps} illud fuit spectaculum Domino! quam sublime, quam magnum, quam Dei oculis sacramento ac devotione militis ejus acceptum! Sicut scriptum est in Psalmis, Spiritu sancto loquente ad nos pariter et monente: Pretiosa est in conspectu Domini mors justorum ejus. Pretiosa mors hæc est, quæ emit immortalitatem pretio sui sanguinis, quæ accepit coronam de consummatione virtutis. Quam lætus illic Christus fuit, quam libens in talibus servis suis, et pugnavit, et vicit protector fidei, dans credentibus tantum quantum se credit capere qui sumit: certamini suo adfuit, præliatores atque assertores sui nominis erexit, corroboravit, animavit. Et qui pro nobis mortem semel vicit, semper vincit in nobis.
 
 ℟. [Filiæ Jerusalem. xxxvii.](#commune-martyrum-tempore-paschali-r6)
 
-::: center
-[]{#commune-martyrum-tempore-paschali-iii-nocturno-ii}[In tertio Nocturno.]{.rubric}
+::: heading
+[]{#commune-martyrum-tempore-paschali-iii-nocturno-ii}[In tertio Nocturno.]{.nocturn}
 
-Lectio sancti Evangelii secundum Joannem.
+[Lectio sancti Evangelii secundum Joannem.]{.source}
 
-[Lectio vii.]{.rubric} [Cap. 15.]{.rubric}
-
+[Lectio vii.]{.lesson} [Cap. 15.]{.citation}
 :::
 
-[I]{.lettrine}N illo tempore: Dixit Jesus discipulis suis: Ego sum vitis, vos palmites: qui manet in me et ego in eo, hic fert fructum multum: quia sine me nihil potestis facere. Et reliqua.
+[I]{.lettrine}[n]{.smallcaps} illo tempore: Dixit Jesus discipulis suis: Ego sum vitis, vos palmites: qui manet in me et ego in eo, hic fert fructum multum: quia sine me nihil potestis facere. Et reliqua.
 
-::: center
-Homilia S. Augustini Episcopi.
+::: heading
+[Homilia S. Augustini Episcopi.]{.source}
 
-[Tract. 81. in Joann. sub. med.]{.rubric}
-
+[Tract. 81. in Joann. sub. med.]{.citation}
 :::
 
-[N]{.lettrine}E quisquam putaret saltem parvum aliquem fructum posse a semetipso palmitem ferre, cum dixisset: Hic fert fructum multum: non ait, Quia sine me parum potestis facere: sed, Nihil potestis facere. Sive ergo parum, sive multum, sine illo fieri non potest, sine quo nihil fieri potest: quia etsi parum attulerit palmes, eum purgat agricola, ut plus afferat. Tamen nisi in vite manserit, et vixerit de radice, quantumlibet fructum a semetipso non potest ferre. Quamvis autem Christus vitis non esset, nisi homo esset: tamen istam gratiam palmitibus non præbéret, nisi etiam Deus esset.
+[N]{.lettrine}[e]{.smallcaps} quisquam putaret saltem parvum aliquem fructum posse a semetipso palmitem ferre, cum dixisset: Hic fert fructum multum: non ait, Quia sine me parum potestis facere: sed, Nihil potestis facere. Sive ergo parum, sive multum, sine illo fieri non potest, sine quo nihil fieri potest: quia etsi parum attulerit palmes, eum purgat agricola, ut plus afferat. Tamen nisi in vite manserit, et vixerit de radice, quantumlibet fructum a semetipso non potest ferre. Quamvis autem Christus vitis non esset, nisi homo esset: tamen istam gratiam palmitibus non præbéret, nisi etiam Deus esset.
 
 ℟. Ego sum vitis vera, et vos palmites: Qui manet in me, et ego in eo, hic fert fructum multum, alleluja, alleluja.<!-- asterisk not printed --> \
 ℣. Sicut dilexit me Pater, et ego dilexi vos. Qui.
 
-::: center
-[Lectio viii.]{.rubric}
-
+::: heading
+[Lectio viii.]{.lesson}
 :::
 
-[V]{.lettrine}ERUM quia ita sine ista gratia non potest vivi, ut et mors in potestate sit liberi arbitrii. Si quis in me, inquit, non manserit, mittetur foras sicut palmes, et arescet, et colligent eum, et in ignem mittent, et ardet. Ligna itaque vitis tanto sunt contemptibiliora si in vite non manserint, quanto gloriosora<!-- sic --> si manserint. Denique sicut de his etiam per Ezechielem Prophetam Dominus dicit, præcisa nullis agricolarum usibus prosunt, nullis fabrilibus operibus deputantur: unum de duobus palmiti congruit, aut vitis, aut ignis: si in vite non est, in igne erit: ut ergo in igne non sit, in vite sit.
+[V]{.lettrine}[erum]{.smallcaps} quia ita sine ista gratia non potest vivi, ut et mors in potestate sit liberi arbitrii. Si quis in me, inquit, non manserit, mittetur foras sicut palmes, et arescet, et colligent eum, et in ignem mittent, et ardet. Ligna itaque vitis tanto sunt contemptibiliora si in vite non manserint, quanto gloriosora<!-- sic --> si manserint. Denique sicut de his etiam per Ezechielem Prophetam Dominus dicit, præcisa nullis agricolarum usibus prosunt, nullis fabrilibus operibus deputantur: unum de duobus palmiti congruit, aut vitis, aut ignis: si in vite non est, in igne erit: ut ergo in igne non sit, in vite sit.
 
 ℟. Candidi facti sunt Nazaræi <!-- pdf 1802 = p. xli -->[]{#pg-xli} ejus, alleluja: splendoive<!-- sic -->, Deo dederunt, alleluja: \* Et sicut lac coagulati sunt, alleluja, alleluja. \
 ℣. Candidiores nive, nitidiores lacte, rubicundiores ébore antiquo, sapphito<!-- sic --> pulchriores. Et. Gloria Patri. Et.
 
-::: center
-[Lectio ix.]{.rubric}
-
+::: heading
+[Lectio ix.]{.lesson}
 :::
 
-[S]{.lettrine}I manseritis in me, inquit, et verba mea in vobis manserint: quodcumque volueritis, petetis, et fiet vobis. Manendo quippe in Christo, quid velle possunt nisi quod cónvenit Christo? Quid velle possunt manendo in Salvatore, nisi quod non est alienum a salute? Aliud quippe volumus, quia sumus in Christo: et aliud volumus, quia sumus adhuc in hoc sæculo. De mansione namque hujus sæculi nobis aliquando subrepit, ut hoc petamus, quod nobis non expedire nescimus. Sed absit, ut fiat nobis, si manemus in Christo, qui non facit quando petimus, nisi quod expedit nobis.
+[S]{.lettrine}[i]{.smallcaps} manseritis in me, inquit, et verba mea in vobis manserint: quodcumque volueritis, petetis, et fiet vobis. Manendo quippe in Christo, quid velle possunt nisi quod cónvenit Christo? Quid velle possunt manendo in Salvatore, nisi quod non est alienum a salute? Aliud quippe volumus, quia sumus in Christo: et aliud volumus, quia sumus adhuc in hoc sæculo. De mansione namque hujus sæculi nobis aliquando subrepit, ut hoc petamus, quod nobis non expedire nescimus. Sed absit, ut fiat nobis, si manemus in Christo, qui non facit quando petimus, nisi quod expedit nobis.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-::: center
-[]{#commune-tempore-paschali-rubrica}IN COMMUNI
-
+::: heading
+[]{#commune-tempore-paschali-rubrica}[IN COMMUNI]{.title}
 :::
 
 [Confessorum, Virginum, et non Virginum, et Dedicationis Ecclesiæ, et in Festis B. Mariæ tempore Paschali, Officium fit ut inferius in aliis temporibus: sed additur unum]{.rubric} Alleluja, [in fine ad Invitatorium, Antiph. ℣. et ℟. Similiter et in ℟℟. post Lectiones Nocturnorum ante Versum. ℟℟. br. vero Horarum dicuntur ea, quæ in prædictis Communibus ii. loco ponuntur sub hoc signo ¶ ut inferius, et tres Psalmi dicuntur in quolibet Nocturno sub prima Antiph. illius Nocturni.]{.rubric}
@@ -2646,16 +2518,17 @@ In sempiterna sæcula. Amen.
 
 [Et ad Primam in ℟. br.]{.rubric} Christe Fili Dei vivi, [dicitur]{.rubric} ℣. Qui scandis super sidera.
 
-## COMMUNE PLUR. MARTYR. EXTRA TEMPUS PASCHALE. {#commune-plurimorum-martyrum}
+::: heading
+[COMMUNE PLUR. MARTYR. EXTRA TEMPUS PASCHALE.]{#commune-plurimorum-martyrum .title}
+:::
 
 []{#commune-plurimorum-martyrum-i-vesperae}[Ad Vesperas, Antiph. et Capitulum de Laudibus.]{.rubric} [l.](#commune-plurimorum-martyrum-laudes) [Psalm.]{.rubric} [Dixit Dominus, [cum reliquis ut in j. Vesperis Apost.]{.rubric} ii.](#commune-apostolorum-i-vesperae)
 
-::: center
-[Hymnus.]{.rubric}
-
+::: heading
+[Hymnus.]{.hymn}
 :::
 
-[]{#hymnus-sanctorum-meritis}[S]{.lettrine}ANCTORUM meritis inclyta gaudia \
+[]{#hymnus-sanctorum-meritis}[S]{.lettrine}[anctorum]{.smallcaps} meritis inclyta gaudia \
 Pangamus, socii, gestaque fortia: \
 Gliscens fert animus prómere cantibus \
 Victorum genus optimum.
@@ -2689,28 +2562,25 @@ Amen.
 ℣. Lætamini in Domino, et exultate, justi. \
 ℟. Et gloriamini, omnes recti corde.
 
-::: center
-[]{#commune-plurimorum-martyrum-ad-magnificat-i}[Ad Magnificat, Antiph.]{.rubric}
-
+::: heading
+[]{#commune-plurimorum-martyrum-ad-magnificat-i}[Ad Magnificat, Antiph.]{.antiphon}
 :::
 
 Istorum est enim regnum cœlorum, \* qui contempserunt vitam mundi, et pervenerunt ad præmia regni, et laverunt stolas suas in sanguine Agni.
 
-::: center
-[Oratio [ut ad Laudes.](#commune-plurimorum-martyrum-oratio)]{.rubric}
+::: heading
+[Oratio]{.oration} [[ut ad Laudes.](#commune-plurimorum-martyrum-oratio)]{.rubric}
 
-[]{#commune-plurimorum-martyrum-matutinum}[Ad Matutinum, Invitatorium.]{.rubric}
-
+[]{#commune-plurimorum-martyrum-matutinum}[Ad Matutinum]{.hour}, [Invitatorium.]{.invitatory}
 :::
 
 Regem Martyrum Dominum, \* Venite, adoremus. [Ps.]{.rubric} [Venite 1.](01-psalterium.md#invitatorium-venite)
 
-::: center
-[Hymnus.]{.rubric}
-
+::: heading
+[Hymnus.]{.hymn}
 :::
 
-[]{#hymnus-christo-profusum-sanguinem-plur}[C]{.lettrine}HRISTO profusum sanguinem \
+[]{#hymnus-christo-profusum-sanguinem-plur}[C]{.lettrine}[hristo]{.smallcaps} profusum sanguinem \
 Et Martyrum victorias, \
 Dignamque cœli lauream \
 Lætis sequamur vocibus.
@@ -2737,19 +2607,17 @@ In sempiterna sæcula. Amen.
 
 [Sic semper terminandus est Hymnus prædictus.]{.rubric}
 
-::: center
-[]{#commune-plurimorum-martyrum-i-nocturno-psalmi}[In primo Nocturno.]{.rubric}
-
+::: heading
+[]{#commune-plurimorum-martyrum-i-nocturno-psalmi}[In primo Nocturno.]{.nocturn}
 :::
 
 [Antiph.]{.rubric} Secus decursus aquarum, \* plantavit vineam justorum, et in lege Domini fuit voluntas eorum.
 
-::: center
-[]{#commune-plur-psalmus-1}[Psalmus 1.]{.rubric}
-
+::: heading
+[]{#commune-plur-psalmus-1}[Psalmus 1.]{.psalm}
 :::
 
-[B]{.lettrine}EATUS vir, qui non abiit in consilio impiorum, et in via peccatorum non stetit: \* et in cathedra pestilentiæ non sedit:
+[B]{.lettrine}[eatus]{.smallcaps} vir, qui non abiit in consilio impiorum, et in via peccatorum non stetit: \* et in cathedra pestilentiæ non sedit:
 
 Sed in lege Domini voluntas ejus, \* et in lege ejus meditabitur die ac nocte.
 
@@ -2767,12 +2635,11 @@ Quoniam novit Dominus viam justorum: \* et iter impiorum peribit.
 
 [Antiph.]{.rubric} Tamquam aurum \* in fornace probavit electos Dominus, et quasi holocausta accepit eos in æternum.
 
-::: center
-[]{#commune-plur-psalmus-2}[Psalmus 2.]{.rubric}
-
+::: heading
+[]{#commune-plur-psalmus-2}[Psalmus 2.]{.psalm}
 :::
 
-[Q]{.lettrine}UARE fremuerunt gentes: \* et populi meditati sunt inania?
+[Q]{.lettrine}[uare]{.smallcaps} fremuerunt gentes: \* et populi meditati sunt inania?
 
 <!-- pdf 1804 = p. xliii -->
 []{#pg-xliii}Astiterunt reges terræ, et principes convenerunt in unum: \* adversus Dominum, et adversus Christum ejus.
@@ -2803,12 +2670,11 @@ Cum exarserit in brevi ira ejus, \* beati omnes, qui confidunt in eo.
 
 [Antiph.]{.rubric} Si coram hominibus \* tormenta passi sunt, spes electòrum est immortalis in æternum.
 
-::: center
-[]{#commune-plur-psalmus-3}[Psalmus 3.]{.rubric}
-
+::: heading
+[]{#commune-plur-psalmus-3}[Psalmus 3.]{.psalm}
 :::
 
-[D]{.lettrine}OMINE, quid multiplicati sunt qui tribulant me? \* multi insurgunt adversum me.
+[D]{.lettrine}[omine]{.smallcaps}, quid multiplicati sunt qui tribulant me? \* multi insurgunt adversum me.
 
 Multi dicunt animæ meæ: \* Non est salus ipsi in Deo ejus.
 
@@ -2831,55 +2697,50 @@ Domini est salus: \* et super populum tuum benedictio tua.
 
 Pater noster. [Absolutio]{.rubric} Exaudi, Domine. ℣. Jube, domne. [Benedictio.]{.rubric} Benedictione perpetua.
 
-::: center
-[]{#commune-plurimorum-martyrum-i-nocturno}De Epistola beati Pauli Apostoli ad Romanos.
+::: heading
+[]{#commune-plurimorum-martyrum-i-nocturno}[De Epistola beati Pauli Apostoli ad Romanos.]{.source}
 
-[Lectio i.]{.rubric} [Cap. 8. c.]{.rubric}
-
+[Lectio i.]{.lesson} [Cap. 8. c.]{.citation}
 :::
 
-[F]{.lettrine}RATRES: Debitores sumus non carni, ut secundum carnem vivamus. Si enim secundum carnem vixeritis, moriemini: si autem spiritu facta carnis mortificaveritis, vivetis. Quicumque enim spiritu Dei aguntur, ii sunt filii Dei. Non enim accepistis spiritum servitutis iterum in timore, sed accepistis spiritum adoptionis filiorum, in quo clamamus: Abba (Pater). Ipse enim spiritus testimonium reddit spiritui nostro, quod sumus filii Dei. Si autem filii, et hæredes: hæredes quidem Dei, cohæredes <!-- pdf 1805 = p. xliv -->[]{#pg-xliv} autem Christi: si tamen compátimur, ut et conglorificemur. Existimo enim, quod non sunt condignæ passiones hujus temporis ad futuram gloriam, quæ revelabitur in nobis. Nam expectatio creaturæ revelationem filiorum Dei expectat.
+[F]{.lettrine}[ratres]{.smallcaps}: Debitores sumus non carni, ut secundum carnem vivamus. Si enim secundum carnem vixeritis, moriemini: si autem spiritu facta carnis mortificaveritis, vivetis. Quicumque enim spiritu Dei aguntur, ii sunt filii Dei. Non enim accepistis spiritum servitutis iterum in timore, sed accepistis spiritum adoptionis filiorum, in quo clamamus: Abba (Pater). Ipse enim spiritus testimonium reddit spiritui nostro, quod sumus filii Dei. Si autem filii, et hæredes: hæredes quidem Dei, cohæredes <!-- pdf 1805 = p. xliv -->[]{#pg-xliv} autem Christi: si tamen compátimur, ut et conglorificemur. Existimo enim, quod non sunt condignæ passiones hujus temporis ad futuram gloriam, quæ revelabitur in nobis. Nam expectatio creaturæ revelationem filiorum Dei expectat.
 
 []{#commune-plurimorum-martyrum-r1}℟. Absterget Deus omnem lacrymam ab oculis sanctorum: et jam non erit amplius neque luctus, neque clamor, sed nec ullus dolor: \* Quoniam priora transierunt. \
 ℣. Non esurient, neque sitient amplius, neque cadet super illos sol neque ullus æstus. Quoniam.
 
 [Benedictio.]{.rubric} Unigenitus Dei.
 
-::: center
-[Lectio ii.]{.rubric}
-
+::: heading
+[Lectio ii.]{.lesson}
 :::
 
-[S]{.lettrine}CIMUS autem, quoniam diligentibus Deum omnia cooperantur in bonum, iis qui secundum propositum vocati sunt sancti. Nam quos præscivit, et prædestinavit conformes fieri imaginis Filii sui, ut sit ipse primogenitus in multis fratribus. Quos autem prædestinavit, hos et vocavit: et quos vocavit, hos et justificavit: quos autem justificavit, illos et glorificavit. Quid ergo dicemus ad hæc? si Deus pro nobis, quis contra nos? Qui etiam proprio Filio suo non pepercit, sed pro nobis omnibus tradidit illum: quomodo non etiam cum illo omnia nobis donavit? Quis accusabit adversus electos Dei? Deus qui justificat, quis est qui condemnet? Christus Jesus, qui mortuus est, imo qui et resurrexit, qui est ad dexteram Dei, qui etiam interpellat pro nobis.
+[S]{.lettrine}[cimus]{.smallcaps} autem, quoniam diligentibus Deum omnia cooperantur in bonum, iis qui secundum propositum vocati sunt sancti. Nam quos præscivit, et prædestinavit conformes fieri imaginis Filii sui, ut sit ipse primogenitus in multis fratribus. Quos autem prædestinavit, hos et vocavit: et quos vocavit, hos et justificavit: quos autem justificavit, illos et glorificavit. Quid ergo dicemus ad hæc? si Deus pro nobis, quis contra nos? Qui etiam proprio Filio suo non pepercit, sed pro nobis omnibus tradidit illum: quomodo non etiam cum illo omnia nobis donavit? Quis accusabit adversus electos Dei? Deus qui justificat, quis est qui condemnet? Christus Jesus, qui mortuus est, imo qui et resurrexit, qui est ad dexteram Dei, qui etiam interpellat pro nobis.
 
 []{#commune-plurimorum-martyrum-r2}℟. Viri sancti gloriosum sanguinem fuderunt pro Domino, amaverunt Christum in vita sua, imitati sunt eum in morte sua: \* Et ideo coronas triumphales meruerunt. \
 ℣. Unus spiritus, et una fides erat in eis. Et ideo.
 
 [Benedictio.]{.rubric} Spiritus sancti gratia.
 
-::: center
-[Lectio iii.]{.rubric}
-
+::: heading
+[Lectio iii.]{.lesson}
 :::
 
-[Q]{.lettrine}UIS ergo nos separabit a charitate Christi? tribulatio, an angustia, an fames, an nuditas, an periculum, an persecutio, an gladius? (sicut scriptum est: Quia propter te mortificamur tota die: æstimati sumus sicut oves occisionis.) Sed in his omnibus superamus propter eum, qui dilexit nos. Certus sum enim, quia neque mors, neque vita, neque Angeli, neque Principatus, neque Virtutes, neque instantia, neque futura, neque fortitudo, neque altitudo, neque profundum, neque creatura alia poterit nos separare a charitate Dei, quæ est in Christo Jesu Domino nostro.
+[Q]{.lettrine}[uis]{.smallcaps} ergo nos separabit a charitate Christi? tribulatio, an angustia, an fames, an nuditas, an periculum, an persecutio, an gladius? (sicut scriptum est: Quia propter te mortificamur tota die: æstimati sumus sicut oves occisionis.) Sed in his omnibus superamus propter eum, qui dilexit nos. Certus sum enim, quia neque mors, neque vita, neque Angeli, neque Principatus, neque Virtutes, neque instantia, neque futura, neque fortitudo, neque altitudo, neque profundum, neque creatura alia poterit nos separare a charitate Dei, quæ est in Christo Jesu Domino nostro.
 
 []{#commune-plurimorum-martyrum-r3}℟. Tradiderunt corpora sua propter Deum ad supplicia: Et meruerunt habere coronas perpetuas.<!-- asterisk not printed --> \
 ℣. Isti sunt, qui venerunt ex magna tribulatione, et laverunt stolas suas in sanguine Agni. Et. Gloria Patri. Et.
 
-::: center
-[]{#commune-plurimorum-martyrum-ii-nocturno}[In secundo Nocturno.]{.rubric}
-
+::: heading
+[]{#commune-plurimorum-martyrum-ii-nocturno}[In secundo Nocturno.]{.nocturn}
 :::
 
 [Antiph.]{.rubric} Dabo sanctis meis \* locum nominatum in regno Patris mei, dicit Dominus.
 
-::: center
-[]{#commune-plur-psalmus-14}[Psalmus 14.]{.rubric}
-
+::: heading
+[]{#commune-plur-psalmus-14}[Psalmus 14.]{.psalm}
 :::
 
-[D]{.lettrine}OMINE, quis habitabit in tabernaculo tuo? \* aut quis requiescet in monte sancto tuo?
+[D]{.lettrine}[omine]{.smallcaps}, quis habitabit in tabernaculo tuo? \* aut quis requiescet in monte sancto tuo?
 
 Qui ingreditur sine macula, \* et operatur justitiam.
 
@@ -2898,12 +2759,11 @@ Qui facit hæc, \* non movebitur in æternum.
 
 [Antiph.]{.rubric} Sanctis, \* qui in terra sunt ejus, mirificavit omnes voluntates meas inter illos.
 
-::: center
-[]{#commune-plur-psalmus-15}[Psalmus 15.]{.rubric}
-
+::: heading
+[]{#commune-plur-psalmus-15}[Psalmus 15.]{.psalm}
 :::
 
-[C]{.lettrine}ONSERVA me, Domine, quoniam speravi in te, \* Dixi Domino: Deus meus es tu, quoniam bonorum meorum non eges.<!-- sic: asterisk so placed -->
+[C]{.lettrine}[onserva]{.smallcaps} me, Domine, quoniam speravi in te, \* Dixi Domino: Deus meus es tu, quoniam bonorum meorum non eges.<!-- sic: asterisk so placed -->
 
 Sanctis, qui sunt in terra ejus, \* mirificavit omnes voluntates meas in eis.
 
@@ -2929,12 +2789,11 @@ Notas mihi fecisti vias vitæ, adimplebis me lætitia cum vultu tuo: \* delectat
 
 [Antiph.]{.rubric} Sancti, \* qui sperant in Domino, habebunt fortitudinem, assument pennas ut aquilæ, volabunt, et non deficient.
 
-::: center
-[]{#commune-plur-psalmus-23}[Psalmus 23.]{.rubric}
-
+::: heading
+[]{#commune-plur-psalmus-23}[Psalmus 23.]{.psalm}
 :::
 
-[D]{.lettrine}OMINI est terra, et plenitudo ejus; \* orbis terrarum, et universi, qui habitant in eo.
+[D]{.lettrine}[omini]{.smallcaps} est terra, et plenitudo ejus; \* orbis terrarum, et universi, qui habitant in eo.
 
 Quia ipse super maria fundavit eum: \* et super flumina præparavit eum.
 
@@ -2961,38 +2820,35 @@ Quis est iste rex gloriæ? \* Dominus virtutum ipse est rex gloriæ.
 
 Pater noster. [Absolutio]{.rubric} Ipsius pietas. ℣. Jube, domne. [Benedictio.]{.rubric} Deus Pater omnipotens.
 
-::: center
-[]{#commune-plurimorum-martyrum-ii-nocturno-lectiones}Sermo S. Augustini Episcopi.
+::: heading
+[]{#commune-plurimorum-martyrum-ii-nocturno-lectiones}[Sermo S. Augustini Episcopi.]{.source}
 
-[Lectio iv.]{.rubric} [Serm. 47. de SS.]{.rubric}
-
+[Lectio iv.]{.lesson} [Serm. 47. de SS.]{.citation}
 :::
 
-[Q]{.lettrine}UOTIESCUMQUE, fratres charissimi, sanctorum Martyrum solemnia celebramus, ita, ipsis intercedentibus, expectemus a Domino consequi temporalia beneficia, ut ipsos Martyres imitando, accipere mereamur æterna. Ab ipsis enim sanctorum Martyrum in veritate festivitatum gaudia celebrantur, qui ipsorum Martyrum exempla sequuntur. Solemnitates enim Martyrum exhortationes sunt martyriorum: ut imitari non pigeat, quod celebrare delectat.
+[Q]{.lettrine}[uotiescumque]{.smallcaps}, fratres charissimi, sanctorum Martyrum solemnia celebramus, ita, ipsis intercedentibus, expectemus a Domino consequi temporalia beneficia, ut ipsos Martyres imitando, accipere mereamur æterna. Ab ipsis enim sanctorum Martyrum in veritate festivitatum gaudia celebrantur, qui ipsorum Martyrum exempla sequuntur. Solemnitates enim Martyrum exhortationes sunt martyriorum: ut imitari non pigeat, quod celebrare delectat.
 
 []{#commune-plurimorum-martyrum-r4}℟. Sancti tui, Domine, mirabile consecuti sunt iter, servientes præceptis tuis, ut invenirentur illæsi in aquis validis: \* Terra apparuit arida, et in mari Rubro via sine impedimento.<!-- asterisk not visible in scan --> \
 ℣. Quoniam percussit petram, et fluxerunt aquæ, et torrentes inundaverunt. Terra.
 
 [Benedictio.]{.rubric} Christus perpetuæ.
 
-::: center
-[Lectio v.]{.rubric}
-
+::: heading
+[Lectio v.]{.lesson}
 :::
 
-[S]{.lettrine}ED nos volumus gaudere cum sanctis: et tribulationem mundi nolumus sustinere cum ipsis. Qui enim sanctos Martyres, in quantum potuerit, imitari noluerit, ad eorum beatitudinem non poterit pervenire. Sed et Paulus Apostolus predicat<!-- sic -->, dicens: Si fuerimus soci passionum, erimus et consolationum. Et Dominus in Evangelio: Si mundus vos odit, scitote quia me priorem vobis odio habuit. Recusat esse in corpore, qui odium non vult sustinere cum capite.
+[S]{.lettrine}[ed]{.smallcaps} nos volumus gaudere cum sanctis: et tribulationem mundi nolumus sustinere cum ipsis. Qui enim sanctos Martyres, in quantum potuerit, imitari noluerit, ad eorum beatitudinem non poterit pervenire. Sed et Paulus Apostolus predicat<!-- sic -->, dicens: Si fuerimus soci passionum, erimus et consolationum. Et Dominus in Evangelio: Si mundus vos odit, scitote quia me priorem vobis odio habuit. Recusat esse in corpore, qui odium non vult sustinere cum capite.
 
 []{#commune-plurimorum-martyrum-r5}℟. Verbera carnificum non timuerunt sancti Dei, morientes pro Christi nomine: \* Ut hæredes fierent in domo Domini. \
 ℣. Tradiderunt corpora sua propter Deum ad supplicia. Ut.
 
 [Benedictio.]{.rubric} Ignem sui amoris.
 
-::: center
-[Lectio vi.]{.rubric}
-
+::: heading
+[Lectio vi.]{.lesson}
 :::
 
-[S]{.lettrine}ED dicet aliquis: Et quis est, qui possit beatorum Martyrum vestigia sequi? Huic ego respondeo: Quia non solum Martyres, sed etiam ipsum Dominum cum ipsius adjutorio, si volumus, possumus imitari. Audi non me, sed ipsum Dominum generi humano clamantem: Discite a me quia mitis sum, et humilis corde. Audi et Petrum Apostolum admonentem: Christus passus est pro nobis, relinquens nobis exemplum, ut sequamur vestigia ejus.
+[S]{.lettrine}[ed]{.smallcaps} dicet aliquis: Et quis est, qui possit beatorum Martyrum vestigia sequi? Huic ego respondeo: Quia non solum Martyres, sed etiam ipsum Dominum cum ipsius adjutorio, si volumus, possumus imitari. Audi non me, sed ipsum Dominum generi humano clamantem: Discite a me quia mitis sum, et humilis corde. Audi et Petrum Apostolum admonentem: Christus passus est pro nobis, relinquens nobis exemplum, ut sequamur vestigia ejus.
 
 []{#commune-plurimorum-martyrum-r6}℟. Tamquam aurum in fornace probavit electos Dominus, et quasi holocausti hostiam accepit illos: et in tempore erit respectus illorum: \* Quoniam donum, et pax est electis Dei. \
 ℣. Qui confidunt in illum, intelligent veritatem: et fideles in dilectione acquiescent illi. Quoniam. Gloria Patri. Quoniam.
@@ -3000,19 +2856,17 @@ Pater noster. [Absolutio]{.rubric} Ipsius pietas. ℣. Jube, domne. [Benedictio.
 <!-- pdf 1808 = p. xlvii -->
 []{#pg-xlvii}
 
-::: center
-[]{#commune-plurimorum-martyrum-iii-nocturno-psalmi}[In tertio Nocturno.]{.rubric}
-
+::: heading
+[]{#commune-plurimorum-martyrum-iii-nocturno-psalmi}[In tertio Nocturno.]{.nocturn}
 :::
 
 [Antiph.]{.rubric} Justi autem \* in perpetuum vivent, et apud Dominum est merces eorum.
 
-::: center
-[]{#commune-plur-psalmus-32}[Psalmus 32.]{.rubric}
-
+::: heading
+[]{#commune-plur-psalmus-32}[Psalmus 32.]{.psalm}
 :::
 
-[E]{.lettrine}XULTATE, justi, in Domino: \* rectos decet collaudatio.
+[E]{.lettrine}[xultate]{.smallcaps}, justi, in Domino: \* rectos decet collaudatio.
 
 Confitemini Domino in cithara: \* in psalterio decem chordarum psallite illi.
 
@@ -3060,12 +2914,11 @@ Fiat misericordia tua, Domine, super nos: \* quemadmodum speravimus in te.
 
 [Antiph.]{.rubric} Tradiderunt \* corpora sua in mortem, ne servirent idólis: ideo coronati possident palmam.
 
-::: center
-[]{#commune-plur-psalmus-33}[Psalmus 33.]{.rubric}
-
+::: heading
+[]{#commune-plur-psalmus-33}[Psalmus 33.]{.psalm}
 :::
 
-[B]{.lettrine}ENEDICAM Dominum in omni tempore, \* semper laus ejus in ore meo.
+[B]{.lettrine}[enedicam]{.smallcaps} Dominum in omni tempore, \* semper laus ejus in ore meo.
 
 In Domino laudabitur anima mea: \* audiant mansueti, et lætentur.
 
@@ -3113,12 +2966,11 @@ Rédimet Dominus animas servorum suorum: \* et non delinquent omnes qui sperant 
 
 [Antiph.]{.rubric} Ecce merces \* sanctorum copiosa est apud Deum: ipsi vero mortui sunt pro Christo, et vivent in æternum.
 
-::: center
-[]{#commune-plur-psalmus-45}[Psalmus 45.]{.rubric}
-
+::: heading
+[]{#commune-plur-psalmus-45}[Psalmus 45.]{.psalm}
 :::
 
-[D]{.lettrine}EUS noster refugium, et virtus: \* adjutor in tribulationibus, quæ invenerunt nos nimis.
+[D]{.lettrine}[eus]{.smallcaps} noster refugium, et virtus: \* adjutor in tribulationibus, quæ invenerunt nos nimis.
 
 Propterea non timebimus, dum turbabitur terra, \* et transferentur montes in cor maris.
 
@@ -3148,35 +3000,32 @@ Dominus virtutum nobiscum: \* susceptor noster Deus Jacob.
 <!-- pdf 1810 = p. xlix -->
 []{#pg-xlix}Pater noster. [Absolutio.]{.rubric} A vinculis. ℣. Jube, domne. [Benedictio.]{.rubric} Evangelica lectio.
 
-::: center
-[]{#commune-plurimorum-martyrum-iii-nocturno}Lectio sancti Evangelii secundum Lucam.
+::: heading
+[]{#commune-plurimorum-martyrum-iii-nocturno}[Lectio sancti Evangelii secundum Lucam.]{.source}
 
-[Lectio vii.]{.rubric} [Cap. 21. c]{.rubric}<!-- stop not visible in scan -->
-
+[Lectio vii.]{.lesson} [Cap. 21. c]{.citation} <!-- stop not visible in scan -->
 :::
 
-[I]{.lettrine}N illo tempore: Dixit Jesus discipulis suis: Cum audieritis prælia, et seditiones, nolite terreri: oportet primum hæc fieri, sed nondum statim finis. Et reliqua.
+[I]{.lettrine}[n]{.smallcaps} illo tempore: Dixit Jesus discipulis suis: Cum audieritis prælia, et seditiones, nolite terreri: oportet primum hæc fieri, sed nondum statim finis. Et reliqua.
 
-::: center
-Homilia sancti Gregorii Papæ.
+::: heading
+[Homilia sancti Gregorii Papæ.]{.source}
 
-[Hom. 35. in Evang.]{.rubric}
-
+[Hom. 35. in Evang.]{.citation}
 :::
 
-[D]{.lettrine}OMINUS, ac Redemptor noster perituri mundi præcurrentia mala denuntiat, ut eo minus perturbent venientia, quo fuerint præscita. Minus enim jacula feriunt, quæ prævidentur: et nos tolerabilius mundi mala suscipimus, si contra hæc per præscientiæ clypeum munímur. Ecce enim dicit: Cum audieritis prælia, et seditiones, nolite terreri: oportet enim primum hæc fieri, sed nondum statim finis. Pensanda sunt verba Redemptoris nostri, per quæ nos aliud interius, aliud exterius passuros esse denuntiat. Bella quippe ad hostes pertinent, seditiones ad cives. Ut ergo nos indicet interius exteriusque turbari, aliud nos fatetur ab hostibus, aliud a fratribus perpeti.
+[D]{.lettrine}[ominus]{.smallcaps}, ac Redemptor noster perituri mundi præcurrentia mala denuntiat, ut eo minus perturbent venientia, quo fuerint præscita. Minus enim jacula feriunt, quæ prævidentur: et nos tolerabilius mundi mala suscipimus, si contra hæc per præscientiæ clypeum munímur. Ecce enim dicit: Cum audieritis prælia, et seditiones, nolite terreri: oportet enim primum hæc fieri, sed nondum statim finis. Pensanda sunt verba Redemptoris nostri, per quæ nos aliud interius, aliud exterius passuros esse denuntiat. Bella quippe ad hostes pertinent, seditiones ad cives. Ut ergo nos indicet interius exteriusque turbari, aliud nos fatetur ab hostibus, aliud a fratribus perpeti.
 
 []{#commune-plurimorum-martyrum-r7}℟. Propter testamentum Domini, et leges paternas, sancti Dei perstiterunt in amore fraternitatis: \* Quia unus fuit semper spiritus in eis, et una fides. \
 ℣. Ecce quam bonum, et quam jucundum habitare fratres in unum! Quia.
 
 [Benedictio.]{.rubric} Quorum festum colimus.
 
-::: center
-[Lectio viii.]{.rubric}
-
+::: heading
+[Lectio viii.]{.lesson}
 :::
 
-[S]{.lettrine}ED his malis prævenientibus, quia non statim finis sequatur, adjungit: Surget gens contra gentem, et regnum adversus regnum: et terræmotus magni erunt per loca, et pestilentiæ, et fames, terroresque de cœlo, et signa magna erunt. Ultima tribulatio multis tribulationibus prævenítur: et per crebra mala, quæ præveniunt, indicantur mala perpetua, quæ subsequentur. Et ideo post bella, et seditiones non statim finis: quia multa debent mala præcurrere, ut malum valeant sine fine nuntiare.
+[S]{.lettrine}[ed]{.smallcaps} his malis prævenientibus, quia non statim finis sequatur, adjungit: Surget gens contra gentem, et regnum adversus regnum: et terræmotus magni erunt per loca, et pestilentiæ, et fames, terroresque de cœlo, et signa magna erunt. Ultima tribulatio multis tribulationibus prævenítur: et per crebra mala, quæ præveniunt, indicantur mala perpetua, quæ subsequentur. Et ideo post bella, et seditiones non statim finis: quia multa debent mala præcurrere, ut malum valeant sine fine nuntiare.
 
 []{#commune-plurimorum-martyrum-r8}℟. Sancti mei, qui in carne positi, certamen habuistis: Mercedem laboris ego reddam vobis.<!-- asterisk not printed --> \
 ℣. Venite, benedicti Patris mei, percipite regnum. Mercedem. Gloria Patri. Mercedem.
@@ -3188,20 +3037,18 @@ Homilia sancti Gregorii Papæ.
 
 [Benedictio.]{.rubric} Ad societatem.
 
-::: center
-[]{#commune-plurimorum-martyrum-lectio-ix}[Lectio ix.]{.rubric}
-
+::: heading
+[]{#commune-plurimorum-martyrum-lectio-ix}[Lectio ix.]{.lesson}
 :::
 
-[S]{.lettrine}ED cum tot signa perturbationis dicta sint, oportet, ut eorum considerationem breviter per singula, perstringamus: quia necesse est, ut alia e cœlo, alia e terra, alia ab elementis, alia ab hominibus patiamur. Ait enim: Surget gens contra gentem, ecce perturbatio hominum: erunt terræmotus magni per loca, ecce respectus iræ desuper: erunt pestilentiæ, ecce inæqualitas corporum: erit fames, ecce sterilitas terræ: terroresque de cœlo, et tempestates, ecce inæqualitas <!-- pdf 1811 = p. l -->[]{#pg-l} aeris. Quia ergo omnia consummanda sunt, ante consummationem omnia perturbantur: et qui in cunctis deliquimus, in cunctis ferímur: ut impleatur quod dicitur: Et pugnabit pro eo orbis terrarum contra insensatos.
+[S]{.lettrine}[ed]{.smallcaps} cum tot signa perturbationis dicta sint, oportet, ut eorum considerationem breviter per singula, perstringamus: quia necesse est, ut alia e cœlo, alia e terra, alia ab elementis, alia ab hominibus patiamur. Ait enim: Surget gens contra gentem, ecce perturbatio hominum: erunt terræmotus magni per loca, ecce respectus iræ desuper: erunt pestilentiæ, ecce inæqualitas corporum: erit fames, ecce sterilitas terræ: terroresque de cœlo, et tempestates, ecce inæqualitas <!-- pdf 1811 = p. l -->[]{#pg-l} aeris. Quia ergo omnia consummanda sunt, ante consummationem omnia perturbantur: et qui in cunctis deliquimus, in cunctis ferímur: ut impleatur quod dicitur: Et pugnabit pro eo orbis terrarum contra insensatos.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-### AD LAUDES, {#commune-plurimorum-martyrum-laudes}
+::: heading
+[AD LAUDES,]{#commune-plurimorum-martyrum-laudes .hour}
 
-::: center
-[et per Horas, Antiph.]{.rubric}
-
+[et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
 1. Omnes sancti, \* quanta passi sunt tormenta, ut securi pervenirent ad palmam martyrii! [Ps.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
@@ -3210,19 +3057,17 @@ Homilia sancti Gregorii Papæ.
 4. Martyres Domini, \* Dominum benedicite in æternum.
 5. Martyrum chorus, \* laudate Dominum de cœlis, alleluja.
 
-::: center
-[]{#commune-plurimorum-martyrum-capitulum}[Capitulum.]{.rubric} [Sap. 3.]{.rubric}
-
+::: heading
+[]{#commune-plurimorum-martyrum-capitulum}[Capitulum.]{.capitulum} [Sap. 3.]{.citation}
 :::
 
-[J]{.lettrine}USTORUM animæ in manu Dei sunt, et non tanget illos tormentum mortis. Visi sunt oculis insipientium mori: illi autem sunt in pace.
+[J]{.lettrine}[ustorum]{.smallcaps} animæ in manu Dei sunt, et non tanget illos tormentum mortis. Visi sunt oculis insipientium mori: illi autem sunt in pace.
 
-::: center
-[Hymnus.]{.rubric}
-
+::: heading
+[Hymnus.]{.hymn}
 :::
 
-[]{#hymnus-rex-gloriose-martyrum-laudes}[R]{.lettrine}EX gloriose Martyrum, \
+[]{#hymnus-rex-gloriose-martyrum-laudes}[R]{.lettrine}[ex]{.smallcaps} gloriose Martyrum, \
 Corona confitentium, \
 Qui respuentes terrea \
 Perducis ad cœlestia.
@@ -3246,39 +3091,38 @@ Amen.
 ℣. Exultabunt sancti in gloria. \
 ℟. Lætabuntur in cubilibus suis.
 
-::: center
-[]{#commune-plurimorum-martyrum-ad-benedictus}[Ad Benedictus, Antiph.]{.rubric}
-
+::: heading
+[]{#commune-plurimorum-martyrum-ad-benedictus}[Ad Benedictus, Antiph.]{.antiphon}
 :::
 
 Vestri capilli capitis \* omnes numerati sunt: nolite timere; multis passeribus meliores estis vos.
 
-::: center
-[]{#commune-plurimorum-martyrum-oratio}[Pro pluribus Martyribus Pont.]{.rubric}\
-[Oratio.]{.rubric}
+::: heading
+[]{#commune-plurimorum-martyrum-oratio}[Pro pluribus Martyribus Pont.]{.variant}
 
+[Oratio.]{.oration}
 :::
 
-[B]{.lettrine}EATORUM Martyrum pariterque Pontificum N. et N. nos, quæsumus Domine, festa tueantur: et eorum commendet oratio veneranda. Per Dominum.
+[B]{.lettrine}[eatorum]{.smallcaps} Martyrum pariterque Pontificum N. et N. nos, quæsumus Domine, festa tueantur: et eorum commendet oratio veneranda. Per Dominum.
 
 ::: center
-[]{#commune-plurimorum-martyrum-oratio-non-pontificum}[Si non fuerint Pontifices.]{.rubric}\
-[Oratio.]{.rubric}
-
+[]{#commune-plurimorum-martyrum-oratio-non-pontificum}[Si non fuerint Pontifices.]{.rubric}
 :::
 
-[D]{.lettrine}EUS qui nos concedis Sanctorum Martyrum tuorum N. et N. natalitia colere; da nobis in æterna beatitudine de eorum societate gaudere. Per Dominum.
-
-::: center
-[]{#commune-plurimorum-martyrum-oratio-alia}[Alia Oratio.]{.rubric}
-
+::: heading
+[Oratio.]{.oration}
 :::
 
-[D]{.lettrine}EUS, qui nos annua sanctorum Martyrum tuorum N. et N. solemnitate lætificas: concede propitius; ut quorum gaudemus meritis, accendamur exemplis. Per Dominum.
+[D]{.lettrine}[eus]{.smallcaps} qui nos concedis Sanctorum Martyrum tuorum N. et N. natalitia colere; da nobis in æterna beatitudine de eorum societate gaudere. Per Dominum.
 
-::: center
-[]{#commune-plurimorum-martyrum-ad-tertiam}[Ad Tertiam, Antiph.]{.rubric}
+::: heading
+[]{#commune-plurimorum-martyrum-oratio-alia}[Alia Oratio.]{.oration}
+:::
 
+[D]{.lettrine}[eus]{.smallcaps}, qui nos annua sanctorum Martyrum tuorum N. et N. solemnitate lætificas: concede propitius; ut quorum gaudemus meritis, accendamur exemplis. Per Dominum.
+
+::: heading
+[]{#commune-plurimorum-martyrum-ad-tertiam}[Ad Tertiam]{.hour}, [Antiph.]{.antiphon}
 :::
 
 Cum palma.
@@ -3290,19 +3134,17 @@ Cum palma.
 ℣. Exultent justi in conspectu Dei. \
 ℟. Et delectentur in lætitia.
 
-::: center
-[]{#commune-plurimorum-martyrum-ad-sextam}[Ad Sextam, Antiph.]{.rubric}
-
+::: heading
+[]{#commune-plurimorum-martyrum-ad-sextam}[Ad Sextam]{.hour}, [Antiph.]{.antiphon}
 :::
 
 Corpora sanctorum.
 
-::: center
-[Capitulum.]{.rubric} [Sap. 10. d.]{.rubric}
-
+::: heading
+[Capitulum.]{.capitulum} [Sap. 10. d.]{.citation}
 :::
 
-[R]{.lettrine}EDDIDIT Deus mercedem laborum sanctorum suorum, et deduxit illos in via mirabili, et fuit illis in velamento diei, et in luce stellarum nocte.
+[R]{.lettrine}[eddidit]{.smallcaps} Deus mercedem laborum sanctorum suorum, et deduxit illos in via mirabili, et fuit illis in velamento diei, et in luce stellarum nocte.
 
 <!-- pdf 1812 = p. li -->
 []{#pg-li}℟. [br.]{.rubric} Exultent justi \* In conspectu Dei. Exultent. ℣. Et delectentur in lætitia. In. Gloria Patri. Exultent.
@@ -3310,28 +3152,25 @@ Corpora sanctorum.
 ℣. Justi autem in perpetuum vivent. \
 ℟. Et apud Dominum est merces eorum.
 
-::: center
-[]{#commune-plurimorum-martyrum-ad-nonam}[Ad Nonam, Antiph.]{.rubric}
-
+::: heading
+[]{#commune-plurimorum-martyrum-ad-nonam}[Ad Nonam]{.hour}, [Antiph.]{.antiphon}
 :::
 
 Martyrum chorus.
 
-::: center
-[Capitulum.]{.rubric} [Sap. 3.]{.rubric}
-
+::: heading
+[Capitulum.]{.capitulum} [Sap. 3.]{.citation}
 :::
 
-[F]{.lettrine}ULGEBUNT justi, et tamquam scintillæ in arundineto discurrent. Judicabunt nationes, et dominabuntur populis, et regnabit Dominus illorum in perpetuum.
+[F]{.lettrine}[ulgebunt]{.smallcaps} justi, et tamquam scintillæ in arundineto discurrent. Judicabunt nationes, et dominabuntur populis, et regnabit Dominus illorum in perpetuum.
 
 ℟. [br.]{.rubric} Justi autem \* In perpetuum vivent. Justi. ℣. Et apud Dominum est merces eorum. In. Gloria Patri. Justi
 
 ℣. Exultabunt sancti in gloria. \
 ℟. Lætabuntur in cubilibus suis.
 
-::: center
-[]{#commune-plurimorum-martyrum-ii-vesperae}[In ii. Vesperis, Antiph.]{.rubric}
-
+::: heading
+[]{#commune-plurimorum-martyrum-ii-vesperae}[In ii. Vesperis]{.hour}, [Antiph.]{.antiphon}
 :::
 
 1. Isti sunt sancti, \* qui pro testamento Dei sua corpora tradiderunt, et in sanguine Agni laverunt stolas suas. [Ps.]{.rubric} [Dixit Dominus, [cum reliquis de Dominica.]{.rubric} 105.](01-psalterium.md#psalterium-vesperae) [et loco ultimi, Ps.]{.rubric} [Credidi. 108.](01-psalterium.md#psalmus-115)
@@ -3345,187 +3184,175 @@ Martyrum chorus.
 ℣. Exultabunt sancti in gloria. \
 ℟. Lætabuntur in cubilibus suis.
 
-::: center
-[]{#commune-plurimorum-martyrum-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.rubric}
-
+::: heading
+[]{#commune-plurimorum-martyrum-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.antiphon}
 :::
 
 Gaudent in cœlis \* animæ Sanctorum, qui Christi vestigia sunt secuti: et quia pro ejus amore sanguinem suum fuderunt, ideo cum Christo exultant sine fine.
 
-::: center
-[]{#commune-plurimorum-martyrum-aliae-lectiones}[II.]{.rubric} ALIÆ LECTIONES\
-PRO PLURIBUS MARTYRIBUS.
+::: heading
+[]{#commune-plurimorum-martyrum-aliae-lectiones}[II.]{.title} [ALIÆ LECTIONES]{.title}
 
-[]{#commune-plurimorum-martyrum-ii-nocturno-ii}[In secundo Nocturno.]{.rubric}
+[PRO PLURIBUS MARTYRIBUS.]{.variant}
 
-Sermo S. Joannis Chrysostomi.
+[]{#commune-plurimorum-martyrum-ii-nocturno-ii}[In secundo Nocturno.]{.nocturn}
 
-[Lectio iv.]{.rubric}
+[Sermo S. Joannis Chrysostomi.]{.source}
 
-Serm. 1 de Mart. tom. 3.
+[Lectio iv.]{.lesson}
 
+[Serm. 1 de Mart. tom. 3.]{.citation}
 :::
 
-[N]{.lettrine}EMO est qui nesciat, Martyrum glorias ad hoc divino consilio a Dei populis frequentari, ut et illis debitus honor dicetur<!-- sic -->, et nobis virtutis exempla, favente Christo, monstrentur: ut dum hæc ita celebrari perspicimus, cognoscamus quanta eos gloria maneat in cœlis, quorum natalitia taliter celebrantur in terris: quo possímus etiam ipsi talibus provocari exemplis, virtute pari, devotione consimili, ac fide: ut Christo præstante, dimicare et vincere hostem possímus: ut, parta victoria, cum iisdem sanctis in regnis cœlestibus triumphemus.
+[N]{.lettrine}[emo]{.smallcaps} est qui nesciat, Martyrum glorias ad hoc divino consilio a Dei populis frequentari, ut et illis debitus honor dicetur<!-- sic -->, et nobis virtutis exempla, favente Christo, monstrentur: ut dum hæc ita celebrari perspicimus, cognoscamus quanta eos gloria maneat in cœlis, quorum natalitia taliter celebrantur in terris: quo possímus etiam ipsi talibus provocari exemplis, virtute pari, devotione consimili, ac fide: ut Christo præstante, dimicare et vincere hostem possímus: ut, parta victoria, cum iisdem sanctis in regnis cœlestibus triumphemus.
 
 ℟. [Sancti tui. xlvi.](#commune-plurimorum-martyrum-r4)
 
-::: center
-[Lectio v.]{.rubric}
-
+::: heading
+[Lectio v.]{.lesson}
 :::
 
-[Q]{.lettrine}UIS est enim, qui eorum volens merito copulari, nisi prius constantiam eorum teneat, sectetur fidem, imitetur virtutem passionis; eorum gloriam paribus vitæ lineamentis aut inveniat, aut exquirat? Qui etsi martyrio par esse non possit, tamen muneris tanti dignitate se quisque bonis actibus dignum præbeat. Adest enim clementissimus Deus, qui desiderantibus suis aut martyrium <!-- pdf 1813 = p. lii -->[]{#pg-lii} præbeat, aut sine martyrio cum sanctis præmia divina retribuat.
+[Q]{.lettrine}[uis]{.smallcaps} est enim, qui eorum volens merito copulari, nisi prius constantiam eorum teneat, sectetur fidem, imitetur virtutem passionis; eorum gloriam paribus vitæ lineamentis aut inveniat, aut exquirat? Qui etsi martyrio par esse non possit, tamen muneris tanti dignitate se quisque bonis actibus dignum præbeat. Adest enim clementissimus Deus, qui desiderantibus suis aut martyrium <!-- pdf 1813 = p. lii -->[]{#pg-lii} præbeat, aut sine martyrio cum sanctis præmia divina retribuat.
 
 ℟. [Verbera carnificum. xlvi.](#commune-plurimorum-martyrum-r5)
 
-::: center
-[Lectio vi.]{.rubric}
-
+::: heading
+[Lectio vi.]{.lesson}
 :::
 
-[U]{.lettrine}T enim infirmatur peccator adversis, ita justus tentationibus roboratur. Sic dimicarunt adversus peccatum sancti: sic et laborando fortiores, et moriendo victores effecti sunt. Nullus athletes sine certamine fortior dici, nullus sine victoria poterit coronari. Nemo miles sine prælio hostem subjecit: nemo sine bello imperatorem promeruit. Habes, Christiane, competentia arma, quibus hostem expugnes: habes fortissima tela, quibus inimicum debelles.
+[U]{.lettrine}[t]{.smallcaps} enim infirmatur peccator adversis, ita justus tentationibus roboratur. Sic dimicarunt adversus peccatum sancti: sic et laborando fortiores, et moriendo victores effecti sunt. Nullus athletes sine certamine fortior dici, nullus sine victoria poterit coronari. Nemo miles sine prælio hostem subjecit: nemo sine bello imperatorem promeruit. Habes, Christiane, competentia arma, quibus hostem expugnes: habes fortissima tela, quibus inimicum debelles.
 
 ℟. [Tamquam aurum. xlvi.](#commune-plurimorum-martyrum-r6)
 
-::: center
-[]{#commune-plurimorum-martyrum-iii-nocturno-ii}[In tertio Nocturno.]{.rubric}
+::: heading
+[]{#commune-plurimorum-martyrum-iii-nocturno-ii}[In tertio Nocturno.]{.nocturn}
 
-Lectio sancti Evangelii secundum Lucam.
+[Lectio sancti Evangelii secundum Lucam.]{.source}
 
-[Lectio vii.]{.rubric} [Cap. 6 c]{.rubric}<!-- stops not visible in scan -->
-
+[Lectio vii.]{.lesson} [Cap. 6 c]{.citation} <!-- stops not visible in scan -->
 :::
 
-[I]{.lettrine}N illo tempore: Descendens Jesus de monte, stetit in loco campestri, et turba discipulorum ejus, et multitudo copiosa plebis ab omni Judæa, et Jerusalem, et maritima, et Tyri, et Sidonis. Et reliqua.
+[I]{.lettrine}[n]{.smallcaps} illo tempore: Descendens Jesus de monte, stetit in loco campestri, et turba discipulorum ejus, et multitudo copiosa plebis ab omni Judæa, et Jerusalem, et maritima, et Tyri, et Sidonis. Et reliqua.
 
-::: center
-Homilia S. Ambrosii Episcopi.
+::: heading
+[Homilia S. Ambrosii Episcopi.]{.source}
 
-[Lib. 5. in Luc. c. 6. post initium.]{.rubric}
-
+[Lib. 5. in Luc. c. 6. post initium.]{.citation}
 :::
 
-[A]{.lettrine}DVERTE omnia diligenter, quomodo et cum Apostolis ascendat, et descendat ad turbas. Quomodo enim turba nisi in humili Christum videret? Non sequitur ad excelsa, non ascendit ad sublimia. Denique ubi descendit, invenit infirmos: in excelsis enim infirmi esse non possunt. Hinc etiam Matthæus docet, in inferioribus debiles esse sanatos. Prius enim unusquisque sanandus est, ut paulatim virtutibus procedentibus ascendere possit ad montem. Et ideo quemque in inferioribus sanat, hoc est, a libidine revocat, injuriam cæcitatis avertit. Ad vulnera nostra descendit: ut usu quodam et copia suæ naturæ, comparticipes nos faciat esse regni cœlestis.
+[A]{.lettrine}[dverte]{.smallcaps} omnia diligenter, quomodo et cum Apostolis ascendat, et descendat ad turbas. Quomodo enim turba nisi in humili Christum videret? Non sequitur ad excelsa, non ascendit ad sublimia. Denique ubi descendit, invenit infirmos: in excelsis enim infirmi esse non possunt. Hinc etiam Matthæus docet, in inferioribus debiles esse sanatos. Prius enim unusquisque sanandus est, ut paulatim virtutibus procedentibus ascendere possit ad montem. Et ideo quemque in inferioribus sanat, hoc est, a libidine revocat, injuriam cæcitatis avertit. Ad vulnera nostra descendit: ut usu quodam et copia suæ naturæ, comparticipes nos faciat esse regni cœlestis.
 
 ℟. [Propter testamentum. xlix.](#commune-plurimorum-martyrum-r7)
 
-::: center
-[Lectio viii.]{.rubric}
-
+::: heading
+[Lectio viii.]{.lesson}
 :::
 
-[B]{.lettrine}EATI pauperes, quia vestrum est regnum Dei. Quatuor tantum beatitudines sanctus Lucas Dominicas posuit, octo vero sanctus Matthæus: sed in illis octo istæ quatuor sunt, et in quatuor istis illæ octo. Hic enim quatuor velut virtutes amplexus est cardinales: ille in illis octo mysticum numerum reseravit. Pro octava enim multi inscribuntur Psalmi, et mandatum accipis octo illis partem dare, fortasse benedictionibus. Sicut enim spei nostræ octava perfectio est, ita octava summa virtutum est.
+[B]{.lettrine}[eati]{.smallcaps} pauperes, quia vestrum est regnum Dei. Quatuor tantum beatitudines sanctus Lucas Dominicas posuit, octo vero sanctus Matthæus: sed in illis octo istæ quatuor sunt, et in quatuor istis illæ octo. Hic enim quatuor velut virtutes amplexus est cardinales: ille in illis octo mysticum numerum reseravit. Pro octava enim multi inscribuntur Psalmi, et mandatum accipis octo illis partem dare, fortasse benedictionibus. Sicut enim spei nostræ octava perfectio est, ita octava summa virtutum est.
 
 ℟. [Sancti mei. xlix.](#commune-plurimorum-martyrum-r8)
 
-::: center
-[]{#commune-plurimorum-martyrum-lectio-ix-ii}[Lectio ix.]{.rubric}
-
+::: heading
+[]{#commune-plurimorum-martyrum-lectio-ix-ii}[Lectio ix.]{.lesson}
 :::
 
-[S]{.lettrine}ED prius, quæ sunt ampliora videamus. Beati, inquit, pauperes, quoniam vestrum est regnum Dei. Primam benedictionem hanc uterque Evangelista posuit. Ordine enim prima est, et parens quædam, generatioque virtutum: quia qui contempserit sæcularia, ipse merebitur sempiterna: nec potest quisquam meritum regni cœlestis adipisci, qui mundi cupiditate pressus, emergendi non habet facultatem.
+[S]{.lettrine}[ed]{.smallcaps} prius, quæ sunt ampliora videamus. Beati, inquit, pauperes, quoniam vestrum est regnum Dei. Primam benedictionem hanc uterque Evangelista posuit. Ordine enim prima est, et parens quædam, generatioque virtutum: quia qui contempserit sæcularia, ipse merebitur sempiterna: nec potest quisquam meritum regni cœlestis adipisci, qui mundi cupiditate pressus, emergendi non habet facultatem.
 
 [Te Deum 15.](01-psalterium.md#te-deum)
 
-::: center
-[III.]{.rubric} ALIA HOMILIA\
-PRO PLURIBUS MARTYRIBUS.
+::: heading
+[III.]{.title} [ALIA HOMILIA]{.title}
 
-[]{#commune-plurimorum-martyrum-iii-nocturno-iii}[In tertio Nocturno.]{.rubric}
+[PRO PLURIBUS MARTYRIBUS.]{.variant}
 
-Lectio sancti Evangelii secundum Lucam.
+[]{#commune-plurimorum-martyrum-iii-nocturno-iii}[In tertio Nocturno.]{.nocturn}
 
-[Lectio vii.]{.rubric} [Cap. 12.]{.rubric}
+[Lectio sancti Evangelii secundum Lucam.]{.source}
 
+[Lectio vii.]{.lesson} [Cap. 12.]{.citation}
 :::
 
-[I]{.lettrine}N illo tempore: Dixit Jesus discipulis suis: Attendite a <!-- pdf 1814 = p. liii -->[]{#pg-liii} fermento Pharisæorum, quod est hypocrisis. Et reliqua.
+[I]{.lettrine}[n]{.smallcaps} illo tempore: Dixit Jesus discipulis suis: Attendite a <!-- pdf 1814 = p. liii -->[]{#pg-liii} fermento Pharisæorum, quod est hypocrisis. Et reliqua.
 
-::: center
-Homilia venerabilis Bedæ Presbyteri.
+::: heading
+[Homilia venerabilis Bedæ Presbyteri.]{.source}
 
-[Lib. 4. in Lucam. cap. 52.]{.rubric}
-
+[Lib. 4. in Lucam. cap. 52.]{.citation}
 :::
 
-[D]{.lettrine}E hoc fermento Apostolus præcipit: Itaque epulemur, non in fermento veteri, neque in fermento malitiæ et nequitiæ, sed in azymis sinceritatis et veritatis. Nam sicut modicum fermentum totam farinæ, cui injícitur, massam corrumpit, universamque mox conspersionem suo sapore commaculat; sic nimirum simulatio, cujus semel animum imbuerit, tota virtutum sinceritate et veritate fraudabit. Est ergo sensus. Attendite, ne æmulemini simulatores, quia veniet profecto tempus, in quo et vestra virtus omnibus, et eorum reveletur hypocrisis.
+[D]{.lettrine}[e]{.smallcaps} hoc fermento Apostolus præcipit: Itaque epulemur, non in fermento veteri, neque in fermento malitiæ et nequitiæ, sed in azymis sinceritatis et veritatis. Nam sicut modicum fermentum totam farinæ, cui injícitur, massam corrumpit, universamque mox conspersionem suo sapore commaculat; sic nimirum simulatio, cujus semel animum imbuerit, tota virtutum sinceritate et veritate fraudabit. Est ergo sensus. Attendite, ne æmulemini simulatores, quia veniet profecto tempus, in quo et vestra virtus omnibus, et eorum reveletur hypocrisis.
 
 ℟. [Propter testamentum. xlix.](#commune-plurimorum-martyrum-r7)
 
-::: center
-[Lectio viii.]{.rubric}
-
+::: heading
+[Lectio viii.]{.lesson}
 :::
 
-[V]{.lettrine}ERUM quod sequitur: Quoniam quæ in tenebris dixistis, in lumine dicentur: non solum in futuro, quando cuncta cordium abscondita proferentur ad lucem, sed et in præsenti tempore potest congruenter accipi: quoniam quæ inter tenebras quondam pressurarum, carcerumque umbras, vel locuti, vel passi sunt Apostoli; nunc, clarificata per orbem Ecclesia, lectis eorum actibus publice prædicantur. Ne terreamini ab his, qui occidunt corpus. Si persecutores Sanctorum, occisis corporibus, non habent amplius quid contra illos agant; ergo supervacua furunt insania, qui mortua Martyrum membra feris avibusque discerpenda projiciunt, cum nequaquam omnipotentiæ Dei, quin ea resuscitando vivificet, obsistere possint.
+[V]{.lettrine}[erum]{.smallcaps} quod sequitur: Quoniam quæ in tenebris dixistis, in lumine dicentur: non solum in futuro, quando cuncta cordium abscondita proferentur ad lucem, sed et in præsenti tempore potest congruenter accipi: quoniam quæ inter tenebras quondam pressurarum, carcerumque umbras, vel locuti, vel passi sunt Apostoli; nunc, clarificata per orbem Ecclesia, lectis eorum actibus publice prædicantur. Ne terreamini ab his, qui occidunt corpus. Si persecutores Sanctorum, occisis corporibus, non habent amplius quid contra illos agant; ergo supervacua furunt insania, qui mortua Martyrum membra feris avibusque discerpenda projiciunt, cum nequaquam omnipotentiæ Dei, quin ea resuscitando vivificet, obsistere possint.
 
 ℟. [Sancti mei. xlix.](#commune-plurimorum-martyrum-r8)
 
-::: center
-[]{#commune-plurimorum-martyrum-lectio-ix-iii}[Lectio ix.]{.rubric}
-
+::: heading
+[]{#commune-plurimorum-martyrum-lectio-ix-iii}[Lectio ix.]{.lesson}
 :::
 
-[D]{.lettrine}UO autem sunt genera persecutorum: unum palam sævientium, alterum ficte fraudulenterque blandientium. Contra utrumque nos munire, atque instituere volens Salvator, et supra ab hypocrisi Pharisæorum attendere, et hic a carnificum cæde præcipit non timere: quia videlicet post mortem nec horum crudelitas, nec illorum valeat simulatio durare. Nonne quinque passeres veneunt dipondio? Si minutissima, inquit, animalia, et quæ quolibet per aera feruntur volatilia, Deus oblivisci non potest; vos, qui ad imaginem facti estis Creatoris, non debetis terreri ab his qui occidunt corpus: quia qui irrationabilia animalia gubernat, rationabilia curare non desinit.
+[D]{.lettrine}[uo]{.smallcaps} autem sunt genera persecutorum: unum palam sævientium, alterum ficte fraudulenterque blandientium. Contra utrumque nos munire, atque instituere volens Salvator, et supra ab hypocrisi Pharisæorum attendere, et hic a carnificum cæde præcipit non timere: quia videlicet post mortem nec horum crudelitas, nec illorum valeat simulatio durare. Nonne quinque passeres veneunt dipondio? Si minutissima, inquit, animalia, et quæ quolibet per aera feruntur volatilia, Deus oblivisci non potest; vos, qui ad imaginem facti estis Creatoris, non debetis terreri ab his qui occidunt corpus: quia qui irrationabilia animalia gubernat, rationabilia curare non desinit.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-::: center
-[IV.]{.rubric} ALIA HOMILIA\
-PRO PLURIBUS MARTYRIBUS.
+::: heading
+[IV.]{.title} [ALIA HOMILIA]{.title}
 
-[]{#commune-plurimorum-martyrum-iii-nocturno-iv}[In tertio Nocturno.]{.rubric}
+[PRO PLURIBUS MARTYRIBUS.]{.variant}
 
-Lectio sancti Evangelii secundum Matthæum.
+[]{#commune-plurimorum-martyrum-iii-nocturno-iv}[In tertio Nocturno.]{.nocturn}
 
-[Lectio vii.]{.rubric} [Cap. 24.]{.rubric}
+[Lectio sancti Evangelii secundum Matthæum.]{.source}
 
+[Lectio vii.]{.lesson} [Cap. 24.]{.citation}
 :::
 
-[I]{.lettrine}N illo tempore: Sedente Jesu super montem Oliveti, accesserunt ad eum discipuli secreto, dicentes: Dic nobis, quando hæc erunt? Et reliqua.
+[I]{.lettrine}[n]{.smallcaps} illo tempore: Sedente Jesu super montem Oliveti, accesserunt ad eum discipuli secreto, dicentes: Dic nobis, quando hæc erunt? Et reliqua.
 
-::: center
-Homilia sancti Hilarii Episcopi.
+::: heading
+[Homilia sancti Hilarii Episcopi.]{.source}
 
-[Com. in Matth. 2. c. 5.]{.rubric}
-
+[Com. in Matth. 2. c. 5.]{.citation}
 :::
 
-[D]{.lettrine}ISCIPULI Dominum interrogant quando hæc fierent, quodve signum et adventus sui et consummationis sæculi noscerent. Et quia tria hæc in unum quæsita sunt; distinctis et temporis intelligentiæ significationibus separantur. Respondetur igitur primum de <!-- pdf 1815 = p. liv -->[]{#pg-liv} civitatis occasu: et confirmantur veritate doctrinæ, ne qui fallax ignorantibus posset obrepere. Venturi enim erant etiam eorum tempore, qui se Christum essent nuncupaturi. Ut igitur fides pestifero mendacio detrahi posset, admonitio præcessit.
+[D]{.lettrine}[iscipuli]{.smallcaps} Dominum interrogant quando hæc fierent, quodve signum et adventus sui et consummationis sæculi noscerent. Et quia tria hæc in unum quæsita sunt; distinctis et temporis intelligentiæ significationibus separantur. Respondetur igitur primum de <!-- pdf 1815 = p. liv -->[]{#pg-liv} civitatis occasu: et confirmantur veritate doctrinæ, ne qui fallax ignorantibus posset obrepere. Venturi enim erant etiam eorum tempore, qui se Christum essent nuncupaturi. Ut igitur fides pestifero mendacio detrahi posset, admonitio præcessit.
 
 ℟. [Propter testamentum. xlix.](#commune-plurimorum-martyrum-r7)
 
-::: center
-[Lectio viii.]{.rubric}
-
+::: heading
+[Lectio viii.]{.lesson}
 :::
 
-[C]{.lettrine}ONFIRMAT igitur eos ad tolerantiam passionum, fugæ, verberationis, interitus, et publici in eos odii propter nomen ejus. Atque his quidem vexationibus multi turbabuntur, et tantis insurgentibus malis scandalizabuntur, et usque in mutuum odium excitabuntur. Et falsi prophetæ erunt (ut Nicolaus unus ex septem Diaconibus fuit) multosque ementita veritate pervertent: et abundante nequitia charitas refrigescet.
+[C]{.lettrine}[onfirmat]{.smallcaps} igitur eos ad tolerantiam passionum, fugæ, verberationis, interitus, et publici in eos odii propter nomen ejus. Atque his quidem vexationibus multi turbabuntur, et tantis insurgentibus malis scandalizabuntur, et usque in mutuum odium excitabuntur. Et falsi prophetæ erunt (ut Nicolaus unus ex septem Diaconibus fuit) multosque ementita veritate pervertent: et abundante nequitia charitas refrigescet.
 
 ℟. [Sancti mei. xlix.](#commune-plurimorum-martyrum-r8)
 
-::: center
-[]{#commune-plurimorum-martyrum-lectio-ix-iv}[Lectio ix]{.rubric}<!-- stop not visible in scan -->
-
+::: heading
+[]{#commune-plurimorum-martyrum-lectio-ix-iv}[Lectio ix]{.lesson} <!-- stop not visible in scan -->
 :::
 
-[S]{.lettrine}ED usque in finem perseverantibus salus reservata est: ac tum per omnes orbis partes viris Apostolicis dispersis, Evangelii veritas prædicabitur. Et cum universis fuerit cognitio sacramenti cœlestis invecta, tum Jerusalem occasus et finis incumbet: ut prædicationis fidem, et infidelium pœna, et metus civitatis érutæ consequatur. Hæc igitur in eam, ut fuerant prædicta, perfecta sunt: et lapidatis, fugatis, peremptis Apostolis, fame, bello, captivitate consumpta est. Ac tum fuit digna non esse, cum ejectis prædicatoribus Christi indignam Dei prædicatione se præbuit.
+[S]{.lettrine}[ed]{.smallcaps} usque in finem perseverantibus salus reservata est: ac tum per omnes orbis partes viris Apostolicis dispersis, Evangelii veritas prædicabitur. Et cum universis fuerit cognitio sacramenti cœlestis invecta, tum Jerusalem occasus et finis incumbet: ut prædicationis fidem, et infidelium pœna, et metus civitatis érutæ consequatur. Hæc igitur in eam, ut fuerant prædicta, perfecta sunt: et lapidatis, fugatis, peremptis Apostolis, fame, bello, captivitate consumpta est. Ac tum fuit digna non esse, cum ejectis prædicatoribus Christi indignam Dei prædicatione se præbuit.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-## COMMUNE CONFESSORIS PONTIFICIS. {#commune-confessoris-pontificis}
+::: heading
+[COMMUNE CONFESSORIS PONTIFICIS.]{#commune-confessoris-pontificis .title}
+:::
 
 [¶ Notandum quod, si fuerit intra tempus Paschale, servanda est Rubrica posita supra.]{.rubric} [xli.](#commune-tempore-paschali-rubrica)
 
 []{#commune-confessoris-pontificis-i-vesperae}[Ad Vesperas, Antiph. et Capitulum de Laudibus.]{.rubric} [lxii.](#commune-confessoris-pontificis-laudes) [Ps.]{.rubric} [Dixit Dominus, [cum reliquis ut in j. Vesperis Apost.]{.rubric} ii.](#commune-apostolorum-i-vesperae)
 
-::: center
-[Hymnus.]{.rubric}
-
+::: heading
+[Hymnus.]{.hymn}
 :::
 
-[]{#hymnus-iste-confessor}[I]{.lettrine}STE Confessor Domini, colentes \
+[]{#hymnus-iste-confessor}[I]{.lettrine}[ste]{.smallcaps} Confessor Domini, colentes \
 Quem pie laudant populi per orbem, \
 Hac die lætus meruit beatas \
 Scandere sedes.
@@ -3557,44 +3384,39 @@ Trinus, et unus. Amen.
 ℣. Amavit eum Dominus, et ornavit eum. \
 ℟. Stolam gloriæ induit eum.
 
-::: center
-[]{#commune-confessoris-pontificis-ad-magnificat-i}[Ad Magnificat, Antiph.]{.rubric}
-
+::: heading
+[]{#commune-confessoris-pontificis-ad-magnificat-i}[Ad Magnificat, Antiph.]{.antiphon}
 :::
 
 Sacerdos, et Pontifex, \* et virtutum opifex, pastor bone in populo, ora pro nobis Dominum.
 
 <!-- pdf 1816 = p. lv -->
 
-::: center
-[]{#pg-lv}[Oratio [ut ad Laudes.](#commune-confessoris-pontificis-oratio)]{.rubric}
-
+::: heading
+[]{#pg-lv}[Oratio]{.oration} [[ut ad Laudes.](#commune-confessoris-pontificis-oratio)]{.rubric}
 :::
 
 [Pro Doctoribus in utrisque Vesperis ad Magnificat, Antiph.]{.rubric} [O Doctor,](#commune-doctorum-ad-magnificat) [et Oratio.]{.rubric} [Deus, qui populo tuo. lxv.](#commune-doctorum-oratio)
 
-::: center
-[]{#commune-confessoris-pontificis-matutinum}[Ad Matutinum Invitatorium.]{.rubric}
-
+::: heading
+[]{#commune-confessoris-pontificis-matutinum}[Ad Matutinum]{.hour} [Invitatorium.]{.invitatory}
 :::
 
 Regem Confessorum Dominum, \* Venite, adoremus. [Ps.]{.rubric} [Venite, exultemus. 1.](01-psalterium.md#invitatorium-venite)
 
 [Hymnus.]{.rubric} [Iste Confessor, [ut supra.]{.rubric} liv.](#hymnus-iste-confessor)
 
-::: center
-[]{#commune-confessoris-pontificis-i-nocturno-psalmi}[In primo Nocturno.]{.rubric}
-
+::: heading
+[]{#commune-confessoris-pontificis-i-nocturno-psalmi}[In primo Nocturno.]{.nocturn}
 :::
 
 [Antiph.]{.rubric} Beatus vir, \* qui in lege Domini meditatur: voluntas ejus permanet die ac nocte; et omnia quæcumque faciet, semper prosperabuntur.
 
-::: center
-[]{#commune-conf-pont-psalmus-1}[Psalmus 1.]{.rubric}
-
+::: heading
+[]{#commune-conf-pont-psalmus-1}[Psalmus 1.]{.psalm}
 :::
 
-[B]{.lettrine}EATUS vir, qui non abiit in consilio impiorum, et in via peccatorum non stetit, \* et in cathedra pestilentiæ non sedit:
+[B]{.lettrine}[eatus]{.smallcaps} vir, qui non abiit in consilio impiorum, et in via peccatorum non stetit, \* et in cathedra pestilentiæ non sedit:
 
 Sed in lege Domini voluntas ejus, \* et in lege ejus meditabitur die ac nocte.
 
@@ -3612,12 +3434,11 @@ Quoniam novit Dominus viam justorum: \* et iter impiorum peribit.
 
 [Antiph.]{.rubric} Beatus \* iste sanctus, qui confisus est in Domino, prædicavit præceptum Domini, constitutus est in monte sancto ejus.
 
-::: center
-[]{#commune-conf-pont-psalmus-2}[Psalmus 2.]{.rubric}
-
+::: heading
+[]{#commune-conf-pont-psalmus-2}[Psalmus 2.]{.psalm}
 :::
 
-[Q]{.lettrine}UARE fremuerunt gentes, \* et populi meditati sunt inania?
+[Q]{.lettrine}[uare]{.smallcaps} fremuerunt gentes, \* et populi meditati sunt inania?
 
 Astiterunt reges terræ, et principes convenerunt in unum: \* adversus Dominum, et adversus Christum ejus.
 
@@ -3647,12 +3468,11 @@ Cum exarserit in brevi ira ejus, \* beati omnes, qui confidunt in eo.
 
 [Antiph.]{.rubric} Tu es gloria mea, \* <!-- pdf 1817 = p. lvi -->[]{#pg-lvi} tu es susceptor meus Domine: tu exaltans caput meum, et exaudisti me de monte sancto tuo.
 
-::: center
-[]{#commune-conf-pont-psalmus-3}[Psalmus 3.]{.rubric}
-
+::: heading
+[]{#commune-conf-pont-psalmus-3}[Psalmus 3.]{.psalm}
 :::
 
-[D]{.lettrine}OMINE, quid multiplicati sunt qui tribulant me? \* multi insurgunt adversum me.
+[D]{.lettrine}[omine]{.smallcaps}, quid multiplicati sunt qui tribulant me? \* multi insurgunt adversum me.
 
 Multi dicunt animæ meæ: \* Non est salus ipsi in Deo ejus.
 
@@ -3675,57 +3495,52 @@ Domini est salus: \* et super populum tuum benedictio tua.
 
 Pater noster. [Absolutio.]{.rubric} Exaudi, Domine. ℣. Jube, domne. [Benedictio.]{.rubric} Benedictione perpetua.
 
-::: center
-[]{#commune-confessoris-pontificis-i-nocturno}De Epistola prima beati Pauli Apostoli ad Timotheum.
+::: heading
+[]{#commune-confessoris-pontificis-i-nocturno}[De Epistola prima beati Pauli Apostoli ad Timotheum.]{.source}
 
-[Lectio i.]{.rubric} [Cap. 3.]{.rubric}
-
+[Lectio i.]{.lesson} [Cap. 3.]{.citation}
 :::
 
-[F]{.lettrine}IDELIS sermo: Si quis Episcopatum desiderat, bonum opus desiderat. Oportet ergo Episcopum irreprehensibilem esse, unius uxoris virum, sobrium, prudentem, ornatum, pudicum, hospitalem, doctorem, non vinolentum, non percussorem, sed modestum: non litigiosum, non cupidum, sed suæ domui bene præpositum; filios habentem subditos cum omni castitate. Si quis autem domui suæ præesse nescit, quomodo Ecclesiæ Dei diligentiam habebit? Non neophytum, ne in superbiam elatus, in judicium íncidat diaboli. Oportet autem illum et testimonium habere bonum ab iis, qui foris sunt, ut non in opprobrium íncidat, et in laqueum diaboli.
+[F]{.lettrine}[idelis]{.smallcaps} sermo: Si quis Episcopatum desiderat, bonum opus desiderat. Oportet ergo Episcopum irreprehensibilem esse, unius uxoris virum, sobrium, prudentem, ornatum, pudicum, hospitalem, doctorem, non vinolentum, non percussorem, sed modestum: non litigiosum, non cupidum, sed suæ domui bene præpositum; filios habentem subditos cum omni castitate. Si quis autem domui suæ præesse nescit, quomodo Ecclesiæ Dei diligentiam habebit? Non neophytum, ne in superbiam elatus, in judicium íncidat diaboli. Oportet autem illum et testimonium habere bonum ab iis, qui foris sunt, ut non in opprobrium íncidat, et in laqueum diaboli.
 
 []{#commune-confessoris-pontificis-r1}℟. Euge, serve bone et fidelis, quia in pauca fuisti fidelis, supra multa te constituam: \* Intra in gaudium Domini tui. \
 ℣. Domine, quinque talenta tradidisti mihi, ecce alia quinque superlucratus sum. Intra.
 
 [Benedictio.]{.rubric} Unigenitus Dei Filius.
 
-::: center
-De Epistola ad Titum.
+::: heading
+[De Epistola ad Titum.]{.source}
 
-[Lectio ii.]{.rubric} [Cap. 1. b]{.rubric}<!-- letter faint in scan -->
-
+[Lectio ii.]{.lesson} [Cap. 1. b]{.citation} <!-- letter faint in scan -->
 :::
 
-[O]{.lettrine}PORTET enim Episcopum sine crimine esse, sicut Dei dispensatorem: non superbum, non iracundum, non vinolentum, non percussorem, non turpis lucri cupidum; sed hospitalem, benignum, sobrium, justum, sanctum, continentem, amplectentem eum, qui secundum doctrinam est, fidelem sermonem: ut potens sit exhortari in doctrina sana, et eos qui contradicunt arguere. Sunt enim multi etiam inobedientes, vaniloqui, et seductores: maxime qui de circumcisione sunt, quos oportet redargui: qui universas domos subvertunt, docentes quæ non oportet, turpis lucri gratia.
+[O]{.lettrine}[portet]{.smallcaps} enim Episcopum sine crimine esse, sicut Dei dispensatorem: non superbum, non iracundum, non vinolentum, non percussorem, non turpis lucri cupidum; sed hospitalem, benignum, sobrium, justum, sanctum, continentem, amplectentem eum, qui secundum doctrinam est, fidelem sermonem: ut potens sit exhortari in doctrina sana, et eos qui contradicunt arguere. Sunt enim multi etiam inobedientes, vaniloqui, et seductores: maxime qui de circumcisione sunt, quos oportet redargui: qui universas domos subvertunt, docentes quæ non oportet, turpis lucri gratia.
 
 []{#commune-confessoris-pontificis-r2}℟. Ecce sacerdos magnus, qui in diebus suis placuit Deo: \* <!-- pdf 1818 = p. lvii -->[]{#pg-lvii} Ideo jurejurando fecit illum Dominus crescere in plebem suam. \
 ℣. Benedictionem omnium gentium dedit illi, et testamentum suum confirmavit super caput ejus. Ideo.
 
 [Benedictio.]{.rubric} Spiritus sancti gratia.
 
-::: center
-[Lectio iii.]{.rubric} [Cap 2.]{.rubric}<!-- stop not visible in scan -->
-
+::: heading
+[Lectio iii.]{.lesson} [Cap 2.]{.citation} <!-- stop not visible in scan -->
 :::
 
-[T]{.lettrine}U autem lóquere quæ decent sanam doctrinam: Senes ut sobrii sint, pudici, prudentes: sani in fide, in dilectione, in patientia: anus similiter in habitu sancto, non criminatrices, non multo vino servientes, bene docentes: ut prudentiam doceant adolescentulas, ut viros suos ament, filios suos diligant, prudentes, castas, sobrias, domus curam habentes, benignas, subditas viris suis, ut non blasphemetur verbum Dei. Juvenes similiter hortare ut sobrii sint. In omnibus teipsum præbe exemplum bonorum operum, in doctrina, in integritate, in gravitate, verbum sanum, irreprehensibile, ut is qui ex adverso est, vereatur, nihil habens malum dicere de nobis.
+[T]{.lettrine}[u]{.smallcaps} autem lóquere quæ decent sanam doctrinam: Senes ut sobrii sint, pudici, prudentes: sani in fide, in dilectione, in patientia: anus similiter in habitu sancto, non criminatrices, non multo vino servientes, bene docentes: ut prudentiam doceant adolescentulas, ut viros suos ament, filios suos diligant, prudentes, castas, sobrias, domus curam habentes, benignas, subditas viris suis, ut non blasphemetur verbum Dei. Juvenes similiter hortare ut sobrii sint. In omnibus teipsum præbe exemplum bonorum operum, in doctrina, in integritate, in gravitate, verbum sanum, irreprehensibile, ut is qui ex adverso est, vereatur, nihil habens malum dicere de nobis.
 
 []{#commune-confessoris-pontificis-r3}℟. Juravit Dominus; et non pœnitebit eum: \* Tu es sacerdos in æternum secundum ordinem Melchisedech.<!-- asterisk not visible in scan --> \
 ℣. Dixit Dominus Domino meo: Sede a dextris meis. Tu. Gloria Patri. Tu.
 
-::: center
-[]{#commune-confessoris-pontificis-ii-nocturno}[In secundo Nocturno.]{.rubric}
-
+::: heading
+[]{#commune-confessoris-pontificis-ii-nocturno}[In secundo Nocturno.]{.nocturn}
 :::
 
 [Antiph.]{.rubric} Invocantem exaudivit \* Dominus sanctum suum, Dominus exaudivit eum, et constituit eum in pace.
 
-::: center
-[]{#commune-conf-pont-psalmus-4}[Psalmus 4.]{.rubric}
-
+::: heading
+[]{#commune-conf-pont-psalmus-4}[Psalmus 4.]{.psalm}
 :::
 
-[C]{.lettrine}UM invocarem exaudivit me Deus justitiæ meæ: \* in tribulatione dilatasti mihi.
+[C]{.lettrine}[um]{.smallcaps} invocarem exaudivit me Deus justitiæ meæ: \* in tribulatione dilatasti mihi.
 
 Miserere mei, \* et exaudi orationem meam.
 
@@ -3749,12 +3564,11 @@ Quoniam tu, Domine, singulariter in spe \* constituisti me.
 
 [Antiph.]{.rubric} Lætentur omnes, \* qui sperant in te, Domine: quoniam tu benedixisti justo, scuto bonæ voluntatis tuæ coronasti eum.
 
-::: center
-[]{#commune-conf-pont-psalmus-5}[Psalmus 5.]{.rubric}
-
+::: heading
+[]{#commune-conf-pont-psalmus-5}[Psalmus 5.]{.psalm}
 :::
 
-[V]{.lettrine}ERBA mea auribus percipe, Domine, \* intellige clamorem meum.
+[V]{.lettrine}[erba]{.smallcaps} mea auribus percipe, Domine, \* intellige clamorem meum.
 
 Intende voci orationis meæ: \* Rex meus, et Deus meus.
 
@@ -3788,12 +3602,11 @@ Domine, ut scuto bonæ voluntatis tuæ \* coronasti nos.
 
 [Antiph.]{.rubric} Domine Dominus noster, \* quam admirabile est nomen tuum in universa terra! quia gloria, et honore coronasti sanctum tuum, et constituisti eum super opera manuum tuarum.
 
-::: center
-[]{#commune-conf-pont-psalmus-8}[Psalmus 8.]{.rubric}
-
+::: heading
+[]{#commune-conf-pont-psalmus-8}[Psalmus 8.]{.psalm}
 :::
 
-[D]{.lettrine}OMINE Dominus noster, \* quam admirabile est nomen tuum in universa terra!
+[D]{.lettrine}[omine]{.smallcaps} Dominus noster, \* quam admirabile est nomen tuum in universa terra!
 
 Quoniam elevata est magnificentia tua \* super cœlos.
 
@@ -3818,16 +3631,15 @@ Domine Dominus noster, \* quam admirabile est nomen tuum in universa terra!
 
 Pater noster. [Absolutio.]{.rubric} Ipsius pietas. ℣. Jube, domne. [Benedictio.]{.rubric} Deus Pater omnipotens.
 
-::: center
-[]{#commune-confessoris-pontificis-ii-nocturno-lectiones}Sermo S. Maximi Episcopi.
+::: heading
+[]{#commune-confessoris-pontificis-ii-nocturno-lectiones}[Sermo S. Maximi Episcopi.]{.source}
 
-[Lectio iv.]{.rubric}
+[Lectio iv.]{.lesson}
 
-[Hom. 59., quæ est 2. de S. Eusebio Vercellensi.]{.rubric}
-
+[Hom. 59., quæ est 2. de S. Eusebio Vercellensi.]{.citation}
 :::
 
-[A]{.lettrine}D sancti, ac beatissimi Patris nostri N. cujus hodie festa celebramus, laudes addidisse, aliquid decerpsisse est: siquidem virtutum ejus gratia non sermonibus exponenda est, sed operibus comprobanda.
+[A]{.lettrine}[d]{.smallcaps} sancti, ac beatissimi Patris nostri N. cujus hodie festa celebramus, laudes addidisse, aliquid decerpsisse est: siquidem virtutum ejus gratia non sermonibus exponenda est, sed operibus comprobanda.
 
 <!-- pdf 1820 = p. lix -->
 []{#pg-lix}Cum enim dicat Scriptura: Gloria patris est filius sapiens! quantæ hujus sunt gloriæ, qui tantorum filiorum sapientia, et devotione lætatur? In Christo enim Jesu per Evangelium ipse nos genuit.
@@ -3837,41 +3649,37 @@ Pater noster. [Absolutio.]{.rubric} Ipsius pietas. ℣. Jube, domne. [Benedictio
 
 [Benedictio.]{.rubric} Christus perpetuæ.
 
-::: center
-[Lectio v.]{.rubric}
-
+::: heading
+[Lectio v.]{.lesson}
 :::
 
-[Q]{.lettrine}UIDQUID igitur in hac sancta plebe potest esse virtutis et gratia, de hoc, quasi quodam fonte lucidíssimo, omnium rivulorum puritas émanavit. Etenim quia castitatis pollebat vigore, quia abstinentiæ gloriabatur angustiis, quia blandimentis erat præditus lenitatis, omnium civium in Deum provocavit affectum, quia Pontificis administratione fulgebat, plures e discipulis relíquit sui sacerdotii successores.
+[Q]{.lettrine}[uidquid]{.smallcaps} igitur in hac sancta plebe potest esse virtutis et gratia, de hoc, quasi quodam fonte lucidíssimo, omnium rivulorum puritas émanavit. Etenim quia castitatis pollebat vigore, quia abstinentiæ gloriabatur angustiis, quia blandimentis erat præditus lenitatis, omnium civium in Deum provocavit affectum, quia Pontificis administratione fulgebat, plures e discipulis relíquit sui sacerdotii successores.
 
 []{#commune-confessoris-pontificis-r5}℟. Posui adjutorium super potentem, et exaltavi electum de plebe mea: \* Manus enim mea auxiliabitur ei. \
 ℣. Inveni David servum meum, oleo sancto meo unxi eum. Manus.
 
 [Benedictio.]{.rubric} Ignem sui amoris.
 
-::: center
-[Lectio vi.]{.rubric}
-
+::: heading
+[Lectio vi.]{.lesson}
 :::
 
-[B]{.lettrine}ENE, et congrue in hac die quam nobis beati Patris nostri N. ad paradisum transitus exultabilem reddit, præsentis Psalmi versiculum decantavimus: In memoria æterna erit justus. Digne enim in memoriam vertitur hominum, qui ad gaudium transiit Angelorum. Dicit sermo divinus: Ne laudes hominem in vita sua: tamquam si diceret: Lauda post vitam, magnifica post consummationem. Duplici enim ex causa utilius est hominum magis memoriæ laudem dare quam vitæ: ut illo potissimum tempore merita sanctitatis extollas, quando nec laudantem adulatio moveat, nec laudatum téntet elatio.
+[B]{.lettrine}[ene]{.smallcaps}, et congrue in hac die quam nobis beati Patris nostri N. ad paradisum transitus exultabilem reddit, præsentis Psalmi versiculum decantavimus: In memoria æterna erit justus. Digne enim in memoriam vertitur hominum, qui ad gaudium transiit Angelorum. Dicit sermo divinus: Ne laudes hominem in vita sua: tamquam si diceret: Lauda post vitam, magnifica post consummationem. Duplici enim ex causa utilius est hominum magis memoriæ laudem dare quam vitæ: ut illo potissimum tempore merita sanctitatis extollas, quando nec laudantem adulatio moveat, nec laudatum téntet elatio.
 
 []{#commune-confessoris-pontificis-r6}℟. Iste est, qui ante Deum magnas virtutes operatus est, et omnis terra doctrina ejus repleta est: \* Ipse intercedat pro peccatis omnium populorum. \
 ℣. Iste est, qui contempsit vitam mundi, et pervénit ad cœlestia regna. Ipse. Gloria Patri. Ipse.
 
-::: center
-[]{#commune-confessoris-pontificis-iii-nocturno-psalmi}[In tertio Nocturno.]{.rubric}
-
+::: heading
+[]{#commune-confessoris-pontificis-iii-nocturno-psalmi}[In tertio Nocturno.]{.nocturn}
 :::
 
 [Antiph.]{.rubric} Domine, iste Sanctus \* habitabit in tabernaculo tuo, operatus est justitiam, requiescet in monte sancto tuo.
 
-::: center
-[]{#commune-conf-pont-psalmus-14}[Psalmus 14.]{.rubric}
-
+::: heading
+[]{#commune-conf-pont-psalmus-14}[Psalmus 14.]{.psalm}
 :::
 
-[D]{.lettrine}OMINE, quis habitabit in tabernaculo tuo? \* aut quis requiescet in monte sancto tuo?
+[D]{.lettrine}[omine]{.smallcaps}, quis habitabit in tabernaculo tuo? \* aut quis requiescet in monte sancto tuo?
 
 Qui ingreditur sine macula, \* et operatur justitiam.
 
@@ -3889,12 +3697,11 @@ Qui facit hæc, \* non movebitur in æternum.
 
 [Antiph.]{.rubric} Vitam petiit \* a te, et tribuisti ei, Domine: gloriam et magnum decorem imposuisti super eum: posuisti in capite ejus coronam de lapide pretioso.
 
-::: center
-[]{#commune-conf-pont-psalmus-20}[Psalmus 20.]{.rubric}
-
+::: heading
+[]{#commune-conf-pont-psalmus-20}[Psalmus 20.]{.psalm}
 :::
 
-[D]{.lettrine}OMINE, in virtute tua lætabitur rex: \* et super salutare tuum exultabit vehementer.
+[D]{.lettrine}[omine]{.smallcaps}, in virtute tua lætabitur rex: \* et super salutare tuum exultabit vehementer.
 
 Desiderium cordis ejus tribuisti ei: \* et voluntate labiorum ejus non fraudasti eum.
 
@@ -3924,12 +3731,11 @@ Exaltare, Domine, in virtute tua: \* cantabimus, et psallemus virtutes tuas.
 
 [Antiph.]{.rubric} Hic accipiet \* benedictionem a Domino, et misericordiam a Deo salutari suo: quia hæc est generatio quærentium Dominum.
 
-::: center
-[]{#commune-conf-pont-psalmus-23}[Psalmus 23.]{.rubric}
-
+::: heading
+[]{#commune-conf-pont-psalmus-23}[Psalmus 23.]{.psalm}
 :::
 
-[D]{.lettrine}OMINI est terra, et plenitudo ejus: \* orbis terrarum, et universi, qui habitant in eo.
+[D]{.lettrine}[omini]{.smallcaps} est terra, et plenitudo ejus: \* orbis terrarum, et universi, qui habitant in eo.
 
 Quia ipse super maria fundavit eum: \* et super flumina præparavit eum.
 
@@ -3956,55 +3762,50 @@ Quis est iste Rex gloriæ? \* Dominus virtutum ipse est Rex gloriæ.
 
 Pater noster. [Absolutio.]{.rubric} A vinculis. ℣. Jube, domne. [Benedictio.]{.rubric} Evangelica lectio.
 
-::: center
-[]{#commune-confessoris-pontificis-iii-nocturno}Lectio sancti Evang. secundum Matthæum.
+::: heading
+[]{#commune-confessoris-pontificis-iii-nocturno}[Lectio sancti Evang. secundum Matthæum.]{.source}
 
-[Lectio vii.]{.rubric} [Cap. 25.]{.rubric}
-
+[Lectio vii.]{.lesson} [Cap. 25.]{.citation}
 :::
 
-[I]{.lettrine}N illo tempore: Dixit Jesus discipulis suis parabolam hanc: Homo péregre proficiscens, vocavit servos suos, et tradidit illis bona sua. Et reliqua.
+[I]{.lettrine}[n]{.smallcaps} illo tempore: Dixit Jesus discipulis suis parabolam hanc: Homo péregre proficiscens, vocavit servos suos, et tradidit illis bona sua. Et reliqua.
 
-::: center
-Homilia sancti Gregorii Papæ.
+::: heading
+[Homilia sancti Gregorii Papæ.]{.source}
 
-[Homilia 9. in Evangelia.]{.rubric}
-
+[Homilia 9. in Evangelia.]{.citation}
 :::
 
-[L]{.lettrine}ECTIO sancti Evangelii, fratres charissimi, sollicite considerare nos admonet: ne nos, qui plus cæteris in hoc mundo accepisse aliquid cernimur, ab Auctore mundi gravius inde judicemur. Cum enim augentur dona, rationes etiam crescunt donorum. Tanto ergo esse humilior, atque ad serviendum Deo promptior quisque debet ex munere, quanto se obligatiorem esse conspicit in reddenda ratione. Ecce homo, qui péregre proficiscitur, servos suos vocat, eisque ad negotium talenta partítur. Post multum vero temporis positurus rationem revertitur. Bene operantes pro apportato lucro remunerat, servum vero a bono opere torpentem damnat.
+[L]{.lettrine}[ectio]{.smallcaps} sancti Evangelii, fratres charissimi, sollicite considerare nos admonet: ne nos, qui plus cæteris in hoc mundo accepisse aliquid cernimur, ab Auctore mundi gravius inde judicemur. Cum enim augentur dona, rationes etiam crescunt donorum. Tanto ergo esse humilior, atque ad serviendum Deo promptior quisque debet ex munere, quanto se obligatiorem esse conspicit in reddenda ratione. Ecce homo, qui péregre proficiscitur, servos suos vocat, eisque ad negotium talenta partítur. Post multum vero temporis positurus rationem revertitur. Bene operantes pro apportato lucro remunerat, servum vero a bono opere torpentem damnat.
 
 []{#commune-confessoris-pontificis-r7}℟. Amavit eum Dominus, et ornavit eum: stolam gloriæ induit eum, \* Et ad portas paradisi coronavit eum. \
 ℣. Induit eum Dominus lorícam fidei, et ornavit eum. Et.
 
 [Benedictio.]{.rubric} Cujus festum colimus.
 
-::: center
-[Lectio viii.]{.rubric}
-
+::: heading
+[Lectio viii.]{.lesson}
 :::
 
-[Q]{.lettrine}UIS itaque iste homo est, qui péregre proficiscitur, nisi Redemptor noster, qui in ea carne, quam assumpserat, abiit in cœlum? Carnis enim locus proprius terra est, quæ quasi ad peregrina ducitur, dum per Redemptorem nostrum in cœlo collocatur. Sed homo iste péregre proficiscens servis suis bona sua tradidit, quia fidelibus suis spiritualia dona concessit. Et uni quidem quinque talenta, alii duo, alii vero commisit unum. Quinque etenim sunt corporis sensus: videlicet, visus, auditus, gustus, odoratus, et tactus. Quinque ergo talentis, donum quinque sensuum, id est exteriorum scientia exprimitur. Duobus vero, intellectus, et operatio designatur. Unius autem talenti nomine, intellectus tantummodo designatur.
+[Q]{.lettrine}[uis]{.smallcaps} itaque iste homo est, qui péregre proficiscitur, nisi Redemptor noster, qui in ea carne, quam assumpserat, abiit in cœlum? Carnis enim locus proprius terra est, quæ quasi ad peregrina ducitur, dum per Redemptorem nostrum in cœlo collocatur. Sed homo iste péregre proficiscens servis suis bona sua tradidit, quia fidelibus suis spiritualia dona concessit. Et uni quidem quinque talenta, alii duo, alii vero commisit unum. Quinque etenim sunt corporis sensus: videlicet, visus, auditus, gustus, odoratus, et tactus. Quinque ergo talentis, donum quinque sensuum, id est exteriorum scientia exprimitur. Duobus vero, intellectus, et operatio designatur. Unius autem talenti nomine, intellectus tantummodo designatur.
 
 []{#commune-confessoris-pontificis-r8}℟. Sint lumbi vestri præcincti, et lucernæ ardentes in manibus vestris: \* Et vos similes hominibus expectantibus dominum suum, quando revertatur a nuptiis. \
 ℣. Vigilate ergo, quia nescitis qua hora Dominus vester venturus sit. Et. Gloria Patri. Et.
 
 [Benedictio.]{.rubric} Ad societatem.
 
-::: center
-[]{#commune-confessoris-pontificis-lectio-ix}[Lectio ix.]{.rubric}
-
+::: heading
+[]{#commune-confessoris-pontificis-lectio-ix}[Lectio ix.]{.lesson}
 :::
 
-[S]{.lettrine}ED is, qui quinque talenta acceperat, alia quinque lucratus est: quia sunt nonnulli, qui etsi interna ac mystica penetrare nesciunt, pro intentione tamen supernæ patriæ docent recta quos possunt, de ipsis exterioribus, quæ acceperunt, duplum talentum portant, dumque se a carnis petulantia, et a terrenarum rerum ambitu, atque a visibilium voluptate custodiunt <!-- pdf 1823 = p. lxii -->[]{#pg-lxii} ab his etiam alios admonendo compescunt. Et sunt nonnulli, qui, quasi duobus talentis ditati, intellectum, atque operationem percipiunt, subtilia de internis intelligunt, mira in exterioribus operantur. Cumque et intelligendo et operando aliis prædicant, quasi duplicatum de negotio lucrum reportant.
+[S]{.lettrine}[ed]{.smallcaps} is, qui quinque talenta acceperat, alia quinque lucratus est: quia sunt nonnulli, qui etsi interna ac mystica penetrare nesciunt, pro intentione tamen supernæ patriæ docent recta quos possunt, de ipsis exterioribus, quæ acceperunt, duplum talentum portant, dumque se a carnis petulantia, et a terrenarum rerum ambitu, atque a visibilium voluptate custodiunt <!-- pdf 1823 = p. lxii -->[]{#pg-lxii} ab his etiam alios admonendo compescunt. Et sunt nonnulli, qui, quasi duobus talentis ditati, intellectum, atque operationem percipiunt, subtilia de internis intelligunt, mira in exterioribus operantur. Cumque et intelligendo et operando aliis prædicant, quasi duplicatum de negotio lucrum reportant.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-### AD LAUDES, {#commune-confessoris-pontificis-laudes}
+::: heading
+[AD LAUDES,]{#commune-confessoris-pontificis-laudes .hour}
 
-::: center
-[et per Horas, Antiph.]{.rubric}
-
+[et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
 1. Ecce sacerdos magnus. \* qui in diebus suis placuit Deo, et inventus est justus. [Psalm.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
@@ -4013,19 +3814,17 @@ Homilia sancti Gregorii Papæ.
 4. Sacerdotes Dei, \* benedicite Dominum, servi Domini hymnum dicite Deo, alleluja.
 5. Serve bone \* et fidelis, intra in gaudium Domini tui.
 
-::: center
-[]{#commune-confessoris-pontificis-capitulum}[Capitulum.]{.rubric} [Eccli. 44. c]{.rubric}<!-- stop not visible in scan -->
-
+::: heading
+[]{#commune-confessoris-pontificis-capitulum}[Capitulum.]{.capitulum} [Eccli. 44. c]{.citation} <!-- stop not visible in scan -->
 :::
 
-[E]{.lettrine}CCE sacerdos magnus, qui in diebus suis placuit Deo, et inventus est justus: et in tempore iracundiæ factus est reconciliatio.
+[E]{.lettrine}[cce]{.smallcaps} sacerdos magnus, qui in diebus suis placuit Deo, et inventus est justus: et in tempore iracundiæ factus est reconciliatio.
 
-::: center
-[Hymnus.]{.rubric}
-
+::: heading
+[Hymnus.]{.hymn}
 :::
 
-[]{#hymnus-jesu-redemptor-omnium-perpes-corona}[J]{.lettrine}ESU, Redemptor omnium, \
+[]{#hymnus-jesu-redemptor-omnium-perpes-corona}[J]{.lettrine}[esu]{.smallcaps}, Redemptor omnium, \
 Perpes corona Præsulum, \
 In hac die clementius \
 Indulgeas precantibus.
@@ -4054,30 +3853,26 @@ Amen.
 ℣. Justum deduxit Dominus per vias rectas. \
 ℟. Et ostendit illi regnum Dei.
 
-::: center
-[]{#commune-confessoris-pontificis-ad-benedictus}[Ad Benedictus, Antiph.]{.rubric}
-
+::: heading
+[]{#commune-confessoris-pontificis-ad-benedictus}[Ad Benedictus, Antiph.]{.antiphon}
 :::
 
 Euge, serve bone, \* et fidelis, quia in pauca fuisti fidelis, supra multa te constituam, dicit Dominus.
 
-::: center
-[]{#commune-confessoris-pontificis-oratio}[Oratio.]{.rubric}
-
+::: heading
+[]{#commune-confessoris-pontificis-oratio}[Oratio.]{.oration}
 :::
 
-[D]{.lettrine}A, quæsumus, omnipotens Deus: ut beati N., Confessoris tui atque Pontificis, veneranda solemnitas et devotionem nobis augeat et salutem. Per Dominum.
+[D]{.lettrine}[a]{.smallcaps}, quæsumus, omnipotens Deus: ut beati N., Confessoris tui atque Pontificis, veneranda solemnitas et devotionem nobis augeat et salutem. Per Dominum.
 
-::: center
-[]{#commune-confessoris-pontificis-oratio-exaudi}[Alia Oratio.]{.rubric}
-
+::: heading
+[]{#commune-confessoris-pontificis-oratio-exaudi}[Alia Oratio.]{.oration}
 :::
 
-[E]{.lettrine}XAUDI, quæsumus Domine, preces nostras, quas in beati N. Confessoris tui atque Pontificis, solemnitate deferimus: et qui tibi digne meruit famulari, ejus intercedentibus meritis, ab omnibus nos absolve peccatis. Per Dominum.
+[E]{.lettrine}[xaudi]{.smallcaps}, quæsumus Domine, preces nostras, quas in beati N. Confessoris tui atque Pontificis, solemnitate deferimus: et qui tibi digne meruit famulari, ejus intercedentibus meritis, ab omnibus nos absolve peccatis. Per Dominum.
 
-::: center
-[]{#commune-confessoris-pontificis-ad-tertiam}[Ad Tertiam, Antiph.]{.rubric}
-
+::: heading
+[]{#commune-confessoris-pontificis-ad-tertiam}[Ad Tertiam]{.hour}, [Antiph.]{.antiphon}
 :::
 
 Non est inventus.
@@ -4094,19 +3889,17 @@ Non est inventus.
 ℣. Elegit eum Dominus sacerdotem sibi, alleluja. \
 ℟. Ad sacrificandum <!-- pdf 1824 = p. lxiii -->[]{#pg-lxiii} ei hostiam laudis, alleluja.
 
-::: center
-[]{#commune-confessoris-pontificis-ad-sextam}[Ad Sextam, Antiph.]{.rubric}
-
+::: heading
+[]{#commune-confessoris-pontificis-ad-sextam}[Ad Sextam]{.hour}, [Antiph.]{.antiphon}
 :::
 
 Ideo jurejurando.
 
-::: center
-[Capitulum.]{.rubric} [Eccli. 44. c]{.rubric}<!-- stop not visible in scan -->
-
+::: heading
+[Capitulum.]{.capitulum} [Eccli. 44. c]{.citation} <!-- stop not visible in scan -->
 :::
 
-[N]{.lettrine}ON est inventus similis illi, qui conservaret legem Excelsi: ideo jurejurando fecit illum Dominus crescere in plebem suam.
+[N]{.lettrine}[on]{.smallcaps} est inventus similis illi, qui conservaret legem Excelsi: ideo jurejurando fecit illum Dominus crescere in plebem suam.
 
 ℟. [br.]{.rubric} Elegit eum Dominus \* Sacerdotem sibi. Elegit. ℣. Ad sacrificandum ei hostiam laudis. Sacerdotem. Gloria Patri. Elegit.
 
@@ -4118,19 +3911,17 @@ Ideo jurejurando.
 ℣. Tu es sacerdos in æternum, alleluja. \
 ℟. Secundum ordinem Melchisedech, alleluja.
 
-::: center
-[]{#commune-confessoris-pontificis-ad-nonam}[Ad Nonam, Antiph.]{.rubric}
-
+::: heading
+[]{#commune-confessoris-pontificis-ad-nonam}[Ad Nonam]{.hour}, [Antiph.]{.antiphon}
 :::
 
 Serve bone.
 
-::: center
-[Capitulum.]{.rubric} [Eccli. 45. c.]{.rubric}
-
+::: heading
+[Capitulum.]{.capitulum} [Eccli. 45. c.]{.citation}
 :::
 
-[F]{.lettrine}UNGI sacerdotio, et habere laudem in nomine ipsius, et offerre illi incensum dignum in odorem suavitatis.
+[F]{.lettrine}[ungi]{.smallcaps} sacerdotio, et habere laudem in nomine ipsius, et offerre illi incensum dignum in odorem suavitatis.
 
 ℟. [br.]{.rubric} Tu es sacerdos \* In æternum. Tu. ℣. Secundum ordinem Melchisedech. In. Gloria Patri. Tu.
 
@@ -4149,9 +3940,8 @@ Serve bone.
 ℣. Justum deduxit Dominus per vias rectas. \
 ℟. Et ostendit illi regnum Dei.
 
-::: center
-[]{#commune-confessoris-pontificis-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.rubric}
-
+::: heading
+[]{#commune-confessoris-pontificis-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.antiphon}
 :::
 
 Amavit eum Dominus, \* et ornavit eum: stolam gloriæ induit eum, et ad portas paradisi coronavit eum.
@@ -4160,149 +3950,138 @@ Amavit eum Dominus, \* et ornavit eum: stolam gloriæ induit eum, et ad portas p
 
 []{#commune-confessoris-pontificis-ad-magnificat-summi-pontificis}[Antiph.]{.rubric} Dum esset summus Pontifex, \* terrena non metuit, sed ad cœlestia regna gloriosus migravit.
 
-::: center
-[]{#commune-confessoris-pontificis-aliae-lectiones}[II.]{.rubric} ALIÆ LECTIONES\
-PRO PONTIF. ET CONFESSORE.
+::: heading
+[]{#commune-confessoris-pontificis-aliae-lectiones}[II.]{.title} [ALIÆ LECTIONES]{.title}
 
+[PRO PONTIF. ET CONFESSORE.]{.variant}
 :::
 
 [Si occurrat celebrari Festum plurium Pontificum et Confessorum Officium fit ut supra: sed in Oratione, et Sermone, quæ ponuntur in singulari, dicantur in plurali; et in j. Nocturno legantur sequentes Lectiones de Scriptura.]{.rubric}
 
-::: center
-[]{#commune-confessoris-pontificis-i-nocturno-ii}De libro Ecclesiastici.
+::: heading
+[]{#commune-confessoris-pontificis-i-nocturno-ii}[De libro Ecclesiastici.]{.source}
 
-[Lectio i.]{.rubric} [Cap. 44.]{.rubric}
-
+[Lectio i.]{.lesson} [Cap. 44.]{.citation}
 :::
 
-[L]{.lettrine}AUDEMUS viros gloriosos, et parentes nostros in generatione sua. Multam gloriam fecit Dominus magnificentia sua a sæculo. Dominantes in potestatibus suis, homines magni virtute, et prudentia sua præditi, nuntiantes in Prophetis dignitatem Prophetarum, et imperantes in præsenti populo, et virtute prudentiæ populis sanctissima verba. In peritia sua requirentes modos musicos, et narrantes carmina scripturarum.
+[L]{.lettrine}[audemus]{.smallcaps} viros gloriosos, et parentes nostros in generatione sua. Multam gloriam fecit Dominus magnificentia sua a sæculo. Dominantes in potestatibus suis, homines magni virtute, et prudentia sua præditi, nuntiantes in Prophetis dignitatem Prophetarum, et imperantes in præsenti populo, et virtute prudentiæ populis sanctissima verba. In peritia sua requirentes modos musicos, et narrantes carmina scripturarum.
 
 ℟. [Euge, serve bone. lvi.](#commune-confessoris-pontificis-r1)
 
-::: center
-[Lectio ii.]{.rubric}
-
+::: heading
+[Lectio ii.]{.lesson}
 :::
 
-[H]{.lettrine}OMINES divites in virtute, pulchritudinis studium habentes: pacificantes in domibus <!-- pdf 1825 = p. lxiv -->[]{#pg-lxiv} suis. Omnes isti in generationibus gentis suæ gloriam adepti sunt, et in diebus suis habentur in laudibus. Qui de illis nati sunt, reliquerunt nomen narrandi laudes eorum: et sunt quorum non est memoria: perierunt quasi qui non fuerint: et nati sunt, quasi non nati, et filii ipsorum cum ipsis.
+[H]{.lettrine}[omines]{.smallcaps} divites in virtute, pulchritudinis studium habentes: pacificantes in domibus <!-- pdf 1825 = p. lxiv -->[]{#pg-lxiv} suis. Omnes isti in generationibus gentis suæ gloriam adepti sunt, et in diebus suis habentur in laudibus. Qui de illis nati sunt, reliquerunt nomen narrandi laudes eorum: et sunt quorum non est memoria: perierunt quasi qui non fuerint: et nati sunt, quasi non nati, et filii ipsorum cum ipsis.
 
 ℟. [Ecce sacerdos magnus. lvi.](#commune-confessoris-pontificis-r2)
 
-::: center
-[Lectio iii.]{.rubric}
-
+::: heading
+[Lectio iii.]{.lesson}
 :::
 
-[S]{.lettrine}ED illi viri misericordiæ sunt, quorum pietates non defuerunt; cum semine eorum permanent bona, hæreditas sancta nepotes eorum, et in testamentis stetit semen eorum, et filii eorum propter illos usque in æternum manent: semen eorum et gloria eorum non derelinquetur. Corpora ipsorum in pace sepulta sunt, et nomen eorum vivit in generationem et generationem. Sapientiam ipsorum narrent populi, et laudem eorum nuntiet Ecclesia.
+[S]{.lettrine}[ed]{.smallcaps} illi viri misericordiæ sunt, quorum pietates non defuerunt; cum semine eorum permanent bona, hæreditas sancta nepotes eorum, et in testamentis stetit semen eorum, et filii eorum propter illos usque in æternum manent: semen eorum et gloria eorum non derelinquetur. Corpora ipsorum in pace sepulta sunt, et nomen eorum vivit in generationem et generationem. Sapientiam ipsorum narrent populi, et laudem eorum nuntiet Ecclesia.
 
 ℟. [Juravit Dominus. lvii.](#commune-confessoris-pontificis-r3)
 
-::: center
-[]{#commune-confessoris-pontificis-ii-nocturno-ii}[In secundo Nocturno.]{.rubric}
+::: heading
+[]{#commune-confessoris-pontificis-ii-nocturno-ii}[In secundo Nocturno.]{.nocturn}
 
-Sermo S. Maximi Episcopi.
+[Sermo S. Maximi Episcopi.]{.source}
 
-[Lectio iv.]{.rubric}
+[Lectio iv.]{.lesson}
 
-[Ex Hom. 59. de S. Eusebio 2.]{.rubric}
-
+[Ex Hom. 59. de S. Eusebio 2.]{.citation}
 :::
 
-[B]{.lettrine}EATI Patris N. merita jam in tuto posita securi magnificemus: qui gubernaculum fidei viriliter tenens, anchoram spei tranquilla jam in statione composuit, et plenam cœlestibus divitiis, et æternis mercibus navem optato in littore collocavit: qui contra omnes adversarios scutum timoris Dei tamdiu infatigabiliter tenuit, donec ad victoriam perveniret. Quid enim fuit totus vitæ illius cursus, nisi unus cum vigili hoste conflictus?
+[B]{.lettrine}[eati]{.smallcaps} Patris N. merita jam in tuto posita securi magnificemus: qui gubernaculum fidei viriliter tenens, anchoram spei tranquilla jam in statione composuit, et plenam cœlestibus divitiis, et æternis mercibus navem optato in littore collocavit: qui contra omnes adversarios scutum timoris Dei tamdiu infatigabiliter tenuit, donec ad victoriam perveniret. Quid enim fuit totus vitæ illius cursus, nisi unus cum vigili hoste conflictus?
 
 ℟. [Inveni David. lix.](#commune-confessoris-pontificis-r4)
 
-::: center
-[Lectio v.]{.rubric}
-
+::: heading
+[Lectio v.]{.lesson}
 :::
 
-[Q]{.lettrine}UANTIS hic cæcis a via veritatis errantibus, et de summa jam in profundum rupe pendentibus, amissum reddidit visum, et illum, quo Christus videretur, reparavit intuitum? Quantorum auribus surdis, et infidelitatis obturatione damnatis ad percipiendam vocem cœlestium mandatorum, pretiosum infudit auditum, ut vocanti Deo ad misericordiam respondérent per obedientiam? Quantos intrinsecus vulneratos, angelici oris arte et orationum, ab infirmitate curavit?
+[Q]{.lettrine}[uantis]{.smallcaps} hic cæcis a via veritatis errantibus, et de summa jam in profundum rupe pendentibus, amissum reddidit visum, et illum, quo Christus videretur, reparavit intuitum? Quantorum auribus surdis, et infidelitatis obturatione damnatis ad percipiendam vocem cœlestium mandatorum, pretiosum infudit auditum, ut vocanti Deo ad misericordiam respondérent per obedientiam? Quantos intrinsecus vulneratos, angelici oris arte et orationum, ab infirmitate curavit?
 
 ℟. [Posui adjutorium. lix.](#commune-confessoris-pontificis-r5)
 
-::: center
-[Lectio vi.]{.rubric}
-
+::: heading
+[Lectio vi.]{.lesson}
 :::
 
-[Q]{.lettrine}UANTOS per longam incuriam peccati labe resolutos, et quadam lepræ contagione perfusos, castigationibus et exhortationibus expiando, Deo in se operante, mundavit? Quantorum animas viventes in corpore jam defunctas, et delictorum mole óbrutas ac sepultas, ad emendationem tamquam ad lucem vocando, Deo resuscitavit; ut Domini sui admirandus imitator, jam mortuas Deo, e contrario mortificet vitali morte peccato?
+[Q]{.lettrine}[uantos]{.smallcaps} per longam incuriam peccati labe resolutos, et quadam lepræ contagione perfusos, castigationibus et exhortationibus expiando, Deo in se operante, mundavit? Quantorum animas viventes in corpore jam defunctas, et delictorum mole óbrutas ac sepultas, ad emendationem tamquam ad lucem vocando, Deo resuscitavit; ut Domini sui admirandus imitator, jam mortuas Deo, e contrario mortificet vitali morte peccato?
 
 ℟. [Iste est qui. lix.](#commune-confessoris-pontificis-r6)
 
-::: center
-[]{#commune-confessoris-pontificis-iii-nocturno-ii}[In tertio Nocturno.]{.rubric}
+::: heading
+[]{#commune-confessoris-pontificis-iii-nocturno-ii}[In tertio Nocturno.]{.nocturn}
 
-Lectio sancti Evangelii secundum Matthæum.
+[Lectio sancti Evangelii secundum Matthæum.]{.source}
 
-[Lectio vii.]{.rubric} [Cap. 24. d]{.rubric}<!-- stop not visible in scan -->
-
+[Lectio vii.]{.lesson} [Cap. 24. d]{.citation} <!-- stop not visible in scan -->
 :::
 
-[I]{.lettrine}N illo tempore: Dixit Jesus discipulis suis: Vigilate, quia nescitis qua hora Dominus vester venturus sit. Et reliqua.
+[I]{.lettrine}[n]{.smallcaps} illo tempore: Dixit Jesus discipulis suis: Vigilate, quia nescitis qua hora Dominus vester venturus sit. Et reliqua.
 
-::: center
-Homilia sancti Hilarii Episcopi.
+::: heading
+[Homilia sancti Hilarii Episcopi.]{.source}
 
-[Com. in Matth. c. 26 in fine.]{.rubric}
-
+[Com. in Matth. c. 26 in fine.]{.citation}
 :::
 
-[U]{.lettrine}T ignorantiam illam diei omnibus taciti, non sine utilis silentii ratione esse sciremus, vigilare nos Dominus <!-- pdf 1826 = p. lxv -->[]{#pg-lxv} propter adventum furis admonuit, et orationum assiduitate detentos, omnibus præceptorum suorum operibus inhærere. Furem enim esse ostendit zabulum, ad detrahenda ex nobis spolia pervigilem, et corporum nostrorum domibus insidiantem: ut ea incuriosis nobis, et somno deditis, consiliorum suorum, atque illecebrarum jaculis perfodiat. Paratos igitur esse nos convenit: quia diei ignoratio intentam sollicitudinem suspensæ expectationis exagitet.
+[U]{.lettrine}[t]{.smallcaps} ignorantiam illam diei omnibus taciti, non sine utilis silentii ratione esse sciremus, vigilare nos Dominus <!-- pdf 1826 = p. lxv -->[]{#pg-lxv} propter adventum furis admonuit, et orationum assiduitate detentos, omnibus præceptorum suorum operibus inhærere. Furem enim esse ostendit zabulum, ad detrahenda ex nobis spolia pervigilem, et corporum nostrorum domibus insidiantem: ut ea incuriosis nobis, et somno deditis, consiliorum suorum, atque illecebrarum jaculis perfodiat. Paratos igitur esse nos convenit: quia diei ignoratio intentam sollicitudinem suspensæ expectationis exagitet.
 
 ℟. [Amavit eum. lxi.](#commune-confessoris-pontificis-r7)
 
-::: center
-[Lectio viii.]{.rubric} [Cap. 27.]{.rubric}
-
+::: heading
+[Lectio viii.]{.lesson} [Cap. 27.]{.citation}
 :::
 
-[Q]{.lettrine}UISNAM est fidelis servus, et prudens; quem constituit Dominus super familiam suam? Quanquam in commune nos ad indefessam vigilantiæ curam adhortetur: specialem tamen populi principibus, id est, Episcopis, in expectatione, adventuque suo sollicitudinem mandat. Hunc enim servum fidelem, atque prudentem, præpositum familiæ significat, commoda atque utilitates commissi sibi populi curantem. Qui si dicto audiens, et præceptis obediens erit, id est, si doctrinæ opportunitate et veritate infirma confirmet, disrupta consolidet, depravata convertat, et verbum vitæ in æternitatis cibum alendæ familiæ dispendat, atque hæc agens, hisque ímmorans deprehendatur: gloriam a Domino tamquam dispensator fidelis, et villicus. utilis<!-- sic --> consequetur, et super omnia bona constituetur; id est, in Dei gloria collocabitur, quia nihil sit ultra, quod melius sit.
+[Q]{.lettrine}[uisnam]{.smallcaps} est fidelis servus, et prudens; quem constituit Dominus super familiam suam? Quanquam in commune nos ad indefessam vigilantiæ curam adhortetur: specialem tamen populi principibus, id est, Episcopis, in expectatione, adventuque suo sollicitudinem mandat. Hunc enim servum fidelem, atque prudentem, præpositum familiæ significat, commoda atque utilitates commissi sibi populi curantem. Qui si dicto audiens, et præceptis obediens erit, id est, si doctrinæ opportunitate et veritate infirma confirmet, disrupta consolidet, depravata convertat, et verbum vitæ in æternitatis cibum alendæ familiæ dispendat, atque hæc agens, hisque ímmorans deprehendatur: gloriam a Domino tamquam dispensator fidelis, et villicus. utilis<!-- sic --> consequetur, et super omnia bona constituetur; id est, in Dei gloria collocabitur, quia nihil sit ultra, quod melius sit.
 
 ℟. [Sint lumbi. lxi.](#commune-confessoris-pontificis-r8)
 
-::: center
-[]{#commune-confessoris-pontificis-lectio-ix-ii}[Lectio ix.]{.rubric}
-
+::: heading
+[]{#commune-confessoris-pontificis-lectio-ix-ii}[Lectio ix.]{.lesson}
 :::
 
-[Q]{.lettrine}UOD si contuens longam Dei patientiam, quæ in profectum humanæ salutis extenditur, adversum conservos insolescet, et sæculi malis vitiisque se tradet, præsentium tantum curam in cultu ventris exercens: desperata die Dominus adveniet, eumque a bonis, quæ spoponderat, dividet, portionemque ejus cum hypocritis in pœnæ æternitate constituet; quia adventum desperaverit, quia mandatis non obtemperaverit, quia præsentibus studuerit, quia vita gentium vixerit, quia desperatione judicii commissam sibi familiam fame, siti, cæde vexaverit.
+[Q]{.lettrine}[uod]{.smallcaps} si contuens longam Dei patientiam, quæ in profectum humanæ salutis extenditur, adversum conservos insolescet, et sæculi malis vitiisque se tradet, præsentium tantum curam in cultu ventris exercens: desperata die Dominus adveniet, eumque a bonis, quæ spoponderat, dividet, portionemque ejus cum hypocritis in pœnæ æternitate constituet; quia adventum desperaverit, quia mandatis non obtemperaverit, quia præsentibus studuerit, quia vita gentium vixerit, quia desperatione judicii commissam sibi familiam fame, siti, cæde vexaverit.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-## PRO DOCTORIBUS {#commune-doctorum}
+::: heading
+[PRO DOCTORIBUS]{#commune-doctorum .variant}
+:::
 
 []{#commune-doctorum-ad-magnificat}[Ad Magnificat in utrisque Vesperis, Antiph.]{.rubric} O Doctor optime, \* Ecclesiæ sanctæ lumen beate N., divinæ legis amator, deprecare pro nobis Filium Dei.
 
-::: center
-[]{#commune-doctorum-oratio}[Oratio.]{.rubric}
-
+::: heading
+[]{#commune-doctorum-oratio}[Oratio.]{.oration}
 :::
 
-[D]{.lettrine}EUS, qui populo tuo æternæ salutis beatum N. ministrum tribuisti: præsta, quæsumus; ut, quem Doctorem vitæ habuimus in terris, intercessorem habere mereamur in cœlis. Per Dominum.
+[D]{.lettrine}[eus]{.smallcaps}, qui populo tuo æternæ salutis beatum N. ministrum tribuisti: præsta, quæsumus; ut, quem Doctorem vitæ habuimus in terris, intercessorem habere mereamur in cœlis. Per Dominum.
 
 [Lectiones sequentes leguntur in Festis Doctorum: Officium autem in illis fit<!-- partly illegible in scan --> de Confessoribus Pontificibus, vel non Pontificibus pro qualitate Festi.]{.rubric}
 
-::: center
-[]{#commune-doctorum-i-nocturno}[In primo Nocturno.]{.rubric}
+::: heading
+[]{#commune-doctorum-i-nocturno}[In primo Nocturno.]{.nocturn}
 
-De libro Ecclesiastici.
+[De libro Ecclesiastici.]{.source}
 
-[Lectio i.]{.rubric} [Cap. 39]{.rubric}<!-- stop not visible in scan -->
-
+[Lectio i.]{.lesson} [Cap. 39]{.citation} <!-- stop not visible in scan -->
 :::
 
-[S]{.lettrine}APIENTIAM omnium antiquorum exquiret sapiens, et in Prophetis vacabit. Narrationem virorum nominatorum conservabit, et in versutias parabolarum simul introibit. Occulta <!-- pdf 1827 = p. lxvi -->[]{#pg-lxvi} proverbiorum exquiret et in absconditis parabolarum conversabitur. In medio magnatorum ministrabit, et in conspectu præsidis apparebit. In terram alienigenarum gentium pertransiet: bona enim, et mala in hominibus tentabit.
+[S]{.lettrine}[apientiam]{.smallcaps} omnium antiquorum exquiret sapiens, et in Prophetis vacabit. Narrationem virorum nominatorum conservabit, et in versutias parabolarum simul introibit. Occulta <!-- pdf 1827 = p. lxvi -->[]{#pg-lxvi} proverbiorum exquiret et in absconditis parabolarum conversabitur. In medio magnatorum ministrabit, et in conspectu præsidis apparebit. In terram alienigenarum gentium pertransiet: bona enim, et mala in hominibus tentabit.
 
 []{#commune-doctorum-r1}℟. Euge, serve bone, et fidelis, quia in pauca fuisti fidelis, supra multa te constituam: \* Intra in gaudium Domini tui. \
 ℣. Domine, quinque talenta tradidisti mihi, ecce alia quinque superlucratus sum. Intra.
 
-::: center
-[Lectio ii.]{.rubric}
-
+::: heading
+[Lectio ii.]{.lesson}
 :::
 
-[C]{.lettrine}OR suum tradet ad vigilandum diluculo ad Dominum, qui fecit illum, et in conspectu Altissimi deprecabitur. Aperiet os suum in oratione, et pro delictis suis deprecabitur. Si enim Dominus magnus voluerit, spiritu intelligentiæ replebit illum: et ipse tamquam imbres mittet eloquia sapientiæ suæ, et in oratione confitebitur Domino: et ipse diriget consilium ejus, et disciplinam, et in absconditis suis consiliabitur.
+[C]{.lettrine}[or]{.smallcaps} suum tradet ad vigilandum diluculo ad Dominum, qui fecit illum, et in conspectu Altissimi deprecabitur. Aperiet os suum in oratione, et pro delictis suis deprecabitur. Si enim Dominus magnus voluerit, spiritu intelligentiæ replebit illum: et ipse tamquam imbres mittet eloquia sapientiæ suæ, et in oratione confitebitur Domino: et ipse diriget consilium ejus, et disciplinam, et in absconditis suis consiliabitur.
 
 []{#commune-doctorum-r2}[Pro Doctore Pontifice,]{.rubric} ℟. Ecce sacerdos magnus, qui in diebus suis placuit Deo: \* Ideo jurejurando fecit illum Dominus crescere in plebem suam. \
 ℣. Benedictionem omnium gentium dedit illi, et testamentum suum confirmavit super caput ejus. Ideo.
@@ -4310,12 +4089,11 @@ De libro Ecclesiastici.
 [Pro Doctore non Pontifice,]{.rubric} ℟. Justus germinabit sicut lilium: \* Et florebit in æternum ante Dominum. \
 ℣. Plantatus in domo Domini, in atriis domus Dei nostri. Et.
 
-::: center
-[Lectio iii.]{.rubric}
-
+::: heading
+[Lectio iii.]{.lesson}
 :::
 
-[I]{.lettrine}PSE palam faciet disciplinam doctrinæ suæ, et in lege testamenti Domini gloriabitur. Collaudabunt multi sapientiam ejus, et usque in sæculum non delebitur. Non recedet memoria ejus, et nomen ejus requiretur a generatione in generationem. Sapientiam ejus enarrabunt gentes, et laudem ejus enuntiabit Ecclesia.
+[I]{.lettrine}[pse]{.smallcaps} palam faciet disciplinam doctrinæ suæ, et in lege testamenti Domini gloriabitur. Collaudabunt multi sapientiam ejus, et usque in sæculum non delebitur. Non recedet memoria ejus, et nomen ejus requiretur a generatione in generationem. Sapientiam ejus enarrabunt gentes, et laudem ejus enuntiabit Ecclesia.
 
 []{#commune-doctorum-r3}[Pro Doctore Pontifice.]{.rubric} ℟. Juravit Dominus, et non pœnitebit eum: \* Tu es sacerdos in æternum secundum ordinem Melchisedech. \
 ℣. Dixit Dominus Domino meo: Sede a dextris meis. Tu. Gloria Patri. Tu.
@@ -4323,16 +4101,15 @@ De libro Ecclesiastici.
 [Pro Doctore non Pontifice,]{.rubric} ℟. Iste cognovit justitiam, et vidit mirabilia magna, et exoravit Altissimus: \* Et inventus est in numero sanctorum. \
 ℣. Iste est qui contempsit vitam mundi et pervenit ad cœlestia regna. Et. Gloria Patri. Et.
 
-::: center
-[]{#commune-doctorum-ii-nocturno}[In secundo Nocturno.]{.rubric}
+::: heading
+[]{#commune-doctorum-ii-nocturno}[In secundo Nocturno.]{.nocturn}
 
-Ex libro Moralium s. Gregorii Papæ.
+[Ex libro Moralium s. Gregorii Papæ.]{.source}
 
-[Lectio iv.]{.rubric} [Lib. 9. cap. 6.]{.rubric}
-
+[Lectio iv.]{.lesson} [Lib. 9. cap. 6.]{.citation}
 :::
 
-[Q]{.lettrine}UI post Oríonas Hyadum nomine, nisi Doctores sanctae Ecclesiæ designantur? Qui, subductis Martyribus, eo jam tempore ad mundi notitiam venerunt, quo fides clarius elúcet: et repressa infidelitatis hieme, altius per corda fidelium sol veritatis calet. Qui remota tempestate persecutionis, expletis longis noctibus infidelitatis, tunc sanctæ Ecclesiæ orti sunt, cum ei jam per credulitatis vernum lucidior annus aperítur.
+[Q]{.lettrine}[ui]{.smallcaps} post Oríonas Hyadum nomine, nisi Doctores sanctae Ecclesiæ designantur? Qui, subductis Martyribus, eo jam tempore ad mundi notitiam venerunt, quo fides clarius elúcet: et repressa infidelitatis hieme, altius per corda fidelium sol veritatis calet. Qui remota tempestate persecutionis, expletis longis noctibus infidelitatis, tunc sanctæ Ecclesiæ orti sunt, cum ei jam per credulitatis vernum lucidior annus aperítur.
 
 []{#commune-doctorum-r4}[Pro Doctore Pontifice,]{.rubric} ℟. Inveni David servum meum, oleo sancto meo unxi eum: \* Manus enim mea auxiliabitur ei. \
 ℣. Nihil proficiet inimicus in eo, et filius iniquitatis non nocebit ei. Manus.
@@ -4341,12 +4118,11 @@ Ex libro Moralium s. Gregorii Papæ.
 []{#pg-lxvii}[Pro Doctore non Pontifice.]{.rubric} ℟. Honestum fecit illum Dominus, et custodivit eum ab inimicis, et a seductoribus tutavit illum: \* Et dedit illi claritatem æternam. \
 ℣. Justum deduxit Dominus per vias rectas, et ostendit illi regnum Dei. Et.
 
-::: center
-[Lectio v.]{.rubric}
-
+::: heading
+[Lectio v.]{.lesson}
 :::
 
-[N]{.lettrine}EC immerito Doctores sancti Hyadum nuncupatione signantur. Græco quippe eloquio hyetos pluvia vocatur: et Hyades nomen a pluviis acceperunt, quia ortæ procul dubio imbres ferunt. Bene ergo Hyadum appellatione expressi sunt, qui ad statum universalis Ecclesiæ, quasi in cœli faciem deducti, super arentem terram humani pectoris sanctæ prædicationis imbres fuderunt. Si enim prædicationis sermo pluvia non esset, Moyses minime dixisset: Expectetur sicut pluvia eloquium meum: et nequaquam per Isaiam Veritas diceret: Mandabo rubibus meis, ne pluant super eam imbrem, atque hoc quod paulo ante protulimus: Quamobrem prohibitæ sunt stillæ pluviarum.
+[N]{.lettrine}[ec]{.smallcaps} immerito Doctores sancti Hyadum nuncupatione signantur. Græco quippe eloquio hyetos pluvia vocatur: et Hyades nomen a pluviis acceperunt, quia ortæ procul dubio imbres ferunt. Bene ergo Hyadum appellatione expressi sunt, qui ad statum universalis Ecclesiæ, quasi in cœli faciem deducti, super arentem terram humani pectoris sanctæ prædicationis imbres fuderunt. Si enim prædicationis sermo pluvia non esset, Moyses minime dixisset: Expectetur sicut pluvia eloquium meum: et nequaquam per Isaiam Veritas diceret: Mandabo rubibus meis, ne pluant super eam imbrem, atque hoc quod paulo ante protulimus: Quamobrem prohibitæ sunt stillæ pluviarum.
 
 []{#commune-doctorum-r5}[Pro Doctore Pontifice,]{.rubric} ℟. Posui adjutorium super potentem, et exaltavi electum de plebe mea: \* Manus enim mea auxiliabitur ei. \
 ℣. Inveni David servum meum, oleo sancto meo unxi eum. Manus.
@@ -4354,12 +4130,11 @@ Ex libro Moralium s. Gregorii Papæ.
 [Pro Doctore non Pontifice,]{.rubric} ℟. Amavit eum Dominus, et ornavit eum, stolam gloriæ induit eum: \* Et ad portas paradisi coronavit eum. \
 ℣. Induit eum Dominus lorícam fidei, et ornavit eum. Et.
 
-::: center
-[Lectio vi.]{.rubric}
-
+::: heading
+[Lectio vi.]{.lesson}
 :::
 
-[D]{.lettrine}UM ergo Hyades cum pluviis veniunt, ad cœli spatia altiora sol ducitur: quia, apparente Doctorum scientia, dum mens nostra imbre prædicationis infunditur, fidei calor augetur. Et perfusa terra ad fructum proficit, cum lumen ætheris ignescit, quia uberius frugem boni operis reddimus, dum per sacræ eruditionis flammam in corde clarius ardemus. Dumque per eos diebus singulis magis magisque scientia cœlestis ostenditur, quasi interni nobis luminis vernum tempus aperítur; ut novus sol nostris mentibus rutilet, et eorum verbis nobis cognitus, seipso quotidie clarior micet. Urgente etenim mundi fine, superna scientia proficit, et largius cum tempore excrescit.
+[D]{.lettrine}[um]{.smallcaps} ergo Hyades cum pluviis veniunt, ad cœli spatia altiora sol ducitur: quia, apparente Doctorum scientia, dum mens nostra imbre prædicationis infunditur, fidei calor augetur. Et perfusa terra ad fructum proficit, cum lumen ætheris ignescit, quia uberius frugem boni operis reddimus, dum per sacræ eruditionis flammam in corde clarius ardemus. Dumque per eos diebus singulis magis magisque scientia cœlestis ostenditur, quasi interni nobis luminis vernum tempus aperítur; ut novus sol nostris mentibus rutilet, et eorum verbis nobis cognitus, seipso quotidie clarior micet. Urgente etenim mundi fine, superna scientia proficit, et largius cum tempore excrescit.
 
 []{#commune-doctorum-r6}[Pro Doctore Pontifice.]{.rubric} ℟. Iste est, qui ante Deum magnas virtutes operatus est, et omnis terra doctrina ejus repleta est: \* Ipse intercedat pro peccatis omnium populorum. \
 ℣. Iste est, qui contempsit vitam mundi, et pervenit ad cœlestia regna. Ipse. Gloria Patri. Ipse.
@@ -4367,29 +4142,27 @@ Ex libro Moralium s. Gregorii Papæ.
 [Pro Doctore non Pontifice.]{.rubric} ℟. Iste homo perfecit omnia quæ locutus est ei Deus, et dixit ad eum: Ingredere in requiem meam: \* Quia te vidi justum coram me ex omnibus gentibus. \
 ℣. Iste est, qui contempsit vitam mundi, et pervenit ad cœlestia regna. Quia. Gloria Patri. Quia.
 
-::: center
-[]{#commune-doctorum-iii-nocturno}[In tertio Nocturno]{.rubric}<!-- stop not visible in scan -->
+::: heading
+[]{#commune-doctorum-iii-nocturno}[In tertio Nocturno]{.nocturn} <!-- stop not visible in scan -->
 
-Lectio sancti Evang. secundum Matthæum.
+[Lectio sancti Evang. secundum Matthæum.]{.source}
 
-[Lectio vii.]{.rubric}
+[Lectio vii.]{.lesson}
 
-[Cap. 5. b]{.rubric}<!-- stop not visible in scan -->
-
+[Cap. 5. b]{.citation} <!-- stop not visible in scan -->
 :::
 
-[I]{.lettrine}N illo tempore: Dixit Jesus discipulis suis: Vos estis sal terræ. Quod si sal evanuerit, in quo salietur? Et reliqua.
+[I]{.lettrine}[n]{.smallcaps} illo tempore: Dixit Jesus discipulis suis: Vos estis sal terræ. Quod si sal evanuerit, in quo salietur? Et reliqua.
 
 <!-- pdf 1829 = p. lxviii -->
 
-::: center
-[]{#pg-lxviii}Homilia sancti Augustini Episcopi.
+::: heading
+[]{#pg-lxviii}[Homilia sancti Augustini Episcopi.]{.source}
 
-[Lib. 1. de Serm. Domini in monte, c. 6. t. 4.]{.rubric}
-
+[Lib. 1. de Serm. Domini in monte, c. 6. t. 4.]{.citation}
 :::
 
-[O]{.lettrine}STENDIT Dominus fatuos esse judicandos, qui temporalium bonorum vel copiam sectantes, vel inopiam metuentes, amittunt æterna, quæ nec dari possunt ab hominibus, nec auferri. Itaque si sal infatuatum fuerit, in quo salietur? Id est, si vos, per quos condiendi sunt quodammodo populi, metu persecutionum temporalium amiseritis regna cœlorum: qui erunt homines, per quos a vobis error auferatur, cum vos elegerit Deus, per quos errorem auferat cæterorum?
+[O]{.lettrine}[stendit]{.smallcaps} Dominus fatuos esse judicandos, qui temporalium bonorum vel copiam sectantes, vel inopiam metuentes, amittunt æterna, quæ nec dari possunt ab hominibus, nec auferri. Itaque si sal infatuatum fuerit, in quo salietur? Id est, si vos, per quos condiendi sunt quodammodo populi, metu persecutionum temporalium amiseritis regna cœlorum: qui erunt homines, per quos a vobis error auferatur, cum vos elegerit Deus, per quos errorem auferat cæterorum?
 
 []{#commune-doctorum-r7}[Pro Doctore Pontifice,]{.rubric} ℟. Amavit eum Dominus, et ornavit eum, stolam gloriæ induit eum: \* Et ad portas paradisi coronavit eum. \
 ℣. Induit eum Dominus lorícam fidei, et ornavit eum. Et.
@@ -4397,46 +4170,42 @@ Lectio sancti Evang. secundum Matthæum.
 []{#commune-doctorum-r7-non-pontifice}[Pro Doctore non Pontifice,]{.rubric} ℟. Iste est, qui ante Deum magnas virtutes operatus est, et de omni corde suo laudavit Dominum: \* Ipse intercedat pro peccatis omnium populorum. \
 ℣. Ecce homo sine querela, verus Dei cultor, abstinens se ab omni opere malo, et permanens in innocentia sua. Ipse.
 
-::: center
-[Lectio viii.]{.rubric}
-
+::: heading
+[Lectio viii.]{.lesson}
 :::
 
-[E]{.lettrine}RGO ad nihilum valet sal infatuatum, nisi ut mittatur foras, et calcetur ab hominibus. Non itaque calcatur ab hominibus, qui patitur persecutionem: sed qui persecutionem timendo infatuatur. Calcari enim non potest, nisi inferior: sed inferior non est, qui quamvis corpore multa in terra sustineat, corde tamen fixus in cœlo est.
+[E]{.lettrine}[rgo]{.smallcaps} ad nihilum valet sal infatuatum, nisi ut mittatur foras, et calcetur ab hominibus. Non itaque calcatur ab hominibus, qui patitur persecutionem: sed qui persecutionem timendo infatuatur. Calcari enim non potest, nisi inferior: sed inferior non est, qui quamvis corpore multa in terra sustineat, corde tamen fixus in cœlo est.
 
 []{#commune-doctorum-r8}℟. In medio Ecclesiæ aperuit os ejus: \* Et implevit eum Dominus spiritu sapientiæ, et intellectus. \
 ℣. Jucunditatem, et exultationem thesaurizavit super eum. Et. Gloria Patri. Et.
 
-::: center
-[]{#commune-doctorum-lectio-ix}[Lectio ix.]{.rubric}
-
+::: heading
+[]{#commune-doctorum-lectio-ix}[Lectio ix.]{.lesson}
 :::
 
-[V]{.lettrine}OS estis lumen mundi. Quomodo dixit superius, sal terræ, sic nunc dicit, lumen mundi. Nam neque superius ista terra accipienda est, quam pedibus corporeis calcamus, sed homines, qui in terra habitant, vel etiam peccatores, quorum condiendis, et extinguendis putoribus Apostolicum salem Dominus misit. Et hic mundum, non cœlum et terram, sed homines, qui sunt in mundo, vel diligunt mundum, oportet intelligi, quibus illuminandis Apostoli missi sunt. Non potest civitas abscondi super montem posita: id est, fundata super insignem, magnamque justitiam, quam significat etiam ipse mons, in quo disputat Dominus.
+[V]{.lettrine}[os]{.smallcaps} estis lumen mundi. Quomodo dixit superius, sal terræ, sic nunc dicit, lumen mundi. Nam neque superius ista terra accipienda est, quam pedibus corporeis calcamus, sed homines, qui in terra habitant, vel etiam peccatores, quorum condiendis, et extinguendis putoribus Apostolicum salem Dominus misit. Et hic mundum, non cœlum et terram, sed homines, qui sunt in mundo, vel diligunt mundum, oportet intelligi, quibus illuminandis Apostoli missi sunt. Non potest civitas abscondi super montem posita: id est, fundata super insignem, magnamque justitiam, quam significat etiam ipse mons, in quo disputat Dominus.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-::: center
-[II.]{.rubric} ALIA HOMILIA.
+::: heading
+[II.]{.title} [ALIA HOMILIA.]{.title}
 
-[]{#commune-doctorum-iii-nocturno-ii}[In tertio Nocturno.]{.rubric}
+[]{#commune-doctorum-iii-nocturno-ii}[In tertio Nocturno.]{.nocturn}
 
-Lectio sancti Evang. secundum Matthæum.
+[Lectio sancti Evang. secundum Matthæum.]{.source}
 
-[Lectio vii.]{.rubric} [Cap. 5. b.]{.rubric}
-
+[Lectio vii.]{.lesson} [Cap. 5. b.]{.citation}
 :::
 
-[I]{.lettrine}N illo tempore: Dixit Jesus discipulis suis: Vos estis sal terræ. Quod si sal evanuerit, in quo salietur? Et reliqua.
+[I]{.lettrine}[n]{.smallcaps} illo tempore: Dixit Jesus discipulis suis: Vos estis sal terræ. Quod si sal evanuerit, in quo salietur? Et reliqua.
 
-::: center
-Homilia S. Hilarii Episcopi.
+::: heading
+[Homilia S. Hilarii Episcopi.]{.source}
 
-[Com. in Matth. c. 4. post init.]{.rubric}
-
+[Com. in Matth. c. 4. post init.]{.citation}
 :::
 
-[V]{.lettrine}OS estis sal terræ: quod si sal infatuatum fuerit, ad nihilum valet id quod salietur.
+[V]{.lettrine}[os]{.smallcaps} estis sal terræ: quod si sal infatuatum fuerit, ad nihilum valet id quod salietur.
 
 <!-- pdf 1830 = p. lxix -->
 []{#pg-lxix}Sal, ut arbitror, terræ nullum est. Quomodo ergo Apostolos sal terræ nuncupavit? Sed proprietas est quærenda dictorum, quam et Apostolorum officium, et ipsius salis natura monstrabit. Sal est in se uno continens aquæ et ignis elementum, et hoc ex duobus est unum.
@@ -4445,80 +4214,75 @@ Homilia S. Hilarii Episcopi.
 
 [Pro Doct. non Pont.]{.rubric} ℟. [Iste est, qui ante. lxviii.](#commune-doctorum-r7-non-pontifice)
 
-::: center
-[Lectio viii.]{.rubric}
-
+::: heading
+[Lectio viii.]{.lesson}
 :::
 
-[H]{.lettrine}IC igitur in omnem usum humani generis effectus, incorruptionem corporibus, quibus fuerit aspersus, impertit, et ad omnem sensum conditi saporis aptissimus est. Apostoli autem sunt rerum cœlestium prædicatores, et æternitatis velut satores, immortalitatem omnibus corporibus, quibus eorum sermo aspersus fuerit, conferentes. Merito igitur sal terræ nuncupati sunt, per doctrinæ virtutem saliendi modo æternitati corpora reservantes.
+[H]{.lettrine}[ic]{.smallcaps} igitur in omnem usum humani generis effectus, incorruptionem corporibus, quibus fuerit aspersus, impertit, et ad omnem sensum conditi saporis aptissimus est. Apostoli autem sunt rerum cœlestium prædicatores, et æternitatis velut satores, immortalitatem omnibus corporibus, quibus eorum sermo aspersus fuerit, conferentes. Merito igitur sal terræ nuncupati sunt, per doctrinæ virtutem saliendi modo æternitati corpora reservantes.
 
 ℟. [In medio. lxviii.](#commune-doctorum-r8)
 
-::: center
-[]{#commune-doctorum-lectio-ix-ii}[Lectio ix.]{.rubric}
-
+::: heading
+[]{#commune-doctorum-lectio-ix-ii}[Lectio ix.]{.lesson}
 :::
 
-[S]{.lettrine}ED natura salis semper eadem est, nec immutari umquam potest. Verum quia conversioni homo subjacet; et solus beatus, qui usque ad finem in omnibus Dei operibus permanserit: ideo eos sal terræ nuncupatos monet in traditæ sibi potestatis virtute persistere, ne infatuati nihil saliant, et ipsi, sensu accepti saporis amisso, vivificare corrupta non possint, et projecti de Ecclesiæ promptuariis, cum his, quos salierint, pedibus incedentium proterantur.
+[S]{.lettrine}[ed]{.smallcaps} natura salis semper eadem est, nec immutari umquam potest. Verum quia conversioni homo subjacet; et solus beatus, qui usque ad finem in omnibus Dei operibus permanserit: ideo eos sal terræ nuncupatos monet in traditæ sibi potestatis virtute persistere, ne infatuati nihil saliant, et ipsi, sensu accepti saporis amisso, vivificare corrupta non possint, et projecti de Ecclesiæ promptuariis, cum his, quos salierint, pedibus incedentium proterantur.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-::: center
-[III.]{.rubric} ALIA HOMILIA.
+::: heading
+[III.]{.title} [ALIA HOMILIA.]{.title}
 
-[]{#commune-doctorum-iii-nocturno-iii}[In tertio Nocturno.]{.rubric}
+[]{#commune-doctorum-iii-nocturno-iii}[In tertio Nocturno.]{.nocturn}
 
-Lectio sancti Evang. secundum Matthæum.
+[Lectio sancti Evang. secundum Matthæum.]{.source}
 
-[Lectio vii.]{.rubric} [Cap. 5. b.]{.rubric}
-
+[Lectio vii.]{.lesson} [Cap. 5. b.]{.citation}
 :::
 
-[I]{.lettrine}N illo tempore: Dixit Jesus discipulis suis: Vos estis sal terræ. Quod si sal evanuerit, in quo salietur. Et reliqua.
+[I]{.lettrine}[n]{.smallcaps} illo tempore: Dixit Jesus discipulis suis: Vos estis sal terræ. Quod si sal evanuerit, in quo salietur. Et reliqua.
 
-::: center
-Homilia sancti Joannis Chrysostomi.
+::: heading
+[Homilia sancti Joannis Chrysostomi.]{.source}
 
-[Homilia 15. in Matth. sub med.]{.rubric}
-
+[Homilia 15. in Matth. sub med.]{.citation}
 :::
 
-[A]{.lettrine}TTENDITE quid dixerit: Vos estis sal terræ: per quod ostendit, quam necessario ista præcipiat. Non enim de vestra, inquit, tantummodo vita, sed de universo orbe vobis ratio reddenda est. Non ad duas quippe urbes, aut decem, aut viginti, neque ad unam gentem vos mitto, sicut mittebam Prophetas: sed ad omnem terram prorsus, ac mare, totumque mundum et hunc variis criminibus oppressum.
+[A]{.lettrine}[ttendite]{.smallcaps} quid dixerit: Vos estis sal terræ: per quod ostendit, quam necessario ista præcipiat. Non enim de vestra, inquit, tantummodo vita, sed de universo orbe vobis ratio reddenda est. Non ad duas quippe urbes, aut decem, aut viginti, neque ad unam gentem vos mitto, sicut mittebam Prophetas: sed ad omnem terram prorsus, ac mare, totumque mundum et hunc variis criminibus oppressum.
 
 [Pro Doct. Pont.]{.rubric} ℟. [Amavit. lxviii.](#commune-doctorum-r7)
 
 [Pro Doct. non Pont.]{.rubric} ℟. [Iste est qui ante. lxviii.](#commune-doctorum-r7-non-pontifice)
 
-::: center
-[Lectio viii.]{.rubric}
-
+::: heading
+[Lectio viii.]{.lesson}
 :::
 
-[D]{.lettrine}ICENDO enim: Vos estis sal terræ, ostendit universam hominum infatuatam esse naturam, et peccatorum vi corruptam: et idcirco illas ab eis virtutes requirit, quæ maxime ad multorum salutem procurandam necessariæ sunt, atque utiles. Nam qui mansuetus est, ac modestus, et misericors, et justus, non intra se tantummodo hæc recte facta concludit, verum in aliorum quoque utilitatem præclaros hos faciet effluere fontes. Igitur qui corde mundo est, atque pacificus, et persecutionem pro veritate patitur, nihilominus in commune <!-- pdf 1831 = p. lxx -->[]{#pg-lxx} commodum vitam instituit.
+[D]{.lettrine}[icendo]{.smallcaps} enim: Vos estis sal terræ, ostendit universam hominum infatuatam esse naturam, et peccatorum vi corruptam: et idcirco illas ab eis virtutes requirit, quæ maxime ad multorum salutem procurandam necessariæ sunt, atque utiles. Nam qui mansuetus est, ac modestus, et misericors, et justus, non intra se tantummodo hæc recte facta concludit, verum in aliorum quoque utilitatem præclaros hos faciet effluere fontes. Igitur qui corde mundo est, atque pacificus, et persecutionem pro veritate patitur, nihilominus in commune <!-- pdf 1831 = p. lxx -->[]{#pg-lxx} commodum vitam instituit.
 
 ℟. [In medio Ecclesiæ. lxviii.](#commune-doctorum-r8)
 
-::: center
-[]{#commune-doctorum-lectio-ix-iii}[Lectio ix.]{.rubric}
-
+::: heading
+[]{#commune-doctorum-lectio-ix-iii}[Lectio ix.]{.lesson}
 :::
 
-[N]{.lettrine}E igitur putetis, inquit, ad levia vos ducendos esse certamina, neque exiguarum rerum vobis ineundam esse rationem, Vos estis sal terræ. Quid igitur? Ipsine putrefacta medicati sunt? Nequaquam: neque enim fieri potest, ut ea, quæ jam corrupta sunt, salis perfricatione reparentur. Non ergo hoc fecerunt, sed ante renovata, sibique tradita, atque ab illa jam putredine liberata, aspergebant sale, et in ea novitate conservabant, quam a Domino susceperant. Liberare quippe a putredine peccatorum Christi virtutis est; ut autem ad illa iterum non revertantur, Apostolorum curæ est ac laboris.
+[N]{.lettrine}[e]{.smallcaps} igitur putetis, inquit, ad levia vos ducendos esse certamina, neque exiguarum rerum vobis ineundam esse rationem, Vos estis sal terræ. Quid igitur? Ipsine putrefacta medicati sunt? Nequaquam: neque enim fieri potest, ut ea, quæ jam corrupta sunt, salis perfricatione reparentur. Non ergo hoc fecerunt, sed ante renovata, sibique tradita, atque ab illa jam putredine liberata, aspergebant sale, et in ea novitate conservabant, quam a Domino susceperant. Liberare quippe a putredine peccatorum Christi virtutis est; ut autem ad illa iterum non revertantur, Apostolorum curæ est ac laboris.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-## COMMUNE CONFESSORIS NON PONTIFICIS. {#commune-confessoris-non-pontificis}
+::: heading
+[COMMUNE CONFESSORIS NON PONTIFICIS.]{#commune-confessoris-non-pontificis .title}
+:::
 
 []{#commune-confessoris-non-pontificis-tempore-paschali}[¶ Notandum quod, si fuerit intra tempus Paschale, servanda est Rubrica posita supra.]{.rubric} [xli.](#commune-tempore-paschali-rubrica)
 
 []{#commune-confessoris-non-pontificis-i-vesperae}[Ad Vesperas, Antiph. et Capitulum de Laudibus,]{.rubric} [lxxvii.](#commune-confessoris-non-pontificis-laudes) [Ps.]{.rubric} [Dixit Dominus, [cum reliquis ut in i. Vesperis Apost.]{.rubric} ii.](#commune-apostolorum-i-vesperae)
 
-::: center
-[Hymnus.]{.rubric}
-
+::: heading
+[Hymnus.]{.hymn}
 :::
 
-[]{#hymnus-iste-confessor-cnp}[I]{.lettrine}STE Confessor Domini, colentes \
+[]{#hymnus-iste-confessor-cnp}[I]{.lettrine}[ste]{.smallcaps} Confessor Domini, colentes \
 Quem pie laudant populi per orbem, \
 Hac die lætus meruit beatas \
 Scandere sedes.
@@ -4550,37 +4314,33 @@ Trinus et unus. Amen.
 ℣. Amavit eum Dominus, et ornavit eum. \
 ℟. Stolam gloriæ induit eum.
 
-::: center
-[]{#commune-confessoris-non-pontificis-ad-magnificat-i}[Ad Magnificat, Antiph.]{.rubric}
-
+::: heading
+[]{#commune-confessoris-non-pontificis-ad-magnificat-i}[Ad Magnificat, Antiph.]{.antiphon}
 :::
 
 Similabo eum \* viro sapienti, qui ædificavit domum suam supra petram.
 
-::: center
-[Oratio [ut ad Laudes.](#commune-confessoris-non-pontificis-oratio)]{.rubric}
+::: heading
+[Oratio]{.oration} [[ut ad Laudes.](#commune-confessoris-non-pontificis-oratio)]{.rubric}
 
-[]{#commune-confessoris-non-pontificis-matutinum}[Ad Matutinum, Invitatorium.]{.rubric}
-
+[]{#commune-confessoris-non-pontificis-matutinum}[Ad Matutinum]{.hour}, [Invitatorium.]{.invitatory}
 :::
 
 Regem Confessorum Dominum, \* Venite adoremus. [Ps.]{.rubric} [Venite, exultemus. 1.](01-psalterium.md#invitatorium-venite)
 
 [Hymnus.]{.rubric} [Iste Confessor, [ut supra.]{.rubric}](#hymnus-iste-confessor-cnp)
 
-::: center
-[]{#commune-confessoris-non-pontificis-i-nocturno-psalmi}[In primo Nocturno.]{.rubric}
-
+::: heading
+[]{#commune-confessoris-non-pontificis-i-nocturno-psalmi}[In primo Nocturno.]{.nocturn}
 :::
 
 [Antiph.]{.rubric} Beatus vir, \* qui in lege Domini meditatur: voluntas ejus permanet die ac nocte, et omnia quæcumque faciet, semper prosperabuntur.
 
-::: center
-[]{#commune-conf-non-pont-psalmus-1}[Psalmus 1.]{.rubric}
-
+::: heading
+[]{#commune-conf-non-pont-psalmus-1}[Psalmus 1.]{.psalm}
 :::
 
-[B]{.lettrine}EATUS vir, qui non abiit in consilio impiorum, et in via peccatorum non stetit: \* et in cathedra pestilentiæ non sedit:
+[B]{.lettrine}[eatus]{.smallcaps} vir, qui non abiit in consilio impiorum, et in via peccatorum non stetit: \* et in cathedra pestilentiæ non sedit:
 
 Sed in lege Domini voluntas ejus, \* et in lege ejus meditabitur die ac nocte.
 
@@ -4598,12 +4358,11 @@ Quoniam novit Dominus viam justorum: \* et iter impiorum peribit.
 
 [Antiph.]{.rubric} Beatus \* iste sanctus, qui confisus est in Domino, prædicavit præceptum Domini, constitutus est in monte sancto ejus.
 
-::: center
-[]{#commune-conf-non-pont-psalmus-2}[Psalmus 2.]{.rubric}
-
+::: heading
+[]{#commune-conf-non-pont-psalmus-2}[Psalmus 2.]{.psalm}
 :::
 
-[Q]{.lettrine}UARE fremuerunt gentes: \* et populi meditati sunt inania?
+[Q]{.lettrine}[uare]{.smallcaps} fremuerunt gentes: \* et populi meditati sunt inania?
 
 Astiterunt reges terræ, et principes convenerunt in unum: \* adversus Dominum, et adversus Christum ejus.
 
@@ -4633,12 +4392,11 @@ Cum exarserit in brevi ira ejus, \* beati omnes, qui confidunt in eo.
 
 [Antiph.]{.rubric} Tu es gloria \* mea, tu es susceptor meus, Domine: tu exaltans caput meum, et exaudisti me de monte sancto tuo.
 
-::: center
-[]{#commune-conf-non-pont-psalmus-3}[Psalmus 3.]{.rubric}
-
+::: heading
+[]{#commune-conf-non-pont-psalmus-3}[Psalmus 3.]{.psalm}
 :::
 
-[D]{.lettrine}OMINE, quid multiplicati sunt qui tribulant me? \* multi insurgunt adversum me.
+[D]{.lettrine}[omine]{.smallcaps}, quid multiplicati sunt qui tribulant me? \* multi insurgunt adversum me.
 
 Multi dicunt animæ meæ: \* Non est salus ipsi in Deo ejus.
 
@@ -4662,56 +4420,51 @@ Domini est salus: \* et super populum tuum benedictio tua.
 
 Pater noster. [Absolutio.]{.rubric} Exaudi Domine. ℣. Jube, domne<!-- stop not visible in scan --> [Benedictio.]{.rubric} Benedictione perpetua.
 
-::: center
-[]{#commune-confessoris-non-pontificis-i-nocturno}De libro Sapientiæ.
+::: heading
+[]{#commune-confessoris-non-pontificis-i-nocturno}[De libro Sapientiæ.]{.source}
 
-[Lectio i.]{.rubric} [Cap 4. b c 5.]{.rubric}<!-- stops partly not visible in scan -->
-
+[Lectio i.]{.lesson} [Cap 4. b c 5.]{.citation} <!-- stops partly not visible in scan -->
 :::
 
-[J]{.lettrine}USTUS si morte præoccupatus fuerit, in refrigerio erit. Senectus enim venerabilis est, non diuturna, neque annorum numero computata: cani autem sunt sensus hominis, et ætas senectutis vita immaculata. Placens Deo factus est dilectus, et vivens inter peccatores translatus est. Raptus est ne malitia mutaret intellectum ejus, aut ne fictio deciperet animam illius. Fascinatio enim nugacitatis obscurat bona, et inconstantia concupiscentiæ transvertit sensum sine malitia. Consummatus in brevi explevit tempora multa: placita enim erat Deo anima illius: propter hoc properavit educere illum de medio iniquitatum.
+[J]{.lettrine}[ustus]{.smallcaps} si morte præoccupatus fuerit, in refrigerio erit. Senectus enim venerabilis est, non diuturna, neque annorum numero computata: cani autem sunt sensus hominis, et ætas senectutis vita immaculata. Placens Deo factus est dilectus, et vivens inter peccatores translatus est. Raptus est ne malitia mutaret intellectum ejus, aut ne fictio deciperet animam illius. Fascinatio enim nugacitatis obscurat bona, et inconstantia concupiscentiæ transvertit sensum sine malitia. Consummatus in brevi explevit tempora multa: placita enim erat Deo anima illius: propter hoc properavit educere illum de medio iniquitatum.
 
 []{#commune-confessoris-non-pontificis-r1}℟. Euge, serve bone et fidelis, quia in pauca fuisti fidelis supra multa te constituam: \* Intra in gaudium Domini tui.<!-- asterisk not visible in scan --> \
 ℣. Domine, quinque talenta tradidisti mihi, ecce alia quinque superlucratus sum. Intra.
 
 [Benedictio]{.rubric} Unigenitus Dei Filius.
 
-::: center
-[Lectio ii.]{.rubric}
-
+::: heading
+[Lectio ii.]{.lesson}
 :::
 
-[P]{.lettrine}OPULI autem videntes, et non intelligentes, nec ponentes in præcordiis talia: quoniam gratia Dei, et misericordia est in sanctos ejus, et respectus in electos illius. Condemnat autem justus mortuus vivos impios, et juventus celerius consummata, longam vitam injusti. Videbunt enim finem sapientis, et non intelligent quid cogitaverit de illo Deus, et quare munierit illum Dominus. Videbunt, et contemnent eum: illos autem Dominus irridebit. Et erunt post hæc decidentes sine honore, et in contumelia inter mortuos in perpetuum: quoniam disrumpet illos inflatos sine voce, et commovebit illos a fundamentis, et usque ad supremum desolabuntur.
+[P]{.lettrine}[opuli]{.smallcaps} autem videntes, et non intelligentes, nec ponentes in præcordiis talia: quoniam gratia Dei, et misericordia est in sanctos ejus, et respectus in electos illius. Condemnat autem justus mortuus vivos impios, et juventus celerius consummata, longam vitam injusti. Videbunt enim finem sapientis, et non intelligent quid cogitaverit de illo Deus, et quare munierit illum Dominus. Videbunt, et contemnent eum: illos autem Dominus irridebit. Et erunt post hæc decidentes sine honore, et in contumelia inter mortuos in perpetuum: quoniam disrumpet illos inflatos sine voce, et commovebit illos a fundamentis, et usque ad supremum desolabuntur.
 
 []{#commune-confessoris-non-pontificis-r2}℟. Justus germinabit sicut lilium: \* Et florebit in æternum ante Dominum. \
 ℣. Plantatus in domo Domini, in atriis domus Dei nostris<!-- sic -->. Et.
 
 [Benedictio.]{.rubric} Spiritus sancti gratia.
 
-::: center
-[Lectio iii.]{.rubric}
-
+::: heading
+[Lectio iii.]{.lesson}
 :::
 
-[E]{.lettrine}T erunt gementes, et memoria illorum peribit. Venient in cogitatione peccatorum suorum timidi, et traducent illos ex adverso iniquitates ipsorum. Tunc stabunt justi in magna constantia adversus eos, qui se angustiaverunt, et qui abstulerunt labores eorum. Videntes turbabuntur timore horribili, et mirabuntur in subitatione insperatæ salutis, dicentes intra se, pœnitentiam agentes, et præ angustia spiritus gementes: Hi sunt, quos habuimus aliquando in derisum, et in similitudinem improperii. Nos insensati vitam illorum æstimabamus insaniam, et finem illorum sine honore: ecce quomodo computati sunt inter filios Dei, et inter sanctos sors illorum est.
+[E]{.lettrine}[t]{.smallcaps} erunt gementes, et memoria illorum peribit. Venient in cogitatione peccatorum suorum timidi, et traducent illos ex adverso iniquitates ipsorum. Tunc stabunt justi in magna constantia adversus eos, qui se angustiaverunt, et qui abstulerunt labores eorum. Videntes turbabuntur timore horribili, et mirabuntur in subitatione insperatæ salutis, dicentes intra se, pœnitentiam agentes, et præ angustia spiritus gementes: Hi sunt, quos habuimus aliquando in derisum, et in similitudinem improperii. Nos insensati vitam illorum æstimabamus insaniam, et finem illorum sine honore: ecce quomodo computati sunt inter filios Dei, et inter sanctos sors illorum est.
 
 <!-- pdf 1834 = p. lxxiii -->
 []{#pg-lxxiii}[]{#commune-confessoris-non-pontificis-r3}℟. Iste cognovit justitiam, et vidit mirabilia magna, et exoravit Altissimum: \* Et inventus est in numero sanctorum. \
 ℣. Iste est, qui contempsit vitam mundi, et pervenit ad cœlestia regna. Et. Gloria Patri. Et.
 
-::: center
-[]{#commune-confessoris-non-pontificis-ii-nocturno}[In secundo Nocturno.]{.rubric}
-
+::: heading
+[]{#commune-confessoris-non-pontificis-ii-nocturno}[In secundo Nocturno.]{.nocturn}
 :::
 
 [Antiph.]{.rubric} Invocantem exaudivit \* Dominus sanctum suum: Dominus exaudivit eum, et constituit eum in pace.
 
-::: center
-[]{#commune-conf-non-pont-psalmus-4}[Psalmus 4.]{.rubric}
-
+::: heading
+[]{#commune-conf-non-pont-psalmus-4}[Psalmus 4.]{.psalm}
 :::
 
-[C]{.lettrine}UM invocarem, exaudivit me Deus justitiæ meæ: \* in tribulatione dilatasti mihi.
+[C]{.lettrine}[um]{.smallcaps} invocarem, exaudivit me Deus justitiæ meæ: \* in tribulatione dilatasti mihi.
 
 Miserere mei, \* et exaudi orationem meam.
 
@@ -4735,12 +4488,11 @@ Quoniam tu, Domine, singulariter in spe \* constituisti me.
 
 [Antiph.]{.rubric} Lætentur omnes, \* qui sperant in te, Domine: quoniam tu benedixisti justo, scuto bonæ voluntatis tuæ coronasti eum.
 
-::: center
-[]{#commune-conf-non-pont-psalmus-5}[Psalmus 5.]{.rubric}
-
+::: heading
+[]{#commune-conf-non-pont-psalmus-5}[Psalmus 5.]{.psalm}
 :::
 
-[V]{.lettrine}ERBA mea auribus percipe, Domine, \* intellige clamorem meum.
+[V]{.lettrine}[erba]{.smallcaps} mea auribus percipe, Domine, \* intellige clamorem meum.
 
 Intende voci orationis meæ, \* Rex meus, et Deus meus.
 
@@ -4775,12 +4527,11 @@ Domine, ut scuto bonæ voluntatis tuæ \* coronasti nos.
 
 [Antiph.]{.rubric} Domine Dominus noster, \* quam admirabile est nomen tuum in universa terra! quia gloria, et honore coronasti sanctum tuum, et constituisti eum super opera manuum tuarum.
 
-::: center
-[]{#commune-conf-non-pont-psalmus-8}[Psalmus 8.]{.rubric}
-
+::: heading
+[]{#commune-conf-non-pont-psalmus-8}[Psalmus 8.]{.psalm}
 :::
 
-[D]{.lettrine}OMINE Dominus noster, \* quam admirabile est nomen tuum in universa terra!
+[D]{.lettrine}[omine]{.smallcaps} Dominus noster, \* quam admirabile est nomen tuum in universa terra!
 
 Quoniam elevata est magnificentia tua \* super cœlos.
 
@@ -4805,57 +4556,52 @@ Domine Dominus noster, \* quam admirabile est nomen tuum in universa terra!
 
 Pater noster. [Absolutio.]{.rubric} Ipsius pietas. ℣. Jube, domne. [Benedictio.]{.rubric} Deus Pater omnipotens.
 
-::: center
-[]{#commune-confessoris-non-pontificis-ii-nocturno-lectiones}Sermo sancti Joannis Chrysostomi.
+::: heading
+[]{#commune-confessoris-non-pontificis-ii-nocturno-lectiones}[Sermo sancti Joannis Chrysostomi.]{.source}
 
-[Lectio iv.]{.rubric}
+[Lectio iv.]{.lesson}
 
-[In Orat. de Philog. tom. 3.]{.rubric}
-
+[In Orat. de Philog. tom. 3.]{.citation}
 :::
 
-[B]{.lettrine}EATI N. dies, cujus festivitatem celebramus, ad ipsius recte factorum enarrationem linguam nostram evocavit: siquidem hodie beatus iste ad tranquillam, omnisque perturbationis expertem vitam transiit, eoque navigium appulit, ubi deinceps non poterit metuere naufragium, nec ullam animi perturbationem, aut dolorem. Et quid mirum est, si locus ille purus est ab omni molestia animi, cum Paulus hominibus adhuc in hac vita degentibus loquens dicat: Semper gaudete, sine intermissione orate?
+[B]{.lettrine}[eati]{.smallcaps} N. dies, cujus festivitatem celebramus, ad ipsius recte factorum enarrationem linguam nostram evocavit: siquidem hodie beatus iste ad tranquillam, omnisque perturbationis expertem vitam transiit, eoque navigium appulit, ubi deinceps non poterit metuere naufragium, nec ullam animi perturbationem, aut dolorem. Et quid mirum est, si locus ille purus est ab omni molestia animi, cum Paulus hominibus adhuc in hac vita degentibus loquens dicat: Semper gaudete, sine intermissione orate?
 
 []{#commune-confessoris-non-pontificis-r4}℟. Honestum fecit illum Dominus, et custodivit eum ab inimicis, et a seductoribus tutavit illum: \* Et dedit illi claritatem æternam. \
 ℣. Justum deduxit Dominus per vias rectas, et ostendit illi regnum Dei. Et.
 
 [Benedictio.]{.rubric} Christus perpetuæ.
 
-::: center
-[Lectio v.]{.rubric}
-
+::: heading
+[Lectio v.]{.lesson}
 :::
 
-[Q]{.lettrine}UOD si hic, ubi morbi, ubi insectationes, ubi præmaturæ mortes, ubi calumniæ, ubi invidiæ, ubi perturbationes, ubi iræ, ubi cupiditates, ubi innumerabiles insidiæ, ubi quotidianæ sollicitudines, ubi perpetua, sibique succedentia mala sunt, innumeros ex omni parte dolores afferentia, Paulus dixit fieri posse, ut semper gaudeamus, si quis paululum ex rerum mundanarum fluctibus erexerit caput, vitamque suam <!-- pdf 1836 = p. lxxv -->[]{#pg-lxxv} recte composuerit: multo magis, postquam hinc demigraverimus, facile compotes erimus ejus boni, cum hæc omnia sublata fuerint, adversa valetudo, morbi, peccandi materia, ubi non est meum ac tuum, frigidum illud verbum, et quidquid est malorum in vitam nostram invehens, innumeraque gignens bella.
+[Q]{.lettrine}[uod]{.smallcaps} si hic, ubi morbi, ubi insectationes, ubi præmaturæ mortes, ubi calumniæ, ubi invidiæ, ubi perturbationes, ubi iræ, ubi cupiditates, ubi innumerabiles insidiæ, ubi quotidianæ sollicitudines, ubi perpetua, sibique succedentia mala sunt, innumeros ex omni parte dolores afferentia, Paulus dixit fieri posse, ut semper gaudeamus, si quis paululum ex rerum mundanarum fluctibus erexerit caput, vitamque suam <!-- pdf 1836 = p. lxxv -->[]{#pg-lxxv} recte composuerit: multo magis, postquam hinc demigraverimus, facile compotes erimus ejus boni, cum hæc omnia sublata fuerint, adversa valetudo, morbi, peccandi materia, ubi non est meum ac tuum, frigidum illud verbum, et quidquid est malorum in vitam nostram invehens, innumeraque gignens bella.
 
 []{#commune-confessoris-non-pontificis-r5}℟. Amavit eum Dominus, et ornavit eum, stolam gloriæ induit eum: \* Et ad portas paradisi coronavit eum. \
 ℣. Induit eum Dominus lorícam fidei, et ornavit eum. Et.
 
 [Benedictio.]{.rubric} Ignem sui amoris.
 
-::: center
-[Lectio vi.]{.rubric}
-
+::: heading
+[Lectio vi.]{.lesson}
 :::
 
-[Q]{.lettrine}UAMOBREM maximopere gratulor hujus Sancti felicitati, quod quamquam translatus est, atque hanc, quæ apud nos est, civitatem reliquit, tamen in alteram adscriptus est civitatem, nempe Dei: et digressus ab hac Ecclesia, ad illam pervenit, quæ est primogenitorum descriptorum in cœlis: ac relictis hisce festis, transiit ad celebritatem Angelorum. Etenim quod et civitas sursum sit, et Ecclesia, et celebritas, audi Paulum dicentem: Accessistis ad civitatem Dei viventis, Jerusalem cœlestem, et Ecclesiam primitivorum, qui conscripti sunt in cœlis, et ad multorum millium Angelorum frequentiam.
+[Q]{.lettrine}[uamobrem]{.smallcaps} maximopere gratulor hujus Sancti felicitati, quod quamquam translatus est, atque hanc, quæ apud nos est, civitatem reliquit, tamen in alteram adscriptus est civitatem, nempe Dei: et digressus ab hac Ecclesia, ad illam pervenit, quæ est primogenitorum descriptorum in cœlis: ac relictis hisce festis, transiit ad celebritatem Angelorum. Etenim quod et civitas sursum sit, et Ecclesia, et celebritas, audi Paulum dicentem: Accessistis ad civitatem Dei viventis, Jerusalem cœlestem, et Ecclesiam primitivorum, qui conscripti sunt in cœlis, et ad multorum millium Angelorum frequentiam.
 
 []{#commune-confessoris-non-pontificis-r6}℟. Iste homo perfecit omnia quæ locutus est ei Deus, et dixit ad eum: Ingredere in requiem meam: \* Quia te vidi justum coram me ex omnibus gentibus. \
 ℣. Iste est, qui contempsit vitam mundi, et pervenit ad cœlestia regna. Quia. Gloria Patri. Quia.
 
-::: center
-[]{#commune-confessoris-non-pontificis-iii-nocturno-psalmi}[In tertio Nocturno.]{.rubric}
-
+::: heading
+[]{#commune-confessoris-non-pontificis-iii-nocturno-psalmi}[In tertio Nocturno.]{.nocturn}
 :::
 
 [Antiph.]{.rubric} Domine, iste Sanctus \* habitabit in tabernaculo tuo, operatus est justitiam, requiescet in monte sancto tuo.
 
-::: center
-[]{#commune-conf-non-pont-psalmus-14}[Psalmus 14.]{.rubric}
-
+::: heading
+[]{#commune-conf-non-pont-psalmus-14}[Psalmus 14.]{.psalm}
 :::
 
-[D]{.lettrine}OMINE, quis habitabit in tabernaculo tuo? \* aut quis requiescet in monte sancto tuo?
+[D]{.lettrine}[omine]{.smallcaps}, quis habitabit in tabernaculo tuo? \* aut quis requiescet in monte sancto tuo?
 
 Qui ingreditur sine macula, \* et operatur justitiam.
 
@@ -4873,12 +4619,11 @@ Qui facit hæc, \* non movebitur in æternum.
 
 [Antiph.]{.rubric} Vitam petiit \* a te, et tribuisti ei, Domine: gloriam, et magnum decorem imposuisti super eum: posuisti in capite ejus coronam de lapide pretioso.
 
-::: center
-[]{#commune-conf-non-pont-psalmus-20}[Psalmus 20.]{.rubric}
-
+::: heading
+[]{#commune-conf-non-pont-psalmus-20}[Psalmus 20.]{.psalm}
 :::
 
-[D]{.lettrine}OMINE, in virtute tua lætabitur rex: \* et super salutare tuum exultabit vehementer.
+[D]{.lettrine}[omine]{.smallcaps}, in virtute tua lætabitur rex: \* et super salutare tuum exultabit vehementer.
 
 Desiderium cordis ejus tribuisti ei: \* et voluntate labiorum ejus non fraudasti eum.
 
@@ -4909,12 +4654,11 @@ Exaltare, Domine, in virtute tua: \* cantabimus, et psallemus virtutes tuas.
 
 [Antiph.]{.rubric} Hic accipiet \* benedictionem a Domino, et misericordiam a Deo salutari suo; quia hæc est generatio quærentium Dominum.
 
-::: center
-[]{#commune-conf-non-pont-psalmus-23}[Psalmus 23.]{.rubric}
-
+::: heading
+[]{#commune-conf-non-pont-psalmus-23}[Psalmus 23.]{.psalm}
 :::
 
-[D]{.lettrine}OMINI est terra, et plenitudo ejus: \* orbis terrarum, et universi qui habitant in eo.
+[D]{.lettrine}[omini]{.smallcaps} est terra, et plenitudo ejus: \* orbis terrarum, et universi qui habitant in eo.
 
 Quia ipse super maria fundavit eum: \* et super flumina præparavit eum.
 
@@ -4941,57 +4685,52 @@ Quis est iste Rex gloriæ? \* Dominus virtutum ipse est Rex gloriæ.
 
 Pater noster. [Absolutio]{.rubric} A vinculis. ℣. Jube, domne. [Benedictio.]{.rubric} Evangelica lectio.
 
-::: center
-[]{#commune-confessoris-non-pontificis-iii-nocturno}Lectio sancti Evangelii secundum Lucam.
+::: heading
+[]{#commune-confessoris-non-pontificis-iii-nocturno}[Lectio sancti Evangelii secundum Lucam.]{.source}
 
-[Lectio vii.]{.rubric} [Cap. 12 c]{.rubric}<!-- stop not visible in scan -->
-
+[Lectio vii.]{.lesson} [Cap. 12 c]{.citation} <!-- stop not visible in scan -->
 :::
 
-[I]{.lettrine}N illo tempore: Dixit Jesus discipulis suis: Sint lumbi vestri præcincti, et lucernæ ardentes in manibus vestris. Et reliqua.
+[I]{.lettrine}[n]{.smallcaps} illo tempore: Dixit Jesus discipulis suis: Sint lumbi vestri præcincti, et lucernæ ardentes in manibus vestris. Et reliqua.
 
 <!-- pdf 1838 = p. lxxvii -->
 
-::: center
-[]{#pg-lxxvii}Homilia sancti Gregorii Papæ.
+::: heading
+[]{#pg-lxxvii}[Homilia sancti Gregorii Papæ.]{.source}
 
-[Homilia 13. in Evangelia.]{.rubric}
-
+[Homilia 13. in Evangelia.]{.citation}
 :::
 
-[S]{.lettrine}ANCTI Evangelii, fratres charissimi, aperta vobis est lectio recitata. Sed ne aliquibus ipsa ejus planities alta fortasse videatur, eam sub brevitate transcurrimus, quatenus ejus expositio ita nescientibus fiat cognita, ut tamen scientibus non sit onerosa. Dominus dicit: Sint lumbi vestri præcincti. Lumbos enim præcingimus, cum carnis luxuriam per continentiam coarctamus. Sed quia minus est mala non agere, nisi etiam quisque studeat et bonis operibus insudare, protinus additur: Et lucernæ ardentes in manibus vestris. Lucernas quippe ardentes in manibus tenemus, cum per bona opera proximis nostris lucis exempla monstramus. De quibus profecto operibus Dominus dicit: Luceat lux vestra coram hominibus, ut videant opera vestra bona, et glorificent Patrem vestrum, qui in cœlis est.
+[S]{.lettrine}[ancti]{.smallcaps} Evangelii, fratres charissimi, aperta vobis est lectio recitata. Sed ne aliquibus ipsa ejus planities alta fortasse videatur, eam sub brevitate transcurrimus, quatenus ejus expositio ita nescientibus fiat cognita, ut tamen scientibus non sit onerosa. Dominus dicit: Sint lumbi vestri præcincti. Lumbos enim præcingimus, cum carnis luxuriam per continentiam coarctamus. Sed quia minus est mala non agere, nisi etiam quisque studeat et bonis operibus insudare, protinus additur: Et lucernæ ardentes in manibus vestris. Lucernas quippe ardentes in manibus tenemus, cum per bona opera proximis nostris lucis exempla monstramus. De quibus profecto operibus Dominus dicit: Luceat lux vestra coram hominibus, ut videant opera vestra bona, et glorificent Patrem vestrum, qui in cœlis est.
 
 []{#commune-confessoris-non-pontificis-r7}℟. Iste est, qui ante Deum magnas virtutes operatus est, et de omni corde suo laudavit Dominum: \* Ipse intercedat pro peccatis omnium populorum. \
 ℣. Ecce homo sine querela, verus Dei cultor, abstinens se ab omni opere malo, et permanens in innocentia sua. Ipse.
 
 [Benedictio.]{.rubric} Cujus festum.
 
-::: center
-[Lectio viii.]{.rubric}
-
+::: heading
+[Lectio viii.]{.lesson}
 :::
 
-[D]{.lettrine}UO autem sunt, quæ jubentur, et lumbos restringere, et lucernas tenere, ut et munditia sit castitatis in corpore, et lumen veritatis in operatione. Redemptori etenim nostro unum sine altero placere nequaquam potest: si aut is, qui bona agit, adhuc luxuriæ inquinamenta non deserit; aut is, qui castitate præeminet, necdum se per bona opera exercet. Nec castitas ergo magna est sine bono opere, nec opus bonum est aliquod sine castitate. Sed etsi utrumque agitur, restat, ut quisquis ille est, spe ad supernam patriam tendat, et nequaquam se a vitiis pro mundi hujus honestate contineat.
+[D]{.lettrine}[uo]{.smallcaps} autem sunt, quæ jubentur, et lumbos restringere, et lucernas tenere, ut et munditia sit castitatis in corpore, et lumen veritatis in operatione. Redemptori etenim nostro unum sine altero placere nequaquam potest: si aut is, qui bona agit, adhuc luxuriæ inquinamenta non deserit; aut is, qui castitate præeminet, necdum se per bona opera exercet. Nec castitas ergo magna est sine bono opere, nec opus bonum est aliquod sine castitate. Sed etsi utrumque agitur, restat, ut quisquis ille est, spe ad supernam patriam tendat, et nequaquam se a vitiis pro mundi hujus honestate contineat.
 
 []{#commune-confessoris-non-pontificis-r8}℟. Sint lumbi vestri præcincti et lucernæ ardentes in manibus vestris: \* Et vos similes hominibus expectantibus dominum suum, quando revertatur a nuptiis. \
 ℣. Vigilate ergo, quia nescitis qua hora Dominus vester venturus sit. Et. Gloria Patri. Et.
 
 [Benedictio.]{.rubric} Ad societatem.
 
-::: center
-[]{#commune-confessoris-non-pontificis-lectio-ix}[Lectio ix]{.rubric}<!-- stop not visible in scan -->
-
+::: heading
+[]{#commune-confessoris-non-pontificis-lectio-ix}[Lectio ix]{.lesson} <!-- stop not visible in scan -->
 :::
 
-[E]{.lettrine}T vos similes hominibus expectantibus dominum suum, quando revertatur a nuptiis: ut, cum venerit, et pulsaverit, confestim aperiant ei. Venit quippe Dominus, cum ad judicium properat: pulsat vero, cum jam per ægritudinis molestias esse mortem vicinam designat. Cui confestim aperimus, si hunc cum amore suscipimus. Aperire enim judici pulsanti non vult, qui exire de corpore trepidat: et videre eum quem contempsisse se meminit, judicem formidat. Qui autem de sua spe, et operatione securus est, pulsanti confestim aperit, quia lætus judicem sustinet: et cum tempus propinquæ mortis advenerit, de gloria retributionis hilarescit.
+[E]{.lettrine}[t]{.smallcaps} vos similes hominibus expectantibus dominum suum, quando revertatur a nuptiis: ut, cum venerit, et pulsaverit, confestim aperiant ei. Venit quippe Dominus, cum ad judicium properat: pulsat vero, cum jam per ægritudinis molestias esse mortem vicinam designat. Cui confestim aperimus, si hunc cum amore suscipimus. Aperire enim judici pulsanti non vult, qui exire de corpore trepidat: et videre eum quem contempsisse se meminit, judicem formidat. Qui autem de sua spe, et operatione securus est, pulsanti confestim aperit, quia lætus judicem sustinet: et cum tempus propinquæ mortis advenerit, de gloria retributionis hilarescit.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-### AD LAUDES, {#commune-confessoris-non-pontificis-laudes}
+::: heading
+[AD LAUDES,]{#commune-confessoris-non-pontificis-laudes .hour}
 
-::: center
-[et per Horas, Antiph.]{.rubric}
-
+[et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
 1. Domine, \* quinque talenta tradidisti mihi: ecce alia quinque <!-- pdf 1839 = p. lxxviii -->[]{#pg-lxxviii} superlucratus sum. [Ps.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
@@ -5000,19 +4739,17 @@ Pater noster. [Absolutio]{.rubric} A vinculis. ℣. Jube, domne. [Benedictio.]{.
 4. Beatus ille servus, \* quem, cum venerit Dominus ejus, et pulsaverit januam, invenerit vigilantem.
 5. Serve bone \* et fidelis, intra in gaudium Domini tui.
 
-::: center
-[]{#commune-confessoris-non-pontificis-capitulum}[Capitulum.]{.rubric} [Eccli. 31.]{.rubric}
-
+::: heading
+[]{#commune-confessoris-non-pontificis-capitulum}[Capitulum.]{.capitulum} [Eccli. 31.]{.citation}
 :::
 
-[B]{.lettrine}EATUS vir, qui inventus est sine macula: et qui post aurum non abiit, nec speravit in pecunia, et thesauris. Quis est hic, et laudabimus eum? fecit enim mirabilia in vita sua.
+[B]{.lettrine}[eatus]{.smallcaps} vir, qui inventus est sine macula: et qui post aurum non abiit, nec speravit in pecunia, et thesauris. Quis est hic, et laudabimus eum? fecit enim mirabilia in vita sua.
 
-::: center
-[Hymnus.]{.rubric}
-
+::: heading
+[Hymnus.]{.hymn}
 :::
 
-[]{#hymnus-jesu-corona-celsior}[J]{.lettrine}ESU, corona celsior, \
+[]{#hymnus-jesu-corona-celsior}[J]{.lettrine}[esu]{.smallcaps}, corona celsior, \
 Et veritas sublimior, \
 Qui confitenti servulo \
 Reddis perenne præmium:
@@ -5056,37 +4793,32 @@ Amen.
 ℣. Justum deduxit Dominus per vias rectas. \
 ℟. Et ostendit illi regnum Dei.
 
-::: center
-[]{#commune-confessoris-non-pontificis-ad-benedictus}[Ad Benedictus, Antiph.]{.rubric}
-
+::: heading
+[]{#commune-confessoris-non-pontificis-ad-benedictus}[Ad Benedictus, Antiph.]{.antiphon}
 :::
 
 Euge, serve bone \* et fidelis, quia in pauca fuisti fidelis, supra multa te constituam: intra in gaudium Domini tui.
 
-::: center
-[]{#commune-confessoris-non-pontificis-oratio}[Oratio.]{.rubric}
-
+::: heading
+[]{#commune-confessoris-non-pontificis-oratio}[Oratio.]{.oration}
 :::
 
-[D]{.lettrine}EUS, qui nos beati N., Confessoris tui, annua solemnitate lætificas: concede propitius; ut cujus natalitia colimus, etiam actiones imitemur. Per Dominum.
+[D]{.lettrine}[eus]{.smallcaps}, qui nos beati N., Confessoris tui, annua solemnitate lætificas: concede propitius; ut cujus natalitia colimus, etiam actiones imitemur. Per Dominum.
 
-::: center
-[]{#commune-confessoris-non-pontificis-oratio-adesto}[Alia Oratio.]{.rubric}
-
+::: heading
+[]{#commune-confessoris-non-pontificis-oratio-adesto}[Alia Oratio.]{.oration}
 :::
 
-[A]{.lettrine}DESTO, Domine, supplicationibus nostris, quas in beati N. Confessoris tui, solemnitate deferimus: ut qui nostræ justitiæ fiduciam non habemus, ejus, qui tibi placuit, precibus adjuvemur. Per Dominum.
+[A]{.lettrine}[desto]{.smallcaps}, Domine, supplicationibus nostris, quas in beati N. Confessoris tui, solemnitate deferimus: ut qui nostræ justitiæ fiduciam non habemus, ejus, qui tibi placuit, precibus adjuvemur. Per Dominum.
 
 ::: center
 []{#commune-abbatum-oratio}[Si fuerit Abbas, Oratio.]{.rubric}
-
 :::
 
-[I]{.lettrine}NTERCESSIO nos, quæsumus Domine, beati N., Abbatis commendet: ut, quod nostris meritis non valemus, ejus patrocinio assequamur. Per Dominum.
+[I]{.lettrine}[ntercessio]{.smallcaps} nos, quæsumus Domine, beati N., Abbatis commendet: ut, quod nostris meritis non valemus, ejus patrocinio assequamur. Per Dominum.
 
-::: center
-[]{#commune-confessoris-non-pontificis-ad-tertiam}[Ad Tertiam, Antiph.]{.rubric}
-
+::: heading
+[]{#commune-confessoris-non-pontificis-ad-tertiam}[Ad Tertiam]{.hour}, [Antiph.]{.antiphon}
 :::
 
 Euge, serve bone.
@@ -5106,19 +4838,17 @@ Euge, serve bone.
 ℣. Os justi meditabitur sapientiam, alleluja. \
 ℟. Et lingua ejus loquetur judicium, alleluja.
 
-::: center
-[]{#commune-confessoris-non-pontificis-ad-sextam}[Ad Sextam, Antiph.]{.rubric}
-
+::: heading
+[]{#commune-confessoris-non-pontificis-ad-sextam}[Ad Sextam]{.hour}, [Antiph.]{.antiphon}
 :::
 
 Fidelis servus.
 
-::: center
-[Capitulum.]{.rubric} [Eccli. 39.]{.rubric}
-
+::: heading
+[Capitulum.]{.capitulum} [Eccli. 39.]{.citation}
 :::
 
-[J]{.lettrine}USTUS cor suum tradidit ad vigilandum diluculo ad Dominum, qui fecit illum, et in conspectu Altissimi deprecabitur.
+[J]{.lettrine}[ustus]{.smallcaps} cor suum tradidit ad vigilandum diluculo ad Dominum, qui fecit illum, et in conspectu Altissimi deprecabitur.
 
 ℟. [br.]{.rubric} Os justi \* Meditabitur sapientiam. Os. ℣. Et lingua ejus loquetur judicium. Meditabitur. Gloria Patri. Os.
 
@@ -5130,19 +4860,17 @@ Fidelis servus.
 ℣. Lex Dei ejus in corde ipsius, alleluja. \
 ℟. Et non supplantabuntur gressus ejus, alleluja.
 
-::: center
-[]{#commune-confessoris-non-pontificis-ad-nonam}[Ad Nonam, Antiph.]{.rubric}
-
+::: heading
+[]{#commune-confessoris-non-pontificis-ad-nonam}[Ad Nonam]{.hour}, [Antiph.]{.antiphon}
 :::
 
 Serve bone.
 
-::: center
-[Capitulum.]{.rubric} [Sap. 10. b]{.rubric}<!-- stop not visible in scan -->
-
+::: heading
+[Capitulum.]{.capitulum} [Sap. 10. b]{.citation} <!-- stop not visible in scan -->
 :::
 
-[J]{.lettrine}USTUM deduxit Dominus per vias rectas, et ostendit illi regnum Dei, et dedit illi scientiam sanctorum: honestavit illum in laboribus, et complevit labores illius.
+[J]{.lettrine}[ustum]{.smallcaps} deduxit Dominus per vias rectas, et ostendit illi regnum Dei, et dedit illi scientiam sanctorum: honestavit illum in laboribus, et complevit labores illius.
 
 ℟. [br.]{.rubric} Lex Dei ejus \* In corde ipsius. Lex. ℣. Et non supplantabuntur gressus ejus. In. Gloria Patri. Lex.
 
@@ -5161,269 +4889,247 @@ Serve bone.
 ℣. Justum deduxit Dominus per vias rectas. \
 ℟. Et ostendit illi regnum Dei.
 
-::: center
-[]{#commune-confessoris-non-pontificis-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.rubric}
-
+::: heading
+[]{#commune-confessoris-non-pontificis-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.antiphon}
 :::
 
 Hic vir despiciens mundum \* et terrena triumphans, divitias cœlo condidit ore, manu.
 
 [Si occurrat celebrari Festum plurium Confessorum non Pontificum, Officium fit ut supra; sed in Oratione, et Sermone, quæ habentur in singulari, dicantur in plurali.]{.rubric}
 
-::: center
-[]{#commune-confessoris-non-pontificis-aliae-lectiones}[II.]{.rubric} ALIÆ LECTIONES\
-PRO CONFESSORE NON PONTIF.
+::: heading
+[]{#commune-confessoris-non-pontificis-aliae-lectiones}[II.]{.title} [ALIÆ LECTIONES]{.title}
 
-[]{#commune-confessoris-non-pontificis-i-nocturno-ii}[In primo Nocturno.]{.rubric}
+[PRO CONFESSORE NON PONTIF.]{.variant}
 
-De libro Ecclesiastici.
+[]{#commune-confessoris-non-pontificis-i-nocturno-ii}[In primo Nocturno.]{.nocturn}
 
-[Lectio i.]{.rubric} [Cap. 31.]{.rubric}
+[De libro Ecclesiastici.]{.source}
 
+[Lectio i.]{.lesson} [Cap. 31.]{.citation}
 :::
 
-[B]{.lettrine}EATUS vir, qui inventus est sine macula: et qui post aurum non abiit, nec speravit in pecunia, et thesauris. Quis est hic, et laudabimus eum? fecit enim mirabilia in vita sua. Qui probatus est in illo, et perfectus est; erit illi gloria æterna: qui potuit transgredi, et non est transgressus: facere mala, et non fecit: ideo stabilita sunt bona illius in Domino, et eleemosynas illius enarrabit omnis Ecclesia sanctorum.
+[B]{.lettrine}[eatus]{.smallcaps} vir, qui inventus est sine macula: et qui post aurum non abiit, nec speravit in pecunia, et thesauris. Quis est hic, et laudabimus eum? fecit enim mirabilia in vita sua. Qui probatus est in illo, et perfectus est; erit illi gloria æterna: qui potuit transgredi, et non est transgressus: facere mala, et non fecit: ideo stabilita sunt bona illius in Domino, et eleemosynas illius enarrabit omnis Ecclesia sanctorum.
 
 ℟. [Euge, serve. lxxii.](#commune-confessoris-non-pontificis-r1)
 
-::: center
-[Lectio ii.]{.rubric} [Cap. 32. c et 33.]{.rubric}
-
+::: heading
+[Lectio ii.]{.lesson} [Cap. 32. c et 33.]{.citation}
 :::
 
-[Q]{.lettrine}UI timet Dominum, excipiet doctrinam ejus: et qui vigilaverint ad illum, invenient benedictionem. Qui <!-- pdf 1841 = p. lxxx -->[]{#pg-lxxx} quærit legem, replebitur ab ea: et qui insidiose agit, scandalizabitur in ea. Qui timent Dominum, invenient judicium justum et justitias quasi lumen accendent. Qui credit Deo, attendit mandatis: et qui confidit in illo, non minorabitur. Timenti Dominum non occurrent mala, sed in tentatione Deus illum conservabit, et liberabit a malis. Sapiens non odit mandata, et justitias, et non illidetur quasi in procella navis. Homo sensatus credit legi Dei, et lex illi fidelis.
+[Q]{.lettrine}[ui]{.smallcaps} timet Dominum, excipiet doctrinam ejus: et qui vigilaverint ad illum, invenient benedictionem. Qui <!-- pdf 1841 = p. lxxx -->[]{#pg-lxxx} quærit legem, replebitur ab ea: et qui insidiose agit, scandalizabitur in ea. Qui timent Dominum, invenient judicium justum et justitias quasi lumen accendent. Qui credit Deo, attendit mandatis: et qui confidit in illo, non minorabitur. Timenti Dominum non occurrent mala, sed in tentatione Deus illum conservabit, et liberabit a malis. Sapiens non odit mandata, et justitias, et non illidetur quasi in procella navis. Homo sensatus credit legi Dei, et lex illi fidelis.
 
 ℟. [Justus germinabit. lxxii.](#commune-confessoris-non-pontificis-r2)
 
-::: center
-[Lectio iii.]{.rubric} [Cap. 34. b]{.rubric}<!-- stop not visible in scan -->
-
+::: heading
+[Lectio iii.]{.lesson} [Cap. 34. b]{.citation} <!-- stop not visible in scan -->
 :::
 
-[S]{.lettrine}PIRITUS timentium Deum quæritur, et in respectu illius benedicetur. Spes enim illorum in salvantem illos, et oculi Dei in diligentes se. Qui timet Dominum, nihil trepidabit, et non pavebit: quoniam ipse est spes ejus. Timentis Dominum beata est anima ejus. Ad quem respicit, et quis est fortitudo ejus? Oculi Domini super timentes eum, protector potentiæ, firmamentum virtutis, tégimen ardoris, et umbraculum meridiani, deprecatio offensionis, et adjutorium casus, exaltans animam, et illuminans oculos, dans sanitatem, et vitam, et benedictionem.
+[S]{.lettrine}[piritus]{.smallcaps} timentium Deum quæritur, et in respectu illius benedicetur. Spes enim illorum in salvantem illos, et oculi Dei in diligentes se. Qui timet Dominum, nihil trepidabit, et non pavebit: quoniam ipse est spes ejus. Timentis Dominum beata est anima ejus. Ad quem respicit, et quis est fortitudo ejus? Oculi Domini super timentes eum, protector potentiæ, firmamentum virtutis, tégimen ardoris, et umbraculum meridiani, deprecatio offensionis, et adjutorium casus, exaltans animam, et illuminans oculos, dans sanitatem, et vitam, et benedictionem.
 
 ℟. [Iste cognovit. lxxiii.](#commune-confessoris-non-pontificis-r3)
 
-::: center
-[]{#commune-confessoris-non-pontificis-ii-nocturno-ii}[In secundo Nocturno.]{.rubric}
+::: heading
+[]{#commune-confessoris-non-pontificis-ii-nocturno-ii}[In secundo Nocturno.]{.nocturn}
 
-Ex libro Moralium sancti Gregorii Papæ.
+[Ex libro Moralium sancti Gregorii Papæ.]{.source}
 
-[Lectio iv.]{.rubric}
+[Lectio iv.]{.lesson}
 
-[Lib. 10. c. 16. in c. 12. Job.]{.rubric}
-
+[Lib. 10. c. 16. in c. 12. Job.]{.citation}
 :::
 
-[D]{.lettrine}ERIDETUR justi simplicitas. Hujus mundi sapientia est, cor machinationibus tegere, sensum verbis velare; quæ falsa sunt, vera ostendere; quæ vera sunt, falsa demonstrare. Hæc nimirum prudentia usu a juvenibus scitur, hæc a pueris pretio discitur: hanc qui sciunt, ceteros despiciendo superbiunt: hanc qui nesciunt, subjecti, et timidi in aliis mirantur: quia ab eis hæc eadem duplicitatis iniquitas nomine palliata diligitur, dum mentis perversitas urbanitas vocatur. Hæc sibi obsequentibus præcipit honorum culmina quærere, adepta temporalis gloriæ vanitate gaudere, irrogata ab aliis mala multiplicius reddere: cum vires suppetunt, nullis resistentibus cedere, cum virtutis possibilitas deest quidquid explere per malitiam non valent, hoc in pacifica bonitate simulare.
+[D]{.lettrine}[eridetur]{.smallcaps} justi simplicitas. Hujus mundi sapientia est, cor machinationibus tegere, sensum verbis velare; quæ falsa sunt, vera ostendere; quæ vera sunt, falsa demonstrare. Hæc nimirum prudentia usu a juvenibus scitur, hæc a pueris pretio discitur: hanc qui sciunt, ceteros despiciendo superbiunt: hanc qui nesciunt, subjecti, et timidi in aliis mirantur: quia ab eis hæc eadem duplicitatis iniquitas nomine palliata diligitur, dum mentis perversitas urbanitas vocatur. Hæc sibi obsequentibus præcipit honorum culmina quærere, adepta temporalis gloriæ vanitate gaudere, irrogata ab aliis mala multiplicius reddere: cum vires suppetunt, nullis resistentibus cedere, cum virtutis possibilitas deest quidquid explere per malitiam non valent, hoc in pacifica bonitate simulare.
 
 ℟. [Honestum fecit. lxxiv.](#commune-confessoris-non-pontificis-r4)
 
-::: center
-[Lectio v.]{.rubric}
-
+::: heading
+[Lectio v.]{.lesson}
 :::
 
-[A]{.lettrine}T contra, sapientia justorum est, nil per ostensionem fingere, sensum verbis aperire, vera ut sunt diligere, falsa devitare, bona gratis exhibere, mala libentius tolerare quam facere, nullam injuriæ ultionem quærere, pro veritate contumeliam lucrum putare. Sed hæc justorum simplicitas deridetur, quia ab hujus mundi sapientibus, puritatis virtus, fatuitas creditur. Omne enim, quod innocenter agitur, ab eis procul dubio stultum putatur: et quidquid in opere veritas approbat, carnali sapientiæ fatuum sonat. Quid namque stultius videtur mundo, quam mentem verbis ostendere, nil callida machinatione simulare, nullas injuriis contumelias reddere, pro maledicentibus orare, paupertatem quærere, possessa relinquere, rapienti non resistere, percutienti alteram maxillam præbére.
+[A]{.lettrine}[t]{.smallcaps} contra, sapientia justorum est, nil per ostensionem fingere, sensum verbis aperire, vera ut sunt diligere, falsa devitare, bona gratis exhibere, mala libentius tolerare quam facere, nullam injuriæ ultionem quærere, pro veritate contumeliam lucrum putare. Sed hæc justorum simplicitas deridetur, quia ab hujus mundi sapientibus, puritatis virtus, fatuitas creditur. Omne enim, quod innocenter agitur, ab eis procul dubio stultum putatur: et quidquid in opere veritas approbat, carnali sapientiæ fatuum sonat. Quid namque stultius videtur mundo, quam mentem verbis ostendere, nil callida machinatione simulare, nullas injuriis contumelias reddere, pro maledicentibus orare, paupertatem quærere, possessa relinquere, rapienti non resistere, percutienti alteram maxillam præbére.
 
 ℟. [Amavit eum. lxxv.](#commune-confessoris-non-pontificis-r5)
 
 <!-- pdf 1842 = p. lxxxi -->
 
-::: center
-[]{#pg-lxxxi}[Lectio vi.]{.rubric} [Cap. 17 post init.]{.rubric}
-
+::: heading
+[]{#pg-lxxxi}[Lectio vi.]{.lesson} [Cap. 17 post init.]{.citation}
 :::
 
-[L]{.lettrine}AMPAS contempta apud cogitationes divitum. Sæpe contingit, ut electus quisque, qui ad æternam felicitatem ducitur, continua hic adversitate deprimatur: non hunc rerum abundantia fulciat, non dignitatum gloria honorabilem ostendat, nulla ei obsequentium frequentia suppetat, nulla hunc humanis oculis vestium pompa componat: a cunctis vero despicabilis cernitur, et hujus mundi gratia indignus æstimatur: sed tamen ante occulti judicis oculos virtutibus emicat, vitæ meritis coruscat: honorari metuit, despici non refugit: corpus continentia afficit, sola in animo dilectione pinguescit: mentem semper ad patientiam præparat: et erectus pro justitia, de perceptis contumeliis exultat, afflictis ex corde compátitur, de bonorum prosperitatibus quasi de propriis lætatur, sacri verbi pabula in mente sollicitus ruminat, et inquisitus quodlibet éloqui dupliciter ignorat.
+[L]{.lettrine}[ampas]{.smallcaps} contempta apud cogitationes divitum. Sæpe contingit, ut electus quisque, qui ad æternam felicitatem ducitur, continua hic adversitate deprimatur: non hunc rerum abundantia fulciat, non dignitatum gloria honorabilem ostendat, nulla ei obsequentium frequentia suppetat, nulla hunc humanis oculis vestium pompa componat: a cunctis vero despicabilis cernitur, et hujus mundi gratia indignus æstimatur: sed tamen ante occulti judicis oculos virtutibus emicat, vitæ meritis coruscat: honorari metuit, despici non refugit: corpus continentia afficit, sola in animo dilectione pinguescit: mentem semper ad patientiam præparat: et erectus pro justitia, de perceptis contumeliis exultat, afflictis ex corde compátitur, de bonorum prosperitatibus quasi de propriis lætatur, sacri verbi pabula in mente sollicitus ruminat, et inquisitus quodlibet éloqui dupliciter ignorat.
 
 ℟. [Iste homo. lxxv.](#commune-confessoris-non-pontificis-r6)
 
-::: center
-[]{#commune-confessoris-non-pontificis-iii-nocturno-ii}[In tertio Nocturno.]{.rubric}
+::: heading
+[]{#commune-confessoris-non-pontificis-iii-nocturno-ii}[In tertio Nocturno.]{.nocturn}
 
-Lectio sancti Evang. secundum Lucam.
+[Lectio sancti Evang. secundum Lucam.]{.source}
 
-[Lectio vii.]{.rubric} [Cap. 12. d.]{.rubric}
-
+[Lectio vii.]{.lesson} [Cap. 12. d.]{.citation}
 :::
 
-[I]{.lettrine}N illo tempore: dixit Jesus discipulis suis: Nolite timere, pusillus grex, quia complacuit Patri vestro dare vobis regnum. Et reliqua.
+[I]{.lettrine}[n]{.smallcaps} illo tempore: dixit Jesus discipulis suis: Nolite timere, pusillus grex, quia complacuit Patri vestro dare vobis regnum. Et reliqua.
 
-::: center
-Homilia venerabilis Bedæ Presbyteri.
+::: heading
+[Homilia venerabilis Bedæ Presbyteri.]{.source}
 
-[Lib. 4. Cap. 54. in Luc. 12.]{.rubric}
-
+[Lib. 4. Cap. 54. in Luc. 12.]{.citation}
 :::
 
-[P]{.lettrine}USILLUM gregem electorum, vel ob comparationem majoris numeri reproborum, vel potius ob humilitatis devotionem nominat: quia videlicet Ecclesiam suam quantalibet numerositate jam dilatatam, tamen usque ad finem mundi humilitate vult crescere, et ad promissum regnum humilitate pervenire. Ideoque ejus labores blande consolatus, quam regnum Dei tantum quærere præcipit, eidem regnum a Patre dandum complacita benignitate promittit.
+[P]{.lettrine}[usillum]{.smallcaps} gregem electorum, vel ob comparationem majoris numeri reproborum, vel potius ob humilitatis devotionem nominat: quia videlicet Ecclesiam suam quantalibet numerositate jam dilatatam, tamen usque ad finem mundi humilitate vult crescere, et ad promissum regnum humilitate pervenire. Ideoque ejus labores blande consolatus, quam regnum Dei tantum quærere præcipit, eidem regnum a Patre dandum complacita benignitate promittit.
 
 ℟. [Iste est, qui ante. lxxvii.](#commune-confessoris-non-pontificis-r7)
 
-::: center
-[Lectio viii.]{.rubric}
-
+::: heading
+[Lectio viii.]{.lesson}
 :::
 
-[V]{.lettrine}ENDITE quæ possidetis, et date eleemosynam. Nolite, inquit, timere, ne propter regnum Dei militantibus, hujus vitæ necessaria desint; quin etiam possessa, propter eleemosynam vendite. Quod tunc digne fit, quando quis semel pro Domino suis omnibus spretis, nihilominus post hæc labore manuum, unde et victum transigere, et eleemosynam dare queat, operatur. Unde gloriatur Apostolus, dicens: Argentum et aurum, aut vestem nullius concupivi: ipsi scitis, quoniam ad ea, quæ mihi opus erant, et his, qui mecum sunt, ministraverunt manus istæ. Omnia ostendi vobis, quoniam sic laborantes oportet suscipere infirmos.
+[V]{.lettrine}[endite]{.smallcaps} quæ possidetis, et date eleemosynam. Nolite, inquit, timere, ne propter regnum Dei militantibus, hujus vitæ necessaria desint; quin etiam possessa, propter eleemosynam vendite. Quod tunc digne fit, quando quis semel pro Domino suis omnibus spretis, nihilominus post hæc labore manuum, unde et victum transigere, et eleemosynam dare queat, operatur. Unde gloriatur Apostolus, dicens: Argentum et aurum, aut vestem nullius concupivi: ipsi scitis, quoniam ad ea, quæ mihi opus erant, et his, qui mecum sunt, ministraverunt manus istæ. Omnia ostendi vobis, quoniam sic laborantes oportet suscipere infirmos.
 
 ℟. [Sint lumbi vestri. lxxvii.](#commune-confessoris-non-pontificis-r8)
 
-::: center
-[]{#commune-confessoris-non-pontificis-lectio-ix-ii}[Lectio ix.]{.rubric}
-
+::: heading
+[]{#commune-confessoris-non-pontificis-lectio-ix-ii}[Lectio ix.]{.lesson}
 :::
 
-[F]{.lettrine}ACITE vobis sacculos, qui non veterascunt: eleemosynas videlicet operando, quarum merces in æternum maneat. Ubi non hoc præceptum esse putandum est, ut nil pecuniæ reservetur a sanctis, vel suis scilicet, vel pauperum usibus suggerendæ; cum et ipse Dominus, cui ministrabant Angeli, tamen ad informandam Ecclesiam suam loculos habuisse legatur, et a fidelibus oblata conservans, <!-- pdf 1843 = p. lxxxii -->[]{#pg-lxxxii} et suorum necessitatibus, aliisque indigentibus tribuens: sed ne Deo propter ista serviatur, et ob inopiæ timorem justitia deseratur.
+[F]{.lettrine}[acite]{.smallcaps} vobis sacculos, qui non veterascunt: eleemosynas videlicet operando, quarum merces in æternum maneat. Ubi non hoc præceptum esse putandum est, ut nil pecuniæ reservetur a sanctis, vel suis scilicet, vel pauperum usibus suggerendæ; cum et ipse Dominus, cui ministrabant Angeli, tamen ad informandam Ecclesiam suam loculos habuisse legatur, et a fidelibus oblata conservans, <!-- pdf 1843 = p. lxxxii -->[]{#pg-lxxxii} et suorum necessitatibus, aliisque indigentibus tribuens: sed ne Deo propter ista serviatur, et ob inopiæ timorem justitia deseratur.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-## PRO ABBATIBUS {#commune-abbatum}
+::: heading
+[PRO ABBATIBUS]{#commune-abbatum .variant}
 
-::: center
-[]{#commune-abbatum-iii-nocturno}[In tertio Nocturno.]{.rubric}
+[]{#commune-abbatum-iii-nocturno}[In tertio Nocturno.]{.nocturn}
 
-Lectio sancti Evang. secundum Matthæum.
+[Lectio sancti Evang. secundum Matthæum.]{.source}
 
-[Lectio vii.]{.rubric} [Cap. 19. d.]{.rubric}
-
+[Lectio vii.]{.lesson} [Cap. 19. d.]{.citation}
 :::
 
-[I]{.lettrine}N illo tempore: Dixit Petrus ad Jesum: Ecce nos reliquimus omnia, et secuti sumus te: quid ergo erit nobis? Et reliqua.
+[I]{.lettrine}[n]{.smallcaps} illo tempore: Dixit Petrus ad Jesum: Ecce nos reliquimus omnia, et secuti sumus te: quid ergo erit nobis? Et reliqua.
 
-::: center
-Homilia sancti Hieronymi Presbyteri.
+::: heading
+[Homilia sancti Hieronymi Presbyteri.]{.source}
 
-[Lib. 3. in Matth. cap. 19.]{.rubric}
-
+[Lib. 3. in Matth. cap. 19.]{.citation}
 :::
 
-[G]{.lettrine}RANDIS fiducia! Petrus piscator erat, dives non fuerat, cibos manu et arte quærebat: et tamen loquitur confidenter: Reliquimus omnia. Et quia non sufficit tantum relinquere, jungit quod perfectum est: Et secuti sumus te. Fecimus quod jussisti: quid igitur nobis dabis præmii? Jesus autem dixit illis: Amen dico vobis: quod vos, qui secuti estis me, in regeneratione, cum sederit Filius hominis in sede majestatis suæ, sedebitis et vos super sedes duodecim, judicantes duodecim tribus Israel. Non dixit: Qui reliquistis omnia; hoc enim et Crates fecit philosophus, et multi alii divitias contempserunt; sed: Qui secuti estis me: quod proprie Apostolorum est, atque credentium.
+[G]{.lettrine}[randis]{.smallcaps} fiducia! Petrus piscator erat, dives non fuerat, cibos manu et arte quærebat: et tamen loquitur confidenter: Reliquimus omnia. Et quia non sufficit tantum relinquere, jungit quod perfectum est: Et secuti sumus te. Fecimus quod jussisti: quid igitur nobis dabis præmii? Jesus autem dixit illis: Amen dico vobis: quod vos, qui secuti estis me, in regeneratione, cum sederit Filius hominis in sede majestatis suæ, sedebitis et vos super sedes duodecim, judicantes duodecim tribus Israel. Non dixit: Qui reliquistis omnia; hoc enim et Crates fecit philosophus, et multi alii divitias contempserunt; sed: Qui secuti estis me: quod proprie Apostolorum est, atque credentium.
 
 ℟. [Iste est, qui ante. lxxvii.](#commune-confessoris-non-pontificis-r7)
 
-::: center
-[Lectio viii.]{.rubric}
-
+::: heading
+[Lectio viii.]{.lesson}
 :::
 
-[I]{.lettrine}N regeneratione, cum sederit Filius hominis in sede majestatis suæ, (quando et mortui de corruptione resurgent incorrupti) sedebitis et vos in soliis judicantium, condemnantes duodecim tribus Israel; quia vobis credentibus, illi credere noluerunt. Et omnes qui reliquerit<!-- sic --> domum, vel fratres, aut sorores, aut patrem, aut matrem, aut uxorem, aut filios, aut agros propter nomen meum, centuplum accipiet, et vitam æternam possidebit. Locus iste cum illa sententia congruit, in qua Salvator loquitur: Non veni pacem mittere, sed gladium. Veni enim separare hominem a patre suo, et matrem a filia, et nurum a socru, et inimici hominis domestici ejus. Qui ergo propter fidem Christi, et prædicationem Evangelii omnes affectus contempserint, atque divitias, et sæculi voluptates: isti centuplum recipient, et vitam æternam possidebunt.
+[I]{.lettrine}[n]{.smallcaps} regeneratione, cum sederit Filius hominis in sede majestatis suæ, (quando et mortui de corruptione resurgent incorrupti) sedebitis et vos in soliis judicantium, condemnantes duodecim tribus Israel; quia vobis credentibus, illi credere noluerunt. Et omnes qui reliquerit<!-- sic --> domum, vel fratres, aut sorores, aut patrem, aut matrem, aut uxorem, aut filios, aut agros propter nomen meum, centuplum accipiet, et vitam æternam possidebit. Locus iste cum illa sententia congruit, in qua Salvator loquitur: Non veni pacem mittere, sed gladium. Veni enim separare hominem a patre suo, et matrem a filia, et nurum a socru, et inimici hominis domestici ejus. Qui ergo propter fidem Christi, et prædicationem Evangelii omnes affectus contempserint, atque divitias, et sæculi voluptates: isti centuplum recipient, et vitam æternam possidebunt.
 
 ℟. [Sint lumbi. lxxvii.](#commune-confessoris-non-pontificis-r8)
 
-::: center
-[]{#commune-abbatum-lectio-ix}[Lectio ix.]{.rubric}
-
+::: heading
+[]{#commune-abbatum-lectio-ix}[Lectio ix.]{.lesson}
 :::
 
-[E]{.lettrine}X occasione hujus sententiæ quidam introducunt mille annos post resurrectionem, dicentes, tunc nobis centuplum omnium rerum, quas dimisimus, et vitam æternam esse reddendam: non intelligentes, quod si in ceteris digna sit repromissio, in uxoribus appareat turpitudo: ut qui unam pro Domino dimiserit, centum recipiat in futuro. Sensus ergo iste est: Qui carnalia pro Salvatore dimiserit, spiritualia recipiet, quæ comparatione, et merito sui ita erunt, quasi si parvo numero centenarius numerus comparetur.
+[E]{.lettrine}[x]{.smallcaps} occasione hujus sententiæ quidam introducunt mille annos post resurrectionem, dicentes, tunc nobis centuplum omnium rerum, quas dimisimus, et vitam æternam esse reddendam: non intelligentes, quod si in ceteris digna sit repromissio, in uxoribus appareat turpitudo: ut qui unam pro Domino dimiserit, centum recipiat in futuro. Sensus ergo iste est: Qui carnalia pro Salvatore dimiserit, spiritualia recipiet, quæ comparatione, et merito sui ita erunt, quasi si parvo numero centenarius numerus comparetur.
 
 [Te Deum. 15.](01-psalterium.md#te-deum)
 
-::: center
-[II.]{.rubric} ALIA HOMILIA
+::: heading
+[II.]{.title} [ALIA HOMILIA]{.title}
 
-[]{#commune-abbatum-iii-nocturno-ii}[In tertio Nocturno.]{.rubric}
+[]{#commune-abbatum-iii-nocturno-ii}[In tertio Nocturno.]{.nocturn}
 
-Lectio sancti Evang. secundum Matthæum.
+[Lectio sancti Evang. secundum Matthæum.]{.source}
 
-[Lectio vii.]{.rubric} [Cap. 11. d.]{.rubric}
-
+[Lectio vii.]{.lesson} [Cap. 11. d.]{.citation}
 :::
 
-[I]{.lettrine}N illo tempore: Respondens Jesus dixit: Confiteor tibi, <!-- pdf 1844 = p. lxxxiii -->[]{#pg-lxxxiii} Pater, Domine cœli et terræ, quia abscondisti hæc a sapientibus et prudentibus, et revelasti ea parvulis. Et reliqua.
+[I]{.lettrine}[n]{.smallcaps} illo tempore: Respondens Jesus dixit: Confiteor tibi, <!-- pdf 1844 = p. lxxxiii -->[]{#pg-lxxxiii} Pater, Domine cœli et terræ, quia abscondisti hæc a sapientibus et prudentibus, et revelasti ea parvulis. Et reliqua.
 
-::: center
-Homilia s. Augustini Episcopi.
+::: heading
+[Homilia s. Augustini Episcopi.]{.source}
 
-[Serm. 10 de Verbis Domini.]{.rubric}
-
+[Serm. 10 de Verbis Domini.]{.citation}
 :::
 
-[V]{.lettrine}ENITE ad me omnes, qui laboratis. Quare enim omnes laboramus, nisi quia sumus homines mortales<!-- t not visible in scan -->, fragiles, infirmi, lutea vasa portantes, quæ faciunt invicem angustias? Sed si angustiantur vasa carnis, dilatentur spatia charitatis. Quid ergo dicit: Venite ad me omnes, qui laboratis, nisi ut non laboretis? Denique promissio ejus in promptu est, quoniam laborantes vocavit. Quærent forte, qua mercede vocati sunt. Et ego vos, inquit, reficiam. Tollite jugum meum super vos, et discite a me, non mundum fabricare, non cuncta visibilia et invisibilia creare, non in ipso mundo mirabilia facere, et mortuos suscitare: sed, quoniam mitis sum, et humilis corde.
+[V]{.lettrine}[enite]{.smallcaps} ad me omnes, qui laboratis. Quare enim omnes laboramus, nisi quia sumus homines mortales<!-- t not visible in scan -->, fragiles, infirmi, lutea vasa portantes, quæ faciunt invicem angustias? Sed si angustiantur vasa carnis, dilatentur spatia charitatis. Quid ergo dicit: Venite ad me omnes, qui laboratis, nisi ut non laboretis? Denique promissio ejus in promptu est, quoniam laborantes vocavit. Quærent forte, qua mercede vocati sunt. Et ego vos, inquit, reficiam. Tollite jugum meum super vos, et discite a me, non mundum fabricare, non cuncta visibilia et invisibilia creare, non in ipso mundo mirabilia facere, et mortuos suscitare: sed, quoniam mitis sum, et humilis corde.
 
 ℟. [Iste est qui ante. lxxvii.](#commune-confessoris-non-pontificis-r7)
 
-::: center
-[Lectio viii.]{.rubric}
-
+::: heading
+[Lectio viii.]{.lesson}
 :::
 
-[M]{.lettrine}AGNUS esse vis? a minimo incipe. Cogitas magnam fabricam construere celsitudinis? de fundamento prius cogita humilitatis. Et quantam quisque vult, et disponit superimponere molem ædificii, quanto erit majus ædificium, tanto altius fodit fundamentum. Et fabrica quidem, cum construitur, in superna consurgit: qui autem fodit fundamentum, ad ima deprimitur. Ergo et fabrica ante celsitudinem humiliatur, et fastigium post humiliationem erigitur.
+[M]{.lettrine}[agnus]{.smallcaps} esse vis? a minimo incipe. Cogitas magnam fabricam construere celsitudinis? de fundamento prius cogita humilitatis. Et quantam quisque vult, et disponit superimponere molem ædificii, quanto erit majus ædificium, tanto altius fodit fundamentum. Et fabrica quidem, cum construitur, in superna consurgit: qui autem fodit fundamentum, ad ima deprimitur. Ergo et fabrica ante celsitudinem humiliatur, et fastigium post humiliationem erigitur.
 
 ℟. [Sint lumbi. lxxvii.](#commune-confessoris-non-pontificis-r8)
 
-::: center
-[]{#commune-abbatum-lectio-ix-ii}[Lectio ix.]{.rubric}
-
+::: heading
+[]{#commune-abbatum-lectio-ix-ii}[Lectio ix.]{.lesson}
 :::
 
-[Q]{.lettrine}UOD est fastigium construendæ fabricæ, quam molimur, quo perventurum est cacumen ædificii? Cito dico, Usque ad conspectum Dei. Videtis quam excelsum est, quanta res est conspicere Deum. Qui desiderat, et quod dico, et quod audit, intelligit. Promittitur nobis conspectus Dei, veri Dei, summi Dei. Hoc enim bonum est, Videntem videre. Nam qui colunt falsos deos, facile illos vident, sed eos vident qui oculos habent et non vident. Nobis autem promittitur visio Dei viventis et videntis.
+[Q]{.lettrine}[uod]{.smallcaps} est fastigium construendæ fabricæ, quam molimur, quo perventurum est cacumen ædificii? Cito dico, Usque ad conspectum Dei. Videtis quam excelsum est, quanta res est conspicere Deum. Qui desiderat, et quod dico, et quod audit, intelligit. Promittitur nobis conspectus Dei, veri Dei, summi Dei. Hoc enim bonum est, Videntem videre. Nam qui colunt falsos deos, facile illos vident, sed eos vident qui oculos habent et non vident. Nobis autem promittitur visio Dei viventis et videntis.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-::: center
-[III.]{.rubric} ALIA HOMILIA.
+::: heading
+[III.]{.title} [ALIA HOMILIA.]{.title}
 
-[]{#commune-abbatum-iii-nocturno-iii}[In tertio Nocturno.]{.rubric}
+[]{#commune-abbatum-iii-nocturno-iii}[In tertio Nocturno.]{.nocturn}
 
-Lectio sancti Evangelii secundum Matthæum.
+[Lectio sancti Evangelii secundum Matthæum.]{.source}
 
-[Lectio vii]{.rubric}<!-- stop not visible in scan --> [Cap. 19 d]{.rubric}<!-- stops not visible in scan -->
-
+[Lectio vii]{.lesson} <!-- stop not visible in scan --> [Cap. 19 d]{.rubric}<!-- stops not visible in scan -->
 :::
 
-[I]{.lettrine}N illo tempore: Dixit Petrus ad Jesum: Ecce nos reliquimus omnia, et secuti sumus te: quid ergo erit nobis? Et reliqua.
+[I]{.lettrine}[n]{.smallcaps} illo tempore: Dixit Petrus ad Jesum: Ecce nos reliquimus omnia, et secuti sumus te: quid ergo erit nobis? Et reliqua.
 
-::: center
-De Homilia venerabili Bedæ Presbyteri.
+::: heading
+[De Homilia venerabili Bedæ Presbyteri.]{.source}
 
-[In Natali S. Benedicti]{.rubric}
-
+[In Natali S. Benedicti]{.citation}
 :::
 
-[D]{.lettrine}UO sunt ordines electorum in judicio futuri: unus judicantium cum Domino, de quibus hoc loco memorat, qui reliquerunt omnia, et secuti sunt illum; alius judicandorum a Domino, qui non quidem omnia sua pariter reliquerunt, sed de his tamen, quæ habebant, quotidianas dare eleemosynas Christi pauperibus curabant: unde et audituri sunt in judicio: Venite, benedicti Patris mei, possidete præparatum vobis regnum a constitutione mundi. Esurivi enim, et dedistis mihi manducare: sitivi, et dedistis mihi bibere.
+[D]{.lettrine}[uo]{.smallcaps} sunt ordines electorum in judicio futuri: unus judicantium cum Domino, de quibus hoc loco memorat, qui reliquerunt omnia, et secuti sunt illum; alius judicandorum a Domino, qui non quidem omnia sua pariter reliquerunt, sed de his tamen, quæ habebant, quotidianas dare eleemosynas Christi pauperibus curabant: unde et audituri sunt in judicio: Venite, benedicti Patris mei, possidete præparatum vobis regnum a constitutione mundi. Esurivi enim, et dedistis mihi manducare: sitivi, et dedistis mihi bibere.
 
 ℟. [Iste est, qui ante. lxxvii.](#commune-confessoris-non-pontificis-r7)
 
 <!-- pdf 1845 = p. lxxxiv -->
 
-::: center
-[]{#pg-lxxxiv}[Lectio viii.]{.rubric}
-
+::: heading
+[]{#pg-lxxxiv}[Lectio viii.]{.lesson}
 :::
 
-[S]{.lettrine}ED et reproborum duos ibi futuros ordines, Domino narrante, comperimus: unum eorum, qui fidei christianæ mysteriis initiati, opera fidei exercere contemnunt, quibus in judicio testatur: Discedite a me, maledicti, in ignem æternum, qui præparatus est diabolo, et angelis ejus: esurivi enim, et non dedistis mihi manducare. Alterum eorum, qui fidem et mysteria Christi vel numquam suscepére, vel susceptam per apostásiam deseruére: de quibus dicit: Qui autem non credit, jam judicatus est; quia non credit in nomine unigeniti Filii Dei.
+[S]{.lettrine}[ed]{.smallcaps} et reproborum duos ibi futuros ordines, Domino narrante, comperimus: unum eorum, qui fidei christianæ mysteriis initiati, opera fidei exercere contemnunt, quibus in judicio testatur: Discedite a me, maledicti, in ignem æternum, qui præparatus est diabolo, et angelis ejus: esurivi enim, et non dedistis mihi manducare. Alterum eorum, qui fidem et mysteria Christi vel numquam suscepére, vel susceptam per apostásiam deseruére: de quibus dicit: Qui autem non credit, jam judicatus est; quia non credit in nomine unigeniti Filii Dei.
 
 ℟. [Sint lumbi. lxxvii.](#commune-confessoris-non-pontificis-r8)
 
-::: center
-[]{#commune-abbatum-lectio-ix-iii}[Lectio ix.]{.rubric}
-
+::: heading
+[]{#commune-abbatum-lectio-ix-iii}[Lectio ix.]{.lesson}
 :::
 
-[V]{.lettrine}ERUM his cum timore et pavore debito paulisper commemoratis, ad lætissima potius Domini et Salvatoris nostri promissa convertamus auditum. Videamus quæ tantæ gratia pietatis: non æternæ tantummodo vitæ præmia suis sequacibus, sed et præsentis munera pollicetur eximia. Et omnis, inquit, qui reliquerit domum, vel fratres, aut sorores aut patrem, aut matrem, aut uxorem, aut filios, aut agros propter nomen meum, centuplum accipiet, et vitam æternam possidebit. Qui enim terrenis affectibus sive possessionibus pro Christi discipulatu renuntiaverit, quo plus in ejus amorem profecerit, eo plures inveniet, qui se interno suscipere affectu, et suis gaudeant sustentare substantiis.
+[V]{.lettrine}[erum]{.smallcaps} his cum timore et pavore debito paulisper commemoratis, ad lætissima potius Domini et Salvatoris nostri promissa convertamus auditum. Videamus quæ tantæ gratia pietatis: non æternæ tantummodo vitæ præmia suis sequacibus, sed et præsentis munera pollicetur eximia. Et omnis, inquit, qui reliquerit domum, vel fratres, aut sorores aut patrem, aut matrem, aut uxorem, aut filios, aut agros propter nomen meum, centuplum accipiet, et vitam æternam possidebit. Qui enim terrenis affectibus sive possessionibus pro Christi discipulatu renuntiaverit, quo plus in ejus amorem profecerit, eo plures inveniet, qui se interno suscipere affectu, et suis gaudeant sustentare substantiis.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-## COMMUNE VIRGINUM. {#commune-virginum}
+::: heading
+[COMMUNE VIRGINUM.]{#commune-virginum .title}
+:::
 
 []{#commune-virginum-tempore-paschali}[¶ Notandum quod, si fuerit intra tempus Paschale, servanda est Rubrica posita supra.]{.rubric} [xxxii.](#commune-tempore-paschali-rubrica)<!-- sic: the rubric is on p. xli -->
 
-::: center
-[]{#commune-virginum-i-vesperae}[Ad Vesperas Antiph.]{.rubric}
-
+::: heading
+[]{#commune-virginum-i-vesperae}[Ad Vesperas]{.hour} [Antiph.]{.antiphon}
 :::
 
 Hæc est virgo sapiens, \* et una de numero prudentum.
 
-::: center
-[]{#commune-virg-psalmus-109}[Psalmus 109.]{.rubric}
-
+::: heading
+[]{#commune-virg-psalmus-109}[Psalmus 109.]{.psalm}
 :::
 
-[D]{.lettrine}IXIT Dominus Domino meo: \* Sede a dextris mei:<!-- sic -->
+[D]{.lettrine}[ixit]{.smallcaps} Dominus Domino meo: \* Sede a dextris mei:<!-- sic -->
 
 Donec ponam inimicos tuos, \* scabellum pedum tuorum.
 
@@ -5443,12 +5149,11 @@ De torrente in via bibet: \* propterea exaltabit caput.
 
 [Antiph.]{.rubric} Hæc est virgo sapiens, \* quam Dominus vigilantem invenit.
 
-::: center
-[]{#commune-virg-psalmus-112}[Psalmus 112.]{.rubric}
-
+::: heading
+[]{#commune-virg-psalmus-112}[Psalmus 112.]{.psalm}
 :::
 
-[L]{.lettrine}AUDATE, pueri, Dominum: \* laudate nomen Domini.
+[L]{.lettrine}[audate]{.smallcaps}, pueri, Dominum: \* laudate nomen Domini.
 
 Sit nomen Domini benedictum: \* ex hoc nunc, et usque in sæculum.
 
@@ -5469,12 +5174,11 @@ Qui habitare facit sterilem in domo, \* matrem filiorum lætantem.
 
 [Antiph.]{.rubric} Hæc est quæ nescivit \* torum in delicto: habebit fructum in respectione animarum sanctarum.
 
-::: center
-[]{#commune-virg-psalmus-121}[Psalmus 121.]{.rubric}
-
+::: heading
+[]{#commune-virg-psalmus-121}[Psalmus 121.]{.psalm}
 :::
 
-[L]{.lettrine}ÆTATUS sum in his, quæ dicta sunt mihi: \* In domum Domini ibimus.
+[L]{.lettrine}[ætatus]{.smallcaps} sum in his, quæ dicta sunt mihi: \* In domum Domini ibimus.
 
 Stantes erant pedes nostri, \* in atriis tuis, Jerusalem.
 
@@ -5496,12 +5200,11 @@ Propter domum Domini Dei nostri, \* quæsivi bona tibi.
 
 [Antiph.]{.rubric} Veni, electa mea, \* et ponam in te thronum meum alleluja.<!-- sic: no stop -->
 
-::: center
-[]{#commune-virg-psalmus-126}[Psalmus 126.]{.rubric}
-
+::: heading
+[]{#commune-virg-psalmus-126}[Psalmus 126.]{.psalm}
 :::
 
-[N]{.lettrine}ISI Dominus ædificaverit domum, \* in vanum laboraverunt qui ædificant eam.
+[N]{.lettrine}[isi]{.smallcaps} Dominus ædificaverit domum, \* in vanum laboraverunt qui ædificant eam.
 
 Nisi Dominus custodierit civitatem, \* frustra vigilat qui custodit eam.
 
@@ -5517,12 +5220,11 @@ Beatus vir, qui implevit desiderium suum ex ipsis: \* non confundetur cum loquet
 
 [Antiph.]{.rubric} Ista est speciosa \* inter filias Jerusalem.
 
-::: center
-[]{#commune-virg-psalmus-147}[Psalmus 147.]{.rubric}
-
+::: heading
+[]{#commune-virg-psalmus-147}[Psalmus 147.]{.psalm}
 :::
 
-[L]{.lettrine}AUDA, Jerusalem, Dominum: \* lauda Deum tuum, Sion.
+[L]{.lettrine}[auda]{.smallcaps}, Jerusalem, Dominum: \* lauda Deum tuum, Sion.
 
 Quoniam confortavit seras portarum tuarum; \* benedixit filiis tuis in te.
 
@@ -5542,19 +5244,17 @@ Non fecit taliter omni nationi: \* et judicia sua non manifestavit eis.
 
 [Antiph.]{.rubric} Ista est speciosa inter filias Jerusalem.
 
-::: center
-[]{#commune-virginum-capitulum-i-vesperae}[Capitulum. 2. Cor. 10. d.]{.rubric}
-
+::: heading
+[]{#commune-virginum-capitulum-i-vesperae}[Capitulum.]{.capitulum} [2. Cor. 10. d.]{.citation}
 :::
 
-[F]{.lettrine}RATRES: Qui gloriatur, in Domino glorietur. Non enim qui seipsum commendat, ille probatus est, sed quem Deus commendat.
+[F]{.lettrine}[ratres]{.smallcaps}: Qui gloriatur, in Domino glorietur. Non enim qui seipsum commendat, ille probatus est, sed quem Deus commendat.
 
-::: center
-[]{#hymnus-jesu-corona-virginum}[Hymnus.]{.rubric}
-
+::: heading
+[]{#hymnus-jesu-corona-virginum}[Hymnus.]{.hymn}
 :::
 
-[J]{.lettrine}ESU, corona Virginum, \
+[J]{.lettrine}[esu]{.smallcaps}, corona Virginum, \
 Quem Mater illa concipit, \
 Quæ sola Virgo parturit, \
 Hæc vota clemens accipe.
@@ -5582,16 +5282,14 @@ In sæculorum sæcula. Amen.
 ℣. Specie tua, et pulchritudine tua. \
 ℟. Intende, prospere procede, et regna.
 
-::: center
-[]{#commune-virginum-ad-magnificat-i}[Ad Magnificat, Ant.]{.rubric}
-
+::: heading
+[]{#commune-virginum-ad-magnificat-i}[Ad Magnificat, Ant.]{.antiphon}
 :::
 
 Veni, \* sponsa Christi, accipe coronam, quam tibi Dominus præparavit in æternum.
 
-::: center
-[[Oratio ut ad Laudes.]{.rubric}](#commune-virginum-oratio)
-
+::: heading
+[[Oratio]{.oration} [ut ad Laudes.]{.rubric}](#commune-virginum-oratio)
 :::
 
 []{#commune-virginum-plures}[Si fuerint plures, in utrisque Vesperis ad Magnificat, et in Laudibus ad Benedictus, Ant.]{.rubric} Prudentes virgines, \* aptate vestras lampades: ecce Sponsus venit, exite obviam ei.
@@ -5599,26 +5297,23 @@ Veni, \* sponsa Christi, accipe coronam, quam tibi Dominus præparavit in ætern
 ℣. Adducentur Regi virgines post eam. \
 ℣.<!-- sic: ℟. intended --> Proximæ ejus afferentur tibi.
 
-::: center
-[]{#commune-virginum-oratio-plures}[Oratio.]{.rubric}
-
+::: heading
+[]{#commune-virginum-oratio-plures}[Oratio.]{.oration}
 :::
 
-[D]{.lettrine}A nobis, quæsumus Domine Deus noster, sanctarum Virginum et Martyrum tuarum N. et N. palmas incessabili devotione venerari: ut quas digna mente non possumus celebrare, humilibus saltem frequentemus obsequiis. Per Dominum.
+[D]{.lettrine}[a]{.smallcaps} nobis, quæsumus Domine Deus noster, sanctarum Virginum et Martyrum tuarum N. et N. palmas incessabili devotione venerari: ut quas digna mente non possumus celebrare, humilibus saltem frequentemus obsequiis. Per Dominum.
 
-::: center
-[]{#commune-virginum-matutinum}[Ad Matutinum, Invitatorium.]{.rubric}
-
+::: heading
+[]{#commune-virginum-matutinum}[Ad Matutinum]{.hour}, [Invitatorium.]{.invitatory}
 :::
 
 Regem Virginum Dominum, \* Venite, adoremus. [Ps.]{.rubric} [Venite 1.](01-psalterium.md#invitatorium-venite)
 
-::: center
-[]{#hymnus-virginis-proles}[Hymnus.]{.rubric}
-
+::: heading
+[]{#hymnus-virginis-proles}[Hymnus.]{.hymn}
 :::
 
-[V]{.lettrine}IRGINIS Proles, Opifexque Matris \
+[V]{.lettrine}[irginis]{.smallcaps} Proles, Opifexque Matris \
 Virgo quem gessit, peperitque Virgo \
 Virginis partos canimus decora \
 Morte triumphos.
@@ -5645,7 +5340,7 @@ Temporis ævo. Amen.
 
 [Si Sancta fuerit Virgo tantum, <!-- pdf 1848 = p. lxxxvii -->[]{#pg-lxxxvii} et non Martyr, dicitur Hymnus ut sequitur.]{.rubric}
 
-[]{#hymnus-virginis-proles-virgo-tantum}[V]{.lettrine}IRGINIS Proles, Opifexque Matris, \
+[]{#hymnus-virginis-proles-virgo-tantum}[V]{.lettrine}[irginis]{.smallcaps} Proles, Opifexque Matris, \
 Virgo quem gessit, peperitque Virgo, \
 Virginis festum canimus beatæ, \
 Accipe votum.
@@ -5660,19 +5355,17 @@ Et tibi, compar utriusque virtus \
 Spiritus semper, Deus unus, omni \
 Temporis ævo. Amen.
 
-::: center
-[]{#commune-virginum-i-nocturno-psalmi}[In primo Nocturno.]{.rubric}
-
+::: heading
+[]{#commune-virginum-i-nocturno-psalmi}[In primo Nocturno.]{.nocturn}
 :::
 
 [Antiph.]{.rubric} O quam pulchra \* est casta generatio cum claritate!
 
-::: center
-[]{#commune-virg-psalmus-8}[Psalmus 8.]{.rubric}
-
+::: heading
+[]{#commune-virg-psalmus-8}[Psalmus 8.]{.psalm}
 :::
 
-[D]{.lettrine}OMINE Dominus noster, \* quam admirabile est nomen tuum in universa terra!
+[D]{.lettrine}[omine]{.smallcaps} Dominus noster, \* quam admirabile est nomen tuum in universa terra!
 
 Quoniam elevata est magnificentia tua \* super cœlos.
 
@@ -5696,12 +5389,11 @@ Domine Dominus noster, \* quam admirabile est nomen tuum in universa terra!
 
 [Pro non Virgine, Ant.]{.rubric} Læva ejus \* sub capite meo, et dextera illius amplexabitur me.
 
-::: center
-[]{#commune-virg-psalmus-18}[Psalmus 18.]{.rubric}
-
+::: heading
+[]{#commune-virg-psalmus-18}[Psalmus 18.]{.psalm}
 :::
 
-[C]{.lettrine}ŒLI enarrant gloriam Dei, \* et opera manuum ejus annuntiat firmamentum.
+[C]{.lettrine}[œli]{.smallcaps} enarrant gloriam Dei, \* et opera manuum ejus annuntiat firmamentum.
 
 Dies diei eructat verbum, \* et nox nocti indicat scientiam.
 
@@ -5739,12 +5431,11 @@ Domine, adjutor meus, \* et redemptor meus.
 
 [Antiph.]{.rubric} Revertere, \* revertere, Sunamitis: revertere, revertere, ut intueamur te.
 
-::: center
-[]{#commune-virg-psalmus-23}[Psalmus 23.]{.rubric}
-
+::: heading
+[]{#commune-virg-psalmus-23}[Psalmus 23.]{.psalm}
 :::
 
-[D]{.lettrine}OMINI est terra, et plenitudo ejus: \* orbis terrarum, et universi, qui habitant in eo.
+[D]{.lettrine}[omini]{.smallcaps} est terra, et plenitudo ejus: \* orbis terrarum, et universi, qui habitant in eo.
 
 Quia ipse super maria fundavit eum: \* et super flumina præparavit eum.
 
@@ -5771,14 +5462,13 @@ Quis est iste Rex gloriæ? \* Dominus virtutum ipse est Rex gloriæ.
 
 Pater noster. [Absolutio.]{.rubric} Exaudi, Domine. ℣. Jube, domne. [Benedictio.]{.rubric} Benedictione perpetua.
 
-::: center
-[]{#commune-virginum-i-nocturno}De Epistola prima beati Pauli Apostoli ad Corinthios.
+::: heading
+[]{#commune-virginum-i-nocturno}[De Epistola prima beati Pauli Apostoli ad Corinthios.]{.source}
 
-[Lectio i.]{.rubric} [Cap. 7. e.]{.rubric}
-
+[Lectio i.]{.lesson} [Cap. 7. e.]{.citation}
 :::
 
-[D]{.lettrine}E virginibus præceptum Domini non habeo: consilium autem do, tamquam misericordiam consecutus a Domino, ut sim fidelis. Existimo ergo hoc bonum esse propter instantem necessitatem, quoniam bonum est homini sic esse. Alligatus es uxori? noli quærere solutionem. Solutus es ab uxore? noli quærere uxorem. Si autem acceperis uxorem, non peccasti. Et si nupserit virgo, non peccavit. Tribulationem tamen carnis habebunt hujusmodi. Ego autem vobis parco. Hoc itaque dico, fratres: Tempus breve est: reliquum est, ut et qui habent uxores, tamquam non habentes sint, et qui flent, tamquam non flentes: et qui gaudent, tamquam non gaudentes: et qui emunt, tamquam non possidentes: et qui utuntur hoc mundo, tamquam non utantur: præterit enim figura hujus mundi.
+[D]{.lettrine}[e]{.smallcaps} virginibus præceptum Domini non habeo: consilium autem do, tamquam misericordiam consecutus a Domino, ut sim fidelis. Existimo ergo hoc bonum esse propter instantem necessitatem, quoniam bonum est homini sic esse. Alligatus es uxori? noli quærere solutionem. Solutus es ab uxore? noli quærere uxorem. Si autem acceperis uxorem, non peccasti. Et si nupserit virgo, non peccavit. Tribulationem tamen carnis habebunt hujusmodi. Ego autem vobis parco. Hoc itaque dico, fratres: Tempus breve est: reliquum est, ut et qui habent uxores, tamquam non habentes sint, et qui flent, tamquam non flentes: et qui gaudent, tamquam non gaudentes: et qui emunt, tamquam non possidentes: et qui utuntur hoc mundo, tamquam non utantur: præterit enim figura hujus mundi.
 
 <!-- pdf 1850 = p. lxxxix -->
 []{#pg-lxxxix}[]{#commune-virginum-r1}[Pro Martyre,]{.rubric} ℟. Veni, sponsa Christi, accipe coronam, quam tibi Dominus præparavit in æternum: pro cujus amore sanguinem tuum fudisti; \* Et cum Angelis in paradisum introisti. \
@@ -5789,41 +5479,37 @@ Pater noster. [Absolutio.]{.rubric} Exaudi, Domine. ℣. Jube, domne. [Benedicti
 
 [Benedictio.]{.rubric} Unigenitus Dei Filius.
 
-::: center
-[Lectio ii.]{.rubric}
-
+::: heading
+[Lectio ii.]{.lesson}
 :::
 
-[V]{.lettrine}OLO autem vos sine sollicitudine esse. Qui sine uxore est, sollicitus est quæ Domini sunt, quomodo placeat Deo. Qui autem cum uxore est, sollicitus est quæ sunt mundi, quomodo placeat uxori, et divisus est. Et mulier innupta, et virgo cogitat quæ Domini sunt, ut sit sancta corpore et spiritu. Quæ autem nupta est, cogitat quæ sunt mundi, quomodo placeat viro. Porro hoc ad utilitatem vestram dico: non ut laqueum vobis injiciam sed ad id, quod honestum est, et quod facultatem præbeat sine impedimento Dominum obsecrandi.
+[V]{.lettrine}[olo]{.smallcaps} autem vos sine sollicitudine esse. Qui sine uxore est, sollicitus est quæ Domini sunt, quomodo placeat Deo. Qui autem cum uxore est, sollicitus est quæ sunt mundi, quomodo placeat uxori, et divisus est. Et mulier innupta, et virgo cogitat quæ Domini sunt, ut sit sancta corpore et spiritu. Quæ autem nupta est, cogitat quæ sunt mundi, quomodo placeat viro. Porro hoc ad utilitatem vestram dico: non ut laqueum vobis injiciam sed ad id, quod honestum est, et quod facultatem præbeat sine impedimento Dominum obsecrandi.
 
 []{#commune-virginum-r2}℟. Diffusa est gratia in labiis tuis: \* Propterea benedixit te Deus in æternum. \
 ℣. Specie tua, et pulchritudine tua intende, prospere procede, et regna. Propterea
 
 [Benedictio.]{.rubric} Spiritus sancti gratia.
 
-::: center
-[Lectio iii.]{.rubric}
-
+::: heading
+[Lectio iii.]{.lesson}
 :::
 
-[S]{.lettrine}I quis autem turpem se videri existimat super virgine sua, quod sit superadulta, et ita oportet fieri, quod vult faciat: non peccat, si nubat. Nam qui statuit in corde suo firmus, non habens necessitatem, potestatem autem habens suæ voluntatis, et hoc judicavit in corde suo, servare virginem suam, bene facit. Igitur et qui matrimonio jungit virginem suam, bene facit: et qui non jungit, melius facit. Mulier alligata est legi quanto tempore vir ejus vivit. Quod si dormierit vir ejus, liberata est: cui vult nubat, tantum in Domino<!-- stop not visible in scan --> Beatior autem erit, si sic permanserit secundum meum consilium: puto autem quod et ego Spiritum Dei habeam.
+[S]{.lettrine}[i]{.smallcaps} quis autem turpem se videri existimat super virgine sua, quod sit superadulta, et ita oportet fieri, quod vult faciat: non peccat, si nubat. Nam qui statuit in corde suo firmus, non habens necessitatem, potestatem autem habens suæ voluntatis, et hoc judicavit in corde suo, servare virginem suam, bene facit. Igitur et qui matrimonio jungit virginem suam, bene facit: et qui non jungit, melius facit. Mulier alligata est legi quanto tempore vir ejus vivit. Quod si dormierit vir ejus, liberata est: cui vult nubat, tantum in Domino<!-- stop not visible in scan --> Beatior autem erit, si sic permanserit secundum meum consilium: puto autem quod et ego Spiritum Dei habeam.
 
 []{#commune-virginum-r3}℟. Specie tua, et pulchritudine tua, \* Intende, prospere procede, et regna. \
 ℣. Diffusa est gratia in labiis tuis, propterea benedixit te Deus in æternum. Intende. Gloria Patri. Intende.
 
-::: center
-[]{#commune-virginum-ii-nocturno-psalmi}[In secundo Nocturno.]{.rubric}
-
+::: heading
+[]{#commune-virginum-ii-nocturno-psalmi}[In secundo Nocturno.]{.nocturn}
 :::
 
 [Antiph.]{.rubric} Specie tua, \* et pulchritudine tua, intende, prospere procede, et regna.
 
-::: center
-[]{#commune-virg-psalmus-44}[Psalmus 44.]{.rubric}
-
+::: heading
+[]{#commune-virg-psalmus-44}[Psalmus 44.]{.psalm}
 :::
 
-[E]{.lettrine}RUCTAVIT cor meum verbum bonum: \* dico ego opera mea Regi.
+[E]{.lettrine}[ructavit]{.smallcaps} cor meum verbum bonum: \* dico ego opera mea Regi.
 
 Lingua mea calamus scribæ, \* velociter scribentis.
 
@@ -5867,12 +5553,11 @@ Propterea populi confitebuntur tibi in æternum, \* et in sæculum sæculi.
 
 [Antiph.]{.rubric} Adjuvabit eam \* Deus vultu suo: Deus in medio ejus, non commovebitur.
 
-::: center
-[]{#commune-virg-psalmus-45}[Psalmus 45.]{.rubric}
-
+::: heading
+[]{#commune-virg-psalmus-45}[Psalmus 45.]{.psalm}
 :::
 
-[D]{.lettrine}EUS noster refugium, et virtus: \* adjutor in tribulationibus, quæ invénerunt nos nimis.
+[D]{.lettrine}[eus]{.smallcaps} noster refugium, et virtus: \* adjutor in tribulationibus, quæ invénerunt nos nimis.
 
 Propterea non timebimus, dum turbabitur terra: \* et transferentur montes in cor maris.
 
@@ -5898,12 +5583,11 @@ Dominus virtutum nobiscum: \* susceptor noster Deus Jacob.
 
 [Antiph.]{.rubric} Aquæ multæ \* non potuerunt extinguere charitatem.
 
-::: center
-[]{#commune-virg-psalmus-47}[Psalmus 47.]{.rubric}
-
+::: heading
+[]{#commune-virg-psalmus-47}[Psalmus 47.]{.psalm}
 :::
 
-[M]{.lettrine}AGNUS Dominus, et laudabilis nimis \* in civitate Dei nostri, in monte sancto ejus.
+[M]{.lettrine}[agnus]{.smallcaps} Dominus, et laudabilis nimis \* in civitate Dei nostri, in monte sancto ejus.
 
 Fundatur exultatione universæ terræ mons Sion, \* latera Aquilonis, civitas Regis magni.
 
@@ -5937,28 +5621,26 @@ Quoniam hic est Deus, Deus noster in æternum, et in sæculum sæculi: \* ipse r
 
 Pater noster. [Absolutio.]{.rubric} Ipsius pietas. ℣. Jube, domne. [Benedictio.]{.rubric} Deus Pater omnipotens.
 
-::: center
-[]{#commune-virginum-ii-nocturno}Sermo S. Ambrosii Episcopi.
+::: heading
+[]{#commune-virginum-ii-nocturno}[Sermo S. Ambrosii Episcopi.]{.source}
 
-[Lectio iv.]{.rubric}
+[Lectio iv.]{.lesson}
 
-[Lib. 1. de Virg. circa init.]{.rubric}
-
+[Lib. 1. de Virg. circa init.]{.citation}
 :::
 
-[Q]{.lettrine}UONIAM hodie natalis est Virginis, invitat nunc integritatis amor, ut aliquid de virginitate dicamus: ne veluti transitu quodam præstricta videatur quæ principalis est virtus. Non enim ideo laudabilis virginitas, quia in Martyribus reperitur: sed quia ipsa martyres faciat. Quis autem humano eam possit ingenio comprehendere, quam nec natura suis inclusit legibus? Aut quis naturali voce complecti quod supra usum naturæ sit? E cœlo accersivit quod imitaretur in terris. Nec immerito vivendi sibi usum quæsivit e cœlo, quæ sponsum sibi invenit in cœlo.
+[Q]{.lettrine}[uoniam]{.smallcaps} hodie natalis est Virginis, invitat nunc integritatis amor, ut aliquid de virginitate dicamus: ne veluti transitu quodam præstricta videatur quæ principalis est virtus. Non enim ideo laudabilis virginitas, quia in Martyribus reperitur: sed quia ipsa martyres faciat. Quis autem humano eam possit ingenio comprehendere, quam nec natura suis inclusit legibus? Aut quis naturali voce complecti quod supra usum naturæ sit? E cœlo accersivit quod imitaretur in terris. Nec immerito vivendi sibi usum quæsivit e cœlo, quæ sponsum sibi invenit in cœlo.
 
 []{#commune-virginum-r4}℟. Propter veritatem, et mansuetudinem, et justitiam, \* Et deducet te mirabiliter dextera tua. \
 ℣. Specie tua, et pulchritudine tua, intende, prospere procede, et regna. Et.
 
 [Benedictio.]{.rubric} Christus perpetuæ.
 
-::: center
-[Lectio v.]{.rubric}
-
+::: heading
+[Lectio v.]{.lesson}
 :::
 
-[H]{.lettrine}ÆC nubes, aera, Angelos, sideraque transgrediens, Verbum Dei in ipso sinu Patris invenit, et toto hausit pectore. Nam quis tantum, cum invenerit, relinquat boni? Unguentum enim exinanitum est nomen tuum: propterea adolescentulæ dilexerunt te, et attraxerunt te. Postremo, non meum est illud, quoniam quæ non nubunt, neque nubentur, erunt sicut Angeli Dei in cœlo. Nemo ergo miretur, si Angelis comparentur, quæ Angelorum Domino copulantur.
+[H]{.lettrine}[æc]{.smallcaps} nubes, aera, Angelos, sideraque transgrediens, Verbum Dei in ipso sinu Patris invenit, et toto hausit pectore. Nam quis tantum, cum invenerit, relinquat boni? Unguentum enim exinanitum est nomen tuum: propterea adolescentulæ dilexerunt te, et attraxerunt te. Postremo, non meum est illud, quoniam quæ non nubunt, neque nubentur, erunt sicut Angeli Dei in cœlo. Nemo ergo miretur, si Angelis comparentur, quæ Angelorum Domino copulantur.
 
 []{#commune-virginum-r5}℟. Dilexisti justitiam, et odisti iniquitatem: \* Propterea unxit te Deus, Deus tuus, oleo lætitiæ. \
 ℣. Propter veritatem, et mansuetudinem, et justitiam. Propterea.
@@ -5966,12 +5648,11 @@ Pater noster. [Absolutio.]{.rubric} Ipsius pietas. ℣. Jube, domne. [Benedictio
 <!-- pdf 1853 = p. xcii -->
 []{#pg-xcii}[Benedictio.]{.rubric} Ignem sui amoris.
 
-::: center
-[Lectio vi.]{.rubric}
-
+::: heading
+[Lectio vi.]{.lesson}
 :::
 
-[Q]{.lettrine}UIS igitur neget hanc vitam fluxisse de cœlo, quam non facile invenimus in terris, nisi postquam Deus in hæc terreni corporis membra descendit? Tunc in utero Virgo concepit, et Verbum caro factum est, ut caro fieret Deus. Dicet aliquis: Sed etiam Elias nullius corporei coitus fuisse permixtus cupiditatibus invenitur. Ideo ergo curru raptus ad cœlum: ideo cum Domino apparet in gloria, ideo Dominici venturus est præcursor adventus.
+[Q]{.lettrine}[uis]{.smallcaps} igitur neget hanc vitam fluxisse de cœlo, quam non facile invenimus in terris, nisi postquam Deus in hæc terreni corporis membra descendit? Tunc in utero Virgo concepit, et Verbum caro factum est, ut caro fieret Deus. Dicet aliquis: Sed etiam Elias nullius corporei coitus fuisse permixtus cupiditatibus invenitur. Ideo ergo curru raptus ad cœlum: ideo cum Domino apparet in gloria, ideo Dominici venturus est præcursor adventus.
 
 []{#commune-virginum-r6}[Pro Virgine.]{.rubric} ℟. Afferentur Regi virgines post eam, proximæ ejus \* Afferentur tibi in lætitia, et exultatione. \
 ℣. Specie tua, et pulchritudine tua, intende, prospere procede, et regna. Afferentur. Gloria Patri. Afferentur.
@@ -5979,19 +5660,17 @@ Pater noster. [Absolutio.]{.rubric} Ipsius pietas. ℣. Jube, domne. [Benedictio
 []{#commune-virginum-r6-non-virgine}[Pro non Virgine.]{.rubric} ℟. Fallax gratia et vana est pulchritudo: \* Mulier timens Deum, ipsa laudabitur. \
 ℣. Date ei de fructu manuum suarum, et laudent eam in portis opera ejus. Mulier. Gloria Patri. Mulier.
 
-::: center
-[]{#commune-virginum-iii-nocturno-psalmi}[In tertio Nocturno.]{.rubric}
-
+::: heading
+[]{#commune-virginum-iii-nocturno-psalmi}[In tertio Nocturno.]{.nocturn}
 :::
 
 [Antiph.]{.rubric} Nigra sum, \* sed formosa filiæ Jerusalem: ideo dilexit me Rex, et introduxit me in cubiculum suum.
 
-::: center
-[]{#commune-virg-psalmus-95}[Psalmus 95.]{.rubric}
-
+::: heading
+[]{#commune-virg-psalmus-95}[Psalmus 95.]{.psalm}
 :::
 
-[C]{.lettrine}ANTATE Domino canticum novum: \* cantate Domino;<!-- sic --> omnis terra.
+[C]{.lettrine}[antate]{.smallcaps} Domino canticum novum: \* cantate Domino;<!-- sic --> omnis terra.
 
 Cantate Domino, et benedicite nomini ejus: \* annuntiate de die in diem salutare ejus<!-- stop not visible in scan -->
 
@@ -6021,12 +5700,11 @@ Judicabit orbem terræ in æquitate, \* et populos in veritate sua.
 
 [Antiph.]{.rubric} Trahe me post te, \* in odorem curremus unguentorum tuorum: oleum effusum nomen tuum.
 
-::: center
-[]{#commune-virg-psalmus-96}[Psalmus 96.]{.rubric}
-
+::: heading
+[]{#commune-virg-psalmus-96}[Psalmus 96.]{.psalm}
 :::
 
-[D]{.lettrine}OMINUS regnavit, exultet terra: \* lætentur insulæ multæ.
+[D]{.lettrine}[ominus]{.smallcaps} regnavit, exultet terra: \* lætentur insulæ multæ.
 
 Nubes, et caligo in circuitu ejus: \* justitia, et judicium correctio sedis ejus.
 
@@ -6057,12 +5735,11 @@ Lætamini, justi, in Domino: \* et confitemini memoriæ sanctificationis ejus.
 
 [Antiph.]{.rubric} Veni, sponsa Christi, \* accipe coronam, quam tibi Dominus præparavit in æternum.
 
-::: center
-[]{#commune-virg-psalmus-97}[Psalmus 97.]{.rubric}
-
+::: heading
+[]{#commune-virg-psalmus-97}[Psalmus 97.]{.psalm}
 :::
 
-[C]{.lettrine}ANTATE Domino canticum novum: \* quia mirabilia fecit.
+[C]{.lettrine}[antate]{.smallcaps} Domino canticum novum: \* quia mirabilia fecit.
 
 Salvavit sibi dextera ejus: \* et brachium sanctum ejus.
 
@@ -6089,55 +5766,50 @@ Judicabit orbem terrarum in justitia, \* et populos in æquitate.
 
 Pater noster. [Absolutio.]{.rubric} A vinculis. ℣. Jube, domne. [Benedictio.]{.rubric} Evangelica lectio.
 
-::: center
-[]{#commune-virginum-iii-nocturno}Lectio sancti Evang. secundum Matthæum.
+::: heading
+[]{#commune-virginum-iii-nocturno}[Lectio sancti Evang. secundum Matthæum.]{.source}
 
-[Lectio vii.]{.rubric} [Cap. 25.]{.rubric}
-
+[Lectio vii.]{.lesson} [Cap. 25.]{.citation}
 :::
 
-[I]{.lettrine}N illo tempore: Dixit Jesus discipulis suis parabolam hanc: Simile erit regnum cœlorum decem virginibus, quæ accipientes lampadas suas, exierunt obviam sponso, et sponsæ. Et reliqua.
+[I]{.lettrine}[n]{.smallcaps} illo tempore: Dixit Jesus discipulis suis parabolam hanc: Simile erit regnum cœlorum decem virginibus, quæ accipientes lampadas suas, exierunt obviam sponso, et sponsæ. Et reliqua.
 
-::: center
-Homilia sancti Gregorii Papæ.
+::: heading
+[Homilia sancti Gregorii Papæ.]{.source}
 
-[Homilia 12. in Evangelia.]{.rubric}
-
+[Homilia 12. in Evangelia.]{.citation}
 :::
 
-[S]{.lettrine}ÆPE vos, fratres charissimi, admoneo prava opera fugere, mundi hujus inquinamenta <!-- pdf 1855 = p. xciv -->[]{#pg-xciv} devitare: sed hodierna sancti Evangelii lectione compellor dicere, ut et bona, quæ agitis, cum magna cautela teneatis: ne per hoc, quod a vobis rectum geritur, favor aut gratia humana requiratur: ne appetitus laudis subrepat, et quod foris ostenditur, intus a mercede vacuetur. Ecce enim Redemptoris voce decem Virgines, et omnes dicuntur Virgines, et tamen intra beatitudinis januam non omnes sunt receptæ: quia earum quædam, dum de virginitate sua gloriam foris expetunt, in vasis suis oleum habere noluerunt.
+[S]{.lettrine}[æpe]{.smallcaps} vos, fratres charissimi, admoneo prava opera fugere, mundi hujus inquinamenta <!-- pdf 1855 = p. xciv -->[]{#pg-xciv} devitare: sed hodierna sancti Evangelii lectione compellor dicere, ut et bona, quæ agitis, cum magna cautela teneatis: ne per hoc, quod a vobis rectum geritur, favor aut gratia humana requiratur: ne appetitus laudis subrepat, et quod foris ostenditur, intus a mercede vacuetur. Ecce enim Redemptoris voce decem Virgines, et omnes dicuntur Virgines, et tamen intra beatitudinis januam non omnes sunt receptæ: quia earum quædam, dum de virginitate sua gloriam foris expetunt, in vasis suis oleum habere noluerunt.
 
 []{#commune-virginum-r7}℟. Hæc est virgo sapiens, quam Dominus vigilantem invenit, quæ acceptis lampadibus sumpsit secum oleum: \* Et veniente Domino introivit cum eo ad nuptias. \
 ℣. Media nocte clamor factus est, ecce sponsus venit, exite obviam ei. Et.
 
 [Benedictio.]{.rubric} Cujus, [vel]{.rubric} Quarum festum colimus.
 
-::: center
-[Lectio viii.]{.rubric}
-
+::: heading
+[Lectio viii.]{.lesson}
 :::
 
-[S]{.lettrine}ED prius quærendum nobis est, quid sit regnum cœlorum, aut cur decem virginibus comparetur, quæ etiam virgines prudentes, et fatuæ dicantur? Dum enim cœlorum regnum constat, quia reproborum nullus ingreditur, etiam fatuis virginibus cur simile esse perhibetur? Sed sciendum nobis est, quod sæpe in sacro eloquio regnum cœlorum præsentis temporis Ecclesia dicitur. De quo alio in loco Dominus dicit: Mittet Filius hominis Angelos suos, et colligent de regno ejus omnia scandala. Neque enim in illo regno beatitudinis, in quo pax summa est, inveniri scandala poterunt, quæ colligantur.
+[S]{.lettrine}[ed]{.smallcaps} prius quærendum nobis est, quid sit regnum cœlorum, aut cur decem virginibus comparetur, quæ etiam virgines prudentes, et fatuæ dicantur? Dum enim cœlorum regnum constat, quia reproborum nullus ingreditur, etiam fatuis virginibus cur simile esse perhibetur? Sed sciendum nobis est, quod sæpe in sacro eloquio regnum cœlorum præsentis temporis Ecclesia dicitur. De quo alio in loco Dominus dicit: Mittet Filius hominis Angelos suos, et colligent de regno ejus omnia scandala. Neque enim in illo regno beatitudinis, in quo pax summa est, inveniri scandala poterunt, quæ colligantur.
 
 []{#commune-virginum-r8}℟. Media nocte clamor factus est: \* Ecce sponsus venit, exite obviam ei. \
 ℣. Prudentes virgines, aptate vestras lampades. Ecce. Gloria Patri. Ecce.
 
 [Benedictio.]{.rubric} Ad societatem.
 
-::: center
-[]{#commune-virginum-lectio-ix}[Lectio ix.]{.rubric}
-
+::: heading
+[]{#commune-virginum-lectio-ix}[Lectio ix.]{.lesson}
 :::
 
-[I]{.lettrine}N quinque autem corporis sensibus unusquisque subsistit. Geminatus autem quinarius denarium perficit. Et quia ex utroque sexu fidelium multitudo colligitur, sancta Ecclesia decem virginibus similis esse denuntiatur. In qua quia mali cum bonis, et reprobi cum electis admixti sunt, recte similis virginibus prudentibus et fatuis esse perhibetur. Sunt namque plerique continentes qui ab appetitu se exteriori custodiunt, et spe ad interiora rapiuntur, carnem macerant, et toto desiderio ad supernam patriam anhelant, æterna præmia expetunt, pro laboribus suis recipere laudes humanas nolunt. Hi nimirum gloriam suam non in ore hominum ponunt, sed intra conscientiam contegunt. Et sunt plerique, qui corpus per abstinentiam affligunt, sed de ipsa sua abstinentia humanos favores expetunt.
+[I]{.lettrine}[n]{.smallcaps} quinque autem corporis sensibus unusquisque subsistit. Geminatus autem quinarius denarium perficit. Et quia ex utroque sexu fidelium multitudo colligitur, sancta Ecclesia decem virginibus similis esse denuntiatur. In qua quia mali cum bonis, et reprobi cum electis admixti sunt, recte similis virginibus prudentibus et fatuis esse perhibetur. Sunt namque plerique continentes qui ab appetitu se exteriori custodiunt, et spe ad interiora rapiuntur, carnem macerant, et toto desiderio ad supernam patriam anhelant, æterna præmia expetunt, pro laboribus suis recipere laudes humanas nolunt. Hi nimirum gloriam suam non in ore hominum ponunt, sed intra conscientiam contegunt. Et sunt plerique, qui corpus per abstinentiam affligunt, sed de ipsa sua abstinentia humanos favores expetunt.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-### AD LAUDES. {#commune-virginum-laudes}
+::: heading
+[AD LAUDES.]{#commune-virginum-laudes .hour}
 
-::: center
-[et per Horas, Antiph.]{.rubric}
-
+[et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
 1. Hæc est virgo sapiens, \* et una de numero prudentum. [Ps.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
@@ -6146,19 +5818,17 @@ Homilia sancti Gregorii Papæ.
 4. Veni, electa mea, \* et ponam <!-- pdf 1856 = p. xcv -->[]{#pg-xcv} in te thronum meum, alleluja.
 5. Ista est speciosa \* inter filias Jerusalem.
 
-::: center
-[]{#commune-virginum-capitulum}[Capitulum 2.]{.rubric}<!-- stop not visible in scan --> [Cor. 10. d.]{.rubric}
-
+::: heading
+[]{#commune-virginum-capitulum}[Capitulum]{.capitulum} [2. Cor. 10. d.]{.citation} <!-- stop not visible in scan -->
 :::
 
-[F]{.lettrine}RATRES: Qui gloriatur, in Domino glorietur. Non enim qui seipsum commendat, ille probatus est, sed quem Deus commendat.
+[F]{.lettrine}[ratres]{.smallcaps}: Qui gloriatur, in Domino glorietur. Non enim qui seipsum commendat, ille probatus est, sed quem Deus commendat.
 
-::: center
-[]{#hymnus-jesu-corona-virginum-laudes}[Hymnus.]{.rubric}
-
+::: heading
+[]{#hymnus-jesu-corona-virginum-laudes}[Hymnus.]{.hymn}
 :::
 
-[J]{.lettrine}ESU, corona Virginum, \
+[J]{.lettrine}[esu]{.smallcaps}, corona Virginum, \
 Quem Mater illa concipit, \
 Quæ sola Virgo parturit, \
 Hæc vota clemens accipe.
@@ -6186,39 +5856,34 @@ In sæculorum sæcula. Amen.
 ℣. Diffusa est gratia in labiis tuis. \
 ℟. Propterea benedixit te Deus in æternum.
 
-::: center
-[]{#commune-virginum-ad-benedictus}[Ad Benedictus Ant.]{.rubric}
-
+::: heading
+[]{#commune-virginum-ad-benedictus}[Ad Benedictus Ant.]{.antiphon}
 :::
 
 Simile est regnum cœlorum \* homini negotiatori quærenti bonas margaritas: inventa una pretiosa, dedit omnia sua, et comparavit eam.
 
-::: center
-[]{#commune-virginum-oratio}[Oratio.]{.rubric}
-
+::: heading
+[]{#commune-virginum-oratio}[Oratio.]{.oration}
 :::
 
-[D]{.lettrine}EUS, qui inter cetera potentiæ tuæ miracula etiam in sexu fragili victoriam martyrii contulisti: concede propitius; ut qui beatæ N., Virginis et Martyris tuæ, natalitia colimus, per ejus ad te exempla gradiamur. Per Dominum.
+[D]{.lettrine}[eus]{.smallcaps}, qui inter cetera potentiæ tuæ miracula etiam in sexu fragili victoriam martyrii contulisti: concede propitius; ut qui beatæ N., Virginis et Martyris tuæ, natalitia colimus, per ejus ad te exempla gradiamur. Per Dominum.
 
-::: center
-[]{#commune-virginum-oratio-alia}[Alia Oratio.]{.rubric}
-
+::: heading
+[]{#commune-virginum-oratio-alia}[Alia Oratio.]{.oration}
 :::
 
-[I]{.lettrine}NDULGENTIAM nobis, quæsumus Domine, beata N., Virgo et Martyr imploret: quæ tibi grata semper extitit, et merito castitatis, et tuæ professione virtutis. Per Dominum.
+[I]{.lettrine}[ndulgentiam]{.smallcaps} nobis, quæsumus Domine, beata N., Virgo et Martyr imploret: quæ tibi grata semper extitit, et merito castitatis, et tuæ professione virtutis. Per Dominum.
 
-::: center
-[]{#commune-virginum-oratio-non-martyre}[Pro Virgine non Martyre, Oratio.]{.rubric}
-
+::: heading
+[]{#commune-virginum-oratio-non-martyre}[Pro Virgine non Martyre, Oratio.]{.variant}
 :::
 
-[E]{.lettrine}XAUDI nos, Deus salutaris noster: ut, sicut de beatæ N. Virginis tuæ, festivitate gaudemus, ita piæ devotionis erudiamur affectu. Per Dominum.
+[E]{.lettrine}[xaudi]{.smallcaps} nos, Deus salutaris noster: ut, sicut de beatæ N. Virginis tuæ, festivitate gaudemus, ita piæ devotionis erudiamur affectu. Per Dominum.
 
 [Si fuerint plures, in utrisque Vesperis, Antiph.]{.rubric} [Prudentes.](#commune-virginum-plures) ℣. Adducentur. [Oratio.]{.rubric} [Da nobis. lxxxvi.](#commune-virginum-oratio-plures)
 
-::: center
-[]{#commune-virginum-ad-tertiam}[Ad Tertiam, Antiph.]{.rubric}
-
+::: heading
+[]{#commune-virginum-ad-tertiam}[Ad Tertiam]{.hour}, [Antiph.]{.antiphon}
 :::
 
 Hæc est virgo.
@@ -6235,19 +5900,17 @@ Hæc est virgo.
 ℣. Adjuvabit eam Deus vultu suo, alleluja. \
 ℟. Deus in medio ejus, non commovebitur, alleluja.
 
-::: center
-[]{#commune-virginum-ad-sextam}[Ad Sextam, Antiph.]{.rubric}
-
+::: heading
+[]{#commune-virginum-ad-sextam}[Ad Sextam]{.hour}, [Antiph.]{.antiphon}
 :::
 
 Hæc est quæ nescivit.
 
-::: center
-[]{#commune-virginum-capitulum-ad-sextam}[Capitulum. 2.]{.rubric} [Cor. 31.]{.rubric}<!-- sic: Cor. 11. -->
-
+::: heading
+[]{#commune-virginum-capitulum-ad-sextam}[Capitulum.]{.capitulum} [2. Cor. 31.]{.citation} <!-- sic: Cor. 11. -->
 :::
 
-[Æ]{.lettrine}MULOR enim vos Dei æmulatione. Despondi enim vos uni viro virginem castam exhibere Christo.
+[Æ]{.lettrine}[mulor]{.smallcaps} enim vos Dei æmulatione. Despondi enim vos uni viro virginem castam exhibere Christo.
 
 ℟. [br.]{.rubric} Adjuvabit eam \* Deus vultu suo. Adjuvabit. ℣. Deus in medio ejus, non commovebitur. Deus. Gloria Patri. Adjuvabit.
 
@@ -6259,28 +5922,25 @@ Hæc est quæ nescivit.
 ℣. Elegit eam Deus et præelegit eam, alleluja. \
 ℟. In tabernaculo suo habitare facit eam, alleluja.
 
-::: center
-[]{#commune-virginum-ad-nonam}[Ad Nonam, Antiph.]{.rubric}
-
+::: heading
+[]{#commune-virginum-ad-nonam}[Ad Nonam]{.hour}, [Antiph.]{.antiphon}
 :::
 
 Ista est speciosa.
 
-::: center
-[Capitulum.]{.rubric} [Eccli. 51. b.]{.rubric}
-
+::: heading
+[Capitulum.]{.capitulum} [Eccli. 51. b.]{.citation}
 :::
 
-[D]{.lettrine}OMINE Deus meus, exaltasti super terram habitationem meam, et pro morte defluente deprecata sum. Invocavi Dominum Patrem Domini mei, ut non derelinquat me in die tribulationis meæ, et in tempore superborum sine adjutorio.
+[D]{.lettrine}[omine]{.smallcaps} Deus meus, exaltasti super terram habitationem meam, et pro morte defluente deprecata sum. Invocavi Dominum Patrem Domini mei, ut non derelinquat me in die tribulationis meæ, et in tempore superborum sine adjutorio.
 
 [Si fuerit Virgo, et non Martyr dicitur sequens.]{.rubric}
 
-::: center
-[]{#commune-virginum-capitulum-ad-nonam-non-martyre}[Capitulum.]{.rubric} [Sap. 4]{.rubric}<!-- stop not visible in scan -->
-
+::: heading
+[]{#commune-virginum-capitulum-ad-nonam-non-martyre}[Capitulum.]{.capitulum} [Sap. 4]{.citation} <!-- stop not visible in scan -->
 :::
 
-[O]{.lettrine} QUAM pulchra est casta generatio cum claritate! immortalis est enim memoria illius: quoniam apud Deum nota est, et apud homines.
+[O]{.lettrine} [quam]{.smallcaps} pulchra est casta generatio cum claritate! immortalis est enim memoria illius: quoniam apud Deum nota est, et apud homines.
 
 ℟. [br.]{.rubric} Elegit eam Deus, \* Et præelegit eam. Elegit. ℣. In tabernaculo suo habitare facit eam. Et. Gloria Patri. Elegit.
 
@@ -6297,123 +5957,113 @@ Ista est speciosa.
 ℣. Diffusa est gratia in labiis tuis. \
 ℟. Propterea benedixit te Deus in æternum.
 
-::: center
-[]{#commune-virginum-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.rubric}
-
+::: heading
+[]{#commune-virginum-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.antiphon}
 :::
 
 Veni sponsa Christi, \* accipe coronam, quam tibi Dominus præparavit in æternum.
 
-::: center
-[]{#commune-virginum-aliae-lectiones}[II.]{.rubric} ALIÆ LECTIONES
+::: heading
+[]{#commune-virginum-aliae-lectiones}[II.]{.title} [ALIÆ LECTIONES]{.title}
 
-PRO VIRGINIBUS.
-
+[PRO VIRGINIBUS.]{.variant}
 :::
 
 []{#commune-virginum-i-nocturno-ii}[Pro Virgine et Martyre; ac pro Martyre tantum, Lectiones i. Nocturni leguntur etiam ut infra.]{.rubric}
 
-::: center
-De Libro Ecclesiastici.
+::: heading
+[De Libro Ecclesiastici.]{.source}
 
-[Lectio i.]{.rubric} [Eccli. 51.]{.rubric}
-
+[Lectio i.]{.lesson} [Eccli. 51.]{.citation}
 :::
 
-[C]{.lettrine}ONFITEBOR tibi, Domine Rex, et collaudabo te Deum Salvatorem meum. Confitebor nomini tuo: quoniam adjutor, et protector factus es mihi, et liberasti corpus meum a perditione, a laqueo linguæ iniquæ, et a labiis operantium mendacium, et in conspectu astantium factus es mihi adjutor. Et liberasti me secundum multitudinem misericordiæ nominis tui a rugientibus, præparatis ad escam, de manibus quærentium animam meam, et de portis tribulationum, quæ circumdederunt me: a pressura flammæ, quæ circumdedit me, et in medio ignis non sum æstuata: de altitudine ventris inferi, et a lingua coinquinata, et a verbo mendacii, a rege iniquo, et a lingua injusta.
+[C]{.lettrine}[onfitebor]{.smallcaps} tibi, Domine Rex, et collaudabo te Deum Salvatorem meum. Confitebor nomini tuo: quoniam adjutor, et protector factus es mihi, et liberasti corpus meum a perditione, a laqueo linguæ iniquæ, et a labiis operantium mendacium, et in conspectu astantium factus es mihi adjutor. Et liberasti me secundum multitudinem misericordiæ nominis tui a rugientibus, præparatis ad escam, de manibus quærentium animam meam, et de portis tribulationum, quæ circumdederunt me: a pressura flammæ, quæ circumdedit me, et in medio ignis non sum æstuata: de altitudine ventris inferi, et a lingua coinquinata, et a verbo mendacii, a rege iniquo, et a lingua injusta.
 
 ℟. [Veni, sponsa Christi. lxxxix.](#commune-virginum-r1)
 
-::: center
-[Lectio ii.]{.rubric}
-
+::: heading
+[Lectio ii.]{.lesson}
 :::
 
-[L]{.lettrine}AUDABIT usque ad mortem anima mea Dominum, et vita mea appropinquans erat in inferno deorsum. Circumdederunt me undique, et non erat qui adjuvaret. Respiciens <!-- pdf 1858 = p. xcvii -->[]{#pg-xcvii} eram ad adjutorium hominum, et non erat. Memorata sum misericordiæ tuæ, Domine, et operationis tuæ, quæ a sæculo sunt: quoniam eruis sustinentes te, Domine, et liberas eos de manibus gentium.
+[L]{.lettrine}[audabit]{.smallcaps} usque ad mortem anima mea Dominum, et vita mea appropinquans erat in inferno deorsum. Circumdederunt me undique, et non erat qui adjuvaret. Respiciens <!-- pdf 1858 = p. xcvii -->[]{#pg-xcvii} eram ad adjutorium hominum, et non erat. Memorata sum misericordiæ tuæ, Domine, et operationis tuæ, quæ a sæculo sunt: quoniam eruis sustinentes te, Domine, et liberas eos de manibus gentium.
 
 ℟. [Diffusa est gratia. lxxxix.](#commune-virginum-r2)
 
-::: center
-[Lectio iii.]{.rubric}
-
+::: heading
+[Lectio iii.]{.lesson}
 :::
 
-[E]{.lettrine}XALTASTI super terram habitationem meam, et pro morte defluente deprecata sum. Invocavi Dominum Patrem Domini mei, ut non derelinquat me in die tribulationis meæ, et in tempore superborum sine adjutorio. Laudabo nomen tuum assidue, et collaudabo illud in confessione, et exaudita est oratio mea. Et liberasti me de perditione, et eripuisti me de tempore iniquo. Propterea confitebor, et laudem dicam tibi, et benedicam nomini Domini.
+[E]{.lettrine}[xaltasti]{.smallcaps} super terram habitationem meam, et pro morte defluente deprecata sum. Invocavi Dominum Patrem Domini mei, ut non derelinquat me in die tribulationis meæ, et in tempore superborum sine adjutorio. Laudabo nomen tuum assidue, et collaudabo illud in confessione, et exaudita est oratio mea. Et liberasti me de perditione, et eripuisti me de tempore iniquo. Propterea confitebor, et laudem dicam tibi, et benedicam nomini Domini.
 
 ℟. [Specie tua. lxxxix.](#commune-virginum-r3)
 
-::: center
-[]{#commune-virginum-ii-nocturno-ii}[In secundo Nocturno.]{.rubric}
+::: heading
+[]{#commune-virginum-ii-nocturno-ii}[In secundo Nocturno.]{.nocturn}
 
-Ex libro S. Cypriani Episcopi et Martyris de disciplina, et habitu Virginum.
+[Ex libro S. Cypriani Episcopi et Martyris de disciplina, et habitu Virginum.]{.source}
 
-[Lectio iv.]{.rubric} [Cap. 2.]{.rubric}
-
+[Lectio iv.]{.lesson} [Cap. 2.]{.citation}
 :::
 
-[N]{.lettrine}UNC nobis ad virgines sermo est, quarum quo sublimior gloria est, major et cura est. Flos est ille ecclesiastici germinis, decus atque ornamentum gratiæ spiritalis, læta indoles, laudis et honoris opus integrum atque incorruptum, Dei imago respondens ad sanctimoniam Domini, illustrior portio gregis Christi. Gaudet per illas, atque in illis largiter floret Ecclesiæ Matris gloriosa fœcunditas: quantoque plus copiosa virginitas numero suo addit, tanto plus gaudium matris augescit. Ad has loquimur, has adhortamur affectione potius, quam potestate: non quod extremi, et minimi et humilitatis nostræ admodum conscii aliquid ad censuram licentiæ vindicemus, sed quod ad sollicitudinem magis cauti, plus de diaboli infestatione timeamus.
+[N]{.lettrine}[unc]{.smallcaps} nobis ad virgines sermo est, quarum quo sublimior gloria est, major et cura est. Flos est ille ecclesiastici germinis, decus atque ornamentum gratiæ spiritalis, læta indoles, laudis et honoris opus integrum atque incorruptum, Dei imago respondens ad sanctimoniam Domini, illustrior portio gregis Christi. Gaudet per illas, atque in illis largiter floret Ecclesiæ Matris gloriosa fœcunditas: quantoque plus copiosa virginitas numero suo addit, tanto plus gaudium matris augescit. Ad has loquimur, has adhortamur affectione potius, quam potestate: non quod extremi, et minimi et humilitatis nostræ admodum conscii aliquid ad censuram licentiæ vindicemus, sed quod ad sollicitudinem magis cauti, plus de diaboli infestatione timeamus.
 
 ℟. [Propter veritatem. xci.](#commune-virginum-r4)
 
-::: center
-[Lectio v.]{.rubric}
-
+::: heading
+[Lectio v.]{.lesson}
 :::
 
-[N]{.lettrine}EQUE inanis hæc cautio est, et vana formido, quæ ad salutis viam consulit, quæ dominica et vitalia præcepta custodit, ut quæ se Christo dicaverint, et a carnali concupiscentia recedentes, tam carne, quam mente se Deo voverint, consumment opus suum magno præmio destinatum: nec ornari jam, aut placere cuiquam, nisi Domino suo studeant, a quo et mercedem virginitatis expectant dicente ipso: Non omnes capiunt verbum, sed illi, quibus datum est. Sunt enim spadones, qui ex utero matris sic nati sunt: et sunt spadones, qui coacti sunt ab hominibus: et sunt spadones, qui seipsos castraverunt propter regnum cœlorum.
+[N]{.lettrine}[eque]{.smallcaps} inanis hæc cautio est, et vana formido, quæ ad salutis viam consulit, quæ dominica et vitalia præcepta custodit, ut quæ se Christo dicaverint, et a carnali concupiscentia recedentes, tam carne, quam mente se Deo voverint, consumment opus suum magno præmio destinatum: nec ornari jam, aut placere cuiquam, nisi Domino suo studeant, a quo et mercedem virginitatis expectant dicente ipso: Non omnes capiunt verbum, sed illi, quibus datum est. Sunt enim spadones, qui ex utero matris sic nati sunt: et sunt spadones, qui coacti sunt ab hominibus: et sunt spadones, qui seipsos castraverunt propter regnum cœlorum.
 
 ℟. [Dilexisti justitiam. xci.](#commune-virginum-r5)
 
-::: center
-[Lectio vi]{.rubric}<!-- stop not visible in scan -->
-
+::: heading
+[Lectio vi]{.lesson} <!-- stop not visible in scan -->
 :::
 
-[D]{.lettrine}ENUO quoque per hanc Angeli vocem continentiæ munus ostenditur, virginitas prædicatur. Hi sunt, qui cum mulieribus se non coinquinaverunt; virgines enim permanserunt: hi sunt, qui sequuntur Agnum quocumque ierit. Neque enim tantum masculis continentiæ gratiam Dominus repromittit, et feminas præterit: sed quoniam femina viri portio est, et ex eo sumpta, atque formata est, in Scripturis fere omnibus ad protoplastum <!-- pdf 1859 = p. xcviii -->[]{#pg-xcviii} Deus loquitur, quia sunt duo in carne una, et in masculo simul significatur et femina. Quod si Christum continentia sequitur, et regno Dei virginitas destinatur: quid est illis cum terreno cultu, et cum ornamentis, quibus dum hominibus placere gestiunt, Deum offendunt?
+[D]{.lettrine}[enuo]{.smallcaps} quoque per hanc Angeli vocem continentiæ munus ostenditur, virginitas prædicatur. Hi sunt, qui cum mulieribus se non coinquinaverunt; virgines enim permanserunt: hi sunt, qui sequuntur Agnum quocumque ierit. Neque enim tantum masculis continentiæ gratiam Dominus repromittit, et feminas præterit: sed quoniam femina viri portio est, et ex eo sumpta, atque formata est, in Scripturis fere omnibus ad protoplastum <!-- pdf 1859 = p. xcviii -->[]{#pg-xcviii} Deus loquitur, quia sunt duo in carne una, et in masculo simul significatur et femina. Quod si Christum continentia sequitur, et regno Dei virginitas destinatur: quid est illis cum terreno cultu, et cum ornamentis, quibus dum hominibus placere gestiunt, Deum offendunt?
 
 ℟. [Afferentur Regi. xcii.](#commune-virginum-r6)
 
-::: center
-[]{#commune-virginum-iii-nocturno-ii}[In tertio Nocturno.]{.rubric}
+::: heading
+[]{#commune-virginum-iii-nocturno-ii}[In tertio Nocturno.]{.nocturn}
 
-Lectio sancti Evang. secundum Matthæum.
+[Lectio sancti Evang. secundum Matthæum.]{.source}
 
-[Lectio vii.]{.rubric} [Cap 19.]{.rubric}<!-- stop not visible in scan -->
-
+[Lectio vii.]{.lesson} [Cap 19.]{.citation} <!-- stop not visible in scan -->
 :::
 
-[I]{.lettrine}N illo tempore: Accesserunt ad Jesum Pharisæi tentantes eum, et dicentes: Si licet homini dimittere uxorem suam, quacumque ex causa? Et reliqua.
+[I]{.lettrine}[n]{.smallcaps} illo tempore: Accesserunt ad Jesum Pharisæi tentantes eum, et dicentes: Si licet homini dimittere uxorem suam, quacumque ex causa? Et reliqua.
 
-::: center
-Homilia S. Joannis Chrysostomi.
+::: heading
+[Homilia S. Joannis Chrysostomi.]{.source}
 
-[Hom. 63. in Matth. sub. med.]{.rubric}
-
+[Hom. 63. in Matth. sub. med.]{.citation}
 :::
 
-[D]{.lettrine}OMINUS noster, quia ad virginitatem hortari grave esse videbatur, a necessitate legis de non solvendo matrimonio, eos ad cupiditatem illius trahere studet. Deinde, ut eam esse possibilem ostendat, sic inquit: Sunt eunuchi, qui ex ventre matris ita nati sunt, et sunt qui ab hominibus eunuchi facti sunt, et sunt qui seipsos castraverunt propter regnum cœlorum. Quibus verbis latenter eos ad eligendam virginitatem inducit, dum eam virtutem esse possibilem adstruit.
+[D]{.lettrine}[ominus]{.smallcaps} noster, quia ad virginitatem hortari grave esse videbatur, a necessitate legis de non solvendo matrimonio, eos ad cupiditatem illius trahere studet. Deinde, ut eam esse possibilem ostendat, sic inquit: Sunt eunuchi, qui ex ventre matris ita nati sunt, et sunt qui ab hominibus eunuchi facti sunt, et sunt qui seipsos castraverunt propter regnum cœlorum. Quibus verbis latenter eos ad eligendam virginitatem inducit, dum eam virtutem esse possibilem adstruit.
 
 ℟. [Hæc est virgo sapiens. xciv.](#commune-virginum-r7)
 
-::: center
-[Lectio viii.]{.rubric}
-
+::: heading
+[Lectio viii.]{.lesson}
 :::
 
-[I]{.lettrine}D autem hoc fere modo confirmat: Cogita tecum, si aut a natura talis esses, aut ab hominibus eam injuriam passus, quid faceres, cum et ejusmodi voluptate careres, et nullam carendo mercedem consequereris? Gratias igitur nunc Deo agas, quod cum mercede, atque coronis idem sustines, quod illi sine coronis, ac præmio tolerant: imo vero non idem, sed multo levius, tum quia spe erigeris, et conscientia recte facti, tum quia non ita ingentibus concupiscentiæ fluctibus jactaris.
+[I]{.lettrine}[d]{.smallcaps} autem hoc fere modo confirmat: Cogita tecum, si aut a natura talis esses, aut ab hominibus eam injuriam passus, quid faceres, cum et ejusmodi voluptate careres, et nullam carendo mercedem consequereris? Gratias igitur nunc Deo agas, quod cum mercede, atque coronis idem sustines, quod illi sine coronis, ac præmio tolerant: imo vero non idem, sed multo levius, tum quia spe erigeris, et conscientia recte facti, tum quia non ita ingentibus concupiscentiæ fluctibus jactaris.
 
 ℟. [Media nocte. xciv.](#commune-virginum-r8)
 
-::: center
-[]{#commune-virginum-lectio-ix-ii}[Lectio ix.]{.rubric}
-
+::: heading
+[]{#commune-virginum-lectio-ix-ii}[Lectio ix.]{.lesson}
 :::
 
-[C]{.lettrine}UM ergo de illis eunuchis dixerit, qui nisi etiam ipsi mente se contineant, frustra et inutiliter tales sunt; ac de illis, qui ut regnum cœlorum consequantur, se continent, subjunxit rursus, dicens: Qui potest capere, capiat, ut alacriores efficiat eo ipso, quod grave esse opus ostendit, et ineffabili benignitate sua noluit eam rem intra necessitatem legis concludere: idque dicendo, adhuc magis possibilem esse demonstrat, ut voluntatis studium plus augeatur.
+[C]{.lettrine}[um]{.smallcaps} ergo de illis eunuchis dixerit, qui nisi etiam ipsi mente se contineant, frustra et inutiliter tales sunt; ac de illis, qui ut regnum cœlorum consequantur, se continent, subjunxit rursus, dicens: Qui potest capere, capiat, ut alacriores efficiat eo ipso, quod grave esse opus ostendit, et ineffabili benignitate sua noluit eam rem intra necessitatem legis concludere: idque dicendo, adhuc magis possibilem esse demonstrat, ut voluntatis studium plus augeatur.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-## COMMUNE S. MART. TANTUM, ET NEC VIRGINIS NEC MARTYRIS. {#commune-nec-virginum-nec-martyrum}
+::: heading
+[COMMUNE S. MART. TANTUM, ET NEC VIRGINIS NEC MARTYRIS.]{#commune-nec-virginum-nec-martyrum .title}
+:::
 
 []{#commune-nec-virginum-nec-martyrum-tempore-paschali}[¶ Notandum quod, si fuerit intra tempus Paschale, servanda est Rubrica posita supra.]{.rubric} [xli.](#commune-tempore-paschali-rubrica)
 
@@ -6424,28 +6074,25 @@ Homilia S. Joannis Chrysostomi.
 ℣. Specie tua, et pulchritudine tua. \
 ℟. Intende, prospere procede, et regna.
 
-::: center
-[]{#commune-nec-virginum-nec-martyrum-ad-magnificat-i}[Ad Magnificat, Antiph.]{.rubric}
-
+::: heading
+[]{#commune-nec-virginum-nec-martyrum-ad-magnificat-i}[Ad Magnificat, Antiph.]{.antiphon}
 :::
 
 Simile est regnum cœlorum \* homini negotiatori quærenti <!-- pdf 1860 = p. xcix -->[]{#pg-xcix} bonas margaritas: inventa una pretiosa, dedit omnia sua, et comparavit eam.
 
-::: center
-[[Oratio ut ad Laudes.]{.rubric}](#commune-nec-virginum-nec-martyrum-oratio)
+::: heading
+[[Oratio]{.oration} [ut ad Laudes.]{.rubric}](#commune-nec-virginum-nec-martyrum-oratio)
 
-[]{#commune-nec-virginum-nec-martyrum-matutinum}[Ad Matutinum, Invitatorium.]{.rubric}
-
+[]{#commune-nec-virginum-nec-martyrum-matutinum}[Ad Matutinum]{.hour}, [Invitatorium.]{.invitatory}
 :::
 
 Laudemus Deum nostrum, \* In confessione beatæ [N.]{.rubric} [Ps.]{.rubric} [Venite. 1.](01-psalterium.md#invitatorium-venite)
 
-::: center
-[]{#hymnus-hujus-oratu}[Hymnus.]{.rubric}
-
+::: heading
+[]{#hymnus-hujus-oratu}[Hymnus.]{.hymn}
 :::
 
-[H]{.lettrine}UJUS oratu, Deus alme, nobis \
+[H]{.lettrine}[ujus]{.smallcaps} oratu, Deus alme, nobis \
 Debitas pœnas scelerum remitte; \
 Ut tibi puro resonemus almum \
 Pectore carmen.
@@ -6459,121 +6106,110 @@ Temporis ævo. Amen.
 
 [Lectiones i. Nocturni pro Martyre tantum leguntur cum ℟℟. ut supra]{.rubric} [Confitebor tibi. xcvi.](#commune-virginum-i-nocturno-ii)
 
-::: center
-[]{#commune-nec-virginum-nec-martyrum-i-nocturno}[Pro nec Virgine nec Martyre ut sequuntur.]{.rubric}
+::: heading
+[]{#commune-nec-virginum-nec-martyrum-i-nocturno}[Pro nec Virgine nec Martyre ut sequuntur.]{.variant}
 
-De Parabolis Salomonis.
+[De Parabolis Salomonis.]{.source}
 
-[Lectio i.]{.rubric} [Cap. 31. b]{.rubric}<!-- stop not visible in scan -->
-
+[Lectio i.]{.lesson} [Cap. 31. b]{.citation} <!-- stop not visible in scan -->
 :::
 
-[M]{.lettrine}ULIEREM fortem quis inveniet? procul, et de ultimis finibus pretium ejus. Confidit in ea cor viri sui, et spoliis non indigebit. Reddet ei bonum, et non malum, omnibus diebus vitæ suæ. Quæsivit lanam et linum, et operata est consilio manuum suarum. Facta est quasi navis institoris de longe portans panem suum. Et de nocte surrexit, deditque prædam domesticis suis, et cibaria ancillis suis. Consideravit agrum, et emit eum: de fructu manuum suarum plantavit vineam. Accinxit fortitudine lumbos suos, et roboravit brachium suum.
+[M]{.lettrine}[ulierem]{.smallcaps} fortem quis inveniet? procul, et de ultimis finibus pretium ejus. Confidit in ea cor viri sui, et spoliis non indigebit. Reddet ei bonum, et non malum, omnibus diebus vitæ suæ. Quæsivit lanam et linum, et operata est consilio manuum suarum. Facta est quasi navis institoris de longe portans panem suum. Et de nocte surrexit, deditque prædam domesticis suis, et cibaria ancillis suis. Consideravit agrum, et emit eum: de fructu manuum suarum plantavit vineam. Accinxit fortitudine lumbos suos, et roboravit brachium suum.
 
 []{#commune-nec-virginum-nec-martyrum-r1}℟. Veni, electa mea, et ponam in te thronum meum: \* Quia concupivit Rex speciem tuam. \
 ℣. Specie tua, et pulchritudine tua intende, prospere procede et regna. Quia.
 
-::: center
-[Lectio ii.]{.rubric}
-
+::: heading
+[Lectio ii.]{.lesson}
 :::
 
-[G]{.lettrine}USTAVIT et vidit, quia bona est negotiatio ejus: non extinguetur in nocte lucerna ejus. Manum suam misit ad fortia, et digiti ejus apprehenderunt fusum. Manum suam aperuit inopi, et palmas suas extendit ad pauperem. Non timebit domui suæ a frigoribus nivis: omnes enim domestici ejus vestiti sunt duplicibus. Stragulatam vestem fecit sibi: byssus et purpura indumentum ejus. Nobilis in portis vir ejus, quando sederit cum senatoribus terræ. Sindonem fecit, et vendidit, et cingulum tradidit Chananæo.
+[G]{.lettrine}[ustavit]{.smallcaps} et vidit, quia bona est negotiatio ejus: non extinguetur in nocte lucerna ejus. Manum suam misit ad fortia, et digiti ejus apprehenderunt fusum. Manum suam aperuit inopi, et palmas suas extendit ad pauperem. Non timebit domui suæ a frigoribus nivis: omnes enim domestici ejus vestiti sunt duplicibus. Stragulatam vestem fecit sibi: byssus et purpura indumentum ejus. Nobilis in portis vir ejus, quando sederit cum senatoribus terræ. Sindonem fecit, et vendidit, et cingulum tradidit Chananæo.
 
 []{#commune-nec-virginum-nec-martyrum-r2}℟. Diffusa est gratia in labiis tuis: \* Propterea benedixit te Deus in æternum. \
 ℣. Specie tua, et pulchritudine tua intende, prospere procede, et regna. Propterea.
 
-::: center
-[Lectio iii.]{.rubric}
-
+::: heading
+[Lectio iii.]{.lesson}
 :::
 
-[F]{.lettrine}ORTITUDO et decor indumentum ejus, et ridebit in die novissimo. Os suum aperuit sapientiæ, et lux clementiæ in lingua ejus. Consideravit semitas domus suæ, et panem otiosa non comedit<!-- stop not visible in scan --> Surrexerunt filii ejus, et beatissimam prædicaverunt: vir ejus, et laudavit eam. Multæ filiæ congregaverunt divitias: tu supergressa es universas. Fallax <!-- pdf 1861 = p. c -->[]{#pg-c} gratia, et vana est pulchritudo: mulier timens Dominum, ipsa laudabitur. Date ei de fructu manuum suarum: et laudent eam in portis opera ejus.
+[F]{.lettrine}[ortitudo]{.smallcaps} et decor indumentum ejus, et ridebit in die novissimo. Os suum aperuit sapientiæ, et lux clementiæ in lingua ejus. Consideravit semitas domus suæ, et panem otiosa non comedit<!-- stop not visible in scan --> Surrexerunt filii ejus, et beatissimam prædicaverunt: vir ejus, et laudavit eam. Multæ filiæ congregaverunt divitias: tu supergressa es universas. Fallax <!-- pdf 1861 = p. c -->[]{#pg-c} gratia, et vana est pulchritudo: mulier timens Dominum, ipsa laudabitur. Date ei de fructu manuum suarum: et laudent eam in portis opera ejus.
 
 []{#commune-nec-virginum-nec-martyrum-r3}℟. Specie tua, et pulchritudine tua \* Intende, prospere procede, et regna. \
 ℣. Diffusa est gratia in labiis tuis, propterea benedixit te Deus in æternum. Intende. Gloria Patri. Intende.
 
-::: center
-[]{#commune-nec-virginum-nec-martyrum-ii-nocturno}[In secundo Nocturno.]{.rubric}
+::: heading
+[]{#commune-nec-virginum-nec-martyrum-ii-nocturno}[In secundo Nocturno.]{.nocturn}
 
-Ex libro S. Ambrosii Episcopi de Viduis.
+[Ex libro S. Ambrosii Episcopi de Viduis.]{.source}
 
-[Lectio iv.]{.rubric} [Prope finem.]{.rubric}
-
+[Lectio iv.]{.lesson} [Prope finem.]{.citation}
 :::
 
-[A]{.lettrine}GRUM hunc Ecclesiæ fertilem cerno, nunc integritatis flore vernantem, nunc viduitatis gravitate pollentem, nunc etiam conjugii fructibus redundantem. Nam etsi diversi, unius tamen agri fructus sunt: nec tanta hortorum lilia, quantæ aristæ segetum, messium spicæ, compluriumque spatia, camporum recipiendis aptantur seminibus, quam redditis novales fructibus feriantur. Bona ergo viduitas, quæ toties Apostolico judicio prædicatur. Hæc enim magistra fidei, magistra est castitatis.
+[A]{.lettrine}[grum]{.smallcaps} hunc Ecclesiæ fertilem cerno, nunc integritatis flore vernantem, nunc viduitatis gravitate pollentem, nunc etiam conjugii fructibus redundantem. Nam etsi diversi, unius tamen agri fructus sunt: nec tanta hortorum lilia, quantæ aristæ segetum, messium spicæ, compluriumque spatia, camporum recipiendis aptantur seminibus, quam redditis novales fructibus feriantur. Bona ergo viduitas, quæ toties Apostolico judicio prædicatur. Hæc enim magistra fidei, magistra est castitatis.
 
 []{#commune-nec-virginum-nec-martyrum-r4}℟. Propter veritatem, et mansuetudinem, et justitiam. \* Et deducet te mirabiliter dextera tua. \
 ℣. Specie tua, et pulchritudine tua intende, prospere procede, et regna. Et.
 
-::: center
-[Lectio v.]{.rubric}
-
+::: heading
+[Lectio v.]{.lesson}
 :::
 
-[U]{.lettrine}NDE et illi, qui deorum suorum adulteria, et probra venerantur, cœlibatus et viduitatis statuere pœnas ut æmuli criminum mulctarent studia virtutum, specie quidem, qua fœcunditatem quærerent, sed studio, quo propositum castitatis abolerent. Nam confectis et miles stipendiis arma deponit, et relicto officio quod gerebat, ad propria veteranus rura dimittitur, ut et ipse exercitæ laboribus vitæ requiem consequatur, et alios spes futuræ quietis subeundis faciat operibus promptiores. Agricola quoque maturior torquendam aliis stivam committit, et juvenili gravatus opere providentiam curæ senilis explorat: vitem facilius tondére, quam premere, ut juvenescentem luxuriam reprimat, et adolescentem lasciviam falce succidat: parcorum quamdam partuum castitatem docens etiam in vitibus expetendam.
+[U]{.lettrine}[nde]{.smallcaps} et illi, qui deorum suorum adulteria, et probra venerantur, cœlibatus et viduitatis statuere pœnas ut æmuli criminum mulctarent studia virtutum, specie quidem, qua fœcunditatem quærerent, sed studio, quo propositum castitatis abolerent. Nam confectis et miles stipendiis arma deponit, et relicto officio quod gerebat, ad propria veteranus rura dimittitur, ut et ipse exercitæ laboribus vitæ requiem consequatur, et alios spes futuræ quietis subeundis faciat operibus promptiores. Agricola quoque maturior torquendam aliis stivam committit, et juvenili gravatus opere providentiam curæ senilis explorat: vitem facilius tondére, quam premere, ut juvenescentem luxuriam reprimat, et adolescentem lasciviam falce succidat: parcorum quamdam partuum castitatem docens etiam in vitibus expetendam.
 
 []{#commune-nec-virginum-nec-martyrum-r5}℟. Dilexisti justitiam, et odisti iniquitatem: \* Propterea unxit te Deus, Deus tuus oleo lætitiæ. \
 ℣. Propter veritatem, et mansuetudinem, et justitiam. Propterea.
 
-::: center
-[Lectio vi.]{.rubric}
-
+::: heading
+[Lectio vi.]{.lesson}
 :::
 
-[S]{.lettrine}IMILIS huic vidua velut emeritis veterana stipendiis castitatis, etsi conjugii, arma deponat, domus tamen totius pacem gubernat: etsi vehendis oneribus otiosa, maritandis tamen junioribus provida, ubi cultus utilior, ubi fructus uberior sit, quarum copulam aptiorem, senili gravitate disponit. Itaque si maturioribus quam junioribus committitur ager, cur putes utiliorem nuptam esse quam viduam? Quod si persecutores fidei persecutores fuerunt etiam viduitatis: utique fidem sequentibus viduitas non pro supplicio fugienda est, sed tenenda pro præmio.
+[S]{.lettrine}[imilis]{.smallcaps} huic vidua velut emeritis veterana stipendiis castitatis, etsi conjugii, arma deponat, domus tamen totius pacem gubernat: etsi vehendis oneribus otiosa, maritandis tamen junioribus provida, ubi cultus utilior, ubi fructus uberior sit, quarum copulam aptiorem, senili gravitate disponit. Itaque si maturioribus quam junioribus committitur ager, cur putes utiliorem nuptam esse quam viduam? Quod si persecutores fidei persecutores fuerunt etiam viduitatis: utique fidem sequentibus viduitas non pro supplicio fugienda est, sed tenenda pro præmio.
 
 []{#commune-nec-virginum-nec-martyrum-r6}℟. Fallax gratia et vana est pulchritudo: \* Mulier timens Deum, ipsa laudabitur. \
 ℣. Date ei de fructu manuum suarum, et laudent eam in portis opera <!-- pdf 1862 = p. ci -->[]{#pg-ci} ejus. Mulier timens. Gloria Patri. Mulier timens.
 
-::: center
-[]{#commune-nec-virginum-nec-martyrum-iii-nocturno}[In tertio Nocturno.]{.rubric}
+::: heading
+[]{#commune-nec-virginum-nec-martyrum-iii-nocturno}[In tertio Nocturno.]{.nocturn}
 
-Lectio sancti Evangelii secundum Matthæum.
+[Lectio sancti Evangelii secundum Matthæum.]{.source}
 
-[Lectio vii.]{.rubric} [Cap. 13. f]{.rubric}<!-- stop not visible in scan -->
-
+[Lectio vii.]{.lesson} [Cap. 13. f]{.citation} <!-- stop not visible in scan -->
 :::
 
-[I]{.lettrine}N illo tempore: Dixit Jesus discipulis suis parabolam hanc: Simile est regnum cœlorum thesauro abscondito in agro. Et reliqua.
+[I]{.lettrine}[n]{.smallcaps} illo tempore: Dixit Jesus discipulis suis parabolam hanc: Simile est regnum cœlorum thesauro abscondito in agro. Et reliqua.
 
-::: center
-Homilia sancti Gregorii Papæ.
+::: heading
+[Homilia sancti Gregorii Papæ.]{.source}
 
-[Homilia 11. in Evangelia.]{.rubric}
-
+[Homilia 11. in Evangelia.]{.citation}
 :::
 
-[C]{.lettrine}ŒLORUM regnum, fratres charissimi, idcirco terrenis rebus simile dicitur, ut ex his, quæ animus novit, surgat ad incognita, quæ non novit: quatenus exemplo visibilium se ad invisibilia rapiat, et per ea, quæ usu didicit, quasi confricatus incalescat: ut per hoc, quod scit notum diligere, discat et incognita amare. Ecce enim cœlorum regnum thesauro abscondito in agro comparatur: quem qui invénit homo abscondit, et præ gaudio illius vadit, et vendit universa quæ habet et emit agrum illum.
+[C]{.lettrine}[œlorum]{.smallcaps} regnum, fratres charissimi, idcirco terrenis rebus simile dicitur, ut ex his, quæ animus novit, surgat ad incognita, quæ non novit: quatenus exemplo visibilium se ad invisibilia rapiat, et per ea, quæ usu didicit, quasi confricatus incalescat: ut per hoc, quod scit notum diligere, discat et incognita amare. Ecce enim cœlorum regnum thesauro abscondito in agro comparatur: quem qui invénit homo abscondit, et præ gaudio illius vadit, et vendit universa quæ habet et emit agrum illum.
 
 []{#commune-nec-virginum-nec-martyrum-r7}℟. Os suum aperuit sapientiæ et lex<!-- sic --> clementiæ in lingua ejus: consideravit semitas domus suæ.<!-- asterisk not printed --> Et panem otiosa non comédit. \
 ℣. Gustavit et vidit quia bona est negotiatio ejus, non extinguetur in nocte lucerna ejus<!-- stop not visible in scan --> Et panem.
 
-::: center
-[Lectio viii.]{.rubric}
-
+::: heading
+[Lectio viii.]{.lesson}
 :::
 
-[Q]{.lettrine}UA in re hoc quoque notandum est, quod inventus thesaurus absconditur, ut servetur: quia studium cœlestis desiderii a malignis spiritibus custodire non sufficit, qui hoc ab humanis laudibus non abscondit. In præsenti etenim vita, quasi in via sumus qua ad patriam pergimus. Maligni autem spiritus iter nostrum quasi quidam latrunculi obsident. Deprædari ergo desiderat qui thesaurum publice portat in via. Hoc autem dico, non ut proximi opera nostra bona non videant cum scriptum sit: Videant opera vestra bona et glorificent Patrem vestrum, qui in cœlis est, sed ut per hoc quod agimus, laudes exterius non quæramus. Sic autem sit opus in publico: quatenus intentio maneat in occulto: ut et de bono opere proximis præbeamus exemplum, et tamen per intentionem, qua Deo soli placere quærimus, semper optemus secretum.
+[Q]{.lettrine}[ua]{.smallcaps} in re hoc quoque notandum est, quod inventus thesaurus absconditur, ut servetur: quia studium cœlestis desiderii a malignis spiritibus custodire non sufficit, qui hoc ab humanis laudibus non abscondit. In præsenti etenim vita, quasi in via sumus qua ad patriam pergimus. Maligni autem spiritus iter nostrum quasi quidam latrunculi obsident. Deprædari ergo desiderat qui thesaurum publice portat in via. Hoc autem dico, non ut proximi opera nostra bona non videant cum scriptum sit: Videant opera vestra bona et glorificent Patrem vestrum, qui in cœlis est, sed ut per hoc quod agimus, laudes exterius non quæramus. Sic autem sit opus in publico: quatenus intentio maneat in occulto: ut et de bono opere proximis præbeamus exemplum, et tamen per intentionem, qua Deo soli placere quærimus, semper optemus secretum.
 
 []{#commune-nec-virginum-nec-martyrum-r8}℟. Regnum mundi, et omnem ornatum sæculi contempsi, propter amorem Domini mei Jesu Christi: \* Quem vidi, quem amavi, in quem credidi, quem dilexi. \
 ℣. Eructavit cor meum verbum bonum: dico ego opera mea Regi. Quem. Gloria Patri. Quem.
 
-::: center
-[]{#commune-nec-virginum-nec-martyrum-lectio-ix}[Lectio ix.]{.rubric}
-
+::: heading
+[]{#commune-nec-virginum-nec-martyrum-lectio-ix}[Lectio ix.]{.lesson}
 :::
 
-[T]{.lettrine}HESAURUS autem cœleste est desiderium: ager vero in quo thesaurus absconditur, disciplina studii cœlestis. Quem profecto agrum venditis omnibus comparat, qui voluptatibus carnis renuntians, cuncta sua terrena desideria per disciplinæ cœlestis custodiam calcat: ut nihil jam, quod caro blanditur libeat; nihil quod carnalem vitam trucidat, spiritus perhorrescat.
+[T]{.lettrine}[hesaurus]{.smallcaps} autem cœleste est desiderium: ager vero in quo thesaurus absconditur, disciplina studii cœlestis. Quem profecto agrum venditis omnibus comparat, qui voluptatibus carnis renuntians, cuncta sua terrena desideria per disciplinæ cœlestis custodiam calcat: ut nihil jam, quod caro blanditur libeat; nihil quod carnalem vitam trucidat, spiritus perhorrescat.
 
 [Te Deum laudamus 15.](01-psalterium.md#te-deum)<!-- stop not visible in scan -->
 
-### AD LAUDES, {#commune-nec-virginum-nec-martyrum-laudes}
+::: heading
+[AD LAUDES,]{#commune-nec-virginum-nec-martyrum-laudes .hour}
 
-::: center
-[et per Horas, Antiph.]{.rubric}
-
+[et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
 1. Dum esset Rex \* in accubitu suo, nardus mea dedit odorem suavitatis. [Psalm.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
@@ -6584,30 +6220,27 @@ Homilia sancti Gregorii Papæ.
 4. Veni, electa mea, \* et ponam in te thronum meum, alleluja.
 5. Ista est speciosa<!-- asterisk not printed --> inter filias Jerusalem.
 
-::: center
-[]{#commune-nec-virginum-nec-martyrum-capitulum-martyre}[Pro Martyre tantum.]{.rubric}
+::: heading
+[]{#commune-nec-virginum-nec-martyrum-capitulum-martyre}[Pro Martyre tantum.]{.variant}
 
-[Capitulum.]{.rubric} [Eccli. 51.]{.rubric}
-
+[Capitulum.]{.capitulum} [Eccli. 51.]{.citation}
 :::
 
-[C]{.lettrine}ONFITEBOR tibi, Domine Rex, et collaudabo te Deum Salvatorem meum. Confitebor nomini tuo: quoniam adjutor et protector factus es mihi, et liberasti corpus meum a perditione.
+[C]{.lettrine}[onfitebor]{.smallcaps} tibi, Domine Rex, et collaudabo te Deum Salvatorem meum. Confitebor nomini tuo: quoniam adjutor et protector factus es mihi, et liberasti corpus meum a perditione.
 
-::: center
-[]{#commune-nec-virginum-nec-martyrum-capitulum}[Pro nec Virgine nec Martyre.]{.rubric}
+::: heading
+[]{#commune-nec-virginum-nec-martyrum-capitulum}[Pro nec Virgine nec Martyre.]{.variant}
 
-[Capitulum.]{.rubric} [Prov. 31. b.]{.rubric}
-
+[Capitulum.]{.capitulum} [Prov. 31. b.]{.citation}
 :::
 
-[M]{.lettrine}ULIEREM fortem quis inveniet? procul, et de ultimis finibus pretium ejus. Confidit in ea cor viri sui, et spoliis non indigebit.
+[M]{.lettrine}[ulierem]{.smallcaps} fortem quis inveniet? procul, et de ultimis finibus pretium ejus. Confidit in ea cor viri sui, et spoliis non indigebit.
 
-::: center
-[]{#hymnus-fortem-virili-pectore}[Hymnus.]{.rubric}
-
+::: heading
+[]{#hymnus-fortem-virili-pectore}[Hymnus.]{.hymn}
 :::
 
-[F]{.lettrine}ORTEM virili pectore \
+[F]{.lettrine}[ortem]{.smallcaps} virili pectore \
 Laudemus omnes feminam, \
 Quæ sanctitatis gloria \
 Ubique fulget inclyta.
@@ -6636,43 +6269,38 @@ Amen.
 ℣. Diffusa est gratia in labiis tuis. \
 ℟. Propterea benedixit te Deus in æternum.
 
-::: center
-[]{#commune-nec-virginum-nec-martyrum-ad-benedictus}[Ad Benedictus, Antiph.]{.rubric}
-
+::: heading
+[]{#commune-nec-virginum-nec-martyrum-ad-benedictus}[Ad Benedictus, Antiph.]{.antiphon}
 :::
 
 Date ei \* de fructu manuum suarum, et laudent eam in portis opera ejus.
 
-::: center
-[]{#commune-nec-virginum-nec-martyrum-oratio-martyre}[Pro una Martyre tantum.]{.rubric}
+::: heading
+[]{#commune-nec-virginum-nec-martyrum-oratio-martyre}[Pro una Martyre tantum.]{.variant}
 
-[Oratio.]{.rubric}
-
+[Oratio.]{.oration}
 :::
 
-[D]{.lettrine}EUS, qui inter cetera potentiæ tuæ miracula, etiam in sexu fragili victoriam martyrii contulisti: concede propitius; ut qui beatæ [N.]{.rubric} Martyris tuæ, natalitia colimus, per ejus ad te exempla gradiamur. Per Dominum.
+[D]{.lettrine}[eus]{.smallcaps}, qui inter cetera potentiæ tuæ miracula, etiam in sexu fragili victoriam martyrii contulisti: concede propitius; ut qui beatæ [N.]{.rubric} Martyris tuæ, natalitia colimus, per ejus ad te exempla gradiamur. Per Dominum.
 
-::: center
-[]{#commune-nec-virginum-nec-martyrum-oratio-plures}[Pro pluribus Martyribus tantum.]{.rubric}
+::: heading
+[]{#commune-nec-virginum-nec-martyrum-oratio-plures}[Pro pluribus Martyribus tantum.]{.variant}
 
-[Oratio.]{.rubric}
-
+[Oratio.]{.oration}
 :::
 
-[D]{.lettrine}A nobis, quæsumus Domine Deus noster, sanctarum martyrum tuarum [N.]{.rubric} et [N.]{.rubric} palmas incessabili devotione venerari: ut, quas digna mente non possumus celebrare, humilibus saltem frequentemus obsequiis. Per Dominum.
+[D]{.lettrine}[a]{.smallcaps} nobis, quæsumus Domine Deus noster, sanctarum martyrum tuarum [N.]{.rubric} et [N.]{.rubric} palmas incessabili devotione venerari: ut, quas digna mente non possumus celebrare, humilibus saltem frequentemus obsequiis. Per Dominum.
 
-::: center
-[]{#commune-nec-virginum-nec-martyrum-oratio}[Pro nec Virgine nec Martyre.]{.rubric}
+::: heading
+[]{#commune-nec-virginum-nec-martyrum-oratio}[Pro nec Virgine nec Martyre.]{.variant}
 
-[Oratio.]{.rubric}
-
+[Oratio.]{.oration}
 :::
 
-[E]{.lettrine}XAUDI nos, Deus salutaris noster: ut sicut de beatæ [N.]{.rubric} festivitate gaudemus, ita piæ devotionis erudiamur affectu. Per Dominum.
+[E]{.lettrine}[xaudi]{.smallcaps} nos, Deus salutaris noster: ut sicut de beatæ [N.]{.rubric} festivitate gaudemus, ita piæ devotionis erudiamur affectu. Per Dominum.
 
-::: center
-[]{#commune-nec-virginum-nec-martyrum-horae}[]{#commune-nec-virginum-nec-martyrum-ad-tertiam}[Ad Tertiam, Antiph.]{.rubric}
-
+::: heading
+[]{#commune-nec-virginum-nec-martyrum-horae}[]{#commune-nec-virginum-nec-martyrum-ad-tertiam}[Ad Tertiam]{.hour}, [Antiph.]{.antiphon}
 :::
 
 In odorem.
@@ -6692,30 +6320,27 @@ In odorem.
 ℣. Adjuvabit eam Deus vultu suo, alleluja. \
 ℟. Deus in medio ejus, non commovebitur, alleluja.
 
-::: center
-[]{#commune-nec-virginum-nec-martyrum-ad-sextam}[Ad Sextam, Antiph.]{.rubric}
-
+::: heading
+[]{#commune-nec-virginum-nec-martyrum-ad-sextam}[Ad Sextam]{.hour}, [Antiph.]{.antiphon}
 :::
 
 Jam hiems transiit.
 
-::: center
-[Pro Martyre tantum.]{.rubric}
+::: heading
+[Pro Martyre tantum.]{.variant}
 
-[Capitulum.]{.rubric} [Eccli. 51.]{.rubric}
-
+[Capitulum.]{.capitulum} [Eccli. 51.]{.citation}
 :::
 
-[L]{.lettrine}IBERASTI me secundum multitudinem misericordiæ nominis tui a rugientibus, præparatis ad escam, de manibus quærentium animam meam, et de multis tribulationibus, quæ circumdederunt me.
+[L]{.lettrine}[iberasti]{.smallcaps} me secundum multitudinem misericordiæ nominis tui a rugientibus, præparatis ad escam, de manibus quærentium animam meam, et de multis tribulationibus, quæ circumdederunt me.
 
-::: center
-[Pro nec Virgine nec Martyre.]{.rubric}
+::: heading
+[Pro nec Virgine nec Martyre.]{.variant}
 
-[Capitulum.]{.rubric} [Prov. 31. c.]{.rubric}
-
+[Capitulum.]{.capitulum} [Prov. 31. c.]{.citation}
 :::
 
-[M]{.lettrine}ANUM suam aperuit inopi et palmas suas extendit ad pauperem. Non timebit domui suæ a frigoribus nivis.
+[M]{.lettrine}[anum]{.smallcaps} suam aperuit inopi et palmas suas extendit ad pauperem. Non timebit domui suæ a frigoribus nivis.
 
 ℟. [br.]{.rubric} Adjuvabit eam \* Deus vultu suo. Adjuvabit. ℣. Deus in medio ejus, non commovebitur. Deus. Gloria Patri. Adjuvabit.
 
@@ -6727,30 +6352,27 @@ Jam hiems transiit.
 ℣. Elegit eam Deus, et præelegit eam, alleluja. \
 ℟. In tabernaculo suo habitare facit eam, alleluja.
 
-::: center
-[]{#commune-nec-virginum-nec-martyrum-ad-nonam}[Ad Nonam, Antiph.]{.rubric}
-
+::: heading
+[]{#commune-nec-virginum-nec-martyrum-ad-nonam}[Ad Nonam]{.hour}, [Antiph.]{.antiphon}
 :::
 
 Ista est speciosa.
 
-::: center
-[Pro Martyre tantum.]{.rubric}
+::: heading
+[Pro Martyre tantum.]{.variant}
 
-[Capitulum.]{.rubric} [Eccli. 51. d.]{.rubric}<!-- partly illegible in scan -->
-
+[Capitulum.]{.capitulum} [Eccli. 51. d.]{.citation} <!-- partly illegible in scan -->
 :::
 
-[L]{.lettrine}AUDABIT usque ad mortem anima mea Dominum: quoniam eruis sustinentes te, et liberas eos de manu angustiæ, Domine Deus noster.
+[L]{.lettrine}[audabit]{.smallcaps} usque ad mortem anima mea Dominum: quoniam eruis sustinentes te, et liberas eos de manu angustiæ, Domine Deus noster.
 
-::: center
-[Pro nec Virgine, nec Martyre.]{.rubric}
+::: heading
+[Pro nec Virgine, nec Martyre.]{.variant}
 
-[Capitulum.]{.rubric} [Prov. 31. d.]{.rubric}
-
+[Capitulum.]{.capitulum} [Prov. 31. d.]{.citation}
 :::
 
-[M]{.lettrine}ULTÆ filiæ congregaverunt divitias: tu supergressa es universas. Fallax gratia, et vana est pulchritudo: mulier timens Dominum ipsa laudabitur.
+[M]{.lettrine}[ultæ]{.smallcaps} filiæ congregaverunt divitias: tu supergressa es universas. Fallax gratia, et vana est pulchritudo: mulier timens Dominum ipsa laudabitur.
 
 ℟. [br.]{.rubric} Elegit eam Deus \* Et præelegit eam. Elegit. ℟.<!-- sic: ℣. intended --> In tabernaculo suo habitare facit eam. Et. Gloria Patri. Elegit.
 
@@ -6767,64 +6389,61 @@ Ista est speciosa.
 ℣. Diffusa est gratia in labiis tuis. \
 ℟. Propterea benedixit te Deus in æternum.
 
-::: center
-[]{#commune-nec-virginum-nec-martyrum-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.rubric}
-
+::: heading
+[]{#commune-nec-virginum-nec-martyrum-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.antiphon}
 :::
 
 Manum suam \* aperuit inopi, et palmas suas extendit ad pauperem, et panem otiosa non comedit.
 
 [Si fuerint plures non Virgines, idem fit Officium ut supra.]{.rubric}
 
-::: center
-[]{#commune-nec-virginum-nec-martyrum-aliae-lectiones}[II.]{.rubric} ALIÆ LECTIONES
+::: heading
+[]{#commune-nec-virginum-nec-martyrum-aliae-lectiones}[II.]{.title} [ALIÆ LECTIONES]{.title}
 
-PRO MARTYRE TANTUM.
+[PRO MARTYRE TANTUM.]{.variant}
 
-[]{#commune-nec-virginum-nec-martyrum-ii-nocturno-ii}[In secundo Nocturno.]{.rubric}
+[]{#commune-nec-virginum-nec-martyrum-ii-nocturno-ii}[In secundo Nocturno.]{.nocturn}
 
-Sermo sancti Joannis Chrysostomi.
+[Sermo sancti Joannis Chrysostomi.]{.source}
 
-[Lectio iv.]{.rubric}
+[Lectio iv.]{.lesson}
 
-[Serm. 67. de div. N. T. locis.]{.rubric}<!-- partly illegible in scan -->
-
+[Serm. 67. de div. N. T. locis.]{.citation} <!-- partly illegible in scan -->
 :::
 
-[E]{.lettrine}GO maxime commemorationes diligo Martyrum, diligo, et amplector; atque omnes quidem, sed tum præcipue, cum mulierum certamina proponuntur. <!-- pdf 1865 = p. civ -->[]{#pg-civ} Quanto enim infirmius est vas, tanto major est gratia, tanto illustrius est trophæum, tanto insignior est victoria, non ob imbecillitatem sexus athletarum, sed quod per ea, quibus vicerat inimicus, nunc etiam vincatur.
+[E]{.lettrine}[go]{.smallcaps} maxime commemorationes diligo Martyrum, diligo, et amplector; atque omnes quidem, sed tum præcipue, cum mulierum certamina proponuntur. <!-- pdf 1865 = p. civ -->[]{#pg-civ} Quanto enim infirmius est vas, tanto major est gratia, tanto illustrius est trophæum, tanto insignior est victoria, non ob imbecillitatem sexus athletarum, sed quod per ea, quibus vicerat inimicus, nunc etiam vincatur.
 
 ℟. [Propter veritatem. c.](#commune-nec-virginum-nec-martyrum-r4)
 
-::: center
-[Lectio v.]{.rubric}
-
+::: heading
+[Lectio v.]{.lesson}
 :::
 
-[P]{.lettrine}ER mulierem vicit, per mulierem superatus est. Hoc illius antea telum erat; hoc illius nunc cædis factum est instrumentum hoc vas apparuit insuperabile. Peccavit illa prior et mortua est; ista mortua est ne peccaret. Illa tum futilis promissi spe inflata Dei leges violavit; hæc vitam præsentem contempsit, ne fidem in suum benefactorem ejuraret. Quam igitur deinceps sperare poterunt excusationem viri, si molles sint, et ignavi: quam vero veniam, cum fortiter, ac viriliter se gerant mulieres, cum adeo se generose ad certamina pietatis accingant?
+[P]{.lettrine}[er]{.smallcaps} mulierem vicit, per mulierem superatus est. Hoc illius antea telum erat; hoc illius nunc cædis factum est instrumentum hoc vas apparuit insuperabile. Peccavit illa prior et mortua est; ista mortua est ne peccaret. Illa tum futilis promissi spe inflata Dei leges violavit; hæc vitam præsentem contempsit, ne fidem in suum benefactorem ejuraret. Quam igitur deinceps sperare poterunt excusationem viri, si molles sint, et ignavi: quam vero veniam, cum fortiter, ac viriliter se gerant mulieres, cum adeo se generose ad certamina pietatis accingant?
 
 ℟. [Dilexisti justitiam. c.](#commune-nec-virginum-nec-martyrum-r5)
 
-::: center
-[Lectio vi.]{.rubric}
-
+::: heading
+[Lectio vi.]{.lesson}
 :::
 
-[F]{.lettrine}UIT illi corpus imbecillum, et obnoxius sexus injuriæ: verumtamen omnium horum imbecillitatem adveniens gratia occultavit. Nihil enim est, nihil plane potentius est eo, qui magno cum studio Dei timorem habeat in mente defixum; sed quamvis ignes, quamvis ferrum, quamvis bestias, quamvis aliud quidvis minentur hostes, omnia nullo negotio contemnit: quod utique Beata ista etiam fecit.
+[F]{.lettrine}[uit]{.smallcaps} illi corpus imbecillum, et obnoxius sexus injuriæ: verumtamen omnium horum imbecillitatem adveniens gratia occultavit. Nihil enim est, nihil plane potentius est eo, qui magno cum studio Dei timorem habeat in mente defixum; sed quamvis ignes, quamvis ferrum, quamvis bestias, quamvis aliud quidvis minentur hostes, omnia nullo negotio contemnit: quod utique Beata ista etiam fecit.
 
 ℟. [Fallax gratia. c.](#commune-nec-virginum-nec-martyrum-r6)
 
-## COMMUNE DEDICATIONIS ECCLESIÆ. {#commune-dedicationis-ecclesiae}
+::: heading
+[COMMUNE DEDICATIONIS ECCLESIÆ.]{#commune-dedicationis-ecclesiae .title}
+:::
 
 []{#commune-dedicationis-ecclesiae-tempore-paschali}[¶ Notandum, quod, si fuerit intra tempus Paschale, servanda est Rubrica posita supra.]{.rubric} [xli.](#commune-tempore-paschali-rubrica)
 
 []{#commune-dedicationis-ecclesiae-i-vesperae}[Ad Vesperas Antiph. et Capitulum de Laudibus.]{.rubric} [cxii.](#commune-dedicationis-ecclesiae-laudes) [Psalmi de Dominica.]{.rubric} [105.](01-psalterium.md#psalterium-vesperae) [et loco ultimi,]{.rubric} [Ps.]{.rubric} [Lauda Jerusalem. 121.](01-psalterium.md#psalmus-147)
 
-::: center
-[]{#hymnus-caelestis-urbs-jerusalem}[Hymnus.]{.rubric}
-
+::: heading
+[]{#hymnus-caelestis-urbs-jerusalem}[Hymnus.]{.hymn}
 :::
 
-[C]{.lettrine}ŒLESTIS Urbs Jerusalem, \
+[C]{.lettrine}[œlestis]{.smallcaps} Urbs Jerusalem, \
 Beata pacis visio, \
 Quæ celsa de viventibus \
 Saxis ad astra tolleris, \
@@ -6862,37 +6481,33 @@ Cui laus, potestas, gloria \
 ℣. Hæc est domus Domini firmiter ædificata. \
 ℟. Bene fundata est supra firmam petram.
 
-::: center
-[]{#commune-dedicationis-ecclesiae-ad-magnificat-i}[Ad Magnificat, Antiph.]{.rubric}
-
+::: heading
+[]{#commune-dedicationis-ecclesiae-ad-magnificat-i}[Ad Magnificat, Antiph.]{.antiphon}
 :::
 
 Sanctificavit Dominus \* tabernaculum suum: quia hæc est domus Dei, in qua invocabitur nomen ejus, de quo scriptum est: Et erit nomen meum ibi, dicit Dominus.
 
-::: center
-[[Oratio ut ad Laudes.]{.rubric}](#commune-dedicationis-ecclesiae-oratio)
+::: heading
+[[Oratio]{.oration} [ut ad Laudes.]{.rubric}](#commune-dedicationis-ecclesiae-oratio)
 
-[]{#commune-dedicationis-ecclesiae-matutinum}[Ad Matutinum, Invitatorium.]{.rubric}
-
+[]{#commune-dedicationis-ecclesiae-matutinum}[Ad Matutinum]{.hour}, [Invitatorium.]{.invitatory}
 :::
 
 Domum Dei decet sanctitudo: \* <!-- pdf 1866 = p. cv -->[]{#pg-cv} Sponsum ejus Christum adoremus in ea<!-- stop not visible in scan --> [Ps.]{.rubric} [Venite. 1.](01-psalterium.md#invitatorium-venite)
 
 [Hymnus.]{.rubric} [Cœlestis, [ut supra.]{.rubric}](#hymnus-caelestis-urbs-jerusalem)
 
-::: center
-[]{#commune-dedicationis-ecclesiae-i-nocturno-psalmi}[In primo Nocturno.]{.rubric}
-
+::: heading
+[]{#commune-dedicationis-ecclesiae-i-nocturno-psalmi}[In primo Nocturno.]{.nocturn}
 :::
 
 [Antiph.]{.rubric} Tollite \* portas, principes, vestras, et elevamini portæ æternales.
 
-::: center
-[]{#commune-ded-psalmus-23}[Psalmus 23.]{.rubric}
-
+::: heading
+[]{#commune-ded-psalmus-23}[Psalmus 23.]{.psalm}
 :::
 
-[D]{.lettrine}OMINI est terra, et plenitudo ejus: \* orbis terrarum, et universi, qui habitant in eo.
+[D]{.lettrine}[omini]{.smallcaps} est terra, et plenitudo ejus: \* orbis terrarum, et universi, qui habitant in eo.
 
 Quia ipse super maria fundavit eum: \* et super flumina præparavit eum.
 
@@ -6916,12 +6531,11 @@ Quis est iste Rex gloriæ? \* Dominus virtutum ipse est Rex gloriæ.
 
 [Antiph.]{.rubric} Erit mihi \* Dominus in Deum, et lapis iste vocabitur Domus Dei.
 
-::: center
-[]{#commune-ded-psalmus-45}[Psalmus 45.]{.rubric}
-
+::: heading
+[]{#commune-ded-psalmus-45}[Psalmus 45.]{.psalm}
 :::
 
-[D]{.lettrine}EUS noster refugium, et virtus: \* adjutor in tribulationibus, quae invenerunt nos nimis.
+[D]{.lettrine}[eus]{.smallcaps} noster refugium, et virtus: \* adjutor in tribulationibus, quae invenerunt nos nimis.
 
 Propterea non timebimus, dum turbabitur terra, \* et transferentur montes in cor maris.
 
@@ -6947,12 +6561,11 @@ Dominus virtutum nobiscum: \* susceptor noster Deus Jacob.
 
 [Antiph.]{.rubric} Ædificavit \* Moyses altare Domino Deo.
 
-::: center
-[]{#commune-ded-psalmus-47}[Psalmus 47.]{.rubric}
-
+::: heading
+[]{#commune-ded-psalmus-47}[Psalmus 47.]{.psalm}
 :::
 
-[M]{.lettrine}AGNUS Dominus, et laudabilis nimis \* in civitate Dei nostri, in monte sancto ejus.
+[M]{.lettrine}[agnus]{.smallcaps} Dominus, et laudabilis nimis \* in civitate Dei nostri, in monte sancto ejus.
 
 Fundatur exultatione universæ terræ mons Sion, \* latera Aquilonis, civitas Regis magni.
 
@@ -6985,55 +6598,50 @@ Quoniam hic est Deus, Deus noster in æternum, et in sæculum sæculi: \* ipse r
 
 Pater noster. [Absolutio]{.rubric}<!-- stop not visible in scan --> Exaudi, Domine<!-- stop not visible in scan --> ℣. Jube, domne. [Benedictio.]{.rubric} Benedictione perpetua.
 
-::: center
-[]{#commune-dedicationis-ecclesiae-i-nocturno}De libro secundo Paralipomenon.
+::: heading
+[]{#commune-dedicationis-ecclesiae-i-nocturno}[De libro secundo Paralipomenon.]{.source}
 
-[Lectio i]{.rubric}<!-- stop not visible in scan --> [Cap. 7.]{.rubric}
-
+[Lectio i]{.lesson} [Cap. 7.]{.citation} <!-- stop not visible in scan -->
 :::
 
-[C]{.lettrine}UM complesset Salomon fundens preces, ignis descendit de cœlo et devoravit holocausta et victimas: et majestas Domini implevit domum. Nec poterant Sacerdotes ingredi templum Domini, eo quod implesset majestas Domini templum Domini. Sed et omnes filii Israel videbant descendentem ignem, et gloriam Domini super domum: et corruentes proni in terram super pavimentum stratum lapide, adoraverunt et laudaverunt Dominum: Quoniam bonus, quoniam in sæculum misericordia ejus. Rex autem et omnis populus immolabant victimas coram Domino. Mactavit igitur Rex Salomon hostias, boum viginti duo millia: arietum centum viginti millia: et dedicavit domum Dei rex, et universus populus.
+[C]{.lettrine}[um]{.smallcaps} complesset Salomon fundens preces, ignis descendit de cœlo et devoravit holocausta et victimas: et majestas Domini implevit domum. Nec poterant Sacerdotes ingredi templum Domini, eo quod implesset majestas Domini templum Domini. Sed et omnes filii Israel videbant descendentem ignem, et gloriam Domini super domum: et corruentes proni in terram super pavimentum stratum lapide, adoraverunt et laudaverunt Dominum: Quoniam bonus, quoniam in sæculum misericordia ejus. Rex autem et omnis populus immolabant victimas coram Domino. Mactavit igitur Rex Salomon hostias, boum viginti duo millia: arietum centum viginti millia: et dedicavit domum Dei rex, et universus populus.
 
 []{#commune-dedicationis-ecclesiae-r1}℟. In dedicatione templi decantabat populus laudem:<!-- asterisk not printed --> Et in ore eorum dulcis resonabat sonus. \
 ℣. Fundata est domus Domini supra verticem montium, et venient ad eam omnes gentes. Et.
 
 [Benedictio.]{.rubric} Unigenitus Dei Filius.
 
-::: center
-[Lectio ii.]{.rubric}
-
+::: heading
+[Lectio ii.]{.lesson}
 :::
 
-[S]{.lettrine}ACERDOTES autem stabant in officiis suis: et Levitæ in organis carminum Domini, quæ fecit David rex ad laudandum Dominum: Quoniam in æternum misericordia ejus, hymnos David canentes per manus suas. Porro Sacerdotes canebant tubis ante eos, cunctusque Israel stabat. Sanctificavit quoque Salomon medium atrii ante templum Domini: obtulerat enim ibi holocausta et adipes pacificorum, quia altare æneum, quod fecerat, non poterat sustinere holocausta et sacrificia et adipes. Fecit ergo Salomon solemnitatem in tempore illo septem diebus, et omnis Israel cum eo, ecclesia magna valde, ab introitu Emath usque ad torrentem Ægypti. Fecitque die octavo collectam, eo quod dedicasset altare septem diebus, et solemnitatem celebrasset diebus septem.
+[S]{.lettrine}[acerdotes]{.smallcaps} autem stabant in officiis suis: et Levitæ in organis carminum Domini, quæ fecit David rex ad laudandum Dominum: Quoniam in æternum misericordia ejus, hymnos David canentes per manus suas. Porro Sacerdotes canebant tubis ante eos, cunctusque Israel stabat. Sanctificavit quoque Salomon medium atrii ante templum Domini: obtulerat enim ibi holocausta et adipes pacificorum, quia altare æneum, quod fecerat, non poterat sustinere holocausta et sacrificia et adipes. Fecit ergo Salomon solemnitatem in tempore illo septem diebus, et omnis Israel cum eo, ecclesia magna valde, ab introitu Emath usque ad torrentem Ægypti. Fecitque die octavo collectam, eo quod dedicasset altare septem diebus, et solemnitatem celebrasset diebus septem.
 
 []{#commune-dedicationis-ecclesiae-r2}℟. Fundata est domus Domini <!-- pdf 1868 = p. cvii -->[]{#pg-cvii} supra verticem montium, et exaltata est super omnes colles: \* Et venient ad eam omnes gentes, et dicent: Gloria tibi, Domine: \
 ℣. Venientes autem venient cum exultatione, portantes manipulos suos. Et.
 
 [Benedictio.]{.rubric} Spiritus sancti gratia.
 
-::: center
-[Lectio iii.]{.rubric}
-
+::: heading
+[Lectio iii.]{.lesson}
 :::
 
-[C]{.lettrine}OMPLEVITQUE Salomon domum Domini, et domum regis, et omnia, quæ disposuerat in corde suo, ut faceret in domo Domini, et in domo sua, et prosperatus est. Apparuit autem ei Dominus nocte, et ait: Audivi orationem tuam, et elegi locum istum mihi in domum sacrificii. Si clausero cœlum, et pluvia non fluxerit, et mandavero et præcepero locustæ, ut devoret terram, et misero pestilentiam in populum meum: conversus autem populus meus, super quos invocatum est nomen meum, deprecatus me fuerit, et exquisierit faciem meam, et egerit pœnitentiam a viis suis pessimis: et ego exaudiam de cœlo, et propitius ero peccatis eorum et sanabo terram eorum. Oculi quoque mei erunt aperti et aures meæ erectæ ad orationem ejus, qui in loco isto oraverit. Elegi enim, et sanctificavi locum istum, ut sit nomen meum ibi in sempiternum, et permaneant oculi mei et cor meum ibi cunctis diebus.
+[C]{.lettrine}[omplevitque]{.smallcaps} Salomon domum Domini, et domum regis, et omnia, quæ disposuerat in corde suo, ut faceret in domo Domini, et in domo sua, et prosperatus est. Apparuit autem ei Dominus nocte, et ait: Audivi orationem tuam, et elegi locum istum mihi in domum sacrificii. Si clausero cœlum, et pluvia non fluxerit, et mandavero et præcepero locustæ, ut devoret terram, et misero pestilentiam in populum meum: conversus autem populus meus, super quos invocatum est nomen meum, deprecatus me fuerit, et exquisierit faciem meam, et egerit pœnitentiam a viis suis pessimis: et ego exaudiam de cœlo, et propitius ero peccatis eorum et sanabo terram eorum. Oculi quoque mei erunt aperti et aures meæ erectæ ad orationem ejus, qui in loco isto oraverit. Elegi enim, et sanctificavi locum istum, ut sit nomen meum ibi in sempiternum, et permaneant oculi mei et cor meum ibi cunctis diebus.
 
 []{#commune-dedicationis-ecclesiae-r3}℟. Benedic, Domine, domum istam, quam ædificavi nomini tuo: venientium in loco isto, \* Exaudi preces in excelso solio gloriæ tuæ. \
 ℣. Domine, si conversus fuerit populus tuus, et oraverit ad sanctuarium tuum. Exaudi. Gloria Patri. Exaudi.
 
-::: center
-[]{#commune-dedicationis-ecclesiae-ii-nocturno-psalmi}[In secundo Nocturno.]{.rubric}
-
+::: heading
+[]{#commune-dedicationis-ecclesiae-ii-nocturno-psalmi}[In secundo Nocturno.]{.nocturn}
 :::
 
 [Antiph.]{.rubric} Non est hic aliud,<!-- asterisk not printed --> nisi domus Dei, et porta cœli.
 
-::: center
-[]{#commune-ded-psalmus-83}[Psalmus 83.]{.rubric}
-
+::: heading
+[]{#commune-ded-psalmus-83}[Psalmus 83.]{.psalm}
 :::
 
-[Q]{.lettrine}UAM dilecta tabernacula tua Domine virtutum! \* concupiscit, et deficit anima mea in atria Domini.
+[Q]{.lettrine}[uam]{.smallcaps} dilecta tabernacula tua Domine virtutum! \* concupiscit, et deficit anima mea in atria Domini.
 
 Cor meum, et caro mea \* exultaverunt in Deum vivum.
 
@@ -7063,12 +6671,11 @@ Non privabit bonis eos, qui ambulant in innocentia: \* Domine virtutum, beatus h
 
 [Antiph.]{.rubric} Vidit Jacob scalam, \* summitas ejus cœlos tangebat, et descendentes Angelos, et <!-- pdf 1869 = p. cviii -->[]{#pg-cviii} dixit: Vere locus iste sanctus est.
 
-::: center
-[]{#commune-ded-psalmus-86}[Psalmus 86.]{.rubric}
-
+::: heading
+[]{#commune-ded-psalmus-86}[Psalmus 86.]{.psalm}
 :::
 
-[F]{.lettrine}UNDAMENTA ejus in montibus sanctis: \* diligit Dominus portas Sion super omnia tabernacula Jacob.
+[F]{.lettrine}[undamenta]{.smallcaps} ejus in montibus sanctis: \* diligit Dominus portas Sion super omnia tabernacula Jacob.
 
 Gloriosa dicta sunt de te, \* civitas Dei.
 
@@ -7086,12 +6693,11 @@ Sicut lætantium omnium \* habitatio est in te.
 
 [Antiph.]{.rubric} Erexit Jacob \* lapidem in titulum, fundens oleum desuper.
 
-::: center
-[]{#commune-ded-psalmus-87}[Psalmus 87.]{.rubric}
-
+::: heading
+[]{#commune-ded-psalmus-87}[Psalmus 87.]{.psalm}
 :::
 
-[D]{.lettrine}OMINE Deus salutis meæ, \* in die clamavi, et nocte coram te.
+[D]{.lettrine}[omine]{.smallcaps} Deus salutis meæ, \* in die clamavi, et nocte coram te.
 
 Intret in conspectu tuo oratio mea: \* inclina aurem tuam ad precem meam.
 
@@ -7139,61 +6745,56 @@ Pater noster. [Absolutio.]{.rubric} Ipsius pietas. ℣. Jube, domne.
 <!-- pdf 1870 = p. cix -->
 []{#pg-cix}[Benedictio.]{.rubric} Deus Pater omnipotens.
 
-::: center
-[]{#commune-dedicationis-ecclesiae-ii-nocturno}Sermo sancti Augustini Episcopi.
+::: heading
+[]{#commune-dedicationis-ecclesiae-ii-nocturno}[Sermo sancti Augustini Episcopi.]{.source}
 
-[Lectio iv.]{.rubric}
+[Lectio iv.]{.lesson}
 
-[Serm. 252. de Tempore.]{.rubric}<!-- partly illegible in scan -->
-
+[Serm. 252. de Tempore.]{.citation} <!-- partly illegible in scan -->
 :::
 
-[Q]{.lettrine}UOTIESCUMQUE, fratres charissimi, altaris vel templi festivitatem colimus, si fideliter ac diligenter attendimus, et sancte ac juste vivimus, quidquid in templis manufactis agitur, totum in nobis spiritali ædificatione completur. Non enim mentitus est ille qui dixit: Templum enim Dei sanctum est, quod estis vos; et iterum: Nescitis quia corpora vestra templum sunt Spiritus sancti, qui in vobis est? Et ideo, fratres charissimi, quia nullis præcedentibus meritis per gratiam Dei meruimus fieri templum Dei, quantum possumus, cum ipsius adjutorio laboremus, ne Dominus noster in templo suo, hoc est in nobis ipsis, inveniat, quod oculos suæ majestatis offendat.
+[Q]{.lettrine}[uotiescumque]{.smallcaps}, fratres charissimi, altaris vel templi festivitatem colimus, si fideliter ac diligenter attendimus, et sancte ac juste vivimus, quidquid in templis manufactis agitur, totum in nobis spiritali ædificatione completur. Non enim mentitus est ille qui dixit: Templum enim Dei sanctum est, quod estis vos; et iterum: Nescitis quia corpora vestra templum sunt Spiritus sancti, qui in vobis est? Et ideo, fratres charissimi, quia nullis præcedentibus meritis per gratiam Dei meruimus fieri templum Dei, quantum possumus, cum ipsius adjutorio laboremus, ne Dominus noster in templo suo, hoc est in nobis ipsis, inveniat, quod oculos suæ majestatis offendat.
 
 []{#commune-dedicationis-ecclesiae-r4}℟. Orantibus in loco isto, \* Dimitte peccata populi tui, Deus, et ostende eis viam bonam, per quam ambulent, et da gloriam in loco isto. \
 ℣. Qui regis Israel intende, qui deducis velut ovem Joseph, qui sedes super Cherubim. Dimitte.
 
 [Benedictio.]{.rubric} Christus perpetuæ.
 
-::: center
-[Lectio v.]{.rubric}
-
+::: heading
+[Lectio v.]{.lesson}
 :::
 
-[S]{.lettrine}ED habitaculum cordis nostri evacuetur vitiis, et virtutibus repleatur: claudatur diabolo, et aperiatur Christo: et ita laboremus, ut nobis bonorum operum clavibus, januam regni cœlestis aperire possimus. Sicut enim malis operibus, quasi quibusdam seris, ac vectibus, vitæ nobis janua clauditur: ita absque dubio bonis operibus aperitur. Et ideo, fratres charissimi, unusquisque consideret conscientiam suam et quando se aliquo crimine vulneratum esse cognoverit, prius orationibus, jejuniis, vel eleemosynis studeat mundare conscientiam suam, et sic Eucharistiam præsumat accipere.
+[S]{.lettrine}[ed]{.smallcaps} habitaculum cordis nostri evacuetur vitiis, et virtutibus repleatur: claudatur diabolo, et aperiatur Christo: et ita laboremus, ut nobis bonorum operum clavibus, januam regni cœlestis aperire possimus. Sicut enim malis operibus, quasi quibusdam seris, ac vectibus, vitæ nobis janua clauditur: ita absque dubio bonis operibus aperitur. Et ideo, fratres charissimi, unusquisque consideret conscientiam suam et quando se aliquo crimine vulneratum esse cognoverit, prius orationibus, jejuniis, vel eleemosynis studeat mundare conscientiam suam, et sic Eucharistiam præsumat accipere.
 
 []{#commune-dedicationis-ecclesiae-r5}℟. O quam metuendus est locus iste! \* Vere non est hic aliud, nisi domus Dei, et porta cœli. \
 ℣. Hæc est domus Domini firmiter ædificata, bene fundata est supra firmam petram. Vere.
 
 [Benedictio.]{.rubric} Ignem sui amoris.
 
-::: center
-[Lectio vi.]{.rubric}
-
+::: heading
+[Lectio vi.]{.lesson}
 :::
 
-[S]{.lettrine}I enim agnoscens reatum suum, ipse se a divino altari subtraxerit, cito ad indulgentiam divinæ misericordiæ perveniet. Quia sicut qui se exaltat, humiliabitur: ita e contrario, qui se humiliat exaltabitur. Qui enim, sicut dixi, agnoscens reatum suum, ipse se humiliter ab altari Ecclesiæ pro emendatione vitæ removere voluerit, ab æterno illo et cœlesti convivio excommunicari penitus non timebit.
+[S]{.lettrine}[i]{.smallcaps} enim agnoscens reatum suum, ipse se a divino altari subtraxerit, cito ad indulgentiam divinæ misericordiæ perveniet. Quia sicut qui se exaltat, humiliabitur: ita e contrario, qui se humiliat exaltabitur. Qui enim, sicut dixi, agnoscens reatum suum, ipse se humiliter ab altari Ecclesiæ pro emendatione vitæ removere voluerit, ab æterno illo et cœlesti convivio excommunicari penitus non timebit.
 
 []{#commune-dedicationis-ecclesiae-r6}℟. Mane surgens Jacob erigebat lapidem in titulum, fundens oleum desuper, votum vovit Domino: \* Vere locus iste sanctus est, et ego nesciebam. \
 ℣. Cumque evigilasset Jacob de somno, ait. Vere. Gloria Patri. Vere.
 
-::: center
-[]{#commune-dedicationis-ecclesiae-iii-nocturno-psalmi}[In tertio Nocturno.]{.rubric}
-
+::: heading
+[]{#commune-dedicationis-ecclesiae-iii-nocturno-psalmi}[In tertio Nocturno.]{.nocturn}
 :::
 
 [Antiph]{.rubric}<!-- stop not visible in scan --> Qui habitat \* in adjutorio Altissimi, in protectione Dei cœli commorabitur.
 
 [Quando hæc Antiph. dicitur <!-- pdf 1871 = p. cx -->[]{#pg-cx} integra, et illi non additur in fine]{.rubric} alleluja, [tunc principium Psalmi est a secundo ℣.]{.rubric} Dicet Domino.
 
-::: center
-[]{#commune-ded-psalmus-90}[Psalmus 90.]{.rubric}
-
+::: heading
+[]{#commune-ded-psalmus-90}[Psalmus 90.]{.psalm}
 :::
 
-[Q]{.lettrine}UI habitat in adjutorio Altissimi, \* in protectione Dei cœli commorabitur.
+[Q]{.lettrine}[ui]{.smallcaps} habitat in adjutorio Altissimi, \* in protectione Dei cœli commorabitur.
 
-[D]{.lettrine}ICET Domino: Susceptor meus es tu, et refugium meum: \* Deus meus, sperabo in eum.
+[D]{.lettrine}[icet]{.smallcaps} Domino: Susceptor meus es tu, et refugium meum: \* Deus meus, sperabo in eum.
 
 Quoniam ipse liberavit me de laqueo venantium: \* et a verbo aspero.
 
@@ -7227,12 +6828,11 @@ Longitudine dierum replebo eum: \* et ostendam illi salutare meum.
 
 [Antiph.]{.rubric} Templum Domini \* sanctum est, Dei structura est, Dei ædificatio est.
 
-::: center
-[]{#commune-ded-psalmus-95}[Psalmus 95.]{.rubric}
-
+::: heading
+[]{#commune-ded-psalmus-95}[Psalmus 95.]{.psalm}
 :::
 
-[C]{.lettrine}ANTATE Domino canticum novum: \* cantate Domino omnis terra.
+[C]{.lettrine}[antate]{.smallcaps} Domino canticum novum: \* cantate Domino omnis terra.
 
 Cantate Domino, et benedicite nomini ejus, \* annuntiate de die in diem salutare ejus.
 
@@ -7263,12 +6863,11 @@ Judicabit orbem terræ in æquitate, \* et populos in veritate sua.
 
 [Antiph.]{.rubric} Benedicta \* gloria Domini de loco sancto suo, alleluja.
 
-::: center
-[]{#commune-ded-psalmus-98}[Psalmus 98.]{.rubric}
-
+::: heading
+[]{#commune-ded-psalmus-98}[Psalmus 98.]{.psalm}
 :::
 
-[D]{.lettrine}OMINUS regnavit, irascantur populi: \* qui sedet super Cherubim, moveatur terra.
+[D]{.lettrine}[ominus]{.smallcaps} regnavit, irascantur populi: \* qui sedet super Cherubim, moveatur terra.
 
 Dominus in Sion magnus: \* et excelsus super omnes populos.
 
@@ -7295,55 +6894,50 @@ Exaltate Dominum Deum nostrum, et adorate in monte sancto ejus: \* quoniam sanct
 
 Pater noster. [Absolutio.]{.rubric} A vinculis. ℣. Jube, domne. [Benedictio.]{.rubric} Evangelica lectio.
 
-::: center
-[]{#commune-dedicationis-ecclesiae-iii-nocturno}Lectio sancti Evangelii secundum Lucam.
+::: heading
+[]{#commune-dedicationis-ecclesiae-iii-nocturno}[Lectio sancti Evangelii secundum Lucam.]{.source}
 
-[Lectio vii.]{.rubric} [Cap. 19.]{.rubric}
-
+[Lectio vii.]{.lesson} [Cap. 19.]{.citation}
 :::
 
-[I]{.lettrine}N illo tempore: Ingressus Jesus perambulabat Jericho. Et ecce vir nomine Zachæus: et hic princeps erat publicanorum, et ipse dives. Et reliqua.
+[I]{.lettrine}[n]{.smallcaps} illo tempore: Ingressus Jesus perambulabat Jericho. Et ecce vir nomine Zachæus: et hic princeps erat publicanorum, et ipse dives. Et reliqua.
 
-::: center
-Homilia S. Ambrosii Episcopi<!-- stop not visible in scan -->
+::: heading
+[Homilia S. Ambrosii Episcopi]{.source} <!-- stop not visible in scan -->
 
-[Lib. 8. in Luc. prope fin.]{.rubric}
-
+[Lib. 8. in Luc. prope fin.]{.citation}
 :::
 
-[Z]{.lettrine}ACHÆUS statura pusillus, hoc est, nulla nobilitatis ingenitæ dignitate sublimis, exiguus meritis, sicut populus nationum, audito Domini Salvatoris adventu, quem sui non receperant, videre cupiebat. Sed nemo facile Jesum videt: nemo potest Jesum videre constitutus in terra. Et quia non Prophetas, non legem habebat, tamquam formæ gratiam naturalis, ascendit in sycomorum, vanitatem scilicet Judæorum vestigio suo proterens, errata quoque corrigens superioris ætatis: et ideo Jesum in interioris domus recepit hospitio.
+[Z]{.lettrine}[achæus]{.smallcaps} statura pusillus, hoc est, nulla nobilitatis ingenitæ dignitate sublimis, exiguus meritis, sicut populus nationum, audito Domini Salvatoris adventu, quem sui non receperant, videre cupiebat. Sed nemo facile Jesum videt: nemo potest Jesum videre constitutus in terra. Et quia non Prophetas, non legem habebat, tamquam formæ gratiam naturalis, ascendit in sycomorum, vanitatem scilicet Judæorum vestigio suo proterens, errata quoque corrigens superioris ætatis: et ideo Jesum in interioris domus recepit hospitio.
 
 []{#commune-dedicationis-ecclesiae-r7}℟. Domus mea, domus orationis vocabitur, dicit Dominus: in ea omnis qui petit, accipit, et qui quærit, invenit: \* Et pulsanti aperietur. \
 ℣. Petite, et accipietis: quærite, et invenietis. Et.
 
 [Benedictio.]{.rubric} Divinum auxilium.
 
-::: center
-[Lectio viii.]{.rubric}
-
+::: heading
+[Lectio viii.]{.lesson}
 :::
 
-[E]{.lettrine}T bene ascendit in arborem ut arbor bona bonos fructus faceret: ac naturali excisus <!-- pdf 1873 = p. cxii -->[]{#pg-cxii} oleastro, et contra naturam insertus in bonam olivam, fructum posset legis afferre. Radix enim sancta etsi rami inutiles: quorum infructuosam gloriam plebs gentium fide resurrectionis, quasi quadam corporis elevatione transcendit. Zachæus ergo in sycomoro, cæcus in via: quorum alterum Dominus miseraturus expectat, alterum mansionis suæ claritate nobilitat: alterum sanaturus interrogat, apud alterum se non invitatus invitat. Sciebat enim uberem hospitii sui esse mercedem. Sed tamen, etsi nondum vocem invitantis audierat, jam viderat affectum.
+[E]{.lettrine}[t]{.smallcaps} bene ascendit in arborem ut arbor bona bonos fructus faceret: ac naturali excisus <!-- pdf 1873 = p. cxii -->[]{#pg-cxii} oleastro, et contra naturam insertus in bonam olivam, fructum posset legis afferre. Radix enim sancta etsi rami inutiles: quorum infructuosam gloriam plebs gentium fide resurrectionis, quasi quadam corporis elevatione transcendit. Zachæus ergo in sycomoro, cæcus in via: quorum alterum Dominus miseraturus expectat, alterum mansionis suæ claritate nobilitat: alterum sanaturus interrogat, apud alterum se non invitatus invitat. Sciebat enim uberem hospitii sui esse mercedem. Sed tamen, etsi nondum vocem invitantis audierat, jam viderat affectum.
 
 []{#commune-dedicationis-ecclesiae-r8}℟. Lapides pretiosi omnes muri tui: \* Et turres Jerusalem gemmis ædificabuntur. \
 ℣. Portæ Jerusalem ex sapphiro, et smaragdo ædificabuntur, et ex lapide pretioso omnis circuitus muri ejus. Et. Gloria Patri. Et.
 
 [Benedictio.]{.rubric} Ad societatem.
 
-::: center
-[]{#commune-dedicationis-ecclesiae-lectio-ix}[Lectio ix.]{.rubric}
-
+::: heading
+[]{#commune-dedicationis-ecclesiae-lectio-ix}[Lectio ix.]{.lesson}
 :::
 
-[V]{.lettrine}ERUM ne cæcum illum tamquam fastidio pauperum cito reliquisse videamur, et transisse ad divitem, expectemus eum, quia expectavit et Dominus: interrogemus eum, quia interrogavit et Christus. Nos interrogemus, quia nescimus: ille, quia noverat. Nos interrogemus, ut sciamus unde iste curatus sit: ille interrogavit, ut in uno plures disceremus, unde Dominum videre mereamur. Interrogavit enim, ut crederemus, neminem nisi confitentem posse salvari.
+[V]{.lettrine}[erum]{.smallcaps} ne cæcum illum tamquam fastidio pauperum cito reliquisse videamur, et transisse ad divitem, expectemus eum, quia expectavit et Dominus: interrogemus eum, quia interrogavit et Christus. Nos interrogemus, quia nescimus: ille, quia noverat. Nos interrogemus, ut sciamus unde iste curatus sit: ille interrogavit, ut in uno plures disceremus, unde Dominum videre mereamur. Interrogavit enim, ut crederemus, neminem nisi confitentem posse salvari.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-### AD LAUDES {#commune-dedicationis-ecclesiae-laudes}
+::: heading
+[AD LAUDES]{#commune-dedicationis-ecclesiae-laudes .hour}
 
-::: center
-[et per Horas, Antiph.]{.rubric}
-
+[et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
 1. Domum tuam, Domine, \* decet sanctitudo in longitudinem dierum. [Ps.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
@@ -7352,19 +6946,17 @@ Homilia S. Ambrosii Episcopi<!-- stop not visible in scan -->
 4. Bene fundata est domus Domini<!-- asterisk not printed --> supra firmam petram.
 5. Lapides pretiosi \* omnes muri tui, et turres Jerusalem gemmis ædificabuntur.
 
-::: center
-[]{#commune-dedicationis-ecclesiae-capitulum}[Capitulum.]{.rubric} [Apoc. 21.]{.rubric}
-
+::: heading
+[]{#commune-dedicationis-ecclesiae-capitulum}[Capitulum.]{.capitulum} [Apoc. 21.]{.citation}
 :::
 
-[V]{.lettrine}IDI civitatem sanctam Jerusalem novam descendentem de cœlo a Deo, paratam sicut sponsam ornatam viro suo.
+[V]{.lettrine}[idi]{.smallcaps} civitatem sanctam Jerusalem novam descendentem de cœlo a Deo, paratam sicut sponsam ornatam viro suo.
 
-::: center
-[]{#hymnus-alto-ex-olympi-vertice}[Hymnus.]{.rubric}
-
+::: heading
+[]{#hymnus-alto-ex-olympi-vertice}[Hymnus.]{.hymn}
 :::
 
-[A]{.lettrine}LTO ex Olympi vertice \
+[A]{.lettrine}[lto]{.smallcaps} ex Olympi vertice \
 Summi Parentis Filius, \
 Ceu monte desectus lapis, \
 Terras in imas decidens, \
@@ -7403,34 +6995,30 @@ Cui laus, potestas, gloria \
 []{#pg-cxiii}℣. Hæc est domus Domini firmiter ædificata. \
 ℟. Bene fundata est supra firmam petram.
 
-::: center
-[]{#commune-dedicationis-ecclesiae-ad-benedictus}[Ad Benedictus, Antiph.]{.rubric}
-
+::: heading
+[]{#commune-dedicationis-ecclesiae-ad-benedictus}[Ad Benedictus, Antiph.]{.antiphon}
 :::
 
 Zachæe, \* festinans descende, quia hodie in domo tua oportet me manere: at ille festinans descendit, et suscepit illum gaudens in domum suam. Hodie huic domui salus a Deo facta est, alleluja.
 
 []{#commune-dedicationis-ecclesiae-oratio-in-ipso-die}[In ipso die Dedicationis Ecclesiæ, et per Octavam, et quando varianda est Oratio ob concursum Dedicationis alterius Ecclesiæ.]{.rubric}
 
-::: center
-[Oratio.]{.rubric}
-
+::: heading
+[Oratio.]{.oration}
 :::
 
-[D]{.lettrine}EUS, qui invisibiliter omnia contines, et tamen pro salute generis humani signa tuæ potentiæ visibiliter ostendis: templum hoc potentia tuæ inhabitationis illustra, et concede; ut omnes, qui huc deprecaturi conveniunt, ex quacumque tribulatione ad te clamaverint, consolationis tuæ beneficia consequantur. Per Dominum.
+[D]{.lettrine}[eus]{.smallcaps}, qui invisibiliter omnia contines, et tamen pro salute generis humani signa tuæ potentiæ visibiliter ostendis: templum hoc potentia tuæ inhabitationis illustra, et concede; ut omnes, qui huc deprecaturi conveniunt, ex quacumque tribulatione ad te clamaverint, consolationis tuæ beneficia consequantur. Per Dominum.
 
 []{#commune-dedicationis-ecclesiae-oratio}[In Anniversario Dedicationis Ecclesiæ, et per Octavam.]{.rubric}
 
-::: center
-[Oratio.]{.rubric}
-
+::: heading
+[Oratio.]{.oration}
 :::
 
-[D]{.lettrine}EUS, qui nobis per singulos annos, hujus sancti templi tui consecrationis reparas diem, et sacris semper mysteriis repræsentas incolumes: exaudi preces populi tui, et præsta; ut quisquis hoc templum beneficia petiturus ingreditur, cuncta se impetrasse lætetur. Per Dominum.
+[D]{.lettrine}[eus]{.smallcaps}, qui nobis per singulos annos, hujus sancti templi tui consecrationis reparas diem, et sacris semper mysteriis repræsentas incolumes: exaudi preces populi tui, et præsta; ut quisquis hoc templum beneficia petiturus ingreditur, cuncta se impetrasse lætetur. Per Dominum.
 
-::: center
-[]{#commune-dedicationis-ecclesiae-ad-tertiam}[Ad Tertiam, Antiph.]{.rubric}
-
+::: heading
+[]{#commune-dedicationis-ecclesiae-ad-tertiam}[Ad Tertiam]{.hour}, [Antiph.]{.antiphon}
 :::
 
 Domus mea.
@@ -7447,19 +7035,17 @@ Domus mea.
 ℣. Locus iste sanctus est, in quo orat sacerdos, alleluja. \
 ℟. Pro delictis, et peccatis populi, alleluja.
 
-::: center
-[]{#commune-dedicationis-ecclesiae-ad-sextam}[Ad Sextam, Antiph.]{.rubric}
-
+::: heading
+[]{#commune-dedicationis-ecclesiae-ad-sextam}[Ad Sextam]{.hour}, [Antiph.]{.antiphon}
 :::
 
 Hæc est domus Domini.
 
-::: center
-[Capitulum.]{.rubric} [Apoc. 21]{.rubric}<!-- stop not visible in scan -->
-
+::: heading
+[Capitulum.]{.capitulum} [Apoc. 21]{.citation} <!-- stop not visible in scan -->
 :::
 
-[E]{.lettrine}T audivi vocem magnam de throno dicentem: Ecce tabernaculum Dei cum hominibus, et habitabit cum eis. Et ipsi populus ejus erunt, et ipsi Deus cum eis erit eorum Deus.
+[E]{.lettrine}[t]{.smallcaps} audivi vocem magnam de throno dicentem: Ecce tabernaculum Dei cum hominibus, et habitabit cum eis. Et ipsi populus ejus erunt, et ipsi Deus cum eis erit eorum Deus.
 
 ℟. [br.]{.rubric} Locus iste sanctus est,<!-- asterisk not printed --> In quo orat sacerdos. Locus. ℣. Pro delictis, et peccatis populi. In. Gloria Patri. Locus.
 
@@ -7471,19 +7057,17 @@ Hæc est domus Domini.
 ℣. Hæc est domus Domini firmiter ædificata, alleluja. \
 ℟. Bene fundata est supra firmam petram, alleluja.
 
-::: center
-[]{#commune-dedicationis-ecclesiae-ad-nonam}[Ad Nonam, Antiph.]{.rubric}
-
+::: heading
+[]{#commune-dedicationis-ecclesiae-ad-nonam}[Ad Nonam]{.hour}, [Antiph.]{.antiphon}
 :::
 
 Lapides pretiosi.
 
-::: center
-[Capitulum.]{.rubric} [Apoc. 21 b.]{.rubric}<!-- stop not visible in scan -->
-
+::: heading
+[Capitulum.]{.capitulum} [Apoc. 21 b.]{.citation} <!-- stop not visible in scan -->
 :::
 
-[E]{.lettrine}T absterget Deus omnem lacrymam ab oculis eorum: et mors ultra non erit, neque luctus, neque clamor, neque dolor erit ultra, quia prima abierunt. Et dixit qui sedebat in throno: Ecce nova facio omnia.
+[E]{.lettrine}[t]{.smallcaps} absterget Deus omnem lacrymam ab oculis eorum: et mors ultra non erit, neque luctus, neque clamor, neque dolor erit ultra, quia prima abierunt. Et dixit qui sedebat in throno: Ecce nova facio omnia.
 
 ℟. [br.]{.rubric} Hæc est domus Domini \* <!-- pdf 1875 = p. cxiv -->[]{#pg-cxiv} Firmiter ædificata. Hæc. ℣. Bene fundata est supra firmam petram. Firmiter. Gloria Patri. Hæc.
 
@@ -7500,534 +7084,499 @@ Lapides pretiosi.
 ℣. Domum tuam, Domine, decet sanctitudo. \
 ℟. In longitudinem dierum.
 
-::: center
-[]{#commune-dedicationis-ecclesiae-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.rubric}
-
+::: heading
+[]{#commune-dedicationis-ecclesiae-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.antiphon}
 :::
 
 O quam metuendus est \* locus iste! vere non est hic aliud, nisi domus Dei, et porta cœli.
 
-### []{#commune-dedicationis-ecclesiae-infra-octavam-dies-ii}DIE II. INFRA OCTAVAM. {#commune-dedicationis-ecclesiae-infra-octavam}
+::: heading
+[]{#commune-dedicationis-ecclesiae-infra-octavam-dies-ii}[DIE II. INFRA OCTAVAM.]{#commune-dedicationis-ecclesiae-infra-octavam .day}
+:::
 
 [In i. Nocturno Lectiones de Scriptura occurrente.]{.rubric}
 
-::: center
-[In secundo Nocturno]{.rubric}<!-- stop not visible in scan -->
+::: heading
+[In secundo Nocturno]{.nocturn} <!-- stop not visible in scan -->
 
-Ex Tractatu S. Augustini Episcopi super Psalmos.
+[Ex Tractatu S. Augustini Episcopi super Psalmos.]{.source}
 
-[Lectio iv.]{.rubric} [In Psalm. 121]{.rubric}<!-- stop not visible in scan -->
-
+[Lectio iv.]{.lesson} [In Psalm. 121]{.citation} <!-- stop not visible in scan -->
 :::
 
-[J]{.lettrine}ERUSALEM, quæ ædificatur ut civitas. Fratres, quando dicebat ista David, perfecta erat illa civitas, non ædificabatur. Nescio quam ergo civitatem dicit, quæ modo ædificatur, ad quam currunt in fide lapides vivi, de quibus dicit Petrus: Et vos tamquam lapides vivi coædificamini in domum spiritalem, id est, templum Dei sanctum. Quid est, Lapides vivi coædificamini? vivis, si credis: si autem credis, efficieris templum Dei, quia dicit Apostolus Paulus: Templum enim Dei sanctum est, quod estis vos.
+[J]{.lettrine}[erusalem]{.smallcaps}, quæ ædificatur ut civitas. Fratres, quando dicebat ista David, perfecta erat illa civitas, non ædificabatur. Nescio quam ergo civitatem dicit, quæ modo ædificatur, ad quam currunt in fide lapides vivi, de quibus dicit Petrus: Et vos tamquam lapides vivi coædificamini in domum spiritalem, id est, templum Dei sanctum. Quid est, Lapides vivi coædificamini? vivis, si credis: si autem credis, efficieris templum Dei, quia dicit Apostolus Paulus: Templum enim Dei sanctum est, quod estis vos.
 
 ℟. [Orantibus. cix.](#commune-dedicationis-ecclesiae-r4)
 
-::: center
-[Lectio v.]{.rubric}
-
+::: heading
+[Lectio v.]{.lesson}
 :::
 
-[I]{.lettrine}PSA ergo modo civitas ædificatur. Præciduntur de montibus lapides per manus prædicantium veritatem, conquadrantur, ut intrent in structuram sempiternam. Adhuc multi lapides in manibus artificis sunt: non cadant de manibus artificis, ut possint perfecti coædificari in structuram templi. Est ergo ista Jerusalem, quæ ædificatur ut civitas: fundamentum ipsius Christus est. Dicit Apostolus Paulus: Fundamentum aliud nemo potest ponere, præter id, quod positum est, quod est Christus Jesus.
+[I]{.lettrine}[psa]{.smallcaps} ergo modo civitas ædificatur. Præciduntur de montibus lapides per manus prædicantium veritatem, conquadrantur, ut intrent in structuram sempiternam. Adhuc multi lapides in manibus artificis sunt: non cadant de manibus artificis, ut possint perfecti coædificari in structuram templi. Est ergo ista Jerusalem, quæ ædificatur ut civitas: fundamentum ipsius Christus est. Dicit Apostolus Paulus: Fundamentum aliud nemo potest ponere, præter id, quod positum est, quod est Christus Jesus.
 
 ℟. [O quam metuendus. cix.](#commune-dedicationis-ecclesiae-r5)
 
-::: center
-[Lectio vi.]{.rubric}
-
+::: heading
+[Lectio vi.]{.lesson}
 :::
 
-[F]{.lettrine}UNDAMENTUM quando ponitur in terra, desuper ædificantur parietes, et pondus parietum ad ima tendit, quia in imo positum est fundamentum. Si autem fundamentum nostrum in cœlo est, ad cœlum ædificemur. Corpora ædificaverunt istam structuram, quam videtis amplam surrexisse hujus Basilicæ: et quia corpora ædificaverunt, fundamentum in imo posuerunt. Quia vero spiritaliter ædificamur, fundamentum nostrum in summo positum est. Illuc ergo curramus, ibi ædificemur: quia de ipsa Jerusalem dictum est: Stantes erant pedes nostri in atriis tuis, Jerusalem.
+[F]{.lettrine}[undamentum]{.smallcaps} quando ponitur in terra, desuper ædificantur parietes, et pondus parietum ad ima tendit, quia in imo positum est fundamentum. Si autem fundamentum nostrum in cœlo est, ad cœlum ædificemur. Corpora ædificaverunt istam structuram, quam videtis amplam surrexisse hujus Basilicæ: et quia corpora ædificaverunt, fundamentum in imo posuerunt. Quia vero spiritaliter ædificamur, fundamentum nostrum in summo positum est. Illuc ergo curramus, ibi ædificemur: quia de ipsa Jerusalem dictum est: Stantes erant pedes nostri in atriis tuis, Jerusalem.
 
 ℟. [Mane surgens. cix.](#commune-dedicationis-ecclesiae-r6)
 
-::: center
-[In tertio Nocturno.]{.rubric}
+::: heading
+[In tertio Nocturno.]{.nocturn}
 
-Lectio sancti Evangelii secundum Lucam.
+[Lectio sancti Evangelii secundum Lucam.]{.source}
 
-[Lectio vii.]{.rubric} [Cap. 19.]{.rubric}
-
+[Lectio vii.]{.lesson} [Cap. 19.]{.citation}
 :::
 
-[I]{.lettrine}N illo tempore: Ingressus Jesus perambulabat Jericho. Et ecce vir nomine Zachæus: et hic princeps erat publicanorum et ipse dives. Et reliqua.
+[I]{.lettrine}[n]{.smallcaps} illo tempore: Ingressus Jesus perambulabat Jericho. Et ecce vir nomine Zachæus: et hic princeps erat publicanorum et ipse dives. Et reliqua.
 
 <!-- pdf 1876 = p. cxv -->
 
-::: center
-[]{#pg-cxv}De Homilia sancti Ambrosii Episcopi.
+::: heading
+[]{#pg-cxv}[De Homilia sancti Ambrosii Episcopi.]{.source}
 
-[Ex lib. 8. in Luc. in fin.]{.rubric}
-
+[Ex lib. 8. in Luc. in fin.]{.citation}
 :::
 
-[E]{.lettrine}T confestim, inquit, vidit, et sequebatur illum, magnificans Dominum. Aliter enim non videret, nisi sequeretur Christum, nisi Dominum prædicaret, nisi sæculum præteriret. Cum divitibus quoque in gratiam revertamur. Nolumus enim offendere divites, qui volumus, si fieri potest, sanare omnes: ne in cameli comparatione præstricti, et in Zachæo citius quam oportuit derelicti, justæ habeant commotionis offensam.
+[E]{.lettrine}[t]{.smallcaps} confestim, inquit, vidit, et sequebatur illum, magnificans Dominum. Aliter enim non videret, nisi sequeretur Christum, nisi Dominum prædicaret, nisi sæculum præteriret. Cum divitibus quoque in gratiam revertamur. Nolumus enim offendere divites, qui volumus, si fieri potest, sanare omnes: ne in cameli comparatione præstricti, et in Zachæo citius quam oportuit derelicti, justæ habeant commotionis offensam.
 
 ℟. [Domus mea. cxi.](#commune-dedicationis-ecclesiae-r7)
 
-::: center
-[Lectio viii.]{.rubric}
-
+::: heading
+[Lectio viii.]{.lesson}
 :::
 
-[D]{.lettrine}ISCANT divites, non in facultatibus crimen hærere, sed in iis, qui uti nesciant facultatibus. Nam divitiæ ut impedimenta improbis, ita bonis sunt adjumenta virtutis. Dives certe Zachæus, et electus a Christo: sed dimidium bonorum suorum pauperibus largiendo, reddendo etiam in quadruplum, quæ fraude sustulerat, (alterum enim non sat est, nec habet gratiam liberalitas, si injuria persevérat; quia non spolia, sed dona quæruntur) uberiorem mercedem, quam conferebat, accepit.
+[D]{.lettrine}[iscant]{.smallcaps} divites, non in facultatibus crimen hærere, sed in iis, qui uti nesciant facultatibus. Nam divitiæ ut impedimenta improbis, ita bonis sunt adjumenta virtutis. Dives certe Zachæus, et electus a Christo: sed dimidium bonorum suorum pauperibus largiendo, reddendo etiam in quadruplum, quæ fraude sustulerat, (alterum enim non sat est, nec habet gratiam liberalitas, si injuria persevérat; quia non spolia, sed dona quæruntur) uberiorem mercedem, quam conferebat, accepit.
 
 ℟. [Lapides pretiosi. cxii.](#commune-dedicationis-ecclesiae-r8)
 
-::: center
-[Lectio ix.]{.rubric}
-
+::: heading
+[Lectio ix.]{.lesson}
 :::
 
-[E]{.lettrine}T bene princeps inducitur publicanorum. Quis jam de se despéret, quando et iste, cui census ex fraude, ad salutem pervenit? Et ipse, inquit, dives. Ut scias non omnes divites, avaros. Quia statura pusillus erat. Quid sibi vult, quod nullius alterius staturam Scriptura nisi hujus expressit? Vide ne forte malitia pusillus, aut adhuc pusillus fide. Nondum enim reddere promiserat: nondum viderat Christum: merito adhuc pusillus. Joannes autem magnus, quia et Christum vidit, et Spiritum sicut columbam super Christum manentem, sicut ipse ait: Vidi Spiritum descendentem sicut columbam, et manentem super eum.
+[E]{.lettrine}[t]{.smallcaps} bene princeps inducitur publicanorum. Quis jam de se despéret, quando et iste, cui census ex fraude, ad salutem pervenit? Et ipse, inquit, dives. Ut scias non omnes divites, avaros. Quia statura pusillus erat. Quid sibi vult, quod nullius alterius staturam Scriptura nisi hujus expressit? Vide ne forte malitia pusillus, aut adhuc pusillus fide. Nondum enim reddere promiserat: nondum viderat Christum: merito adhuc pusillus. Joannes autem magnus, quia et Christum vidit, et Spiritum sicut columbam super Christum manentem, sicut ipse ait: Vidi Spiritum descendentem sicut columbam, et manentem super eum.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-### DIE III. INFRA OCTAVAM. {#commune-dedicationis-ecclesiae-infra-octavam-dies-iii}
+::: heading
+[DIE III. INFRA OCTAVAM.]{#commune-dedicationis-ecclesiae-infra-octavam-dies-iii .day}
+:::
 
 [In i. Nocturno Lectiones de Scriptura occurrente.]{.rubric}
 
-::: center
-[In secundo Nocturno.]{.rubric}
+::: heading
+[In secundo Nocturno.]{.nocturn}
 
-Sermo sancti Augustini Episcopi.
+[Sermo sancti Augustini Episcopi.]{.source}
 
-[Lectio iv.]{.rubric}
+[Lectio iv.]{.lesson}
 
-[Serm. 256 de Tempore.]{.rubric}<!-- stop after 256 not visible in scan -->
-
+[Serm. 256 de Tempore.]{.citation} <!-- stop after 256 not visible in scan -->
 :::
 
-[C]{.lettrine}ELEBRITAS hujus congregationis, dedicatio est domus orationis. Domus ergo nostrarum orationum ista, domus autem Dei nos ipsi. Si domus Dei nos ipsi, nos in hoc sæculo ædificamur, ut in fine sæculi dedicemur. Ædificium, imo ædificatio habet laborem, dedicatio exultationem. Quod hic fiebat quando ista surgebant, hoc fit modo, cum congregantur credentes in Christum. Credendo enim quasi de silvis et montibus ligna et lapides præciduntur: cum vero catechizantur, baptizantur, formantur, tamquam inter manus fabrorum et opificum edolantur, collineantur, complanantur. Verumtamen domum Domini non faciunt, nisi quando charitate compaginantur.
+[C]{.lettrine}[elebritas]{.smallcaps} hujus congregationis, dedicatio est domus orationis. Domus ergo nostrarum orationum ista, domus autem Dei nos ipsi. Si domus Dei nos ipsi, nos in hoc sæculo ædificamur, ut in fine sæculi dedicemur. Ædificium, imo ædificatio habet laborem, dedicatio exultationem. Quod hic fiebat quando ista surgebant, hoc fit modo, cum congregantur credentes in Christum. Credendo enim quasi de silvis et montibus ligna et lapides præciduntur: cum vero catechizantur, baptizantur, formantur, tamquam inter manus fabrorum et opificum edolantur, collineantur, complanantur. Verumtamen domum Domini non faciunt, nisi quando charitate compaginantur.
 
 ℟. [Orantibus, cix.](#commune-dedicationis-ecclesiae-r4)
 
-::: center
-[Lectio v]{.rubric}<!-- stop not visible in scan -->
-
+::: heading
+[Lectio v]{.lesson} <!-- stop not visible in scan -->
 :::
 
-[L]{.lettrine}IGNA ista et lapides si non sibi certo ordine cohærerent, si non se pacifice innecterent, si non se invicem, cohærendo sibi, quodammodo amarent, nemo <!-- pdf 1877 = p. cxvi -->[]{#pg-cxvi} huc intraret. Denique quando vides in aliqua fabrica lapides et ligna bene sibi cohærere, securus intras, ruinam non times. Volens ergo Dominus Christus intrare, et in nobis habitare, tamquam ædificando dicebat: Mandatum novum do vobis: Ut vos invicem diligatis. Mandatum, inquit, novum do vobis. Veteres enim eratis, domum mihi nondum faciebatis, in vestra ruina jacebatis. Ergo ut eruamini a vestræ ruinæ vetustate, vos invicem amate.
+[L]{.lettrine}[igna]{.smallcaps} ista et lapides si non sibi certo ordine cohærerent, si non se pacifice innecterent, si non se invicem, cohærendo sibi, quodammodo amarent, nemo <!-- pdf 1877 = p. cxvi -->[]{#pg-cxvi} huc intraret. Denique quando vides in aliqua fabrica lapides et ligna bene sibi cohærere, securus intras, ruinam non times. Volens ergo Dominus Christus intrare, et in nobis habitare, tamquam ædificando dicebat: Mandatum novum do vobis: Ut vos invicem diligatis. Mandatum, inquit, novum do vobis. Veteres enim eratis, domum mihi nondum faciebatis, in vestra ruina jacebatis. Ergo ut eruamini a vestræ ruinæ vetustate, vos invicem amate.
 
 ℟. [O quam metuendus. cix.](#commune-dedicationis-ecclesiae-r5)
 
-::: center
-[Lectio vi]{.rubric}<!-- stop not visible in scan -->
-
+::: heading
+[Lectio vi]{.lesson} <!-- stop not visible in scan -->
 :::
 
-[C]{.lettrine}ONSIDERET ergo charitas vestra, ædificari adhuc istam domum toto, sicut prædictum est et promissum, orbe terrarum. Cum enim ædificatur domus post captivitatem, sicut habet alius Psalmus, dicitur: Cantate Domino canticum novum, cantate Domino omnis terra. Quod ibi dixit, canticum novum: hoc Dominus dixit, mandatum novum. Quid enim habet canticum novum, nisi amorem novum? Cantare amantis est. Vox hujus cantoris, fervor est sancti amoris. Amemus, gratis amemus: Dominum enim amamus: quo nihil melius invenímus: ipsum amemus propter ipsum, et nos in ipso, tamen propter ipsum.
+[C]{.lettrine}[onsideret]{.smallcaps} ergo charitas vestra, ædificari adhuc istam domum toto, sicut prædictum est et promissum, orbe terrarum. Cum enim ædificatur domus post captivitatem, sicut habet alius Psalmus, dicitur: Cantate Domino canticum novum, cantate Domino omnis terra. Quod ibi dixit, canticum novum: hoc Dominus dixit, mandatum novum. Quid enim habet canticum novum, nisi amorem novum? Cantare amantis est. Vox hujus cantoris, fervor est sancti amoris. Amemus, gratis amemus: Dominum enim amamus: quo nihil melius invenímus: ipsum amemus propter ipsum, et nos in ipso, tamen propter ipsum.
 
 ℟. [Mane surgens. cix.](#commune-dedicationis-ecclesiae-r6)
 
-::: center
-[In tertio Nocturno.]{.rubric}
+::: heading
+[In tertio Nocturno.]{.nocturn}
 
-Lectio sancti Evangelii secundum Lucam.
+[Lectio sancti Evangelii secundum Lucam.]{.source}
 
-[Lectio vii.]{.rubric} [Cap. 9.]{.rubric}<!-- sic: Cap. 19. -->
-
+[Lectio vii.]{.lesson} [Cap. 9.]{.citation} <!-- sic: Cap. 19. -->
 :::
 
-[I]{.lettrine}N illo tempore: Ingressus Jesus perambulabat Jericho. Et ecce vir nomine Zachæus: et hic princeps erat publicanorum, et ipse dives. Et reliqua.
+[I]{.lettrine}[n]{.smallcaps} illo tempore: Ingressus Jesus perambulabat Jericho. Et ecce vir nomine Zachæus: et hic princeps erat publicanorum, et ipse dives. Et reliqua.
 
-::: center
-De Homilia sancti Ambrosii Episcopi.
+::: heading
+[De Homilia sancti Ambrosii Episcopi.]{.source}
 
-[Ex lib. 8. in Luc. prope fin.]{.rubric}
-
+[Ex lib. 8. in Luc. prope fin.]{.citation}
 :::
 
-[Q]{.lettrine}UÆ autem turba, nisi imperítæ confusio multitudinis, quæ verticem nequit videre sapientiæ? Ergo Zachæus quamdiu in turba est, non videt Christum: supra turbam ascendit, et vidit: hoc est plebis jam transgressus inscitiam, meruit, quem desiderabat, aspicere. Pulchre autem addidit: Quia illa parte erat transiturus Dominus, vel ubi sycomorus, vel ubi crediturus: ut et mysterium servaret, et gratiam seminaret. Sic enim venerat, ut per Judæos transiret ad gentes.
+[Q]{.lettrine}[uæ]{.smallcaps} autem turba, nisi imperítæ confusio multitudinis, quæ verticem nequit videre sapientiæ? Ergo Zachæus quamdiu in turba est, non videt Christum: supra turbam ascendit, et vidit: hoc est plebis jam transgressus inscitiam, meruit, quem desiderabat, aspicere. Pulchre autem addidit: Quia illa parte erat transiturus Dominus, vel ubi sycomorus, vel ubi crediturus: ut et mysterium servaret, et gratiam seminaret. Sic enim venerat, ut per Judæos transiret ad gentes.
 
 ℟. [Domus mea. cxi.](#commune-dedicationis-ecclesiae-r7)
 
-::: center
-[Lectio viii.]{.rubric}
-
+::: heading
+[Lectio viii.]{.lesson}
 :::
 
-[V]{.lettrine}IDIT itaque Zachæum sursum. Jam enim sublimitate fidei inter fructus novorum operum, velut fecundæ altitudine arboris eminebat. Et quoniam de typo ad moralia defleximus, inter tot credentium voluptates Dominica die relaxare animum, festivitatem admiscére delectat. Zachæus in sycomoro, novum videlicet novi temporis pomum, ut in hoc quoque compleretur illud: Arbor fici produxit grossos suos.
+[V]{.lettrine}[idit]{.smallcaps} itaque Zachæum sursum. Jam enim sublimitate fidei inter fructus novorum operum, velut fecundæ altitudine arboris eminebat. Et quoniam de typo ad moralia defleximus, inter tot credentium voluptates Dominica die relaxare animum, festivitatem admiscére delectat. Zachæus in sycomoro, novum videlicet novi temporis pomum, ut in hoc quoque compleretur illud: Arbor fici produxit grossos suos.
 
 ℟. [Lapides pretiosi. cxii.](#commune-dedicationis-ecclesiae-r8)
 
-::: center
-[Lectio ix.]{.rubric}
-
+::: heading
+[Lectio ix.]{.lesson}
 :::
 
-[A]{.lettrine}D hoc enim Christus advénit, ut ex lignis non poma, sed homines nascerentur. Legimus alibi: Cum esses sub arbore fici, vidi te. Ergo Nathanael sub arbore, hoc est, supra radicem, quia justus. Radix enim sancta. Sub arbore tamen Nathanael, quia sub lege: Zachæus supra arborem, quia supra legem. Ille Domini occultus defensor, hic publicus prædicator. <!-- pdf 1878 = p. cxvii -->[]{#pg-cxvii} Ille adhuc Christum ex lege quærebat, iste jam supra legem relinquebat sua, et Dominum sequebatur. [Te Deum 15.](01-psalterium.md#te-deum)<!-- stop not visible in scan -->
+[A]{.lettrine}[d]{.smallcaps} hoc enim Christus advénit, ut ex lignis non poma, sed homines nascerentur. Legimus alibi: Cum esses sub arbore fici, vidi te. Ergo Nathanael sub arbore, hoc est, supra radicem, quia justus. Radix enim sancta. Sub arbore tamen Nathanael, quia sub lege: Zachæus supra arborem, quia supra legem. Ille Domini occultus defensor, hic publicus prædicator. <!-- pdf 1878 = p. cxvii -->[]{#pg-cxvii} Ille adhuc Christum ex lege quærebat, iste jam supra legem relinquebat sua, et Dominum sequebatur. [Te Deum 15.](01-psalterium.md#te-deum)<!-- stop not visible in scan -->
 
-### DIE IV. INFRA OCTAVAM. {#commune-dedicationis-ecclesiae-infra-octavam-dies-iv}
+::: heading
+[DIE IV. INFRA OCTAVAM.]{#commune-dedicationis-ecclesiae-infra-octavam-dies-iv .day}
+:::
 
 [In i. Nocturno Lectiones de Scriptura occurrente.]{.rubric}
 
-::: center
-[In secundo Nocturno.]{.rubric}
+::: heading
+[In secundo Nocturno.]{.nocturn}
 
-De Sermone S. Augustini Episcopi.
+[De Sermone S. Augustini Episcopi.]{.source}
 
-[Lectio iv.]{.rubric}
+[Lectio iv.]{.lesson}
 
-[Ex Serm. 256. de Tempore.]{.rubric}
-
+[Ex Serm. 256. de Tempore.]{.citation}
 :::
 
-[A]{.lettrine}TTENDITE in Psalmo dedicationis, quem modo cantavimus ex ruina ædificiorum. Conscidisti saccum meum: hoc pertinet ad ruinam. Quid ergo ad ædificium? Et accinxisti me lætitia. Vox dedicationis: Ut cantet tibi gloria mea, et non compungar. Quis est, qui loquitur? In verbis ejus agnoscite. Si expono, obscurum est. Ergo verba ejus dicam, continuo agnoscetis loquentem, ut ametis alloquentem. Quis est, qui dicere potuit: Eruisti, Domine, ab inferis animam meam?
+[A]{.lettrine}[ttendite]{.smallcaps} in Psalmo dedicationis, quem modo cantavimus ex ruina ædificiorum. Conscidisti saccum meum: hoc pertinet ad ruinam. Quid ergo ad ædificium? Et accinxisti me lætitia. Vox dedicationis: Ut cantet tibi gloria mea, et non compungar. Quis est, qui loquitur? In verbis ejus agnoscite. Si expono, obscurum est. Ergo verba ejus dicam, continuo agnoscetis loquentem, ut ametis alloquentem. Quis est, qui dicere potuit: Eruisti, Domine, ab inferis animam meam?
 
 ℟. [Orantibus. cix.](#commune-dedicationis-ecclesiae-r4)
 
-::: center
-[Lectio v]{.rubric}<!-- stop not visible in scan -->
-
+::: heading
+[Lectio v]{.lesson} <!-- stop not visible in scan -->
 :::
 
-[C]{.lettrine}UJUS anima jam ab inferis éruta est, nisi de qua dictum est alio loco: Non derelinques animam meam in inferno? Proponitur dedicatio, et cantatur liberatio, canticum dedicationis domus, et dicitur: Exaltabo te, Domine, quoniam suscepisti me: et non jucundasti inimicos meos super me. Attendite Judæos inimicos, qui se putabant occidisse Christum, vicisse tamquam inimicum, perdidisse quasi hominem cæteris similem atque mortalem.
+[C]{.lettrine}[ujus]{.smallcaps} anima jam ab inferis éruta est, nisi de qua dictum est alio loco: Non derelinques animam meam in inferno? Proponitur dedicatio, et cantatur liberatio, canticum dedicationis domus, et dicitur: Exaltabo te, Domine, quoniam suscepisti me: et non jucundasti inimicos meos super me. Attendite Judæos inimicos, qui se putabant occidisse Christum, vicisse tamquam inimicum, perdidisse quasi hominem cæteris similem atque mortalem.
 
 ℟. [O quam metuendus. cix.](#commune-dedicationis-ecclesiae-r5)
 
-::: center
-[Lectio vi.]{.rubric}
-
+::: heading
+[Lectio vi.]{.lesson}
 :::
 
-[R]{.lettrine}ESURREXIT tertia die, et ejus vox est: Exaltabo te, Domine, quoniam suscepisti me. Attendite Apostolum dicentem: Propter quod eum exaltavit. Et non jucundasti inimicos meos super me. Ipsi quidem in Christi morte jucundabantur, sed in ejus resurrectione, ascensione, prædicatione aliqui compungebantur. In ejus ergo prædicatione, et per Apostolorum constantiæ diffamationem aliqui compungebantur et convertebantur: aliqui obdurabantur, et confundebantur, nulli tamen jucundabantur.
+[R]{.lettrine}[esurrexit]{.smallcaps} tertia die, et ejus vox est: Exaltabo te, Domine, quoniam suscepisti me. Attendite Apostolum dicentem: Propter quod eum exaltavit. Et non jucundasti inimicos meos super me. Ipsi quidem in Christi morte jucundabantur, sed in ejus resurrectione, ascensione, prædicatione aliqui compungebantur. In ejus ergo prædicatione, et per Apostolorum constantiæ diffamationem aliqui compungebantur et convertebantur: aliqui obdurabantur, et confundebantur, nulli tamen jucundabantur.
 
 ℟. [Mane surgens. cix.](#commune-dedicationis-ecclesiae-r6)
 
-::: center
-[In tertio Nocturno.]{.rubric}
+::: heading
+[In tertio Nocturno.]{.nocturn}
 
-Lectio sancti Evang. secundum Lucam.
+[Lectio sancti Evang. secundum Lucam.]{.source}
 
-[Lectio vii.]{.rubric} [Cap. 19.]{.rubric}
-
+[Lectio vii.]{.lesson} [Cap. 19.]{.citation}
 :::
 
-[I]{.lettrine}N illo tempore: Ingressus Jesus perambulabat Jericho. Et ecce vir nomine Zachæus; et hic princeps erat publicanorum, et ipse dives. Et reliqua.
+[I]{.lettrine}[n]{.smallcaps} illo tempore: Ingressus Jesus perambulabat Jericho. Et ecce vir nomine Zachæus; et hic princeps erat publicanorum, et ipse dives. Et reliqua.
 
-::: center
-Homilia sancti Gregorii Papæ.
+::: heading
+[Homilia sancti Gregorii Papæ.]{.source}
 
-[Lib. 27. Moral. c. 27. post med.]{.rubric}
-
+[Lib. 27. Moral. c. 27. post med.]{.citation}
 :::
 
-[S]{.lettrine}I veraciter sapientes esse, atque ipsam sapientiam contemplari appétimus, stultos nos humiliter cognoscamus. Relinquamus noxiam sapientiam, discamus laudabilem fatuitatem. Hinc quippe scriptum est: Stulta mundi elegit Deus, ut confundat sapientes. Hinc rursum dicitur: Si quis videtur inter vos sapiens esse in hoc sæculo, stultus fiat, ut sit sapiens. Hinc Evangelicæ historiæ verba testantur, quia Zachæus cum videre præ turba nihil posset, sycomori arborem ascendit, ut transeuntem Dominum cerneret. Sycomorus quippe ficus fatua dicitur.
+[S]{.lettrine}[i]{.smallcaps} veraciter sapientes esse, atque ipsam sapientiam contemplari appétimus, stultos nos humiliter cognoscamus. Relinquamus noxiam sapientiam, discamus laudabilem fatuitatem. Hinc quippe scriptum est: Stulta mundi elegit Deus, ut confundat sapientes. Hinc rursum dicitur: Si quis videtur inter vos sapiens esse in hoc sæculo, stultus fiat, ut sit sapiens. Hinc Evangelicæ historiæ verba testantur, quia Zachæus cum videre præ turba nihil posset, sycomori arborem ascendit, ut transeuntem Dominum cerneret. Sycomorus quippe ficus fatua dicitur.
 
 ℟. [Domus mea. cxi.](#commune-dedicationis-ecclesiae-r7)
 
 <!-- pdf 1879 = p. cxviii -->
 
-::: center
-[]{#pg-cxviii}[Lectio viii.]{.rubric}
-
+::: heading
+[]{#pg-cxviii}[Lectio viii.]{.lesson}
 :::
 
-[P]{.lettrine}USILLUS itaque Zachæus sycomorum subiit, et Dominum vidit: quia qui mundi stultitiam humiliter eligunt, ipsi Dei sapientiam subtiliter contemplantur. Pusillitatem namque nostram ad videndum Dominum turba præpedit: quia infirmitatem humanæ mentis, ne lucem veritatis intendat, curarum sæcularium tumultus premit. Sed prudenter sycomorum ascendimus, si provide eam, quæ divinitus præcipitur, stultitiam mente tenemus. Quid enim in hoc mundo stultius, quam amissa non quærere, possessa rapientibus relaxare, nullam pro acceptis injuriis injuriam reddere, imo adjunctis aliis patientiam præbere?
+[P]{.lettrine}[usillus]{.smallcaps} itaque Zachæus sycomorum subiit, et Dominum vidit: quia qui mundi stultitiam humiliter eligunt, ipsi Dei sapientiam subtiliter contemplantur. Pusillitatem namque nostram ad videndum Dominum turba præpedit: quia infirmitatem humanæ mentis, ne lucem veritatis intendat, curarum sæcularium tumultus premit. Sed prudenter sycomorum ascendimus, si provide eam, quæ divinitus præcipitur, stultitiam mente tenemus. Quid enim in hoc mundo stultius, quam amissa non quærere, possessa rapientibus relaxare, nullam pro acceptis injuriis injuriam reddere, imo adjunctis aliis patientiam præbere?
 
 ℟. [Lapides pretiosi. cxii.](#commune-dedicationis-ecclesiae-r8)
 
-::: center
-[Lectio ix]{.rubric}<!-- stop not visible in scan -->
-
+::: heading
+[Lectio ix]{.lesson} <!-- stop not visible in scan -->
 :::
 
-[Q]{.lettrine}UASI enim sycomorum nos ascendere Dominus præcipit, cum dicit: Qui aufert quæ tua sunt, ne repetas. Et rursum: Si quis te percusserit in dexteram maxillam, præbe illi et alteram. Per sycomorum Dominus transiens cernitur, quia per hanc sapientem stultitiam, etsi necdum, ut est solide, jam tamen per contemplationis lumen Dei sapientia quasi in transitu videtur, quam videre nequeunt qui sibi sapientes esse videntur: quia ad conspiciendum Dominum, in elata cogitationum suarum turba deprehensi, adhuc sycomori arborem non invenerunt.
+[Q]{.lettrine}[uasi]{.smallcaps} enim sycomorum nos ascendere Dominus præcipit, cum dicit: Qui aufert quæ tua sunt, ne repetas. Et rursum: Si quis te percusserit in dexteram maxillam, præbe illi et alteram. Per sycomorum Dominus transiens cernitur, quia per hanc sapientem stultitiam, etsi necdum, ut est solide, jam tamen per contemplationis lumen Dei sapientia quasi in transitu videtur, quam videre nequeunt qui sibi sapientes esse videntur: quia ad conspiciendum Dominum, in elata cogitationum suarum turba deprehensi, adhuc sycomori arborem non invenerunt.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-### DIE V. INFRA OCTAVAM. {#commune-dedicationis-ecclesiae-infra-octavam-dies-v}
+::: heading
+[DIE V. INFRA OCTAVAM.]{#commune-dedicationis-ecclesiae-infra-octavam-dies-v .day}
+:::
 
 [In i. Nocturno Lectiones de Scriptura occurrente.]{.rubric}
 
-::: center
-[In secundo Nocturno.]{.rubric}
+::: heading
+[In secundo Nocturno.]{.nocturn}
 
-De Sermone S. Augustini Episcopi.
+[De Sermone S. Augustini Episcopi.]{.source}
 
-[Lectio iv.]{.rubric}
+[Lectio iv.]{.lesson}
 
-[Ex Serm. 256. de Tempore.]{.rubric}
-
+[Ex Serm. 256. de Tempore.]{.citation}
 :::
 
-[M]{.lettrine}ODO, quando implentur Ecclesiæ, putamus jucundari Judæos? Ecclesiæ ædificantur, dedicantur, implentur: quomodo illi jucundantur? Non solum non jucundantur, sed etiam confunduntur, et impletur vox exultantis: Exaltabo te, Domine, quoniam suscepisti me: et non jucundasti inimicos meos super me. Non jucundasti super me: si mihi credant, jucundabis in me. Ne multa dicamus, ad illa, quæ cantavimus aliquando veniamus. Quomodo dicit Christus: Conscidisti saccum meum, et accinxisti me lætitia? Saccus ejus erat similitudo carnis peccati.
+[M]{.lettrine}[odo]{.smallcaps}, quando implentur Ecclesiæ, putamus jucundari Judæos? Ecclesiæ ædificantur, dedicantur, implentur: quomodo illi jucundantur? Non solum non jucundantur, sed etiam confunduntur, et impletur vox exultantis: Exaltabo te, Domine, quoniam suscepisti me: et non jucundasti inimicos meos super me. Non jucundasti super me: si mihi credant, jucundabis in me. Ne multa dicamus, ad illa, quæ cantavimus aliquando veniamus. Quomodo dicit Christus: Conscidisti saccum meum, et accinxisti me lætitia? Saccus ejus erat similitudo carnis peccati.
 
 ℟. [Orantibus. cix.](#commune-dedicationis-ecclesiae-r4)
 
-::: center
-[Lectio v.]{.rubric}
-
+::: heading
+[Lectio v.]{.lesson}
 :::
 
-[N]{.lettrine}ON tibi vilescat, quod ait, Saccum meum: ibi erat inclusum pretium tuum. Conscidisti saccum meum. Evasimus ad saccum istum. Conscidisti saccum meum. In passione conscissus est. Quomodo ergo Deo Patri dicitur: Conscidisti saccum meum? Quomodo Patri dicatur, vis audire: conscidisti saccum meum? Quia proprio Filio non pepercit: sed pro nobis omnibus tradidit illum. Fecit enim per Judæos nescientes, unde redimerentur scientes, et confunderentur negantes. Nesciunt enim quid boni nobis operati sunt malo suo. Suspensus est saccus, et quasi lætatus est impius. Conscidit saccum lancea persecutor, et fudit pretium nostrum Redemptor.
+[N]{.lettrine}[on]{.smallcaps} tibi vilescat, quod ait, Saccum meum: ibi erat inclusum pretium tuum. Conscidisti saccum meum. Evasimus ad saccum istum. Conscidisti saccum meum. In passione conscissus est. Quomodo ergo Deo Patri dicitur: Conscidisti saccum meum? Quomodo Patri dicatur, vis audire: conscidisti saccum meum? Quia proprio Filio non pepercit: sed pro nobis omnibus tradidit illum. Fecit enim per Judæos nescientes, unde redimerentur scientes, et confunderentur negantes. Nesciunt enim quid boni nobis operati sunt malo suo. Suspensus est saccus, et quasi lætatus est impius. Conscidit saccum lancea persecutor, et fudit pretium nostrum Redemptor.
 
 ℟. [O quam metuendus. cix.](#commune-dedicationis-ecclesiae-r5)
 
 <!-- pdf 1880 = p. cxix -->
 
-::: center
-[]{#pg-cxix}[Lectio vi.]{.rubric}
-
+::: heading
+[]{#pg-cxix}[Lectio vi.]{.lesson}
 :::
 
-[C]{.lettrine}ANTET Christus Redemptor, gemat Judas venditor, erubescat Judæus emptor. Ecce Judas vendidit, Judæus emit, malum negotium egerunt, ambo damnati sunt, seipsos perdiderunt venditor, et emptor. Dicat ergo caput nostrum, dicat pro corpore occiso, pro corpore dedicato. Dicat, audiamus, Conscidisti saccum meum, et accinxisti me lætitia: id est, conscidisti mortalitatem meam, et accinxisti me immortalitate et incorruptione. Ut cantet tibi gloria mea, et non compungar. Quid est, Non compungar? Iam<!-- sic --> contra me non ferat lanceam persecutor, ut non compungar. Christus enim surgens a mortuis, jam non moritur, et mors illi ultra non dominabitur.
+[C]{.lettrine}[antet]{.smallcaps} Christus Redemptor, gemat Judas venditor, erubescat Judæus emptor. Ecce Judas vendidit, Judæus emit, malum negotium egerunt, ambo damnati sunt, seipsos perdiderunt venditor, et emptor. Dicat ergo caput nostrum, dicat pro corpore occiso, pro corpore dedicato. Dicat, audiamus, Conscidisti saccum meum, et accinxisti me lætitia: id est, conscidisti mortalitatem meam, et accinxisti me immortalitate et incorruptione. Ut cantet tibi gloria mea, et non compungar. Quid est, Non compungar? Iam<!-- sic --> contra me non ferat lanceam persecutor, ut non compungar. Christus enim surgens a mortuis, jam non moritur, et mors illi ultra non dominabitur.
 
 ℟. [Mane surgens. cix.](#commune-dedicationis-ecclesiae-r6)
 
-::: center
-[In tertio Nocturno.]{.rubric}
+::: heading
+[In tertio Nocturno.]{.nocturn}
 
-Lectio sancti Evang. secundum Lucam.
+[Lectio sancti Evang. secundum Lucam.]{.source}
 
-[Lectio vii.]{.rubric} [Cap. 19.]{.rubric}
-
+[Lectio vii.]{.lesson} [Cap. 19.]{.citation}
 :::
 
-[I]{.lettrine}N illo tempore ingressus Jesus perambulabat Jericho. Et ecce vir nomine Zachæus: et hic princeps erat publicanorum, et ipse dives. Et reliqua.
+[I]{.lettrine}[n]{.smallcaps} illo tempore ingressus Jesus perambulabat Jericho. Et ecce vir nomine Zachæus: et hic princeps erat publicanorum, et ipse dives. Et reliqua.
 
-::: center
-Homilia venerabilis Bedæ Presbyteri.
+::: heading
+[Homilia venerabilis Bedæ Presbyteri.]{.source}
 
-[Lib. 5. cap. 77. in Luc. 19]{.rubric}<!-- stop not visible in scan -->
-
+[Lib. 5. cap. 77. in Luc. 19]{.citation} <!-- stop not visible in scan -->
 :::
 
-[Q]{.lettrine}UÆ impossibilia sunt apud homines, possibilia sunt apud Deum. Ecce enim camelus deposita gibbi sarcina per foramen acus transit; hoc est, dives et publicanus, relicto onere divitiarum, contempto censu fraudum, angustam portam arctamque viam, quæ ad vitam ducit, ascendit. Qui mira devotione fidei ad videndum Salvatorem, quod natura minus habuerat, ascensu supplet arboris; atque ideo juste, quamvis ipse rogare non audeat, benedictionem Dominicæ susceptionis, quam desiderabat, accepit.
+[Q]{.lettrine}[uæ]{.smallcaps} impossibilia sunt apud homines, possibilia sunt apud Deum. Ecce enim camelus deposita gibbi sarcina per foramen acus transit; hoc est, dives et publicanus, relicto onere divitiarum, contempto censu fraudum, angustam portam arctamque viam, quæ ad vitam ducit, ascendit. Qui mira devotione fidei ad videndum Salvatorem, quod natura minus habuerat, ascensu supplet arboris; atque ideo juste, quamvis ipse rogare non audeat, benedictionem Dominicæ susceptionis, quam desiderabat, accepit.
 
 ℟. [Domus mea. cxi.](#commune-dedicationis-ecclesiae-r7)
 
-::: center
-[Lectio viii.]{.rubric}
-
+::: heading
+[Lectio viii.]{.lesson}
 :::
 
-[M]{.lettrine}YSTICE autem Zachæus, qui interpretatur justificatus, credentem ex gentibus populum significat. Qui quanto curis sæcularibus occupatior, tanto flagitiis deprimentibus erat factus humilior. Sed ablutus est, sed sanctificatus, sed justificatus in nomine Domini nostri Jesu Christi, et in spiritu Dei nostri. Qui intrantem Jericho Salvatorem videre quærebat, sed præ turba non poterat: quia gratiæ fidei, quam mundo Salvator attulit, participare cupiebat: sed inolita vitiorum consuetudo, ne ad votum perveniret, obstiterat.
+[M]{.lettrine}[ystice]{.smallcaps} autem Zachæus, qui interpretatur justificatus, credentem ex gentibus populum significat. Qui quanto curis sæcularibus occupatior, tanto flagitiis deprimentibus erat factus humilior. Sed ablutus est, sed sanctificatus, sed justificatus in nomine Domini nostri Jesu Christi, et in spiritu Dei nostri. Qui intrantem Jericho Salvatorem videre quærebat, sed præ turba non poterat: quia gratiæ fidei, quam mundo Salvator attulit, participare cupiebat: sed inolita vitiorum consuetudo, ne ad votum perveniret, obstiterat.
 
 ℟. [Lapides pretiosi. cxii.](#commune-dedicationis-ecclesiae-r8)
 
-::: center
-[Lectio ix.]{.rubric}
-
+::: heading
+[Lectio ix.]{.lesson}
 :::
 
-[E]{.lettrine}ADEM namque turba noxiæ consuetudinis, quæ supra cæcum clamantem, ne lumen peteret, increpabat, etiam suspicientem publicanum, ne Jesum videat, tardat. Sed sicut cæcus turbarum voces magis ac magis clamando devícit: ita pusillus necesse est turbæ nocentis obstaculum altiora petendo transcendat, terrena relinquat, arborem crucis ascendat. Sycomorus namque (quæ est arbor foliis moro similis, sed altitudine præstans, unde et a Latinis celsa nuncupatur) ficus fatua dicitur. Et eadem Dominica Crux, quæ credentes alit ut ficus, ab incredulis irridetur ut fatua.
+[E]{.lettrine}[adem]{.smallcaps} namque turba noxiæ consuetudinis, quæ supra cæcum clamantem, ne lumen peteret, increpabat, etiam suspicientem publicanum, ne Jesum videat, tardat. Sed sicut cæcus turbarum voces magis ac magis clamando devícit: ita pusillus necesse est turbæ nocentis obstaculum altiora petendo transcendat, terrena relinquat, arborem crucis ascendat. Sycomorus namque (quæ est arbor foliis moro similis, sed altitudine præstans, unde et a Latinis celsa nuncupatur) ficus fatua dicitur. Et eadem Dominica Crux, quæ credentes alit ut ficus, ab incredulis irridetur ut fatua.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-### DIE VI. INFRA OCTAVAM. {#commune-dedicationis-ecclesiae-infra-octavam-dies-vi}
+::: heading
+[DIE VI. INFRA OCTAVAM.]{#commune-dedicationis-ecclesiae-infra-octavam-dies-vi .day}
+:::
 
 [In i. Nocturno Lectiones de Scriptura occurrente.]{.rubric}
 
 <!-- pdf 1881 = p. cxx -->
 
-::: center
-[]{#pg-cxx}[In secundo Nocturno.]{.rubric}
+::: heading
+[]{#pg-cxx}[In secundo Nocturno.]{.nocturn}
 
-De Sermone S. Augustini Episcopi.
+[De Sermone S. Augustini Episcopi.]{.source}
 
-[Lectio iv.]{.rubric}
+[Lectio iv.]{.lesson}
 
-[Ex serm. 256 de Tempore.]{.rubric}<!-- stop after 256 not visible in scan -->
-
+[Ex serm. 256 de Tempore.]{.citation} <!-- stop after 256 not visible in scan -->
 :::
 
-[E]{.lettrine}RGO, dum novam constructionem sanctæ hujus Ecclesiæ libenter attendimus, quam divino nomini hodie dedicamus, invenímus a nobis deberi et Deo nostro maximam laudem, et sanctitati vestræ congruum de divinæ domus ædificatione sermonem. Tunc autem sermo noster congruus erit, si in se aliquid ædificationis habeat, quod utilitati animarum vestrarum, Deo vos interius ædificante, proficiat. Quod hic factum corporaliter videmus in parietibus, spiritaliter fiat in mentibus: et quod hic perfectum cernimus in lapidibus et lignis, hoc, ædificante gratia Dei, perficiatur in corporibus vestris.
+[E]{.lettrine}[rgo]{.smallcaps}, dum novam constructionem sanctæ hujus Ecclesiæ libenter attendimus, quam divino nomini hodie dedicamus, invenímus a nobis deberi et Deo nostro maximam laudem, et sanctitati vestræ congruum de divinæ domus ædificatione sermonem. Tunc autem sermo noster congruus erit, si in se aliquid ædificationis habeat, quod utilitati animarum vestrarum, Deo vos interius ædificante, proficiat. Quod hic factum corporaliter videmus in parietibus, spiritaliter fiat in mentibus: et quod hic perfectum cernimus in lapidibus et lignis, hoc, ædificante gratia Dei, perficiatur in corporibus vestris.
 
 ℟. [Orantibus. cix.](#commune-dedicationis-ecclesiae-r4)
 
-::: center
-[Lectio v.]{.rubric}
-
+::: heading
+[Lectio v.]{.lesson}
 :::
 
-[P]{.lettrine}RINCIPALITER ergo gratias agamus Domino Deo nostro, a quo est omne datum optimum, et omne donum perfectum: et ejus bonitatem tota cordis alacritate laudemus, quoniam ad construendam istam domum orationis, fidelium suorum visitavit animum, excitavit affectum, surrogavit auxilium, inspiravit necdum volentibus ut vellent, adjuvit bonæ voluntatis conatus ut facerent: ac per hoc Deus, qui operatur in suis et velle et perficere pro bona voluntate, hæc omnia ipse cœpit, ipse perfecit.
+[P]{.lettrine}[rincipaliter]{.smallcaps} ergo gratias agamus Domino Deo nostro, a quo est omne datum optimum, et omne donum perfectum: et ejus bonitatem tota cordis alacritate laudemus, quoniam ad construendam istam domum orationis, fidelium suorum visitavit animum, excitavit affectum, surrogavit auxilium, inspiravit necdum volentibus ut vellent, adjuvit bonæ voluntatis conatus ut facerent: ac per hoc Deus, qui operatur in suis et velle et perficere pro bona voluntate, hæc omnia ipse cœpit, ipse perfecit.
 
 ℟. [O quam metuendus. cix.](#commune-dedicationis-ecclesiae-r5)
 
-::: center
-[Lectio vi.]{.rubric}
-
+::: heading
+[Lectio vi.]{.lesson}
 :::
 
-[E]{.lettrine}T quia opera bona in conspectu suo numquam esse permittit inania, fidelibus suis, quibus operantibus præbuit virtutis suæ favorem, tribuet condignam pro tanta operatione mercedem. Adhuc amplius agendæ sunt gratiæ Deo nostro. Hanc enim Ecclesiam, quam fecit nomini suo construi, fecit etiam sanctorum Martyrum reliquiis amplius honorari.
+[E]{.lettrine}[t]{.smallcaps} quia opera bona in conspectu suo numquam esse permittit inania, fidelibus suis, quibus operantibus præbuit virtutis suæ favorem, tribuet condignam pro tanta operatione mercedem. Adhuc amplius agendæ sunt gratiæ Deo nostro. Hanc enim Ecclesiam, quam fecit nomini suo construi, fecit etiam sanctorum Martyrum reliquiis amplius honorari.
 
 ℟. [Mane surgens. cix.](#commune-dedicationis-ecclesiae-r6)
 
-::: center
-[In tertio Nocturno.]{.rubric}
+::: heading
+[In tertio Nocturno.]{.nocturn}
 
-Lectio sancti Evangelii secundum Lucam.
+[Lectio sancti Evangelii secundum Lucam.]{.source}
 
-[Lectio vii.]{.rubric} [Cap. 19.]{.rubric}
-
+[Lectio vii.]{.lesson} [Cap. 19.]{.citation}
 :::
 
-[I]{.lettrine}N illo tempore: Ingressus Jesus perambulabat Jericho. Et ecce vir nomine Zachæus: et hic princeps erat publicanorum, et ipse dives. Et reliqua.
+[I]{.lettrine}[n]{.smallcaps} illo tempore: Ingressus Jesus perambulabat Jericho. Et ecce vir nomine Zachæus: et hic princeps erat publicanorum, et ipse dives. Et reliqua.
 
-::: center
-De Homilia venerabilis Bedæ Presbyteri.
+::: heading
+[De Homilia venerabilis Bedæ Presbyteri.]{.source}
 
-[Lib. 5. cap. 77. in Luc. 19.]{.rubric}
-
+[Lib. 5. cap. 77. in Luc. 19.]{.citation}
 :::
 
-[E]{.lettrine}T cum venisset ad locum, suspiciens Jesus vidit illum. Perambulans Jericho Salvator, venit ad locum, ubi præcurrens Zachæus sycomorum conscenderat: quia missis per mundum sui verbi præconibus, in quibus ipse nimirum et loquebatur<!-- hyphen not printed --> et ibat: venit ad populum nationum, qui passionis ejus fide jam sublimis existens etiam divinitatis ejus ardebat agnita facie beari. Suspiciens vidit illum, quia per gratiam fidei a terrenis cupiditatibus elevatum, turbisque infidelibus præeminentem elegit. Videre enim Dei, eligere, vel amare est. Unde est illud: Oculi Domini super justos. Nam et nos quæ amamus, videre: ab his quæ execramur intuitum festinamus avertere.
+[E]{.lettrine}[t]{.smallcaps} cum venisset ad locum, suspiciens Jesus vidit illum. Perambulans Jericho Salvator, venit ad locum, ubi præcurrens Zachæus sycomorum conscenderat: quia missis per mundum sui verbi præconibus, in quibus ipse nimirum et loquebatur<!-- hyphen not printed --> et ibat: venit ad populum nationum, qui passionis ejus fide jam sublimis existens etiam divinitatis ejus ardebat agnita facie beari. Suspiciens vidit illum, quia per gratiam fidei a terrenis cupiditatibus elevatum, turbisque infidelibus præeminentem elegit. Videre enim Dei, eligere, vel amare est. Unde est illud: Oculi Domini super justos. Nam et nos quæ amamus, videre: ab his quæ execramur intuitum festinamus avertere.
 
 ℟. [Domus mea. cxi.](#commune-dedicationis-ecclesiae-r7)
 
 <!-- pdf 1882 = p. cxxi -->
 
-::: center
-[]{#pg-cxxi}[Lectio viii.]{.rubric}
-
+::: heading
+[]{#pg-cxxi}[Lectio viii.]{.lesson}
 :::
 
-[V]{.lettrine}IDIT ergo Jesus videntem se, quia elegit eligentem se, et amavit amantem. Hunc sane ordinem proficiendi, hoc est, per fidem Dominicæ Incarnationis ad cognitionem divinitatis perveniendi, quasi per sycomorum Jesu faciem speculandi Doctor egregius ostendit, cum ait: Non enim judicavi scire me aliquid inter vos, nisi Christum Jesum et hunc crucifixum. Itemque aliis exprobrans: Facti estis, inquit, quibus lacte opus sit, non solido cibo. Lac infirma temporariæ dispensationis, solidum cibum ardua perpetuæ majestatis appellans.
+[V]{.lettrine}[idit]{.smallcaps} ergo Jesus videntem se, quia elegit eligentem se, et amavit amantem. Hunc sane ordinem proficiendi, hoc est, per fidem Dominicæ Incarnationis ad cognitionem divinitatis perveniendi, quasi per sycomorum Jesu faciem speculandi Doctor egregius ostendit, cum ait: Non enim judicavi scire me aliquid inter vos, nisi Christum Jesum et hunc crucifixum. Itemque aliis exprobrans: Facti estis, inquit, quibus lacte opus sit, non solido cibo. Lac infirma temporariæ dispensationis, solidum cibum ardua perpetuæ majestatis appellans.
 
 ℟. [Lapides pretiosi. cxii.](#commune-dedicationis-ecclesiae-r8)
 
-::: center
-[Lectio ix.]{.rubric}
-
+::: heading
+[Lectio ix.]{.lesson}
 :::
 
-[E]{.lettrine}T dixit ad eum: Zachæe, festinans descende, quia hodie in domo tua oportet me manere. Et festinans descendit, et excepit illum gaudens. Manebat aliquando Dominus in domo principis Pharisæorum, hoc est in Judæorum synagoga docebat: sed quia non baptizatum ante prandium, sabbato curantem, publicanos et peccatores recipientem, contra avaritiam disputantem, et cetera digna Deo gerentem, lingua venenata carpebant; pertæsus eorum facinora, discessit et aufugit dicens: Relinquetur vobis domus vestra deserta. Hodie autem in domo pusilli Zachæi oportet illum manere, hoc est, novæ lucis gratia coruscante, in humili credentium nationum corde quiescere.
+[E]{.lettrine}[t]{.smallcaps} dixit ad eum: Zachæe, festinans descende, quia hodie in domo tua oportet me manere. Et festinans descendit, et excepit illum gaudens. Manebat aliquando Dominus in domo principis Pharisæorum, hoc est in Judæorum synagoga docebat: sed quia non baptizatum ante prandium, sabbato curantem, publicanos et peccatores recipientem, contra avaritiam disputantem, et cetera digna Deo gerentem, lingua venenata carpebant; pertæsus eorum facinora, discessit et aufugit dicens: Relinquetur vobis domus vestra deserta. Hodie autem in domo pusilli Zachæi oportet illum manere, hoc est, novæ lucis gratia coruscante, in humili credentium nationum corde quiescere.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-### DIE VII. INFRA OCTAVAM. {#commune-dedicationis-ecclesiae-infra-octavam-dies-vii}
+::: heading
+[DIE VII. INFRA OCTAVAM.]{#commune-dedicationis-ecclesiae-infra-octavam-dies-vii .day}
+:::
 
 [In i. Nocturno Lectiones de Scriptura occurrente.]{.rubric}
 
-::: center
-[In secundo Nocturno.]{.rubric}
+::: heading
+[In secundo Nocturno.]{.nocturn}
 
-Sermo sancti Joannis Chrysostomi.
+[Sermo sancti Joannis Chrysostomi.]{.source}
 
-[Lectio iv.]{.rubric}
+[Lectio iv.]{.lesson}
 
-[Ex Hom. 33. in c. 9. Matth.]{.rubric}
-
+[Ex Hom. 33. in c. 9. Matth.]{.citation}
 :::
 
-[C]{.lettrine}OMMUNIS omnium domus est Ecclesia, in quam vobis prius ingressis, nos intramus, discipulorum formam retinentes: ideoque communiter omnibus statim atque ingressi fuerimus, ut illis datam legem sequamur, pacem offerimus. Nemo igitur socordia torpeat: nemo sæcularibus rebus suspensum animum habeat, cum jam ad prædicandum sacerdotes intraverint. Non enim parva huic rei imminet pœna. Equidem millies potius malim in domum alicujus vestrum ingressus destitui, quam hic prædicans non audiri. Hoc mihi molestius esset quam illud; quandoquidem magis propria hæc est, quam illa.
+[C]{.lettrine}[ommunis]{.smallcaps} omnium domus est Ecclesia, in quam vobis prius ingressis, nos intramus, discipulorum formam retinentes: ideoque communiter omnibus statim atque ingressi fuerimus, ut illis datam legem sequamur, pacem offerimus. Nemo igitur socordia torpeat: nemo sæcularibus rebus suspensum animum habeat, cum jam ad prædicandum sacerdotes intraverint. Non enim parva huic rei imminet pœna. Equidem millies potius malim in domum alicujus vestrum ingressus destitui, quam hic prædicans non audiri. Hoc mihi molestius esset quam illud; quandoquidem magis propria hæc est, quam illa.
 
 ℟. [Orantibus. cix.](#commune-dedicationis-ecclesiae-r4)
 
-::: center
-[Lectio v]{.rubric}<!-- stop not visible in scan -->
-
+::: heading
+[Lectio v]{.lesson} <!-- stop not visible in scan -->
 :::
 
-[N]{.lettrine}AM hic magnæ illæ nostræ opes positæ sunt, hic spes nostra omnis. Quid enim hoc loco non magnum est, et admirandum? Nam hæc mensa longe pretiosior est, atque jucundior: et lucerna hæc quam illa, ut norunt qui cum fide oleo peruncti, a morbis liberati sunt. Arca etiam hæc multo melior magisque necessaria. Non enim vestes, sed misericordiam inclusam continet; quamvis pauci sint, qui eam possideant. Hic et lectulus est valde illo præstantior: divinarum enim scripturarum requies quovis lecto suavior est.
+[N]{.lettrine}[am]{.smallcaps} hic magnæ illæ nostræ opes positæ sunt, hic spes nostra omnis. Quid enim hoc loco non magnum est, et admirandum? Nam hæc mensa longe pretiosior est, atque jucundior: et lucerna hæc quam illa, ut norunt qui cum fide oleo peruncti, a morbis liberati sunt. Arca etiam hæc multo melior magisque necessaria. Non enim vestes, sed misericordiam inclusam continet; quamvis pauci sint, qui eam possideant. Hic et lectulus est valde illo præstantior: divinarum enim scripturarum requies quovis lecto suavior est.
 
 ℟. [O quam metuendus. cix.](#commune-dedicationis-ecclesiae-r5)
 
-::: center
-[Lectio vi.]{.rubric}
-
+::: heading
+[Lectio vi.]{.lesson}
 :::
 
-[E]{.lettrine}T quidem si concordia perfecte servaretur a nobis; <!-- pdf 1883 = p. cxxii -->[]{#pg-cxxii} nullam aliam domum præter hanc haberemus. Hoc autem, quod dixi, non esse durum, testantur illa tria millia, et quinque millia hominum; quibus et domus una, et mensa una, et anima una erat. Multitudinis enim credentium, inquit, unum erat cor, et anima una. Sed quia longe ab illorum virtute absumus, et per domos disjuncti sumus, saltem quando huc convenímus, id omni studio faciamus. Nam etsi in aliis rebus pauperes et inopes sumus, hoc loco saltem, cum huc ad vos intramus, cum charitate nos suscipite: cumque, Pax vobis, dico: Et cum spiritu tuo, non voce solum, sed animo quoque respondete.
+[E]{.lettrine}[t]{.smallcaps} quidem si concordia perfecte servaretur a nobis; <!-- pdf 1883 = p. cxxii -->[]{#pg-cxxii} nullam aliam domum præter hanc haberemus. Hoc autem, quod dixi, non esse durum, testantur illa tria millia, et quinque millia hominum; quibus et domus una, et mensa una, et anima una erat. Multitudinis enim credentium, inquit, unum erat cor, et anima una. Sed quia longe ab illorum virtute absumus, et per domos disjuncti sumus, saltem quando huc convenímus, id omni studio faciamus. Nam etsi in aliis rebus pauperes et inopes sumus, hoc loco saltem, cum huc ad vos intramus, cum charitate nos suscipite: cumque, Pax vobis, dico: Et cum spiritu tuo, non voce solum, sed animo quoque respondete.
 
 ℟. [Mane surgens. cix.](#commune-dedicationis-ecclesiae-r6)
 
-::: center
-[In tertio Nocturno.]{.rubric}
+::: heading
+[In tertio Nocturno.]{.nocturn}
 
-Lectio sancti Evangelii secundum Lucam.
+[Lectio sancti Evangelii secundum Lucam.]{.source}
 
-[Lectio vii.]{.rubric} [Cap. 19.]{.rubric}
-
+[Lectio vii.]{.lesson} [Cap. 19.]{.citation}
 :::
 
-[I]{.lettrine}N illo tempore: Ingressus Jesus perambulabat Jericho. Et ecce vir nomine Zachæus: et hic princeps erat publicanorum, et ipse dives. Et reliqua.
+[I]{.lettrine}[n]{.smallcaps} illo tempore: Ingressus Jesus perambulabat Jericho. Et ecce vir nomine Zachæus: et hic princeps erat publicanorum, et ipse dives. Et reliqua.
 
-::: center
-De Homilia venerabilis Bedæ Presbyteri.
+::: heading
+[De Homilia venerabilis Bedæ Presbyteri.]{.source}
 
-[Paulo post prædicta.]{.rubric}
-
+[Paulo post prædicta.]{.citation}
 :::
 
-[E]{.lettrine}T cum viderent omnes, murmurabant, dicentes, quod ad hominem peccatorem divertisset. Manifestum est, Judæos semper gentium odisse salutem. Scriptum est enim: Sequenti vero sabbato, pene universa civitas convénit audire verbum Dei. Videntes autem turbas Judæi repleti sunt zelo, et contradicebant iis, quæ a Paulo dicebantur. Et alibi, fideles etiam fratres adversus Apostolorum principem disceptabant, dicentes: Quare introisti ad viros præputium habentes, et manducasti cum illis?
+[E]{.lettrine}[t]{.smallcaps} cum viderent omnes, murmurabant, dicentes, quod ad hominem peccatorem divertisset. Manifestum est, Judæos semper gentium odisse salutem. Scriptum est enim: Sequenti vero sabbato, pene universa civitas convénit audire verbum Dei. Videntes autem turbas Judæi repleti sunt zelo, et contradicebant iis, quæ a Paulo dicebantur. Et alibi, fideles etiam fratres adversus Apostolorum principem disceptabant, dicentes: Quare introisti ad viros præputium habentes, et manducasti cum illis?
 
 ℟. [Domus mea. cxi.](#commune-dedicationis-ecclesiae-r7)
 
-::: center
-[Lectio viii.]{.rubric}
-
+::: heading
+[Lectio viii.]{.lesson}
 :::
 
-[S]{.lettrine}TANS autem Zachæus dixit ad Dominum: Ecce dimidium bonorum meorum, Domine, do pauperibus: et si quid aliquem defraudavi, reddo quadruplum. Aliis calumniantibus hominem peccatorem, ipse Zachæus stans, id est, in ea quam cœperat, fidei veritate persistens, non solum se ex peccatore conversum, sed etiam inter perfectos probat esse conversatum. Dicente enim Domino: Si vis perfectus esse, vade, vende omnia quæ habes, et da pauperibus: quisquis ante conversionem innocenter vixit, omnia conversus potest dare pauperibus.
+[S]{.lettrine}[tans]{.smallcaps} autem Zachæus dixit ad Dominum: Ecce dimidium bonorum meorum, Domine, do pauperibus: et si quid aliquem defraudavi, reddo quadruplum. Aliis calumniantibus hominem peccatorem, ipse Zachæus stans, id est, in ea quam cœperat, fidei veritate persistens, non solum se ex peccatore conversum, sed etiam inter perfectos probat esse conversatum. Dicente enim Domino: Si vis perfectus esse, vade, vende omnia quæ habes, et da pauperibus: quisquis ante conversionem innocenter vixit, omnia conversus potest dare pauperibus.
 
 ℟. [Lapides pretiosi. cxii.](#commune-dedicationis-ecclesiae-r8)
 
-::: center
-[Lectio ix.]{.rubric}
-
+::: heading
+[Lectio ix.]{.lesson}
 :::
 
-[A]{.lettrine}T qui aliqua fraude sustulit, primo hæc juxta legem reddere, deinde quod sibi remanserit, debet dare pauperibus. Ac sic et ipse, quia sibi nil retinet, omnia sua dispergit, dat pauperibus, justitia ejus manet in sæculum sæculi. Et hæc est sapiens illa stultitia quam de sycomoro publicanus, quasi fructum vitæ legerat: rapta videlicet reddere, propria relinquere, visibilia contemnere, pro invisibilibus etiam mori desiderare, seipsum abnegare, et ejus, qui necdum videatur, Domini vestigia sequi concupiscere.
+[A]{.lettrine}[t]{.smallcaps} qui aliqua fraude sustulit, primo hæc juxta legem reddere, deinde quod sibi remanserit, debet dare pauperibus. Ac sic et ipse, quia sibi nil retinet, omnia sua dispergit, dat pauperibus, justitia ejus manet in sæculum sæculi. Et hæc est sapiens illa stultitia quam de sycomoro publicanus, quasi fructum vitæ legerat: rapta videlicet reddere, propria relinquere, visibilia contemnere, pro invisibilibus etiam mori desiderare, seipsum abnegare, et ejus, qui necdum videatur, Domini vestigia sequi concupiscere.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-### IN OCTAVA DEDICATIONIS ECCLESIÆ. {#commune-dedicationis-ecclesiae-in-octava}
+::: heading
+[IN OCTAVA DEDICATIONIS ECCLESIÆ.]{#commune-dedicationis-ecclesiae-in-octava .feast}
 
-::: center
-[Duplex.]{.rubric}
-
+[Duplex.]{.rank}
 :::
 
 [Omnia ut in die præter Lectiones secundi Nocturni.]{.rubric}
 
 <!-- pdf 1884 = p. cxxiii -->
 
-::: center
-[]{#pg-cxxiii}Ex Epistola prima sancti Felicis Papæ Quarti.
+::: heading
+[]{#pg-cxxiii}[Ex Epistola prima sancti Felicis Papæ Quarti.]{.source}
 
-[Lectio iv.]{.rubric}
+[Lectio iv.]{.lesson}
 
-[De consecratione dist. 1. cap. 2.]{.rubric}
-
+[De consecratione dist. 1. cap. 2.]{.citation}
 :::
 
-[T]{.lettrine}ABERNACULUM Moysen, Domino præcipiente, fecisse et sacrasse, cum mensa et altari ejus, et ceteris vasis et utensilibus ad divinum cultum explendum, legimus: et non solum divinis precibus ea sacrasse, sed etiam sancti olei unctione, Domino jubente, perlinisse novimus. Qualiter autem hæc facta sint, et quomodo ipsa sacra non alii, quam Sacerdotes sacra unctione delibuti, Dominoque cum vestibus sanctis sacrati, et Levitæ tractabant, ferebant, erigebant, et deponebant: in ipsis institutionibus, quæ, jubente Domino, conscriptæ sunt per Moysen, in lege Domini reperitur.
+[T]{.lettrine}[abernaculum]{.smallcaps} Moysen, Domino præcipiente, fecisse et sacrasse, cum mensa et altari ejus, et ceteris vasis et utensilibus ad divinum cultum explendum, legimus: et non solum divinis precibus ea sacrasse, sed etiam sancti olei unctione, Domino jubente, perlinisse novimus. Qualiter autem hæc facta sint, et quomodo ipsa sacra non alii, quam Sacerdotes sacra unctione delibuti, Dominoque cum vestibus sanctis sacrati, et Levitæ tractabant, ferebant, erigebant, et deponebant: in ipsis institutionibus, quæ, jubente Domino, conscriptæ sunt per Moysen, in lege Domini reperitur.
 
 ℟. Orantibus in loco isto, \* Dimitte peccata populi tui, Deus, et ostende eis viam bonam, per quam ambulent, et da gloriam in loco isto. \
 ℣. Qui regis Israel, intende, qui deducis velut ovem Joseph, qui sedes super Cherubim. Dimitte.
 
-::: center
-[Lectio v]{.rubric}<!-- stop not visible in scan -->
-
+::: heading
+[Lectio v]{.lesson} <!-- stop not visible in scan -->
 :::
 
-[Q]{.lettrine}UALITER ergo David regum piissimus amplificaverit cultum Dei, et templum Domino ædificare voluerit, sed propter multum sanguinem quem effuderat, prohibitus est, et ipse collegerat expensas: Salomon quoque filius ejus, idipsum quod ipse facere optaverat, jubente et auxiliante Deo, perfecit, et templum cum altari, et reliqua ad divinum cultum peragendum consecravit: in libro Regum legitur: Fecit ergo Salomon in tempore illo festivitatem celebrem, et omnis Israel cum eo, multitudo magna ab introitu Emath usque ad rivum Ægypti, coram Domino Deo nostro septem diebus, et septem diebus, id est, quatuordecim diebus, et in die octava dimisit populos.
+[Q]{.lettrine}[ualiter]{.smallcaps} ergo David regum piissimus amplificaverit cultum Dei, et templum Domino ædificare voluerit, sed propter multum sanguinem quem effuderat, prohibitus est, et ipse collegerat expensas: Salomon quoque filius ejus, idipsum quod ipse facere optaverat, jubente et auxiliante Deo, perfecit, et templum cum altari, et reliqua ad divinum cultum peragendum consecravit: in libro Regum legitur: Fecit ergo Salomon in tempore illo festivitatem celebrem, et omnis Israel cum eo, multitudo magna ab introitu Emath usque ad rivum Ægypti, coram Domino Deo nostro septem diebus, et septem diebus, id est, quatuordecim diebus, et in die octava dimisit populos.
 
 ℟. O quam metuendus est locus iste! \* Vere non est hic aliud, nisi domus Dei, et porta cœli. \
 ℣. Hæc est domus Domini firmiter ædificata, bene fundata est supra firmam petram. Vere.
 
-::: center
-[Lectio vi.]{.rubric}
+::: heading
+[Lectio vi.]{.lesson}
 
-[De consecr. dist. 1. cap. 17.]{.rubric}
-
+[De consecr. dist. 1. cap. 17.]{.citation}
 :::
 
-[S]{.lettrine}OLEMNITATES dedicationum Ecclesiarum, et sacerdotum, per singulos annos solemniter sunt celebrandæ, ipso Domino exemplum dante, qui ad festum dedicationis templi, omnibus id faciendi dans formam, cum reliquis populis eamdem festivitatem celebraturus venit, sicut scriptum est: Facta sunt encænia in Jerosolymis, et hiems erat et ambulabat Jesus in templo in porticu Salomonis. Quod autem octo diebus encænia sint celebranda, in libro Regum peracta dedicatione templi, reperietis.
+[S]{.lettrine}[olemnitates]{.smallcaps} dedicationum Ecclesiarum, et sacerdotum, per singulos annos solemniter sunt celebrandæ, ipso Domino exemplum dante, qui ad festum dedicationis templi, omnibus id faciendi dans formam, cum reliquis populis eamdem festivitatem celebraturus venit, sicut scriptum est: Facta sunt encænia in Jerosolymis, et hiems erat et ambulabat Jesus in templo in porticu Salomonis. Quod autem octo diebus encænia sint celebranda, in libro Regum peracta dedicatione templi, reperietis.
 
 ℟. Mane surgens Jacob erigebat lapidem in titulum, fundens oleum desuper, votum vovit Domino: \* Vere locus iste sanctus est, et ego nesciebam. \
 ℣. Cumque evigilasset Jacob de somno, ait. Vere. Gloria Patri. Vere.
 
 <!-- pdf 1885 = p. cxxiv (page number not printed) -->
-## []{#festa-bmv-per-annum}IN FESTIS B. MARIÆ VIRGINIS {#pg-cxxiv}
 
-::: center
-[PER ANNUM]{.rubric}
+::: heading
+[]{#pg-cxxiv}[IN FESTIS B. MARIÆ VIRGINIS]{#festa-bmv-per-annum .feast}
 
+[PER ANNUM]{.feast}
 :::
 
 * * *
@@ -8036,12 +7585,11 @@ De Homilia venerabilis Bedæ Presbyteri.
 
 []{#festa-bmv-per-annum-i-vesperae}[Ad Vesperas, Antiph.]{.rubric} Dum esset Rex in accubitu suo, nardus mea dedit odorem suavitatis.<!-- asterisk not printed -->
 
-::: center
-[]{#festa-bmv-psalmus-109}[Psalmus 109.]{.rubric}
-
+::: heading
+[]{#festa-bmv-psalmus-109}[Psalmus 109.]{.psalm}
 :::
 
-[D]{.lettrine}IXIT Dominus Domino meo: \* Sede a dextris meis:
+[D]{.lettrine}[ixit]{.smallcaps} Dominus Domino meo: \* Sede a dextris meis:
 
 Donec ponam inimicos tuos, \* scabellum pedum tuorum.
 
@@ -8061,12 +7609,11 @@ De torrente in via bibet: \* propterea exaltabit caput.
 
 [Antiph.]{.rubric} Læva ejus sub capite meo, et dextera illius amplexabitur me.<!-- asterisk not printed -->
 
-::: center
-[]{#festa-bmv-psalmus-112}[Psalmus 112.]{.rubric}
-
+::: heading
+[]{#festa-bmv-psalmus-112}[Psalmus 112.]{.psalm}
 :::
 
-[L]{.lettrine}AUDATE, pueri, Dominum: \* laudate nomen Domini.
+[L]{.lettrine}[audate]{.smallcaps}, pueri, Dominum: \* laudate nomen Domini.
 
 Sit nomen Domini benedictum: \* ex hoc nunc, et usque in sæculum.
 
@@ -8086,12 +7633,11 @@ Qui habitare facit sterilem in domo, \* matrem filiorum lætantem.
 
 [Antiph.]{.rubric} Nigra sum, sed formosa, filiæ Jerusalem: ideo dilexit me Rex, et introduxit me in cubiculum suum.<!-- asterisk not printed -->
 
-::: center
-[]{#festa-bmv-psalmus-121}[Psalmus 121.]{.rubric}
-
+::: heading
+[]{#festa-bmv-psalmus-121}[Psalmus 121.]{.psalm}
 :::
 
-[L]{.lettrine}ÆTATUS sum in his, quæ dicta sunt mihi: \* In domum Domini ibimus.
+[L]{.lettrine}[ætatus]{.smallcaps} sum in his, quæ dicta sunt mihi: \* In domum Domini ibimus.
 
 Stantes erant pedes nostri, \* in atriis tuis, Jerusalem.
 
@@ -8114,12 +7660,11 @@ Propter domum Domini Dei nostri, \* quæsivi bona tibi.
 
 [Antiph.]{.rubric} Jam hiems transiit, imber abiit, et recessit: surge, amica mea, et veni.<!-- asterisk not printed -->
 
-::: center
-[]{#festa-bmv-psalmus-126}[Psalmus 126.]{.rubric}
-
+::: heading
+[]{#festa-bmv-psalmus-126}[Psalmus 126.]{.psalm}
 :::
 
-[N]{.lettrine}ISI Dominus ædificaverit domum, \* in vanum laboraverunt qui ædificant eam.
+[N]{.lettrine}[isi]{.smallcaps} Dominus ædificaverit domum, \* in vanum laboraverunt qui ædificant eam.
 
 Nisi Dominus custodierit civitatem, \* frustra vigilat qui custodit eam.
 
@@ -8135,12 +7680,11 @@ Beatus vir, qui implevit desiderium suum ex ipsis: \* non confundetur cum loquet
 
 [Antiph.]{.rubric} Speciosa facta es et suavis in deliciis tuis, sancta Dei Genitrix.<!-- asterisk not printed -->
 
-::: center
-[]{#festa-bmv-psalmus-147}[Psalmus 147.]{.rubric}
-
+::: heading
+[]{#festa-bmv-psalmus-147}[Psalmus 147.]{.psalm}
 :::
 
-[L]{.lettrine}AUDA, Jerusalem, Dominum: \* lauda Deum tuum, Sion.
+[L]{.lettrine}[auda]{.smallcaps}, Jerusalem, Dominum: \* lauda Deum tuum, Sion.
 
 Quoniam confortavit seras portarum tuarum; \* benedixit filiis tuis in te.
 
@@ -8160,21 +7704,19 @@ Non fecit taliter omni nationi: \* et judicia sua non manifestavit eis.
 
 [Antiph.]{.rubric} Speciosa facta es et suavis in deliciis tuis, sancta Dei Genitrix.
 
-::: center
-[]{#festa-bmv-per-annum-capitulum}[Capitulum.]{.rubric} [Eccli. 24. b]{.rubric}<!-- stop not visible in scan -->
-
+::: heading
+[]{#festa-bmv-per-annum-capitulum}[Capitulum.]{.capitulum} [Eccli. 24. b]{.citation} <!-- stop not visible in scan -->
 :::
 
-[A]{.lettrine}B initio, et ante sæcula creata sum, et usque ad futurum sæculum non desinam, et in habitatione sancta coram ipso ministravi.
+[A]{.lettrine}[b]{.smallcaps} initio, et ante sæcula creata sum, et usque ad futurum sæculum non desinam, et in habitatione sancta coram ipso ministravi.
 
 ℟. Deo gratias.
 
-::: center
-[]{#hymnus-ave-maris-stella}[Hymnus.]{.rubric}
-
+::: heading
+[]{#hymnus-ave-maris-stella}[Hymnus.]{.hymn}
 :::
 
-[A]{.lettrine}VE, maris stella, \
+[A]{.lettrine}[ve]{.smallcaps}, maris stella, \
 Dei Mater alma, \
 Atque semper virgo \
 Felix cœli porta.
@@ -8214,9 +7756,8 @@ Amen.
 <!-- ℣. not printed -->Dignare me laudare te, Virgo sacrata. \
 ℟. Da mihi virtutem contra hostes tuos.
 
-::: center
-[]{#festa-bmv-per-annum-ad-magnificat-i}[Ad Magnificat, Antiph.]{.rubric}
-
+::: heading
+[]{#festa-bmv-per-annum-ad-magnificat-i}[Ad Magnificat, Antiph.]{.antiphon}
 :::
 
 Sancta Maria, succurre miseris, juva pusillanimes, refove flebiles, ora pro populo, interveni pro clero, intercede pro devoto femineo sexu: sentiant omnes tuum juvamen, quicumque celebrant tuam sanctam festivitatem.
@@ -8233,31 +7774,28 @@ Sancta Maria, succurre miseris, juva pusillanimes, refove flebiles, ora pro popu
 
 [In Festo Præsentationis,]{.rubric} tuam sanctam Præsentationem.
 
-::: center
-[]{#festa-bmv-per-annum-oratio}[Oratio.]{.rubric}
-
+::: heading
+[]{#festa-bmv-per-annum-oratio}[Oratio.]{.oration}
 :::
 
-[C]{.lettrine}ONCEDE nos famulos tuos, quæsumus Domine Deus, perpetua mentis et corporis sanitate gaudere: et gloriosa beatæ Mariæ semper Virginis intercessione, a præsenti liberari tristitia, et æterna perfrui lætitia. Per Dominum.
+[C]{.lettrine}[oncede]{.smallcaps} nos famulos tuos, quæsumus Domine Deus, perpetua mentis et corporis sanitate gaudere: et gloriosa beatæ Mariæ semper Virginis intercessione, a præsenti liberari tristitia, et æterna perfrui lætitia. Per Dominum.
 
 []{#festa-bmv-per-annum-doxologia}[Ad Completorium et Horas, in fine Hymnorum dicitur:]{.rubric}
 
 Jesu, tibi sit gloria, \
 Qui natus es de Virgine.
 
-::: center
-[]{#festa-bmv-per-annum-matutinum}[Ad Matutinum, Invitatorium.]{.rubric}
-
+::: heading
+[]{#festa-bmv-per-annum-matutinum}[Ad Matutinum]{.hour}, [Invitatorium.]{.invitatory}
 :::
 
 Sancta Maria, Dei Genitrix Virgo, \* Intercede pro nobis. [Ps.]{.rubric} [Venite exultemus. 1.](01-psalterium.md#invitatorium-venite)
 
-::: center
-[]{#hymnus-quem-terra-pontus}[Hymnus.]{.rubric}
-
+::: heading
+[]{#hymnus-quem-terra-pontus}[Hymnus.]{.hymn}
 :::
 
-[Q]{.lettrine}UEM terra, pontus, sidera \
+[Q]{.lettrine}[uem]{.smallcaps} terra, pontus, sidera \
 Colunt, adorant, prædicant, \
 Trinam regentem machinam \
 Claustrum Mariæ bajulat.
@@ -8283,19 +7821,17 @@ Cum Patre, et almo Spiritu, \
 In sempiterna sæcula. \
 Amen.
 
-::: center
-[]{#festa-bmv-per-annum-i-nocturno-psalmi}[In primo Nocturno.]{.rubric}
-
+::: heading
+[]{#festa-bmv-per-annum-i-nocturno-psalmi}[In primo Nocturno.]{.nocturn}
 :::
 
 [Antiph.]{.rubric} Benedicta tu in mulieribus, et benedictus fructus ventris tui.<!-- asterisk not printed -->
 
-::: center
-[]{#festa-bmv-psalmus-8}[Psalmus 8.]{.rubric}
-
+::: heading
+[]{#festa-bmv-psalmus-8}[Psalmus 8.]{.psalm}
 :::
 
-[D]{.lettrine}OMINE Dominus noster, \* quam admirabile est nomen tuum in universa terra!
+[D]{.lettrine}[omine]{.smallcaps} Dominus noster, \* quam admirabile est nomen tuum in universa terra!
 
 Quoniam elevata est magnificentia tua \* super cœlos.
 
@@ -8317,12 +7853,11 @@ Domine Dominus noster, \* quam admirabile est nomen tuum in universa terra!
 
 [Antiph.]{.rubric} Sicut myrrha electa odorem dedisti suavitatis, sancta Dei Genitrix.<!-- asterisk not printed -->
 
-::: center
-[]{#festa-bmv-psalmus-18}[Psalmus 18.]{.rubric}
-
+::: heading
+[]{#festa-bmv-psalmus-18}[Psalmus 18.]{.psalm}
 :::
 
-[C]{.lettrine}ŒLI enarrant gloriam Dei, \* et opera manuum ejus annuntiat firmamentum.
+[C]{.lettrine}[œli]{.smallcaps} enarrant gloriam Dei, \* et opera manuum ejus annuntiat firmamentum.
 
 Dies diei eructat verbum, \* et nox nocti indicat scientiam.
 
@@ -8358,12 +7893,11 @@ Domine, adjutor meus, \* et redemptor meus.
 
 [Antiph.]{.rubric} Ante thorum hujus Virginis frequentate nobis dulcia cantica dramatis.<!-- asterisk not printed -->
 
-::: center
-[]{#festa-bmv-psalmus-23}[Psalmus 23.]{.rubric}
-
+::: heading
+[]{#festa-bmv-psalmus-23}[Psalmus 23.]{.psalm}
 :::
 
-[D]{.lettrine}OMINI est terra, et plenitudo ejus: \* orbis terrarum, et universi, qui habitant in eo.
+[D]{.lettrine}[omini]{.smallcaps} est terra, et plenitudo ejus: \* orbis terrarum, et universi, qui habitant in eo.
 
 Quia ipse super maria fundavit eum: \* et super flumina præparavit eum<!-- stop not visible in scan -->
 
@@ -8390,55 +7924,50 @@ Quis est iste Rex gloriæ? \* Dominus virtutum ipse est Rex gloriæ.
 
 Pater, noster,<!-- sic --> [secreto.]{.rubric} [Absolutio.]{.rubric} Exaudi, Domine. ℣. Jube domne. [Benedictio.]{.rubric} Benedictione perpetua.
 
-::: center
-[]{#festa-bmv-per-annum-i-nocturno}De Parabolis Salomonis.
+::: heading
+[]{#festa-bmv-per-annum-i-nocturno}[De Parabolis Salomonis.]{.source}
 
-[Lectio i.]{.rubric} [Cap. 8. b et 9.]{.rubric}
-
+[Lectio i.]{.lesson} [Cap. 8. b et 9.]{.citation}
 :::
 
-[E]{.lettrine}GO sapientia habito in consilio, et eruditis intersum cogitationibus. Timor Domini odit malum: arrogantiam, et superbiam, et viam pravam, et os bilingue detestor. Meum est consilium et æquitas, mea est prudentia, mea est fortitudo. Per me reges regnant, et legum conditores justa decernunt. Per me principes ímperant, et potentes decernunt justitiam. Ego diligentes me diligo, et qui mane vigilant ad me, invenient me.
+[E]{.lettrine}[go]{.smallcaps} sapientia habito in consilio, et eruditis intersum cogitationibus. Timor Domini odit malum: arrogantiam, et superbiam, et viam pravam, et os bilingue detestor. Meum est consilium et æquitas, mea est prudentia, mea est fortitudo. Per me reges regnant, et legum conditores justa decernunt. Per me principes ímperant, et potentes decernunt justitiam. Ego diligentes me diligo, et qui mane vigilant ad me, invenient me.
 
 []{#festa-bmv-per-annum-r1}℟. Sancta et immaculata virginitas, quibus te laudibus efferam nescio:<!-- asterisk not printed --> Quia quem cœli capere non poterant, tuo gremio contulisti. \
 ℣. Benedicta tu in mulieribus, et benedictus fructus ventris tui. Quia.
 
 [Benedictio.]{.rubric} Unigenitus Dei Filius.
 
-::: center
-[Lectio ii.]{.rubric}
-
+::: heading
+[Lectio ii.]{.lesson}
 :::
 
-[M]{.lettrine}ECUM sunt divitiæ, et gloria, opes superbæ, et justitia. Melior est enim fructus meus auro, et lapide pretioso.<!-- sic --> et genimina mea argento electo. In viis justitiæ ambulo, in medio semitarum judicii, ut ditem diligentes me, et thesauros eorum repleam. Dominus possedit me in initio viarum suarum, antequam quidquam faceret a principio. Ab æterno ordinata sum, et ex antiquis antequam terra fieret. Nondum erant abyssi, et ego jam concepta eram: necdum fontes aquarum eruperant: necdum montes gravi mole constiterant: ante colles ego parturiebar.
+[M]{.lettrine}[ecum]{.smallcaps} sunt divitiæ, et gloria, opes superbæ, et justitia. Melior est enim fructus meus auro, et lapide pretioso.<!-- sic --> et genimina mea argento electo. In viis justitiæ ambulo, in medio semitarum judicii, ut ditem diligentes me, et thesauros eorum repleam. Dominus possedit me in initio viarum suarum, antequam quidquam faceret a principio. Ab æterno ordinata sum, et ex antiquis antequam terra fieret. Nondum erant abyssi, et ego jam concepta eram: necdum fontes aquarum eruperant: necdum montes gravi mole constiterant: ante colles ego parturiebar.
 
 []{#festa-bmv-per-annum-r2}℟. Congratulamini mihi, omnes qui diligitis Dominum, quia cum essem parvula, placui Altissimo: \* Et de meis visceribus genui Deum et hominem. \
 ℣. Beatam me dicent omnes generationes, quia ancillam humilem respexit Deus. Et.
 
 [Benedictio.]{.rubric} Spiritus sancti gratia.
 
-::: center
-[Lectio iii.]{.rubric}
-
+::: heading
+[Lectio iii.]{.lesson}
 :::
 
-[B]{.lettrine}EATUS homo qui audit me, et qui vigilat ad fores meas quotidie, et observat ad postes ostii mei. Qui me invenerit, inveniet vitam, et hauriet salutem a Domino: qui autem in me peccaverit, lædet animam suam. Omnes, qui me oderunt, diligunt mortem. Sapientia ædificavit sibi domum, excídit columnas septem. Immolavit victimas suas, miscuit vinum, et proposuit mensam suam. Misit ancillas suas ut vocarent ad arcem, et ad mœnia civitatis. Si quis est parvulus, veniat ad me. Et insipientibus locuta est: Venite, comedite panem meum, <!-- pdf 1890 = p. cxxix -->[]{#pg-cxxix} et bibite vinum quod miscui vobis.
+[B]{.lettrine}[eatus]{.smallcaps} homo qui audit me, et qui vigilat ad fores meas quotidie, et observat ad postes ostii mei. Qui me invenerit, inveniet vitam, et hauriet salutem a Domino: qui autem in me peccaverit, lædet animam suam. Omnes, qui me oderunt, diligunt mortem. Sapientia ædificavit sibi domum, excídit columnas septem. Immolavit victimas suas, miscuit vinum, et proposuit mensam suam. Misit ancillas suas ut vocarent ad arcem, et ad mœnia civitatis. Si quis est parvulus, veniat ad me. Et insipientibus locuta est: Venite, comedite panem meum, <!-- pdf 1890 = p. cxxix -->[]{#pg-cxxix} et bibite vinum quod miscui vobis.
 
 []{#festa-bmv-per-annum-r3}℟. Beata es Virgo Maria, quæ Dominum portasti Creatorem mundi: \* Genuisti qui te fecit, et in æternum permanes virgo. \
 ℣. Ave Maria gratia plena: Dominus tecum. Genuisti. Gloria Patri. Genuisti.
 
-::: center
-[]{#festa-bmv-per-annum-ii-nocturno-psalmi}[In secundo Nocturno.]{.rubric}
-
+::: heading
+[]{#festa-bmv-per-annum-ii-nocturno-psalmi}[In secundo Nocturno.]{.nocturn}
 :::
 
 [Antiph.]{.rubric} Specie tua, et pulchritudine tua, intende, prospere procede, et regna.<!-- asterisk not printed -->
 
-::: center
-[]{#festa-bmv-psalmus-44}[Psalmus 44.]{.rubric}<!-- partly illegible in scan -->
-
+::: heading
+[]{#festa-bmv-psalmus-44}[Psalmus 44.]{.psalm} <!-- partly illegible in scan -->
 :::
 
-[E]{.lettrine}RUCTAVIT cor meum verbum bonum: \* dico ego opera mea Regi.
+[E]{.lettrine}[ructavit]{.smallcaps} cor meum verbum bonum: \* dico ego opera mea Regi.
 
 Lingua mea calamus scribæ, \* velociter scribentis.
 
@@ -8482,12 +8011,11 @@ Propterea populi confitebuntur tibi in æternum, \* et in sæculum sæculi.
 
 [Antiph.]{.rubric} Adjuvabit eam \* Deus vultu suo: Deus in medio ejus, non commovebitur.
 
-::: center
-[]{#festa-bmv-psalmus-45}[Psalmus 45.]{.rubric}
-
+::: heading
+[]{#festa-bmv-psalmus-45}[Psalmus 45.]{.psalm}
 :::
 
-[D]{.lettrine}EUS noster refugium, et virtus: \* adjutor in tribulationibus, quæ invenerunt nos nimis.
+[D]{.lettrine}[eus]{.smallcaps} noster refugium, et virtus: \* adjutor in tribulationibus, quæ invenerunt nos nimis.
 
 Propterea non timebimus, dum turbabitur terra: \* et transferentur montes in cor maris.
 
@@ -8513,12 +8041,11 @@ Dominus virtutum nobiscum: \* susceptor noster Deus Jacob.
 
 [Antiph.]{.rubric} Sicut lætantium \* omnium nostrum habitatio est in te, sancta Dei Genitrix.
 
-::: center
-[]{#festa-bmv-psalmus-86}[Psalmus 86.]{.rubric}
-
+::: heading
+[]{#festa-bmv-psalmus-86}[Psalmus 86.]{.psalm}
 :::
 
-[F]{.lettrine}UNDAMENTA ejus in montibus sanctis: \* diligit Dominus portas Sion super omnia tabernacula Jacob.
+[F]{.lettrine}[undamenta]{.smallcaps} ejus in montibus sanctis: \* diligit Dominus portas Sion super omnia tabernacula Jacob.
 
 Gloriosa dicta sunt de te, \* civitas Dei.
 
@@ -8539,55 +8066,50 @@ Sicut lætantium omnium, \* habitatio est in te.
 
 Pater noster, [secreto.]{.rubric} [Absolutio.]{.rubric} Ipsius pietas. ℣. Jube domne. [Benedictio.]{.rubric} Deus Pater omnipotens.
 
-::: center
-[]{#festa-bmv-per-annum-ii-nocturno}Sermo S. Joannis Chrysostomi.
+::: heading
+[]{#festa-bmv-per-annum-ii-nocturno}[Sermo S. Joannis Chrysostomi.]{.source}
 
-[Lectio iv.]{.rubric} [Apud Metaph]{.rubric}<!-- stop not visible in scan -->
-
+[Lectio iv.]{.lesson} [Apud Metaph]{.citation} <!-- stop not visible in scan -->
 :::
 
-[D]{.lettrine}EI Filius non divitem, aut locuplétem aliquam feminam sibi Matrem elegit, sed beatam Virginem illam, cujus anima virtutibus ornata erat. Cum enim beata Maria super omnem humanam naturam castitatem servaret, propterea Christum Dominum in ventre concepit. Ad hanc igitur sanctissimam Virginem et Dei Matrem accurrentes, ejus patrocinii utilitatem assequamur. Itaque quæcumque estis virgines, ad Matrem Domini confugite. Illa enim pulcherrimam, pretiosissimam, et incorruptibilem possessionem patrocinio suo vobis conservabit.
+[D]{.lettrine}[ei]{.smallcaps} Filius non divitem, aut locuplétem aliquam feminam sibi Matrem elegit, sed beatam Virginem illam, cujus anima virtutibus ornata erat. Cum enim beata Maria super omnem humanam naturam castitatem servaret, propterea Christum Dominum in ventre concepit. Ad hanc igitur sanctissimam Virginem et Dei Matrem accurrentes, ejus patrocinii utilitatem assequamur. Itaque quæcumque estis virgines, ad Matrem Domini confugite. Illa enim pulcherrimam, pretiosissimam, et incorruptibilem possessionem patrocinio suo vobis conservabit.
 
 []{#festa-bmv-per-annum-r4}℟. Sicut cedrus exaltata sum in Libano, et sicut cypressus in monte Sion: quasi myrra electa \* Dedi suavitatem odoris. \
 ℣. Et sicut cinnamomum et balsamum aromatizans. Dedi.
 
 [Benedictio.]{.rubric} Christus perpetuæ.
 
-::: center
-[Lectio v.]{.rubric}
-
+::: heading
+[Lectio v.]{.lesson}
 :::
 
-[M]{.lettrine}AGNUM revera miraculum, fratres dilectissimi, fuit beata semper Virgo Maria. Quid namque illa majus aut illustrius ullo umquam tempore inventum est, seu aliquando inveniri poterit? Hæc sola cœlum ac terram amplitudine superavit. Quidnam illa sanctius? Non Prophetæ, non Apostoli, non Martyres, non Patriarchæ, non Angeli, non Throni, non Dominationes, non Seraphim, non Cherubim; non <!-- pdf 1892 = p. cxxxi -->[]{#pg-cxxxi} denique aliud quidpiam inter creatas res visibiles aut invisibiles, majus aut excellentius inveniri potest. Eadem ancilla Dei est et Mater: eadem virgo et Genitrix.
+[M]{.lettrine}[agnum]{.smallcaps} revera miraculum, fratres dilectissimi, fuit beata semper Virgo Maria. Quid namque illa majus aut illustrius ullo umquam tempore inventum est, seu aliquando inveniri poterit? Hæc sola cœlum ac terram amplitudine superavit. Quidnam illa sanctius? Non Prophetæ, non Apostoli, non Martyres, non Patriarchæ, non Angeli, non Throni, non Dominationes, non Seraphim, non Cherubim; non <!-- pdf 1892 = p. cxxxi -->[]{#pg-cxxxi} denique aliud quidpiam inter creatas res visibiles aut invisibiles, majus aut excellentius inveniri potest. Eadem ancilla Dei est et Mater: eadem virgo et Genitrix.
 
 []{#festa-bmv-per-annum-r5}℟. Quæ est ista, quæ processit sicut sol, et formosa tamquam Jerusalem? \* Viderunt eam filiæ Sion, et beatam dixerunt, et Reginæ laudaverunt eam. \
 ℣. Et sicut dies verni circúmdabant eam flores rosarum, et lilia convallium. Viderunt.
 
 [Benedictio.]{.rubric} Ignem sui amoris.
 
-::: center
-[Lectio vi.]{.rubric}
-
+::: heading
+[Lectio vi.]{.lesson}
 :::
 
-[H]{.lettrine}ÆC ejus Mater est, qui a Patre ante omne principium genitus fuit, quem Angeli et homines agnoscunt Dominum rerum omnium. Visne cognoscere quanto Virgo hæc præstantior sit cœlestibus Potentiis? Illæ cum timore et tremore assistunt, faciem velantes suam: hæc humanum genus illi offert, quem genuit. Per hanc et peccatorum veniam consequimur. Ave igitur mater, cœlum, puella, virgo, thronus, Ecclesiæ nostræ decus, gloria, et firmamentum, assidue pro nobis precare Jesum Filium tuum, et Dominum nostrum: ut per te misericordiam invenire in die judicii, et quæ reposita sunt iis, qui diligunt Deum, bona consequi possímus, gratia et benignitate Domini nostri Jesu Christi: cum quo Patri simul et sancto Spiritui gloria et honor, et imperium nunc et semper in sæcula sæculorum. Amen.
+[H]{.lettrine}[æc]{.smallcaps} ejus Mater est, qui a Patre ante omne principium genitus fuit, quem Angeli et homines agnoscunt Dominum rerum omnium. Visne cognoscere quanto Virgo hæc præstantior sit cœlestibus Potentiis? Illæ cum timore et tremore assistunt, faciem velantes suam: hæc humanum genus illi offert, quem genuit. Per hanc et peccatorum veniam consequimur. Ave igitur mater, cœlum, puella, virgo, thronus, Ecclesiæ nostræ decus, gloria, et firmamentum, assidue pro nobis precare Jesum Filium tuum, et Dominum nostrum: ut per te misericordiam invenire in die judicii, et quæ reposita sunt iis, qui diligunt Deum, bona consequi possímus, gratia et benignitate Domini nostri Jesu Christi: cum quo Patri simul et sancto Spiritui gloria et honor, et imperium nunc et semper in sæcula sæculorum. Amen.
 
 []{#festa-bmv-per-annum-r6}℟. Ornatam monilibus filiam Jerusalem Dominus concupivit: \* Et videntes eam filiæ Sion beatissimam prædicaverunt, dicentes: \* Unguentum effusum nomen tuum. \
 ℣. Astitit Regina a dextris tuis in vestitu deaurato, circumdata varietate. Et. Gloria Patri. Unguentum.
 
-::: center
-[]{#festa-bmv-per-annum-iii-nocturno-psalmi}[In tertio Nocturno.]{.rubric}
-
+::: heading
+[]{#festa-bmv-per-annum-iii-nocturno-psalmi}[In tertio Nocturno.]{.nocturn}
 :::
 
 [Antiph.]{.rubric} Gaude, Maria Virgo, cunctas hæreses sola interemisti in universo mundo.<!-- asterisk not printed -->
 
-::: center
-[]{#festa-bmv-psalmus-95}[Psalmus 95.]{.rubric}
-
+::: heading
+[]{#festa-bmv-psalmus-95}[Psalmus 95.]{.psalm}
 :::
 
-[C]{.lettrine}ANTATE Domino canticum novum: \* cantate Domino omnis terra.
+[C]{.lettrine}[antate]{.smallcaps} Domino canticum novum: \* cantate Domino omnis terra.
 
 Cantate Domino, et benedicite nomini ejus: \* annuntiate de die in diem salutare ejus.
 
@@ -8617,12 +8139,11 @@ Judicabit orbem terræ in æquitate, <!-- pdf 1893 = p. cxxxii -->[]{#pg-cxxxii}
 
 [Antiph.]{.rubric} Dignare me laudare te, Virgo sacrata: \* da mihi virtutem contra hostes tuos.
 
-::: center
-[]{#festa-bmv-psalmus-96}[Psalmus 96.]{.rubric}
-
+::: heading
+[]{#festa-bmv-psalmus-96}[Psalmus 96.]{.psalm}
 :::
 
-[D]{.lettrine}OMINUS regnavit, exultet terra; \* lætentur insulæ multæ.
+[D]{.lettrine}[ominus]{.smallcaps} regnavit, exultet terra; \* lætentur insulæ multæ.
 
 Nubes, et caligo in circuitu ejus: \* justitia, et judicium correctio sedis ejus.
 
@@ -8654,12 +8175,11 @@ Lætamini justi in Domino: \* et confitemini memoriæ sanctificationis ejus.
 
 [In Adventu, et in festo Annuntiationis B. M. V. Antiph.]{.rubric} Angelus Domini nuntiavit Mariæ, et concepit de Spiritu sancto.
 
-::: center
-[]{#festa-bmv-psalmus-97}[Psalmus 97.]{.rubric}
-
+::: heading
+[]{#festa-bmv-psalmus-97}[Psalmus 97.]{.psalm}
 :::
 
-[C]{.lettrine}ANTATE Domino canticum novum: \* quia mirabilia fecit.
+[C]{.lettrine}[antate]{.smallcaps} Domino canticum novum: \* quia mirabilia fecit.
 
 Salvavit sibi dextera ejus, \* et brachium sanctum ejus.
 
@@ -8689,55 +8209,50 @@ Judicabit orbem terrarum in justitia, \* et populos in æquitate.
 
 Pater noster, [secreto.]{.rubric} [Absolutio.]{.rubric} A vinculis. ℣. Jube, domne. [Benedictio.]{.rubric} Evangelica lectio.
 
-::: center
-[]{#festa-bmv-per-annum-iii-nocturno}Lectio sancti Evang. secundum Lucam.
+::: heading
+[]{#festa-bmv-per-annum-iii-nocturno}[Lectio sancti Evang. secundum Lucam.]{.source}
 
-[Lectio vii.]{.rubric} [Cap. 11. d.]{.rubric}
-
+[Lectio vii.]{.lesson} [Cap. 11. d.]{.citation}
 :::
 
-[I]{.lettrine}N illo tempore: Loquente Jesu ad turbas, extollens vocem quædam mulier de turba, dixit illi: Beatus venter, qui te portavit. Et reliqua.
+[I]{.lettrine}[n]{.smallcaps} illo tempore: Loquente Jesu ad turbas, extollens vocem quædam mulier de turba, dixit illi: Beatus venter, qui te portavit. Et reliqua.
 
-::: center
-Homilia venerabilis Bedæ Presbyteri.
+::: heading
+[Homilia venerabilis Bedæ Presbyteri.]{.source}
 
-[Lib. 4. cap. 49. in Luc. 11.]{.rubric}<!-- partly illegible in scan -->
-
+[Lib. 4. cap. 49. in Luc. 11.]{.citation} <!-- partly illegible in scan -->
 :::
 
-[M]{.lettrine}AGNÆ devotionis et fidei hæc mulier ostenditur, quæ Scribis et Pharisæis Dominum tentantibus, simul et blasphemantibus, tanta ejus incarnationem præ omnibus sinceritate cognoscit, tanta fiducia confitetur, ut et præsentium procerum calumniam, et futurorum confundat hæreticorum perfidiam. Nam sicut tunc Judæi, sancti Spiritus opera blasphemando, verum consubstantialemque Patri Dei Filium negabant: sic hæretici postea negando Mariam semper Virginem, sancti Spiritus operante virtute, nascituro cum humanis membris Unigenito Dei, carnis suæ materiam ministrasse, verum consubstantialemque Matri Filium hominis fateri non debere dixerunt.
+[M]{.lettrine}[agnæ]{.smallcaps} devotionis et fidei hæc mulier ostenditur, quæ Scribis et Pharisæis Dominum tentantibus, simul et blasphemantibus, tanta ejus incarnationem præ omnibus sinceritate cognoscit, tanta fiducia confitetur, ut et præsentium procerum calumniam, et futurorum confundat hæreticorum perfidiam. Nam sicut tunc Judæi, sancti Spiritus opera blasphemando, verum consubstantialemque Patri Dei Filium negabant: sic hæretici postea negando Mariam semper Virginem, sancti Spiritus operante virtute, nascituro cum humanis membris Unigenito Dei, carnis suæ materiam ministrasse, verum consubstantialemque Matri Filium hominis fateri non debere dixerunt.
 
 []{#festa-bmv-per-annum-r7}℟. Felix namque es sacra Virgo Maria, et omni laude dignissima; \* Quia ex te ortus est sol justitiæ, Christus Deus noster. \
 ℣. Ora pro populo, interveni pro clero, intercede pro devoto femineo sexu: sentiant omnes tuum juvamen, quicumque celebrant tuam sanctam Festivitatem. Quia.
 
 [Benedictio.]{.rubric} Cujus festum colimus, ipsa Virgo virginum.
 
-::: center
-[Lectio viii.]{.rubric}
-
+::: heading
+[Lectio viii.]{.lesson}
 :::
 
-[S]{.lettrine}ED si caro Verbi Dei secundum carnem nascentis a carne Virginis Matris pronuntiatur extranea, sine causa venter, qui eam portasset, ubera quæ lactassent beatificantur. Dicit autem Apostolus: Quia misit Deus Filium suum factum ex muliere, factum sub lege. Neque audiendi sunt, qui legendum putant: Natum ex muliere, factum sub lege: sed, Factum ex muliere: quia conceptus ex utero virginali, carnem non de nihilo, non aliunde, sed materna traxit ex carne: alioquin nec vere Filius hominis diceretur, qui originem non haberet ex homine. Et nos igitur his contra Eutychen dictis, extollamus vocem cum Ecclesia catholica, cujus hæc mulier typum gessit, extollamus et mentem de medio turbarum, dicamusque Salvatori: Beatus venter, qui te portavit, et ubera, quæ suxisti. Vere enim beata parens, quæ sicut quidam ait: Enixa est puerpera Regem, qui cœlum terramque tenet per sæcula.
+[S]{.lettrine}[ed]{.smallcaps} si caro Verbi Dei secundum carnem nascentis a carne Virginis Matris pronuntiatur extranea, sine causa venter, qui eam portasset, ubera quæ lactassent beatificantur. Dicit autem Apostolus: Quia misit Deus Filium suum factum ex muliere, factum sub lege. Neque audiendi sunt, qui legendum putant: Natum ex muliere, factum sub lege: sed, Factum ex muliere: quia conceptus ex utero virginali, carnem non de nihilo, non aliunde, sed materna traxit ex carne: alioquin nec vere Filius hominis diceretur, qui originem non haberet ex homine. Et nos igitur his contra Eutychen dictis, extollamus vocem cum Ecclesia catholica, cujus hæc mulier typum gessit, extollamus et mentem de medio turbarum, dicamusque Salvatori: Beatus venter, qui te portavit, et ubera, quæ suxisti. Vere enim beata parens, quæ sicut quidam ait: Enixa est puerpera Regem, qui cœlum terramque tenet per sæcula.
 
 []{#festa-bmv-per-annum-r8}℟. Beatam me dicent omnes generationes: quia fecit mihi Dominus magna, qui potens est, et sanctum nomen ejus.<!-- asterisk not printed --> \
 ℣. Et misericordia ejus a progenie in progenies timentibus eum. Quia. Gloria Patri. Quia.
 
 [Benedictio.]{.rubric} Ad societatem.
 
-::: center
-[]{#festa-bmv-per-annum-lectio-ix}[Lectio ix.]{.rubric}
-
+::: heading
+[]{#festa-bmv-per-annum-lectio-ix}[Lectio ix.]{.lesson}
 :::
 
-[Q]{.lettrine}UINIMMO beati, qui audiunt verbum Dei, et custodiunt. Pulchre Salvator attestationi mulieris annuit, non eam tantummodo, quæ Verbum Dei, <!-- pdf 1895 = p. cxxxiv -->[]{#pg-cxxxiv} corporaliter generare merúerat, sed et omnes, qui idem Verbum spiritaliter auditu fidei concipere, et boni operis custodia vel in suo vel in proximorum corde párere, et quasi álere studúerint, assevérans esse beatos: quia et eadem Dei Genitrix, et inde quidem beata, quia Verbi incarnandi ministra facta est temporalis: sed inde multo beatior, quia ejusdem semper amandi custos manebat æterna.
+[Q]{.lettrine}[uinimmo]{.smallcaps} beati, qui audiunt verbum Dei, et custodiunt. Pulchre Salvator attestationi mulieris annuit, non eam tantummodo, quæ Verbum Dei, <!-- pdf 1895 = p. cxxxiv -->[]{#pg-cxxxiv} corporaliter generare merúerat, sed et omnes, qui idem Verbum spiritaliter auditu fidei concipere, et boni operis custodia vel in suo vel in proximorum corde párere, et quasi álere studúerint, assevérans esse beatos: quia et eadem Dei Genitrix, et inde quidem beata, quia Verbi incarnandi ministra facta est temporalis: sed inde multo beatior, quia ejusdem semper amandi custos manebat æterna.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-### AD LAUDES, {#festa-bmv-per-annum-laudes}
+::: heading
+[AD LAUDES,]{#festa-bmv-per-annum-laudes .hour}
 
-::: center
-[et per Horas, Antiph.]{.rubric}
-
+[et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
 1. Dum esset Rex, \* in accubitu suo, nardus mea dedit odorem suavitatis. [Ps.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
@@ -8746,19 +8261,17 @@ Homilia venerabilis Bedæ Presbyteri.
 4. Jam hiems transiit, \* imber abiit, et recessit: surge, amica mea, et veni.
 5. Speciosa \* facta es, et suavis in deliciis tuis, sancta Dei Genitrix.
 
-::: center
-[]{#festa-bmv-per-annum-capitulum-laudes}[Capitulum.]{.rubric} [Eccli. 24. b.]{.rubric}
-
+::: heading
+[]{#festa-bmv-per-annum-capitulum-laudes}[Capitulum.]{.capitulum} [Eccli. 24. b.]{.citation}
 :::
 
-[A]{.lettrine}B initio, et ante sæcula creata sum, et usque ad futurum sæculum non desinam, et in habitatione sancta coram ipso ministravi.
+[A]{.lettrine}[b]{.smallcaps} initio, et ante sæcula creata sum, et usque ad futurum sæculum non desinam, et in habitatione sancta coram ipso ministravi.
 
-::: center
-[]{#hymnus-o-gloriosa-virginum}[Hymnus.]{.rubric}
-
+::: heading
+[]{#hymnus-o-gloriosa-virginum}[Hymnus.]{.hymn}
 :::
 
-[O]{.lettrine} GLORIOSA Virginum, \
+[O]{.lettrine} [gloriosa]{.smallcaps} Virginum, \
 Sublimis inter sidera: \
 Qui te creavit, parvulum \
 Lactente nutris ubere.
@@ -8782,25 +8295,22 @@ Amen.
 ℣. Diffusa est gratia in labiis tuis. \
 ℟. Propterea benedixit te Deus in æternum.
 
-::: center
-[]{#festa-bmv-per-annum-ad-benedictus}[Ad Benedictus, Antiph.]{.rubric}
-
+::: heading
+[]{#festa-bmv-per-annum-ad-benedictus}[Ad Benedictus, Antiph.]{.antiphon}
 :::
 
 Beata es, Maria, quæ credidisti: perficientur in te, quæ dicta sunt tibi a Domino, alleluja.
 
-::: center
-[]{#festa-bmv-per-annum-oratio-laudes}[Oratio.]{.rubric}
-
+::: heading
+[]{#festa-bmv-per-annum-oratio-laudes}[Oratio.]{.oration}
 :::
 
-[C]{.lettrine}ONCEDE nos famulos tuos, quæsumus Domine Deus, perpetua mentis et corporis sanitate gaudere: et gloriosa beatæ Mariæ semper Virginis intercessione, a præsenti liberari tristitia, et æterna perfrui lætitia. Per Dominum.
+[C]{.lettrine}[oncede]{.smallcaps} nos famulos tuos, quæsumus Domine Deus, perpetua mentis et corporis sanitate gaudere: et gloriosa beatæ Mariæ semper Virginis intercessione, a præsenti liberari tristitia, et æterna perfrui lætitia. Per Dominum.
 
 [Ad Primam, in]{.rubric} ℟. [br. dicitur]{.rubric} ℣. Qui natus es de Maria Virgine, [etiam in Festis infra Oct. B. M. V.]{.rubric}
 
-::: center
-[]{#festa-bmv-per-annum-ad-tertiam}[Ad Tertiam, Antiph.]{.rubric}
-
+::: heading
+[]{#festa-bmv-per-annum-ad-tertiam}[Ad Tertiam]{.hour}, [Antiph.]{.antiphon}
 :::
 
 Læva ejus.
@@ -8815,21 +8325,19 @@ Læva ejus.
 ℣. Adjuvabit eam Deus vultu suo, alleluja. \
 ℟. Deus in medio ejus, non commovebitur, alleluja.
 
-::: center
-[]{#festa-bmv-per-annum-ad-sextam}[Ad Sextam, Antiph.]{.rubric}
-
+::: heading
+[]{#festa-bmv-per-annum-ad-sextam}[Ad Sextam]{.hour}, [Antiph.]{.antiphon}
 :::
 
 Nigra sum.
 
 <!-- pdf 1896 = p. cxxxv -->
 
-::: center
-[]{#pg-cxxxv}[Capitulum.]{.rubric} [Eccli. 24. b.]{.rubric}
-
+::: heading
+[]{#pg-cxxxv}[Capitulum.]{.capitulum} [Eccli. 24. b.]{.citation}
 :::
 
-[E]{.lettrine}T sic in Sion firmata sum, et in civitate sanctificata similiter requievi, et in Jerusalem potestas mea. Et radicavi in populo honorificato, et in parte Dei mei hæreditas illius, et in plenitudine sanctorum detentio mea.
+[E]{.lettrine}[t]{.smallcaps} sic in Sion firmata sum, et in civitate sanctificata similiter requievi, et in Jerusalem potestas mea. Et radicavi in populo honorificato, et in parte Dei mei hæreditas illius, et in plenitudine sanctorum detentio mea.
 
 ℟. [br.]{.rubric} Adjuvabit eam \* Deus vultu suo. Adjuvabit. ℣. Deus in medio ejus, non commovebitur. Deus. Gloria Patri. Adjuvabit.
 
@@ -8841,19 +8349,17 @@ Nigra sum.
 ℣. Elegit eam Deus et præelegit eam, alleluja. \
 ℟. In tabernaculo suo habitare facit eam, alleluja.
 
-::: center
-[]{#festa-bmv-per-annum-ad-nonam}[Ad Nonam, Antiph.]{.rubric}
-
+::: heading
+[]{#festa-bmv-per-annum-ad-nonam}[Ad Nonam]{.hour}, [Antiph.]{.antiphon}
 :::
 
 Speciosa.
 
-::: center
-[Capitulum.]{.rubric} [Eccli. 24. b.]{.rubric}
-
+::: heading
+[Capitulum.]{.capitulum} [Eccli. 24. b.]{.citation}
 :::
 
-[I]{.lettrine}N plateis sicut cinnamomum, et balsamum aromatizans odorem dedi: quasi myrrha electa dedi suavitatem odoris.
+[I]{.lettrine}[n]{.smallcaps} plateis sicut cinnamomum, et balsamum aromatizans odorem dedi: quasi myrrha electa dedi suavitatem odoris.
 
 ℟. [br.]{.rubric} Elegit eam Deus, \* Et præelegit eam. Elegit. ℣. In tabernaculo suo habitare facit eam. Et. Gloria Patri. Elegit.
 
@@ -8870,9 +8376,8 @@ Speciosa.
 ℣. Dignare me laudare te, Virgo sacrata. \
 ℟. Da mihi virtutem contra hostes tuos.
 
-::: center
-[]{#festa-bmv-per-annum-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.rubric}
-
+::: heading
+[]{#festa-bmv-per-annum-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.antiphon}
 :::
 
 Beatam me dicent omnes generationes, quia ancillam humilem respexit Deus.

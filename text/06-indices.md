@@ -3,11 +3,16 @@
 [← 05-officia-et-preces.md](05-officia-et-preces.md) | [Contents](README.md) | [07-supplementum.md →](07-supplementum.md)
 
 <!-- pdf 1942 = p. clxxxi -->
-# []{#index}[]{#index-psalmorum-canticorum-hymnorum}INDEX psalmorum, canticorum et hymnorum {#pg-clxxxi}
+
+::: heading
+[]{#index-psalmorum-canticorum-hymnorum}[]{#pg-clxxxi}[INDEX psalmorum, canticorum et hymnorum]{#index .part}
+:::
 
 * * *
 
-## Psalmi {#index-psalmi}
+::: heading
+[Psalmi]{#index-psalmi .psalm}
+:::
 
 - 119 Ad Dominum cum tribularer . . . pag. [109](01-psalterium.md#psalmus-119)
 - 27 Ad te, Domine, clamabo . . . [41](01-psalterium.md#psalmus-27)
@@ -179,93 +184,83 @@
 - 76 Voce mea... et intendit. . . . [75](01-psalterium.md#psalmus-76)
 - 141 Voce mea... deprecatus sum. . . . [118](01-psalterium.md#psalmus-141)
 
-## Cantica {#index-cantica}
+::: heading
+[Cantica]{#index-cantica .title}
 
-::: center
-Canticum Moysi.
-
+[Canticum Moysi.]{.canticle}
 :::
 
 - Audite cœli quæ loquor. . . . [103](01-psalterium.md#canticum-audite-caeli)
 
-::: center
-Canticum Trium Puerorum.
-
+::: heading
+[Canticum Trium Puerorum.]{.canticle}
 :::
 
 - Benedicite omnia opera Domini. . . . [17](01-psalterium.md#canticum-benedicite)
 
-::: center
-Canticum Zachariæ.
-
+::: heading
+[Canticum Zachariæ.]{.canticle}
 :::
 
 - Benedictus Dominus Deus Israel. . . . [20](01-psalterium.md#canticum-benedictus)
 
-::: center
-Canticum Moysi.
-
+::: heading
+[Canticum Moysi.]{.canticle}
 :::
 
 - Cantemus Domino. . . . [81](01-psalterium.md#canticum-cantemus-domino)
 
-::: center
-Canticum Isaiæ.
-
+::: heading
+[Canticum Isaiæ.]{.canticle}
 :::
 
 - Confitebor tibi, Domine . . . [50](01-psalterium.md#canticum-confitebor-tibi)
 
-::: center
-Canticum Habacuc.
-
+::: heading
+[Canticum Habacuc.]{.canticle}
 :::
 
 - Domine, audivi auditionem. . . . [90](01-psalterium.md#canticum-domine-audivi)
 
-::: center
-Canticum Ezechiæ.
-
+::: heading
+[Canticum Ezechiæ.]{.canticle}
 :::
 
 - Ego dixi: In dimidio dierum meorum . . . [60](01-psalterium.md#canticum-ego-dixi)
 
-::: center
-Canticum Annæ.
-
+::: heading
+[Canticum Annæ.]{.canticle}
 :::
 
 - Exultavit cor meum . . . [69](01-psalterium.md#canticum-exultavit-cor-meum)
 
-::: center
-Canticum B. Mariæ Virg.
-
+::: heading
+[Canticum B. Mariæ Virg.]{.canticle}
 :::
 
 - Magnificat anima mea Dominum. . . . [108](01-psalterium.md#canticum-magnificat)
 
-::: center
-Canticum Simeonis.
-
+::: heading
+[Canticum Simeonis.]{.canticle}
 :::
 
 - Nunc dimittis servum tuum, Domine . . . [126](01-psalterium.md#canticum-nunc-dimittis)
 
-::: center
-Symbolum S. Athanasii.
-
+::: heading
+[Symbolum S. Athanasii.]{.title}
 :::
 
 - Quicumque vult salvus esse . . . [23](01-psalterium.md#symbolum-athanasii)
 
-::: center
-Hymnus SS. Ambrosii et Augustini.
-
+::: heading
+[Hymnus SS. Ambrosii et Augustini.]{.hymn}
 :::
 
 - Te Deum laudamus . . . [15](01-psalterium.md#te-deum)
 
-## Hymni {#index-hymni}
+::: heading
+[Hymni]{#index-hymni .title}
+:::
 
 - Ad regias Agni dapes . . . [503](02-proprium-de-tempore.md#hymnus-ad-regias-agni-dapes)
 - Æterna Christi munera. . . . [iv](04-commune-sanctorum.md#hymnus-aeterna-christi-munera)
@@ -499,7 +494,10 @@ Hymnus SS. Ambrosii et Augustini.
 - Voce lætanti, modulis canoris. . . . [1309](03-proprium-sanctorum.md#hymnus-voce-laetanti-modulis-canoris)
 
 <!-- pdf 1946 = p. clxxxv -->
-# []{#index-alphabeticus}INDEX ALPHABETICUS sanctorum qui in hoc Breviario continentur {#pg-clxxxv}
+
+::: heading
+[]{#pg-clxxxv}[INDEX ALPHABETICUS sanctorum qui in hoc Breviario continentur]{#index-alphabeticus .part}
+:::
 
 * * *
 

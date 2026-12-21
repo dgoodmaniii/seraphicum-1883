@@ -7,57 +7,60 @@
 <!-- pdf 1954 = supplement p. i -->
 
 <!-- The following leaves are a separately paginated supplement bound in at the end of the volume. -->
-# []{#supplementum}[Supplementum] {#pg-suppl-i}
 
-## DIE IX. FEBRUARII. {#supplementum-b-aegidii-mariae-a-s-josepho}
+::: heading
+[]{#pg-suppl-i}[[Supplementum]]{#supplementum .part}
 
-::: center
-[In Festo]{.rubric}
+[DIE IX. FEBRUARII.]{#supplementum-b-aegidii-mariae-a-s-josepho .date}
 
-[B. ÆGIDII MARIAE A S. JOSEPHO,]{.rubric}
+[In Festo]{.feast}
 
-[Conf. I. Ordinis.]{.rubric}
+[B. ÆGIDII MARIAE A S. JOSEPHO,]{.feast}
 
-[Duplex minus.]{.rubric}
+[Conf. I. Ordinis.]{.feast}
 
-[Omnia]{.rubric} [[de Communi Conf. non Pont.]{.rubric}](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [praeter sequentia.]{.rubric}
-
-[]{#supplementum-b-aegidii-mariae-oratio}[Oratio.]{.rubric}
-
+[Duplex minus.]{.rank}
 :::
 
-[D]{.lettrine}EUS, qui cum simplicibus loqueris et humilibus gratiam praebes: da nobis, quaesumus, suffragantibus meritis et exemplis beati Ægidii Mariae Confessoris tui; ut abjicientes omnem malitiam, tibi in simplicitate cordis et humilitate placeamus. Per Dominum.
+::: center
+[Omnia]{.rubric} [[de Communi Conf. non Pont.]{.rubric}](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [praeter sequentia.]{.rubric}
+:::
+
+::: heading
+[]{#supplementum-b-aegidii-mariae-oratio}[Oratio.]{.oration}
+:::
+
+[D]{.lettrine}[eus]{.smallcaps}, qui cum simplicibus loqueris et humilibus gratiam praebes: da nobis, quaesumus, suffragantibus meritis et exemplis beati Ægidii Mariae Confessoris tui; ut abjicientes omnem malitiam, tibi in simplicitate cordis et humilitate placeamus. Per Dominum.
 
 ::: center
 [Lectiones i. Noct. de Scriptura occurrente.]{.rubric}
 
 [In Quadrag.]{.rubric} [Beatus vir, [de Com. ii. loco.]{.rubric}](04-commune-sanctorum.md#commune-confessoris-non-pontificis-i-nocturno-ii)
-
-[IN SECUNDO NOCTURNO.]{.rubric}
-
-[Lectio iv.]{.rubric}
-
 :::
 
-[Æ]{.lettrine}GIDIUS Maria a sancto Josepho, parvo sub lari Tarenti natus, jam a teneris annis peculiarem portendere visus est sanctitatem. A solatiis alienus, quibus proclivis est puerilis aetas, alte servabat in corde quae de timore Domini et de sanctis praeceptis ejus audierat, ac brevi in eo fides, quae per dilectionem operatur, suos edidit fructus. Parentum obsequio, non suopte ingenio se dirigens, addiscendae arti fuit assiduus, cui jussu patris se dederat; et quidquid temporis a labore supererat, orando impendebat. Ita coaequales, qui eum noverant simplicem et innocentem, ad sui imitationem pertraxit. Mane adesse Sacro, vesperi sanctissimam Eucharistiam adorare consuevit, quam etiam devote comitari, cum ad infirmos deferebatur, in deliciis habuit. Sodalitio adscriptus, cui a Rosario beatae Virginis nomen erat, admirationem confratrum in se convertit, qui ab eo praeclara ducebant exempla virtutum.
+::: heading
+[IN SECUNDO NOCTURNO.]{.nocturn}
+
+[Lectio iv.]{.lesson}
+:::
+
+[Æ]{.lettrine}[gidius]{.smallcaps} Maria a sancto Josepho, parvo sub lari Tarenti natus, jam a teneris annis peculiarem portendere visus est sanctitatem. A solatiis alienus, quibus proclivis est puerilis aetas, alte servabat in corde quae de timore Domini et de sanctis praeceptis ejus audierat, ac brevi in eo fides, quae per dilectionem operatur, suos edidit fructus. Parentum obsequio, non suopte ingenio se dirigens, addiscendae arti fuit assiduus, cui jussu patris se dederat; et quidquid temporis a labore supererat, orando impendebat. Ita coaequales, qui eum noverant simplicem et innocentem, ad sui imitationem pertraxit. Mane adesse Sacro, vesperi sanctissimam Eucharistiam adorare consuevit, quam etiam devote comitari, cum ad infirmos deferebatur, in deliciis habuit. Sodalitio adscriptus, cui a Rosario beatae Virginis nomen erat, admirationem confratrum in se convertit, qui ab eo praeclara ducebant exempla virtutum.
 
 ℟. [Honestum.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-r4)
 
-::: center
-[Lectio v.]{.rubric}
-
+::: heading
+[Lectio v.]{.lesson}
 :::
 
-[A]{.lettrine}DHUC adolescens, amisso patre, commendatam sibi curam matris et trium fratrum natu minorum suscepit, idque tanto cum affectu et ingeminatis laboribus egit, ut familiae necessaria vitae suppeditaret, imo alendis ceteris pauperibus partem quotidiani panis sibi detraheret. Verum post aliquot annos ab hujusmodi onere exemptus, enixius instituit precationibus, quo a Deo dignosceret, cuinam potissimum perfectionis vitae generi se dedicaret. Intellecta divina voluntate per visum in somnis sancti Petri de Alcantara et sancti Paschalis Baylon, Seraphicum Ordinem in Alcantarensi Galatones Conventu Provinciae Lyciensis inter fratres laicos amplexus est, ubi sanctissime tyrocinium posuit et vota solemnia vigesimo quinto suae aetatis anno nuncupavit.
+[A]{.lettrine}[dhuc]{.smallcaps} adolescens, amisso patre, commendatam sibi curam matris et trium fratrum natu minorum suscepit, idque tanto cum affectu et ingeminatis laboribus egit, ut familiae necessaria vitae suppeditaret, imo alendis ceteris pauperibus partem quotidiani panis sibi detraheret. Verum post aliquot annos ab hujusmodi onere exemptus, enixius instituit precationibus, quo a Deo dignosceret, cuinam potissimum perfectionis vitae generi se dedicaret. Intellecta divina voluntate per visum in somnis sancti Petri de Alcantara et sancti Paschalis Baylon, Seraphicum Ordinem in Alcantarensi Galatones Conventu Provinciae Lyciensis inter fratres laicos amplexus est, ubi sanctissime tyrocinium posuit et vota solemnia vigesimo quinto suae aetatis anno nuncupavit.
 
 ℟. [Amavit eum.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-r5)
 
-::: center
-[Lectio vi.]{.rubric}
-
+::: heading
+[Lectio vi.]{.lesson}
 :::
 
-[T]{.lettrine}RANSMISSUS non sine divino consilio ad Neapolitanum Coenobium sancti Paschalis, perrexit alacriter vias Domini ambulare; et in simplicitate morum, cordis munditia, sui abnegatione, orationis ac poenitentiae studio, ac benefica et miti charitate eam charismatum copiam et vim supra naturam adeptus est, ut passim Thaumaturgi nomine condecorari meruerit. Et quoniam in ea incidit tempora vehementer catholicae fidei aerumnosa ob rerum publicarum subversionem et defectionem multorum, ideo hunc <!-- pdf 1955 = supplement p. ii -->[]{#pg-suppl-ii} famulum suum mundo contemptibilem elegit Deus, ut in amplissima Neapolitana civitate bonos in sancta religione confirmaret, mundi sapientes confunderet et desideria iniquitatis frustraretur. Huic fidelissimo servo suo insuper Deus diuturnitatem addidit vitae ac mortem pretiosissimam, quae contigit die septima Februarii anni millesimi octingentesimi duodecimi, ingentem sanctitatis famam et sepulcrum miraculis gloriosum. Quibus comprobatis, Leo decimus tertius Pontifex Maximus, anno quinquagesimo sui Sacerdotii, inter Beatos coelites cum Christo regnantes eum solemniter accensuit.
+[T]{.lettrine}[ransmissus]{.smallcaps} non sine divino consilio ad Neapolitanum Coenobium sancti Paschalis, perrexit alacriter vias Domini ambulare; et in simplicitate morum, cordis munditia, sui abnegatione, orationis ac poenitentiae studio, ac benefica et miti charitate eam charismatum copiam et vim supra naturam adeptus est, ut passim Thaumaturgi nomine condecorari meruerit. Et quoniam in ea incidit tempora vehementer catholicae fidei aerumnosa ob rerum publicarum subversionem et defectionem multorum, ideo hunc <!-- pdf 1955 = supplement p. ii -->[]{#pg-suppl-ii} famulum suum mundo contemptibilem elegit Deus, ut in amplissima Neapolitana civitate bonos in sancta religione confirmaret, mundi sapientes confunderet et desideria iniquitatis frustraretur. Huic fidelissimo servo suo insuper Deus diuturnitatem addidit vitae ac mortem pretiosissimam, quae contigit die septima Februarii anni millesimi octingentesimi duodecimi, ingentem sanctitatis famam et sepulcrum miraculis gloriosum. Quibus comprobatis, Leo decimus tertius Pontifex Maximus, anno quinquagesimo sui Sacerdotii, inter Beatos coelites cum Christo regnantes eum solemniter accensuit.
 
 ℟. [Iste homo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-r6)
 
@@ -67,100 +70,99 @@
 
 ::: center
 Ad Claras Aquas, ex Typ. Collegii S. Bonaventurae. — 1888.
-
 :::
 
 <!-- pdf 1956 = second supplement p. 1 -->
-## []{#supplementum-b-joannis-forest}DIE XXII. MAJI. {#pg-suppl-b-1}
+
+::: heading
+[]{#pg-suppl-b-1}[DIE XXII. MAJI.]{#supplementum-b-joannis-forest .date}
+
+[In Festo]{.feast}
+
+[BEATI JOANNIS FOREST]{.feast}
+
+[MARTYRIS.]{.feast}
+
+[Duplex majus.]{.rank}
+:::
 
 ::: center
-[In Festo]{.rubric}
-
-[BEATI JOANNIS FOREST]{.rubric}
-
-[MARTYRIS.]{.rubric}
-
-[Duplex majus.]{.rubric}
-
 [Omnia]{.rubric} [[de Communi unius Mart.]{.rubric}](04-commune-sanctorum.md#commune-unius-martyris) [pro qualitate temporis praeter sequentia.]{.rubric}
-
-[]{#supplementum-b-joannis-forest-oratio}[Oratio.]{.rubric}
-
 :::
 
-[D]{.lettrine}OMINE Jesu Christe, qui beatum Joannem Martyrem tuum catholicae Fidei ac Romani Pontificis primatus invictum assertorem elegisti: tribue quaesumus; ut, ipso intercedente, cuncti populi, qui te verum Deum confitentur, ad verae fidei redeant unitatem. Qui vivis.
+::: heading
+[]{#supplementum-b-joannis-forest-oratio}[Oratio.]{.oration}
+:::
+
+[D]{.lettrine}[omine]{.smallcaps} Jesu Christe, qui beatum Joannem Martyrem tuum catholicae Fidei ac Romani Pontificis primatus invictum assertorem elegisti: tribue quaesumus; ut, ipso intercedente, cuncti populi, qui te verum Deum confitentur, ad verae fidei redeant unitatem. Qui vivis.
+
+::: heading
+[IN PRIMO NOCTURNO.]{.nocturn}
+:::
 
 ::: center
-[IN PRIMO NOCTURNO.]{.rubric}
-
 [Fratres: Debitores, [de Comm. plur. Mm. j. loco.]{.rubric}](04-commune-sanctorum.md#commune-plurimorum-martyrum-i-nocturno)
-
-[IN SECUNDO NOCTURNO.]{.rubric}
-
-[Lectio IV.]{.rubric}
-
 :::
 
-[I]{.lettrine}NTER Christi Athletas, qui pro Romani Pontificis primatu anno millesimo quingentesimo trigesimo octavo in Anglia contra invectum schisma pugnarunt, insignem sane locum obtinet beatus Joannes Forest, Ordinis sancti Francisci de Observantia, non solum propter praeclaras virtutes, quibus enituit, verum maxime quod singulari probatus cruciatu, singulari constantia certaverit. Sacrae theologiae doctor in Oxfordiensi universitate renunciatus, vitae integritate ac multiplici doctrina dignus est habitus, qui Minister provincialis eligeretur ac reginae Catharinae, Henrici octavi legitimae uxori, ad secreta confessionum adhiberetur. Contra schisma a rege inchoatum, et ad propugnandam Summi Pontificis Christi in terris vicem gerentis auctoritatem strenue laboravit, docuit, praedicavit et scripsit.
+::: heading
+[IN SECUNDO NOCTURNO.]{.nocturn}
 
-::: center
-[Lectio V.]{.rubric}
-
+[Lectio IV.]{.lesson}
 :::
 
-[I]{.lettrine}DEO, jubente rege, captus, per integrum fere quinquennium in duro carcere detentus est. Morte damnatus, novo supplicii genere plexus fuit. Duae etenim Londini in Agrofabro, vulgo Smithfield, furcae erectae sunt; pulpita ad spectandum extructa, et loca adsignata regis administris ac regni proceribus. Huc dum perductus fuisset venerabilis Pater suppliciique imminentis instrumenta omnia conspexisset, magno et erecto animo altaque voce exclamavit: Nec ignis, neque fasciculus, neque patibulum separabit me a te, Domine. Adstante ingenti <!-- pdf 1957 = second supplement p. 2 -->[]{#pg-suppl-b-2} populi concursu, Christi Martyr duabus ad axillas colligatur catenis, et in furcas suffertur. Ignis deinde supponitur tenuis, qui lente corpus torreat; atque ne caro tantum, sed et animus patientis crucietur, ligneae cuidam Christi imagini, quae religione summa in Wallia colebatur, idem ignis subjicitur, ac jocosis insuper carminibus patibulo affixis Dei servus irridetur. Interim Vigorniensis Episcopus e suggestu Joannem callidis artibus hortatur et impellit ad jusjurandum regi praestandum. Invictus Martyr clara voce respondit se nunquam a fide discessurum, licet Angelus e coelo descendens novam se doctrinam doceret, vel corpus in partes membratim discerperetur.
+[I]{.lettrine}[nter]{.smallcaps} Christi Athletas, qui pro Romani Pontificis primatu anno millesimo quingentesimo trigesimo octavo in Anglia contra invectum schisma pugnarunt, insignem sane locum obtinet beatus Joannes Forest, Ordinis sancti Francisci de Observantia, non solum propter praeclaras virtutes, quibus enituit, verum maxime quod singulari probatus cruciatu, singulari constantia certaverit. Sacrae theologiae doctor in Oxfordiensi universitate renunciatus, vitae integritate ac multiplici doctrina dignus est habitus, qui Minister provincialis eligeretur ac reginae Catharinae, Henrici octavi legitimae uxori, ad secreta confessionum adhiberetur. Contra schisma a rege inchoatum, et ad propugnandam Summi Pontificis Christi in terris vicem gerentis auctoritatem strenue laboravit, docuit, praedicavit et scripsit.
 
-::: center
-[Lectio VI.]{.rubric}
-
+::: heading
+[Lectio V.]{.lesson}
 :::
 
-[L]{.lettrine}ENTUS ignis, qui corpus debilitabat, animo vim ac virtutem addebat. Dum enim supplicii diuturna crudelitate vexaretur, frequenter haec verba proferre audiebatur: In umbra alarum tuarum sperabo, donec transeat iniquitas. Tandem psalmo: In te, Domine, speravi, summa devotione recitato, ad hunc versum: In manus tuas, Domine, commendo spiritum meum, Christi Martyr ad coelum evolavit, die vigesima secunda Maji. Praeclaro huic Franciscano sicut et aliis pluribus Anglis Martyribus, qui eodem fere tempore, ab anno scilicet millesimo quingentesimo trigesimo quinto ad octogesimum tertium, pro Fide catholica sanguinem fuderunt, peculiaris veneratio mox exhiberi coepit, auctore in primis Gregorio decimo tertio Romano Pontifice, ejusque successoribus videntibus atque probantibus. Quem cultum, a Sacra Rituum Congregatione recognitum, Leo decimus tertius Pontifex Maximus confirmavit ac ratum habuit.
+[I]{.lettrine}[deo]{.smallcaps}, jubente rege, captus, per integrum fere quinquennium in duro carcere detentus est. Morte damnatus, novo supplicii genere plexus fuit. Duae etenim Londini in Agrofabro, vulgo Smithfield, furcae erectae sunt; pulpita ad spectandum extructa, et loca adsignata regis administris ac regni proceribus. Huc dum perductus fuisset venerabilis Pater suppliciique imminentis instrumenta omnia conspexisset, magno et erecto animo altaque voce exclamavit: Nec ignis, neque fasciculus, neque patibulum separabit me a te, Domine. Adstante ingenti <!-- pdf 1957 = second supplement p. 2 -->[]{#pg-suppl-b-2} populi concursu, Christi Martyr duabus ad axillas colligatur catenis, et in furcas suffertur. Ignis deinde supponitur tenuis, qui lente corpus torreat; atque ne caro tantum, sed et animus patientis crucietur, ligneae cuidam Christi imagini, quae religione summa in Wallia colebatur, idem ignis subjicitur, ac jocosis insuper carminibus patibulo affixis Dei servus irridetur. Interim Vigorniensis Episcopus e suggestu Joannem callidis artibus hortatur et impellit ad jusjurandum regi praestandum. Invictus Martyr clara voce respondit se nunquam a fide discessurum, licet Angelus e coelo descendens novam se doctrinam doceret, vel corpus in partes membratim discerperetur.
 
-::: center
-[IN TERTIO NOCTURNO.]{.rubric}
-
-Lectio sancti Evangelii secundum Matthaeum
-
-[Lectio VII.]{.rubric} [c. 5.]{.rubric}
-
+::: heading
+[Lectio VI.]{.lesson}
 :::
 
-[I]{.lettrine}N illo tempore: Dixit Jesus discipulis suis: Beati qui persecutionem patiuntur propter justitiam, quoniam ipsorum est regnum coelorum. Et reliqua.
+[L]{.lettrine}[entus]{.smallcaps} ignis, qui corpus debilitabat, animo vim ac virtutem addebat. Dum enim supplicii diuturna crudelitate vexaretur, frequenter haec verba proferre audiebatur: In umbra alarum tuarum sperabo, donec transeat iniquitas. Tandem psalmo: In te, Domine, speravi, summa devotione recitato, ad hunc versum: In manus tuas, Domine, commendo spiritum meum, Christi Martyr ad coelum evolavit, die vigesima secunda Maji. Praeclaro huic Franciscano sicut et aliis pluribus Anglis Martyribus, qui eodem fere tempore, ab anno scilicet millesimo quingentesimo trigesimo quinto ad octogesimum tertium, pro Fide catholica sanguinem fuderunt, peculiaris veneratio mox exhiberi coepit, auctore in primis Gregorio decimo tertio Romano Pontifice, ejusque successoribus videntibus atque probantibus. Quem cultum, a Sacra Rituum Congregatione recognitum, Leo decimus tertius Pontifex Maximus confirmavit ac ratum habuit.
 
-::: center
-Homilia sancti Bernardini Senensis.
+::: heading
+[IN TERTIO NOCTURNO.]{.nocturn}
 
-[(Ex serm. de octava Beatitudine).]{.rubric}
+[Lectio sancti Evangelii secundum Matthaeum]{.source}
 
+[Lectio VII.]{.lesson} [c. 5.]{.citation}
 :::
 
-[T]{.lettrine}RIA sunt quae Martyrem <!-- pdf 1958 = second supplement p. 3 -->[]{#pg-suppl-b-3} efficiunt: poena, causa et perseverantia; seu supplicium, motivum et praemium. Primum est poena seu supplicium, et de hoc dicit: Beati qui persecutionem patiuntur. Triplicem enim persecutionem justus quilibet pati potest: primam in substantia, secundam in fama, tertiam in persona. Et de talibus ad Hebraeos Apostolus ait: Alii ludibria et verbera experti sunt, insuper et vincula et carceres; lapidati sunt, secti sunt, tentati sunt, in occisione gladii mortui sunt. Circuierunt in melotis et in pellibus caprinis, egentes, angustiati, afflicti: quibus dignus non erat mundus.
+[I]{.lettrine}[n]{.smallcaps} illo tempore: Dixit Jesus discipulis suis: Beati qui persecutionem patiuntur propter justitiam, quoniam ipsorum est regnum coelorum. Et reliqua.
 
-::: center
-[Lectio VIII.]{.rubric}
+::: heading
+[Homilia sancti Bernardini Senensis.]{.source}
 
+[(Ex serm. de octava Beatitudine).]{.citation}
 :::
 
-[S]{.lettrine}ECUNDUM quidem, quod Martyrem facit, est causa seu motivum, et de hoc Dominus subdit: propter justitiam. Non enim tantum dixit: qui patiuntur; sed addidit: propter justitiam. Triplex est justitia, propter quam patitur justus: prima est justitia fidelitatis, secunda est justitia moralitatis, tertia est justitia caritatis. Ex eo quidem patientia opus dicitur habere perfectum, quia per ipsum Dei et proximi dilectio vera examinatur; et an, et quanta insit, cognoscitur manifeste. Quanta charitate Christo jungamur, monstrat patientia in adversis, ne sejungamur. Proinde Apostolus ad Romanos ait: Certus sum namque, quod nec mors, neque vita, neque Angeli, neque Principatus, neque Virtutes, neque instantia, neque futura, neque fortitudo, neque altitudo, neque profundum, neque creatura alia poterit nos separare a charitate Dei, quae est in Christo Jesu Dño nostro.
+[T]{.lettrine}[ria]{.smallcaps} sunt quae Martyrem <!-- pdf 1958 = second supplement p. 3 -->[]{#pg-suppl-b-3} efficiunt: poena, causa et perseverantia; seu supplicium, motivum et praemium. Primum est poena seu supplicium, et de hoc dicit: Beati qui persecutionem patiuntur. Triplicem enim persecutionem justus quilibet pati potest: primam in substantia, secundam in fama, tertiam in persona. Et de talibus ad Hebraeos Apostolus ait: Alii ludibria et verbera experti sunt, insuper et vincula et carceres; lapidati sunt, secti sunt, tentati sunt, in occisione gladii mortui sunt. Circuierunt in melotis et in pellibus caprinis, egentes, angustiati, afflicti: quibus dignus non erat mundus.
 
-::: center
-[Lectio IX.]{.rubric}
-
-[Pro B. Humiliana de Cerchis, Vid. III. Ordinis.]{.rubric}
-
+::: heading
+[Lectio VIII.]{.lesson}
 :::
 
-[H]{.lettrine}UMILIANA ex vetustissima Cerchiorum familia Florentiae nata, ab ineunte aetate se totam Deo mancipavit. Cum sexdecim esset annorum, parentum voluntati obtemperans nupsit ejusdem patriae civi, a quo annos quinque durius habita, insignia per id tempus virtutum exempla dedit. Conjuge vita functo, vetustam despectamque turrim elegit, in qua reliquum vitae suae tempus transigeret: atque ut arctius coelesti Sponso jungeretur, a Fratribus Minoribus habitum Tertii <!-- pdf 1959 = second supplement p. 4 -->[]{#pg-suppl-b-4} Ordinis omnium prima Florentiae obtinuit. Patientia fuit admirabilis, misericordia quoque in pauperes singularis; tanto in Deum fervebat amore, ut ob ejus gloriam sanguinem fundere vehementer optaret. Quam frequentissime in extasim rapiebatur. Deiparam Virginem Coelitesque impense coluit. Dono lacrymarum et prophetico spiritu insignita, miraculis etiam claruit. Jejuniis denique, vigiliis ac lethali morbo confecta, anno millesimo ducentesimo quadragesimo sexto, aetatis suae septimo supra vigesimum, animam Deo reddidit; ejusque corpus Florentiae honorifice sepultum non intermissa Fidelium veneratione, approbante Innocentio duodecimo, ad haec usque tempora colitur.
+[S]{.lettrine}[ecundum]{.smallcaps} quidem, quod Martyrem facit, est causa seu motivum, et de hoc Dominus subdit: propter justitiam. Non enim tantum dixit: qui patiuntur; sed addidit: propter justitiam. Triplex est justitia, propter quam patitur justus: prima est justitia fidelitatis, secunda est justitia moralitatis, tertia est justitia caritatis. Ex eo quidem patientia opus dicitur habere perfectum, quia per ipsum Dei et proximi dilectio vera examinatur; et an, et quanta insit, cognoscitur manifeste. Quanta charitate Christo jungamur, monstrat patientia in adversis, ne sejungamur. Proinde Apostolus ad Romanos ait: Certus sum namque, quod nec mors, neque vita, neque Angeli, neque Principatus, neque Virtutes, neque instantia, neque futura, neque fortitudo, neque altitudo, neque profundum, neque creatura alia poterit nos separare a charitate Dei, quae est in Christo Jesu Dño nostro.
 
-::: center
-[Si Festum B. Joannis transferatur in diem non habentem nonam lectionem, erit sequens]{.rubric}
+::: heading
+[Lectio IX.]{.lesson}
 
-[Lectio IX.]{.rubric}
-
+[Pro B. Humiliana de Cerchis, Vid. III. Ordinis.]{.variant}
 :::
 
-[T]{.lettrine}ERTIUM vero quod Martyrem facit, est perseverantia, seu praemium, aut perseverantiae praemium. Propterea Dominus subdit: Quoniam ipsorum est regnum coelorum. Possessorie quidem promittitur primae et ultimae beatitudini regnum coelorum: primo propter affectionem, secundo propter afflictionem, tertio propter comprehensionem. Primo propter affectionem: nam, sicut per paupertatem, per viam abdicationis omnium mundanorum, exit homo quasi de hoc mundo, ut se statuat in altiori saeculo, seu regno; sic per sufferentiam martyrii exit homo mentaliter et corporaliter de hoc mundo, ac de sua corporali vita, ut vadat ad altius saeculum, seu regnum. Quod nobis per sanctissimam passionem suam et crucem largiri dignetur exemplar omnis patientiae, Dominus Jesus Christus: cui cum Patre et Spiritu sancto est benedictio et claritas, et sapientia, et gratiarum actio, honor, virtus et fortitudo in saecula saeculorum. Amen.
+[H]{.lettrine}[umiliana]{.smallcaps} ex vetustissima Cerchiorum familia Florentiae nata, ab ineunte aetate se totam Deo mancipavit. Cum sexdecim esset annorum, parentum voluntati obtemperans nupsit ejusdem patriae civi, a quo annos quinque durius habita, insignia per id tempus virtutum exempla dedit. Conjuge vita functo, vetustam despectamque turrim elegit, in qua reliquum vitae suae tempus transigeret: atque ut arctius coelesti Sponso jungeretur, a Fratribus Minoribus habitum Tertii <!-- pdf 1959 = second supplement p. 4 -->[]{#pg-suppl-b-4} Ordinis omnium prima Florentiae obtinuit. Patientia fuit admirabilis, misericordia quoque in pauperes singularis; tanto in Deum fervebat amore, ut ob ejus gloriam sanguinem fundere vehementer optaret. Quam frequentissime in extasim rapiebatur. Deiparam Virginem Coelitesque impense coluit. Dono lacrymarum et prophetico spiritu insignita, miraculis etiam claruit. Jejuniis denique, vigiliis ac lethali morbo confecta, anno millesimo ducentesimo quadragesimo sexto, aetatis suae septimo supra vigesimum, animam Deo reddidit; ejusque corpus Florentiae honorifice sepultum non intermissa Fidelium veneratione, approbante Innocentio duodecimo, ad haec usque tempora colitur.
+
+::: heading
+[Si Festum B. Joannis transferatur in diem non habentem nonam lectionem, erit sequens]{.citation}
+
+[Lectio IX.]{.lesson}
+:::
+
+[T]{.lettrine}[ertium]{.smallcaps} vero quod Martyrem facit, est perseverantia, seu praemium, aut perseverantiae praemium. Propterea Dominus subdit: Quoniam ipsorum est regnum coelorum. Possessorie quidem promittitur primae et ultimae beatitudini regnum coelorum: primo propter affectionem, secundo propter afflictionem, tertio propter comprehensionem. Primo propter affectionem: nam, sicut per paupertatem, per viam abdicationis omnium mundanorum, exit homo quasi de hoc mundo, ut se statuat in altiori saeculo, seu regno; sic per sufferentiam martyrii exit homo mentaliter et corporaliter de hoc mundo, ac de sua corporali vita, ut vadat ad altius saeculum, seu regnum. Quod nobis per sanctissimam passionem suam et crucem largiri dignetur exemplar omnis patientiae, Dominus Jesus Christus: cui cum Patre et Spiritu sancto est benedictio et claritas, et sapientia, et gratiarum actio, honor, virtus et fortitudo in saecula saeculorum. Amen.
 
 * * *
 
@@ -176,24 +178,23 @@ Joannes Ponzi Substitutus.
 :::
 
 <!-- pdf 1960 = third supplement p. i (page number not printed) -->
-## []{#supplementum-ssmi-rosarii}DOMINICA I. OCTOBRIS. {#pg-suppl-c-i}
 
-::: center
-[IN SOLEMNITATE]{.rubric}
+::: heading
+[]{#pg-suppl-c-i}[DOMINICA I. OCTOBRIS.]{#supplementum-ssmi-rosarii .day}
 
-[SSMI ROSARII B. MARIAE VIRGINIS.]{.rubric}
+[IN SOLEMNITATE]{.feast}
 
-[DUPLEX 2. CLASSIS.]{.rubric}
+[SSMI ROSARII B. MARIAE VIRGINIS.]{.feast}
 
+[DUPLEX 2. CLASSIS.]{.rank}
 :::
 
 * * *
 
-::: center
-[]{#supplementum-ssmi-rosarii-i-vesperae}[In primis Vesperis.]{.rubric}
+::: heading
+[]{#supplementum-ssmi-rosarii-i-vesperae}[In primis Vesperis.]{.hour}
 
-[Antiphonae.]{.rubric}
-
+[Antiphonae.]{.antiphon}
 :::
 
 1\. Quae est ista, \* speciósa sicut colúmba, quasi rosa plantáta super rivos aquárum?
@@ -208,19 +209,17 @@ Joannes Ponzi Substitutus.
 
 5\. Vidérunt eam \* fíliae Sion vernántem in flóribus rosárum, et beatíssimam praedicavérunt.
 
-::: center
-[]{#supplementum-ssmi-rosarii-capitulum}[Capitulum.]{.rubric} [Eccli. 24, 39.]{.rubric}
-
+::: heading
+[]{#supplementum-ssmi-rosarii-capitulum}[Capitulum.]{.capitulum} [Eccli. 24, 39.]{.citation}
 :::
 
 In me grátia omnis viae et veritátis, in me omnis spes vitae et virtútis: ego quasi rosa plantáta super rivos aquárum fructificávi.
 
-::: center
-[]{#hymnus-caelestis-aulae-nuntius}[Hymnus.]{.rubric}
-
+::: heading
+[]{#hymnus-caelestis-aulae-nuntius}[Hymnus.]{.hymn}
 :::
 
-[C]{.lettrine}AELÉSTIS áulae Núntius, \
+[C]{.lettrine}[aeléstis]{.smallcaps} áulae Núntius, \
 Arcána pandens Núminis, \
 Plenam salútat grátia \
 Dei Paréntem Vírginem.
@@ -255,33 +254,29 @@ In sempitérna saecula. Amen.
 ℣. Regína sacratíssimi Rosárii, ora pro nobis. \
 ℟. Ut digni efficiámur promissiónibus Christi.
 
-::: center
-[]{#supplementum-ssmi-rosarii-ad-magnificat-i}[Ad Magnificat, Antiphona.]{.rubric}
-
+::: heading
+[]{#supplementum-ssmi-rosarii-ad-magnificat-i}[Ad Magnificat, Antiphona.]{.antiphon}
 :::
 
 Beata es, \* Virgo María, Dei Génitrix, quae credidísti Dómino; perfécta sunt in te, quae dicta sunt tibi, intercéde pro nobis ad Dóminum Deum nostrum.
 
-::: center
-[]{#supplementum-ssmi-rosarii-oratio}[Oratio.]{.rubric}
-
+::: heading
+[]{#supplementum-ssmi-rosarii-oratio}[Oratio.]{.oration}
 :::
 
-[D]{.lettrine}EUS, cujus Unigénitus per vitam, mortem et resurrectiónem <!-- pdf 1961 = third supplement p. ii -->[]{#pg-suppl-c-ii} suam nobis salútis aetérnae praemia comparávit: concéde, quaesumus; ut haec mystéria sanctíssimo Beátae Maríae Vírginis Rosário recoléntes, et imitémur quod cóntinent, et quod promíttunt, assequámur. Per eúmdem Dóminum.
+[D]{.lettrine}[eus]{.smallcaps}, cujus Unigénitus per vitam, mortem et resurrectiónem <!-- pdf 1961 = third supplement p. ii -->[]{#pg-suppl-c-ii} suam nobis salútis aetérnae praemia comparávit: concéde, quaesumus; ut haec mystéria sanctíssimo Beátae Maríae Vírginis Rosário recoléntes, et imitémur quod cóntinent, et quod promíttunt, assequámur. Per eúmdem Dóminum.
 
-::: center
-[]{#supplementum-ssmi-rosarii-matutinum}[Ad Matutinum.]{.rubric}
-
+::: heading
+[]{#supplementum-ssmi-rosarii-matutinum}[Ad Matutinum.]{.hour}
 :::
 
 [Invitatorium.]{.rubric} Solemnitátem Rosárii Vírginis Maríae celebrémus: \* Christum ejus Fílium adorémus Dóminum.
 
-::: center
-[]{#hymnus-in-monte-olivis-consito}[Hymnus.]{.rubric}
-
+::: heading
+[]{#hymnus-in-monte-olivis-consito}[Hymnus.]{.hymn}
 :::
 
-[I]{.lettrine}N monte olívis cónsito \
+[I]{.lettrine}[n]{.smallcaps} monte olívis cónsito \
 Redémptor orans, prócidit, \
 Moeret, pavéscit, déficit, \
 Sudóre manans sánguinis.
@@ -311,9 +306,8 @@ Qui natus es de Vírgine, \
 Cum Patre et almo Spíritu \
 In sempitérna saecula. Amen
 
-::: center
-[]{#supplementum-ssmi-rosarii-i-nocturno}[In primo Nocturno.]{.rubric}
-
+::: heading
+[]{#supplementum-ssmi-rosarii-i-nocturno}[In primo Nocturno.]{.nocturn}
 :::
 
 [Ant.]{.rubric} Angelus Gábriel \* nuntiávit Maríae: et concépit de Spíritu Sancto.
@@ -327,41 +321,37 @@ In sempitérna saecula. Amen
 ℣. Sancta Dei Génitrix semper Virgo María. \
 ℟. Intercéde pro nobis ad Dóminum Deum nostrum.
 
-::: center
-[De Libro Ecclesiástici]{.rubric}
+::: heading
+[De Libro Ecclesiástici]{.citation}
 
-[Lectio i.]{.rubric} [Cap. 24.]{.rubric}
-
+[Lectio i.]{.lesson} [Cap. 24.]{.citation}
 :::
 
-[I]{.lettrine}N ómnibus réquiem quaesívi, et in haereditáte Dómini morábor. Tunc praecépit, et dixit mihi Creátor ómnium: et qui creávit me, requiévit in tabernáculo meo, et dixit mihi: In Jacob inhábita, et in Israël haereditáre, et in eléctis meis mitte radíces. Ab inítio, et ante saecula creáta sum, et usque ad futúrum saeculum non désinam, et in habitatióne sancta coram ipso ministrávi. Et sic in Sion firmáta sum, et in civitáte sanctificáta simíliter requiévi, et in Jerúsalem potéstas mea. Et radicávi in pópulo honorificáto, et in parte Dei mei haeréditas illíus, et in plenitúdine Sanctórum deténtio mea.
+[I]{.lettrine}[n]{.smallcaps} ómnibus réquiem quaesívi, et in haereditáte Dómini morábor. Tunc praecépit, et dixit mihi Creátor ómnium: et qui creávit me, requiévit in tabernáculo meo, et dixit mihi: In Jacob inhábita, et in Israël haereditáre, et in eléctis meis mitte radíces. Ab inítio, et ante saecula creáta sum, et usque ad futúrum saeculum non désinam, et in habitatióne sancta coram ipso ministrávi. Et sic in Sion firmáta sum, et in civitáte sanctificáta simíliter requiévi, et in Jerúsalem potéstas mea. Et radicávi in pópulo honorificáto, et in parte Dei mei haeréditas illíus, et in plenitúdine Sanctórum deténtio mea.
 
 []{#supplementum-ssmi-rosarii-r1}℟. Súmite psaltérium jucúndum in insígni die solemnitátis vestrae: \* Et exultáte Vírgini adjutríci nostrae. \
 ℣. Cantáte ei cánticum novum: annuntiáte inter gentes glóriam ejus. Et exultáte.
 
-::: center
-[Lectio ii.]{.rubric}
-
+::: heading
+[Lectio ii.]{.lesson}
 :::
 
-[Q]{.lettrine}UASI cedrus exaltáta sum in Líbano, et quasi cypréssus in monte Sion: quasi palma exaltáta sum in Cades, et quasi plantátio rosae in Jéricho. Quasi olíva speciósa in campis, et quasi plátanus <!-- pdf 1962 = third supplement p. iii -->[]{#pg-suppl-c-iii} exaltáta sum juxta aquam in platéis. Sicut cinnamómum, et bálsamum aromatízans odórem dedi: quasi myrrha électa dedi suavitátem odóris: et quasi storax, et gálbanus, et úngula, et gutta, et quasi Líbanus non incísus vaporávi habitatiónem meam, et quasi bálsamum non mixtum odor meus. Ego quasi terebínthus exténdi ramos meos, et rami mei honóris et grátiae.
+[Q]{.lettrine}[uasi]{.smallcaps} cedrus exaltáta sum in Líbano, et quasi cypréssus in monte Sion: quasi palma exaltáta sum in Cades, et quasi plantátio rosae in Jéricho. Quasi olíva speciósa in campis, et quasi plátanus <!-- pdf 1962 = third supplement p. iii -->[]{#pg-suppl-c-iii} exaltáta sum juxta aquam in platéis. Sicut cinnamómum, et bálsamum aromatízans odórem dedi: quasi myrrha électa dedi suavitátem odóris: et quasi storax, et gálbanus, et úngula, et gutta, et quasi Líbanus non incísus vaporávi habitatiónem meam, et quasi bálsamum non mixtum odor meus. Ego quasi terebínthus exténdi ramos meos, et rami mei honóris et grátiae.
 
 []{#supplementum-ssmi-rosarii-r2}℟. Vidi speciósam ascendéntem désuper rivos aquárum, cujus inaestimábilis odor erat nimis: \* Et sicut dies verni circúmdabant eam flores rosárum et lília convállium. \
 ℣. Astitit Regína a dextris tuis in vestítu deauráto circúmdata varietáte. Et sicut.
 
-::: center
-[Lectio iii.]{.rubric}
-
+::: heading
+[Lectio iii.]{.lesson}
 :::
 
-[E]{.lettrine}GO mater pulchrae dilectiónis, et timóris, et agnitiónis, et sanctae spei. In me grátia omnis viae et veritátis, in me omnis spes vitae et virtútis. Transíte ad me omnes qui concupíscitis me, et a generatiónibus meis implémini. Spíritus enim meus super mel dulcis, et haeréditas mea super mel et favum. Memória mea in generatiónes saeculórum. Qui edunt me, adhuc esúrient, et qui bibunt me, adhuc sítient. Qui audit me, non confundétur, et qui operántur in me, non peccábunt. Qui elúcidant me, vitam aetérnam habébunt.
+[E]{.lettrine}[go]{.smallcaps} mater pulchrae dilectiónis, et timóris, et agnitiónis, et sanctae spei. In me grátia omnis viae et veritátis, in me omnis spes vitae et virtútis. Transíte ad me omnes qui concupíscitis me, et a generatiónibus meis implémini. Spíritus enim meus super mel dulcis, et haeréditas mea super mel et favum. Memória mea in generatiónes saeculórum. Qui edunt me, adhuc esúrient, et qui bibunt me, adhuc sítient. Qui audit me, non confundétur, et qui operántur in me, non peccábunt. Qui elúcidant me, vitam aetérnam habébunt.
 
 []{#supplementum-ssmi-rosarii-r3}℟. Quae est ista quae procéssit sicut sol, et formósa tamquam Jerúsalem? Vidérunt eam fíliae Sion et beátam dixérunt: \* Et regínae laudavérunt eam. \
 ℣. Et sicut dies verni circúmdabant eam flores rosárum et lília convállium. Et regínae. Glória Patri. Et regínae.
 
-::: center
-[]{#supplementum-ssmi-rosarii-ii-nocturno}[In secundo Nocturno.]{.rubric}
-
+::: heading
+[]{#supplementum-ssmi-rosarii-ii-nocturno}[In secundo Nocturno.]{.nocturn}
 :::
 
 [Ant.]{.rubric} Cum indúcerent \* Jesum paréntes ejus, ut sísterent eum Dómino, Símeon accépit eum in ulnas suas, et benedíxit Deum.
@@ -373,39 +363,35 @@ In sempitérna saecula. Amen
 ℣. Post partum, Virgo, invioláta permansísti. \
 ℟. Dei Génitrix, intercéde pro nobis.
 
-::: center
-[Lectio iv.]{.rubric}
-
+::: heading
+[Lectio iv.]{.lesson}
 :::
 
-[C]{.lettrine}UM Albigénsium haeresis per Tolosátium regiónem ímpie grassarétur, atque áltius in dies radíces ágeret, sanctus Domínicus, qui nuper Praedicatórum órdinis fundaménta jécerat, ad eam convelléndam totus incúbuit. Id ut praestáret valídius, auxílium beátae Vírginis, cujus dígnitas illis erróribus impudentíssime petebátur, cuique datum est cunctas haereses interímere in universo mundo, enixis précibus implorávit. A qua (ut memóriae próditum est) cum mónitus esset, ut Rosárium pópulis praedicáret, velut singuláre advérsus haereses ac vítia praesídium; mirum est, quanto mentis fervóre et quam felíci succéssu injúnctum sibi munus sit execútus. Est áutem Rosárium certa precándi formula, qua quíndecim angelicárum salutatiónum décades, oratióne domínica interjécta, distínguimus, et ad eárum síngulas tótidem nostrae reparatiónis mystéria pia meditatióne recólimus. <!-- pdf 1963 = third supplement p. iv -->[]{#pg-suppl-c-iv} Ex eo ergo témpore pius hic orándi modus mirabíliter per sanctum Domínicum promulgári augeríque coepit; quem ejúsdem institutórem auctorémque fuísse Summi Pontífices apostólicis lítteris passim affirmárunt.
+[C]{.lettrine}[um]{.smallcaps} Albigénsium haeresis per Tolosátium regiónem ímpie grassarétur, atque áltius in dies radíces ágeret, sanctus Domínicus, qui nuper Praedicatórum órdinis fundaménta jécerat, ad eam convelléndam totus incúbuit. Id ut praestáret valídius, auxílium beátae Vírginis, cujus dígnitas illis erróribus impudentíssime petebátur, cuique datum est cunctas haereses interímere in universo mundo, enixis précibus implorávit. A qua (ut memóriae próditum est) cum mónitus esset, ut Rosárium pópulis praedicáret, velut singuláre advérsus haereses ac vítia praesídium; mirum est, quanto mentis fervóre et quam felíci succéssu injúnctum sibi munus sit execútus. Est áutem Rosárium certa precándi formula, qua quíndecim angelicárum salutatiónum décades, oratióne domínica interjécta, distínguimus, et ad eárum síngulas tótidem nostrae reparatiónis mystéria pia meditatióne recólimus. <!-- pdf 1963 = third supplement p. iv -->[]{#pg-suppl-c-iv} Ex eo ergo témpore pius hic orándi modus mirabíliter per sanctum Domínicum promulgári augeríque coepit; quem ejúsdem institutórem auctorémque fuísse Summi Pontífices apostólicis lítteris passim affirmárunt.
 
 []{#supplementum-ssmi-rosarii-r4}℟. Tu glória Jerúsalem, tu laetítia Israël, tu honorificéntia pópuli nostri fecísti viríliter: \* Quia cunctas haereses sola interemísti. \
 ℣. Pulchra es et decóra, terríbilis ut castrórum acies ordináta. Quia.
 
-::: center
-[Lectio v.]{.rubric}
-
+::: heading
+[Lectio v.]{.lesson}
 :::
 
-[I]{.lettrine}NNUMERABILES porro fructus ex hac tam salutári institutióne in christiánam rempúblicam dimanárunt, inter quos victória illa mérito numerátur, quam Sanctíssimus Póntifex Pius quintus, et ab eo inflammáti christiáni príncipes apud Echínadas ínsulas de Turcárum tyránno potentíssimo reportárunt. Nam cum illa ipsa die ea victória reláta sit, qua die sanctíssimi Rosárii sodalitátes per univérsum orbem consuétas supplicatiónes perágerent, statutásque preces de more fúnderent, iis précibus haud immérito refértur accépta. Quod quidem cum étiam Gregórius tértius décimus testátus esset, ut pro tam singulári benefício beátae Vírgini sub appellatióne Rosárii perénnes grátiae ubíque terrárum haberéntur, in ecclésiis ómnibus, in quibus altáre Rosárii foret, prima quaque Octóbris Domínica Officium ritu dúplici majóri perpétuo celebrándum indíxit: aliíque Pontífices Rosárium recitántibus, ejusdémque Rosárii sodalitátibus indulgéntias pene innúmeras concessére.
+[I]{.lettrine}[nnumerabiles]{.smallcaps} porro fructus ex hac tam salutári institutióne in christiánam rempúblicam dimanárunt, inter quos victória illa mérito numerátur, quam Sanctíssimus Póntifex Pius quintus, et ab eo inflammáti christiáni príncipes apud Echínadas ínsulas de Turcárum tyránno potentíssimo reportárunt. Nam cum illa ipsa die ea victória reláta sit, qua die sanctíssimi Rosárii sodalitátes per univérsum orbem consuétas supplicatiónes perágerent, statutásque preces de more fúnderent, iis précibus haud immérito refértur accépta. Quod quidem cum étiam Gregórius tértius décimus testátus esset, ut pro tam singulári benefício beátae Vírgini sub appellatióne Rosárii perénnes grátiae ubíque terrárum haberéntur, in ecclésiis ómnibus, in quibus altáre Rosárii foret, prima quaque Octóbris Domínica Officium ritu dúplici majóri perpétuo celebrándum indíxit: aliíque Pontífices Rosárium recitántibus, ejusdémque Rosárii sodalitátibus indulgéntias pene innúmeras concessére.
 
 []{#supplementum-ssmi-rosarii-r5}℟. Déxtera tua magnificáta est in fortitúdine, déxtera tua confrégit inimícos. \* Submérsi sunt in aquis veheméntibus, et opéruit eos mare. \
 ℣. Benedíxit te Dóminus in virtúte sua, quia per te ad níhilum redégit inimícos nostros. Submérsi.
 
-::: center
-[Lectio vi.]{.rubric}
-
+::: heading
+[Lectio vi.]{.lesson}
 :::
 
-[C]{.lettrine}LEMENS vero undécimus ánimo réputans insígnem páriter victóriam anno millésimo septingentésimo décimo sexto in Hungáriae regno a Cárolo sexto in imperatórem Romanórum elécto de innúmeris Turcárum cópiis relátam, eo die contigísse, quo festum Dedicatiónis sanctae Maríae ad Nives celebrarétur, atque eódem ferme témpore, quo sanctíssimi Rosárii confrátres públicam solemnémque supplicatiónem in alma Urbe ingénti pópuli concúrsu magnáque religióne peragéntes, férvidas ad Deum preces pro Turcárum depressióne fúnderent ac poténtem opem Deíparae Vírginis in auxílium Christianórum humíliter implorárent: eam ob rem, victóriam illam, nec non liberátam páulo post eorúmdem Turcárum obsidióne Corcyrénsem ínsulam, ejúsdem beátae Vírginis patrocínio pie cénsuit adscribéndam. Quamóbrem ut hujus quoque tam insígnis benefícii perénnis semper et memória extáret et grátia, sanctíssimi Rosárii festum eádem die eodémque ritu celebrándum ad Ecclésiam univérsam exténdit. Haec ómnia Benedíctus décimus tértius in Breviário Románo appóni jussit. Leo autem tértius décimus in turbulentíssimis Ecclésiae tempóribus, <!-- pdf 1964 = third supplement p. v -->[]{#pg-suppl-c-v} diúque preméntium malórum saeva tempestáte, cunctos in Orbe fidéles, iterátis Apostólicis lítteris ad Mariális Rosárii, praesértim per Octóbrem mensem, frequéntiam veheménter incéndit, áucto quoque ánnui festi solemnitátis ritu, additáque Litaníis Lauretánis Regínae sacratíssimi Rosárii invocatióne, et offício de eádem solemnitáte próprio Ecclésiae univérsae concésso. Sanctíssimam ergo Dei Genitrícem cultu hoc eídem gratíssimo júgiter venerémur, ut quae tóties Christi fidélibus, Rosárii précibus exoráta, terrénos hostes profligáre dedit ac pérdere, inférnos páriter superáre concédat.
+[C]{.lettrine}[lemens]{.smallcaps} vero undécimus ánimo réputans insígnem páriter victóriam anno millésimo septingentésimo décimo sexto in Hungáriae regno a Cárolo sexto in imperatórem Romanórum elécto de innúmeris Turcárum cópiis relátam, eo die contigísse, quo festum Dedicatiónis sanctae Maríae ad Nives celebrarétur, atque eódem ferme témpore, quo sanctíssimi Rosárii confrátres públicam solemnémque supplicatiónem in alma Urbe ingénti pópuli concúrsu magnáque religióne peragéntes, férvidas ad Deum preces pro Turcárum depressióne fúnderent ac poténtem opem Deíparae Vírginis in auxílium Christianórum humíliter implorárent: eam ob rem, victóriam illam, nec non liberátam páulo post eorúmdem Turcárum obsidióne Corcyrénsem ínsulam, ejúsdem beátae Vírginis patrocínio pie cénsuit adscribéndam. Quamóbrem ut hujus quoque tam insígnis benefícii perénnis semper et memória extáret et grátia, sanctíssimi Rosárii festum eádem die eodémque ritu celebrándum ad Ecclésiam univérsam exténdit. Haec ómnia Benedíctus décimus tértius in Breviário Románo appóni jussit. Leo autem tértius décimus in turbulentíssimis Ecclésiae tempóribus, <!-- pdf 1964 = third supplement p. v -->[]{#pg-suppl-c-v} diúque preméntium malórum saeva tempestáte, cunctos in Orbe fidéles, iterátis Apostólicis lítteris ad Mariális Rosárii, praesértim per Octóbrem mensem, frequéntiam veheménter incéndit, áucto quoque ánnui festi solemnitátis ritu, additáque Litaníis Lauretánis Regínae sacratíssimi Rosárii invocatióne, et offício de eádem solemnitáte próprio Ecclésiae univérsae concésso. Sanctíssimam ergo Dei Genitrícem cultu hoc eídem gratíssimo júgiter venerémur, ut quae tóties Christi fidélibus, Rosárii précibus exoráta, terrénos hostes profligáre dedit ac pérdere, inférnos páriter superáre concédat.
 
 []{#supplementum-ssmi-rosarii-r6}℟. Signum magnum appáruit in caelo: múlier amicta sole, et luna sub pédibus ejus: \* Et in cápite ejus coróna stellárum duódecim. \
 ℣. Dábitur cápiti tuo augméntum gratiárum, et coróna ínclyta próteget te. Et. Glória. Et.
 
-::: center
-[]{#supplementum-ssmi-rosarii-iii-nocturno}[In tertio Nocturno.]{.rubric}
-
+::: heading
+[]{#supplementum-ssmi-rosarii-iii-nocturno}[In tertio Nocturno.]{.nocturn}
 :::
 
 [Ant.]{.rubric} Apprehéndit \* Pilátus Jesum, et flagellávit.
@@ -417,48 +403,44 @@ In sempitérna saecula. Amen
 ℣. Speciósa facta es et suavis. \
 ℟. In delíciis tuis, sancta Dei Génitrix.
 
-::: center
-Léctio sancti Evangélii secúndum Lucam
+::: heading
+[Léctio sancti Evangélii secúndum Lucam]{.source}
 
-[Lectio vii.]{.rubric} [Cap. 1.]{.rubric} <!-- rest of line partly illegible in scan -->
-
+[Lectio vii.]{.lesson} [Cap. 1.]{.citation} <!-- rest of line partly illegible in scan -->
 :::
 
-[I]{.lettrine}N illo témpore: Missus est Angelus Gábriel a Deo in civitátem Galilaeae, cui nomen Názareth, ad Vírginem desponsátam viro, cui nomen erat Joseph de domo David, et nomen Vírginis María. Et réliqua.
+[I]{.lettrine}[n]{.smallcaps} illo témpore: Missus est Angelus Gábriel a Deo in civitátem Galilaeae, cui nomen Názareth, ad Vírginem desponsátam viro, cui nomen erat Joseph de domo David, et nomen Vírginis María. Et réliqua.
 
-::: center
-Homilía sancti Bernárdi Abbátis.
+::: heading
+[Homilía sancti Bernárdi Abbátis.]{.source}
 
-[Sermo de S. Maria.]{.rubric}
-
+[Sermo de S. Maria.]{.citation}
 :::
 
-[A]{.lettrine}D commendatiónem grátiae suae et ad destructiónem humánae sapiéntiae, Deus de fémina, sed Vírgine dignátus est carnem assúmere, ut símilem símili rédderet, contrárium contrário curáret, pestíferam spinam evélleret, peccáti chirógraphum potentíssime deléret. Eva spina fuit, María rosa éxtitit. Eva spina vulnerándo, María rosa ómnium afféctus mulcéndo. Eva spina infígens ómnibus mortem, María rosa reddens salutíferam ómnibus sortem. María rosa fuit cándida per virginitátem, rubicúnda per caritátem. Cándida carne, rubicúnda mente, cándida virtútem sectándo, rubicúnda vítia calcándo. Cándida afféctum purificándo, rubicúnda carnem mortificándo: cándida Deum diligéndo, rubicúnda próximo compatiéndo.
+[A]{.lettrine}[d]{.smallcaps} commendatiónem grátiae suae et ad destructiónem humánae sapiéntiae, Deus de fémina, sed Vírgine dignátus est carnem assúmere, ut símilem símili rédderet, contrárium contrário curáret, pestíferam spinam evélleret, peccáti chirógraphum potentíssime deléret. Eva spina fuit, María rosa éxtitit. Eva spina vulnerándo, María rosa ómnium afféctus mulcéndo. Eva spina infígens ómnibus mortem, María rosa reddens salutíferam ómnibus sortem. María rosa fuit cándida per virginitátem, rubicúnda per caritátem. Cándida carne, rubicúnda mente, cándida virtútem sectándo, rubicúnda vítia calcándo. Cándida afféctum purificándo, rubicúnda carnem mortificándo: cándida Deum diligéndo, rubicúnda próximo compatiéndo.
 
 []{#supplementum-ssmi-rosarii-r7}℟. Ego quasi vitis fructificávi suavitátem odóris, \* Et flores mei fructus honóris et honestátis. \
 ℣. Ego mater pulchrae dilectiónis et timóris et agnitiónis et sanctae spei. Et flores.
 
-::: center
-[Lectio viii.]{.rubric}
+::: heading
+[Lectio viii.]{.lesson}
 
-[In Serm. de Aquaeductu.]{.rubric}
-
+[In Serm. de Aquaeductu.]{.citation}
 :::
 
-[V]{.lettrine}ERBUM caro factum est, et hábitat jam in nobis. Hábitat in memória nostra, hábitat in cogitatióne, quia usque ad ipsam descéndit imaginatiónem. Quonam modo, inquis? Nimírum jacens <!-- pdf 1965 = third supplement p. vi -->[]{#pg-suppl-c-vi} in praesépio, in virgináli grémio cubans, in monte praedícans, in oratióne pernóctans, in cruce pendens, in morte pallens, liber inter mórtuos et in inférno ímperans, seu étiam tértia die resúrgens et Apóstolis loca clavórum, victóriae signa demónstrans, novíssime coram eis caeli secréta conscéndens. Quid horum non vere, non pie, non sancte cogitátur? \* Quidquid horum cógito, Deum cógito, et per ómnia est Deus meus. Haec ego meditári dixi sapiéntiam, et prudéntiam judicávi eructáre memóriam suavitátis: quóniam in hujuscémodi núcleis virga sacerdotális copiósa prodúxit, quam in supérnis háuriens, ubérius nobis María refúdit. In supérnis plane et ultra Angelos, quae Verbum ex ipso Patris corde suscépit.
+[V]{.lettrine}[erbum]{.smallcaps} caro factum est, et hábitat jam in nobis. Hábitat in memória nostra, hábitat in cogitatióne, quia usque ad ipsam descéndit imaginatiónem. Quonam modo, inquis? Nimírum jacens <!-- pdf 1965 = third supplement p. vi -->[]{#pg-suppl-c-vi} in praesépio, in virgináli grémio cubans, in monte praedícans, in oratióne pernóctans, in cruce pendens, in morte pallens, liber inter mórtuos et in inférno ímperans, seu étiam tértia die resúrgens et Apóstolis loca clavórum, victóriae signa demónstrans, novíssime coram eis caeli secréta conscéndens. Quid horum non vere, non pie, non sancte cogitátur? \* Quidquid horum cógito, Deum cógito, et per ómnia est Deus meus. Haec ego meditári dixi sapiéntiam, et prudéntiam judicávi eructáre memóriam suavitátis: quóniam in hujuscémodi núcleis virga sacerdotális copiósa prodúxit, quam in supérnis háuriens, ubérius nobis María refúdit. In supérnis plane et ultra Angelos, quae Verbum ex ipso Patris corde suscépit.
 
 []{#supplementum-ssmi-rosarii-r8}℟. Surge, própera, amíca mea: jam enim hiems tránsiit, imber ábiit et recéssit: \* Flores apparuérunt in terra nostra. \
 ℣. Dóminus dabit benignitátem, et terra nostra dabit fructum suum. Flores. Glória Patri. Flores.
 
-::: center
-[Lectio ix.]{.rubric}
+::: heading
+[Lectio ix.]{.lesson}
 
-[De Homilia Dominicae.]{.rubric}
+[De Homilia Dominicae.]{.citation}
 
-[]{#supplementum-ssmi-rosarii-laudes}[AD LAUDES.]{.rubric}
+[]{#supplementum-ssmi-rosarii-laudes}[AD LAUDES.]{.hour}
 
-[et per Horas, Antiph.]{.rubric}
-
+[et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
 1\. Laetáre, \* Virgo Mater; surréxit Christus de sepúlchro. [Psalm.]{.rubric} [Dóminus regnávit, [cum reliquis]{.rubric} 16.](01-psalterium.md#psalmus-92)
@@ -471,14 +453,13 @@ Homilía sancti Bernárdi Abbátis.
 
 5\. Exaltáta est \* Virgo María super choros Angelórum, et in cápite ejus coróna stellárum duódecim.
 
-::: center
-[]{#supplementum-ssmi-rosarii-capitulum-laudes}[[Capitulum ut in i Vesperis.]{.rubric}](#supplementum-ssmi-rosarii-capitulum)
+::: heading
+[]{#supplementum-ssmi-rosarii-capitulum-laudes}[[Capitulum]{.capitulum} [ut in i Vesperis.]{.rubric}](#supplementum-ssmi-rosarii-capitulum)
 
-[]{#hymnus-jam-morte-victor-obruta}[Hymnus.]{.rubric}
-
+[]{#hymnus-jam-morte-victor-obruta}[Hymnus.]{.hymn}
 :::
 
-[J]{.lettrine}AM morte victor óbruta \
+[J]{.lettrine}[am]{.smallcaps} morte victor óbruta \
 Ab ínferis Christus redit, \
 Fractísque culpae vínculis, \
 Caeli reclúdit límina.
@@ -511,9 +492,8 @@ In sempitérna saecula. Amen.
 ℣. Elégit eam Deus et praeelégit eam. \
 ℟. Et habitáre eam fecit in tabernáculo suo.
 
-::: center
-[]{#supplementum-ssmi-rosarii-ad-benedictus}[Ad Benedictus, Antiph.]{.rubric}
-
+::: heading
+[]{#supplementum-ssmi-rosarii-ad-benedictus}[Ad Benedictus, Antiph.]{.antiphon}
 :::
 
 Solemnitátem \* hodiérnam sanctíssimi Rosárii Genitrícis Dei Maríae devóte celebrémus, ut ipsa pro nobis intercédat ad Dóminum Jesum Christum.
@@ -524,18 +504,16 @@ Solemnitátem \* hodiérnam sanctíssimi Rosárii Genitrícis Dei Maríae devót
 
 [Ad Primam, in ℟. br. dicitur]{.rubric} ℣. Qui natus es.
 
-::: center
-[Ad Tertiam, Antiph.]{.rubric}
-
+::: heading
+[Ad Tertiam]{.hour}, [Antiph.]{.antiphon}
 :::
 
 Ascéndit Deus.
 
 <!-- pdf 1966 = third supplement p. vii -->
 
-::: center
-[]{#pg-suppl-c-vii}[[Capit. de Laudibus.]{.rubric}](#supplementum-ssmi-rosarii-capitulum-laudes)
-
+::: heading
+[]{#pg-suppl-c-vii}[[Capit.]{.capitulum} [de Laudibus.]{.rubric}](#supplementum-ssmi-rosarii-capitulum-laudes)
 :::
 
 ℟. br. Sancta Dei Génitrix, \* Semper Virgo María. Sancta. \
@@ -544,19 +522,17 @@ Ascéndit Deus.
 ℣. Post partum, Virgo, invioláta permansísti. \
 ℟. Dei Génitrix, intercéde pro nobis.
 
-::: center
-[Ad Sextam, Antiph.]{.rubric}
-
+::: heading
+[Ad Sextam]{.hour}, [Antiph.]{.antiphon}
 :::
 
 Spíritus Dómini.
 
-::: center
-[Capit.]{.rubric} [Eccli. 39.]{.rubric}
-
+::: heading
+[Capit.]{.capitulum} [Eccli. 39.]{.citation}
 :::
 
-[F]{.lettrine}LORÉTE flores quasi lílium, et date odórem, et frondéte in grátiam; collaudáte cánticum, et benedícite Dóminum in opéribus suis.
+[F]{.lettrine}[loréte]{.smallcaps} flores quasi lílium, et date odórem, et frondéte in grátiam; collaudáte cánticum, et benedícite Dóminum in opéribus suis.
 
 ℟. br. Post partum, Virgo, \* Invioláta permansísti. Post partum. \
 ℣. Dei Génitrix, intercéde pro nobis. Invioláta. Glória. Post partum.
@@ -564,19 +540,17 @@ Spíritus Dómini.
 ℣. Speciósa facta es et suávis. \
 ℟. In delíciis tuis, sancta Dei Génitrix.
 
-::: center
-[Ad Nonam, Antiph.]{.rubric}
-
+::: heading
+[Ad Nonam]{.hour}, [Antiph.]{.antiphon}
 :::
 
 Exaltáta est.
 
-::: center
-[Capit.]{.rubric} [Eccli. 24.]{.rubric}
-
+::: heading
+[Capit.]{.capitulum} [Eccli. 24.]{.citation}
 :::
 
-[Q]{.lettrine}UASI cedrus exaltáta sum in Líbano, et quasi cypréssus in monte Sion: quasi palma exaltáta sum in Cades, et quasi plantátio rosae in Jéricho.
+[Q]{.lettrine}[uasi]{.smallcaps} cedrus exaltáta sum in Líbano, et quasi cypréssus in monte Sion: quasi palma exaltáta sum in Cades, et quasi plantátio rosae in Jéricho.
 
 ℟. br. Speciósa facta es \* Et suávis. Speciósa. \
 ℣. In delíciis tuis, sancta Dei Génitrix. Et suávis. Glória. Speciósa.
@@ -584,16 +558,19 @@ Exaltáta est.
 ℣. Elégit eam Deus et praeelégit eam. \
 ℟. Et habitáre eam fecit in tabernáculo suo.
 
-::: center
-[]{#supplementum-ssmi-rosarii-ii-vesperae}[In secundis Vesperis.]{.rubric}
-
-[[Omnia ut in primis]{.rubric}](#supplementum-ssmi-rosarii-i-vesperae) [praeter sequentia.]{.rubric}
-
-[]{#hymnus-te-gestientem-gaudiis}[Hymnus.]{.rubric}
-
+::: heading
+[]{#supplementum-ssmi-rosarii-ii-vesperae}[In secundis Vesperis.]{.hour}
 :::
 
-[T]{.lettrine}E gestiéntem gáudiis, \
+::: center
+[[Omnia ut in primis]{.rubric}](#supplementum-ssmi-rosarii-i-vesperae) [praeter sequentia.]{.rubric}
+:::
+
+::: heading
+[]{#hymnus-te-gestientem-gaudiis}[Hymnus.]{.hymn}
+:::
+
+[T]{.lettrine}[e]{.smallcaps} gestiéntem gáudiis, \
 Te sáuciam dolóribus, \
 Te jugi amíctam glória, \
 O Virgo Mater, pángimus.
@@ -623,9 +600,8 @@ Qui natus es de Vírgine, \
 Cum Patre et almo Spíritu \
 In sempitérna saecula. Amen.
 
-::: center
-[]{#supplementum-ssmi-rosarii-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.rubric}
-
+::: heading
+[]{#supplementum-ssmi-rosarii-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.antiphon}
 :::
 
 Beata Mater \* et intácta Virgo, gloriósa Regína mundi, séntiant omnes tuum juvámen quicúmque célebrant tuam sanctíssimi Rosárii solemnitátem.
@@ -634,7 +610,6 @@ Beata Mater \* et intácta Virgo, gloriósa Regína mundi, séntiant omnes tuum 
 
 ::: center
 Ad Claras Aquas, ex Typ. Collegii S. Bonaventurae. — 1888.
-
 :::
 
 <!-- pdf 1967-1972: blank leaves (1967 shows only offset from the facing page), marbled endpapers and back cover (not transcribed) -->
