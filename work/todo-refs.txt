@@ -131,3 +131,4 @@ commune-confessoris-non-pontificis-ad-nonam | ℟. br. Lex Dei ℣. Justum, Comm
 commune-apostolorum-iii-nocturno-ii | Homilia Ecce nos reliquimus, Comm. Apost. ii. loco, p. xvi (from p. 1180)
 s-francisci-lectio-ix | ix. Lectio of S. Francisci, 4 Oct., for Translatio transferred (from p. 1188); anchor on Oct 4 ix. Lectio
 ss-cordis-jesu | (link to add) Kalendarium 0035.md line 41 "Feria VI. post Octavam Corporis Christi. Sacratissimi Cordis" -> office on p. 1202
+commune-doctorum | ensure anchor exists in Commune (used for "In medio Ecclesiæ" cue, p. 1237)
