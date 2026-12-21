@@ -112,3 +112,14 @@ commune-nec-virginum-nec-martyrum-laudes | Comm. nec Virg. nec Mart., Laudes ant
 vigilia-s-mathiae-homilia | Homilia of Vigil of S. Mathias (from pp. 985, 988) — not in Proprium; check Commune (In Vigiliis Apostolorum?)
 commune-apostolorum-ii-nocturno-ii | Comm. Apost. ii. Noct. Lectiones Fundamenta ejus, ii. loco, p. xv (from p. 989)
 commune-confessoris-pontificis-i-nocturno-ii | Lectiones Laudemus viros gloriosos, Comm. Conf. Pont. ii. loco, p. lxiii (from p. 1034)
+renovatio-professionis | 'Cætera vide in fine Rubricarum' re renewal of profession on 16 Apr (from p. 1087); not found in front matter rp-*; check supplements/appendix
+commune-martyrum-tempore-paschali | Commune Martyrum tempore Paschali, p. xxxv (from p. 1101); also its responsories (Lux perpetua, In servis suis, Filiæ Jerusalem)
+commune-doctorum-iii-nocturno-ii | Homilia Vos estis sal terræ, Comm. Doct. "ii. loco" lxvii (from p. 1101; elsewhere printed "i. loco" lxvii); check which
+commune-martyrum-tempore-paschali-iii-nocturno-ii | Homilia Ego sum vitis, vos palmites, Comm. Mart. T.P. ii. loco, p. xl (from p. 1102)
+commune-martyrum-tempore-paschali-matutinum | ℟℟. of Comm. Mart. T.P., p. xxxvi (from p. 1103)
+commune-martyrum-tempore-paschali-iii-nocturno | Homilia Ego sum vitis vera, Comm. Mart. T.P., p. xxxvii (from p. 1105)
+commune-apostolorum-tempore-paschali | Commune Apostolorum tempore Paschali, p. xix; its ℟℟. p. xx (Lux perpetua, Virtute magna…) (from p. 1105)
+commune-evangelistarum-i-nocturno | Lectiones Et factum est, Comm. Evang., p. xvi (from p. 1105)
+commune-dedicationis-ecclesiae-matutinum | Psalmi trium Nocturnorum de Comm. Dedicationis Ecclesiæ, p. civ (from p. 1116)
+commune-confessoris-non-pontificis-matutinum | Psalmi trium Nocturnorum de Comm. Conf. non Pont., p. lxx (from p. 1122)
+commune-dedicationis-ecclesiae | Commune Dedicationis Ecclesiæ, p. civ (from p. 1127)
