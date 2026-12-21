@@ -17,7 +17,7 @@ Structure (from running heads; book page = G-107 at start of main body — G108 
 
 Markup:
 - Page marker line: `<span class="pagenum" id="pg-ID">[ID]</span>` where ID is the printed page as printed:
-  front matter `f-XXXVI` (upper-case roman; unnumbered leaves get names such as `f-half-title`, `f-flyleaf`);
+  front matter `f-XXXVI` (upper-case roman; unnumbered leaves get names such as `f-half-title`);
   main body `123`; Commune and appendix `xii` (lower-case roman, no prefix);
   supplements `suppl-i`, `suppl-ii` (B. Ægidius), `suppl-b-1`..`suppl-b-4` (B. Joannes Forest), `suppl-c-i`..`suppl-c-vii` (SS. Rosarium).
   A word broken across pages is completed before the marker (tools/assemble.py also does this when joining pages).

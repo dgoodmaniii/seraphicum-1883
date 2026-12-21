@@ -58,7 +58,7 @@ def split_page(text):
 
 
 def is_plain_text(line):
-    s = line.strip()
+    s = re.sub(r'^(<a id="[^"]*"></a>)+', '', line.strip())
     if not s:
         return False
     if s.startswith(('#', '|', '<p', '<div', '</div', '<hr', '- ', '* ', '<a id=', '<!--', '<img')):

@@ -401,12 +401,7 @@ Unus ex duobus, qui secuti sunt Dominum, erat Andreas, frater Simonis Petri, all
 
 <span class="lettrine">I</span>N cœlo jam sedet, qui de conversione nos admonet: jam jugo fidei colla gentium subdidit, jam mundi gloriam stravit: jam ruinis ejus crebrescentibus, districti sui judicii diem propinquantem denuntiat: et tamen superba mens nostra adhuc non vult hoc sponte deserere, quod quotidie perdit invita. Quid ergo, fratres charissimi, quid in ejus judicio dicturi sumus, qui ab amore præsentis sæculi nec præceptis flectimur, nec verberibus emendamur?
 
-<a id="s-andreae-r8"></a>℟. Videns crucem Andreas exclamavit, dicens: O crux admirabilis, o crux desiderabilis, o crux, quæ per totum mundum
-
-<!-- pdf 0950 = p. 845 -->
-<span class="pagenum" id="pg-845">[845]</span>
-
-rutilas! \* Suscipe discipulum Christi, ac per te me recipiat, qui per te moriens me redemit. ℣. O bona crux, quæ decorem et pulchritudinem de membris Domini suscepisti. Suscipe. Gloria Patri. Suscipe.
+<a id="s-andreae-r8"></a>℟. Videns crucem Andreas exclamavit, dicens: O crux admirabilis, o crux desiderabilis, o crux, quæ per totum mundum <!-- pdf 0950 = p. 845 --><span class="pagenum" id="pg-845">[845]</span> rutilas! \* Suscipe discipulum Christi, ac per te me recipiat, qui per te moriens me redemit. ℣. O bona crux, quæ decorem et pulchritudinem de membris Domini suscepisti. Suscipe. Gloria Patri. Suscipe.
 
 <p class="center"><span class="rubric">Lectio ix.</span></p>
 
@@ -635,12 +630,7 @@ Cum pervenisset beatus Andreas ad locum, ubi crux parata erat, exclamavit et dix
 
 <p class="center"><span class="rubric">Oratio.</span></p>
 
-<a id="s-barbarae-oratio"></a><span class="lettrine">D</span>EUS, qui inter cetera potentiæ tuæ miracula etiam in sexu fragili victoriam martyrii contulisti: concede propitius; ut qui beatæ Barbaræ, Virginis et Martyris tuæ, natalitia colimus, per ejus ad te
-
-<!-- pdf 0955 = p. 850 -->
-<span class="pagenum" id="pg-850">[850]</span>
-
-exempla gradiamur. Per Dominum.
+<a id="s-barbarae-oratio"></a><span class="lettrine">D</span>EUS, qui inter cetera potentiæ tuæ miracula etiam in sexu fragili victoriam martyrii contulisti: concede propitius; ut qui beatæ Barbaræ, Virginis et Martyris tuæ, natalitia colimus, per ejus ad te <!-- pdf 0955 = p. 850 --><span class="pagenum" id="pg-850">[850]</span> exempla gradiamur. Per Dominum.
 
 <span class="rubric">In i. Nocturno Lectiones</span> [Fidelis sermo. lvi.](04-commune-sanctorum.md#commune-confessoris-pontificis-i-nocturno)
 
@@ -937,12 +927,7 @@ In sempiterna sæcula. Amen.
 
 <span class="lettrine">N</span>ON immerito igitur venire de Libano jubetur, quia Libanus candidatio interpretatur. Erat enim candidata multis meritorum virtutibus, et dealbata nive candidior, Spiritus Sancti muneribus, simplicitatem columbæ in omnibus repræsentans, quoniam quidquid in ea gestum est, totum puritas et simplicitas, totum veritas et gratia fuit; totum misericordia et justitia, quæ de cœlo prospexit: et ideo immaculata quia in nullo corrupta. Circúmdedit enim virum in utero, sicut Jeremias sanctus testatur et non aliunde accepit. Faciet, inquit, Dominus novum super terram; et mulier circúmdabit virum. Vere novum, et omnium novitatum supereminens novitas virtutum, quando Deus (quem ferre non potest mundus, neque videre aliquis, ut vivere possit) sic ingressus est hospitium ventris, ut corporis claustrum nesciret: sicque gestatus, ut totus Deus in eo esset: et sic exivit inde, ut esset (sicut Ezechiel fatetur) porta omnino clausa. Unde canitur in eisdem Canticis de ea: Hortus conclusus, fons signatus<!-- sic: punctuation omitted --> emissiones tuæ paradisus. Vere hortus deliciarum, in quo consita sunt universa florum genera, et odoramenta virtutum: sicque conclusus, ut nesciat violari, neque corrumpi ullis insidiarum fraudibus. Fons itaque signatus sigillo totius Trinitatis.
 
-<a id="immaculata-conceptio-r5"></a>℟. Nihil inquinatum in eam in-
-
-<!-- pdf 0964 = p. 859 -->
-<span class="pagenum" id="pg-859">[859]</span>
-
-currit: \* Candor est lucis æternæ et speculum sine macula. ℣. Est enim hæc speciosior sole et luci comparata invenitur purior. Candor.
+<a id="immaculata-conceptio-r5"></a>℟. Nihil inquinatum in eam incurrit: <!-- pdf 0964 = p. 859 --><span class="pagenum" id="pg-859">[859]</span> \* Candor est lucis æternæ et speculum sine macula. ℣. Est enim hæc speciosior sole et luci comparata invenitur purior. Candor.
 
 <p class="center"><span class="rubric">Lectio vi.</span></p>
 
@@ -1193,12 +1178,7 @@ Sanctificavit Dominus tabernaculum suum: quia hæc est domus Dei, in qua invocab
 
 <span class="lettrine">U</span>TRUM autem et quatuor principales virtutes tamquam quatuor columnas possederit, inquisitione dignum videtur. Primum ergo videamus, an fortitudinem habuerit. Quæ nimirum virtus quomodo illi abesse potuit, quæ abjectis sæcularibus pompis, spretisque voluptatibus carnis, soli Deo in virginitate vivere proposuit? Ni fallor, hæc Virgo est, quæ apud Salomonem legitur: Mulierem fortem quis inveniet? Procul et de ultimis finibus pretium ejus. Porro quod temperans et justa fuerit, ex Angeli collocutione et sui ipsius responsione luce clarius comprobamus. Salutata quippe tam venerabiliter ab Angelo, Ave gratia plena, Dominus tecum: non se extulit, quasi quæ ex singulari gratiæ privilegio benediceretur, sed siluit: et qualis esset insolita hæc salutatio secum cogitavit. Quia in re quid nisi temperans fuit? At vero cum de cœlestibus mysteriis ab eodem Angelo doceretur, diligenter quæsivit, quomodo conciperet et pareret, quæ virum utique non cognosceret: et in hoc sine dubio prudens extitit.
 
-<a id="translatio-domus-lauretanae-r5"></a>℟. Fundata est domus Domini supra verticem montium, et
-
-<!-- pdf 0972 = p. 867 -->
-<span class="pagenum" id="pg-867">[867]</span>
-
-exaltata est super omnes colles: \* Et venient ad eam omnes Gentes, et dicent: Gloria tibi Domine. ℣. Venientes autem venient cum exultatione, portantes manipulos suos. Et venient.
+<a id="translatio-domus-lauretanae-r5"></a>℟. Fundata est domus Domini supra verticem montium, et <!-- pdf 0972 = p. 867 --><span class="pagenum" id="pg-867">[867]</span> exaltata est super omnes colles: \* Et venient ad eam omnes Gentes, et dicent: Gloria tibi Domine. ℣. Venientes autem venient cum exultatione, portantes manipulos suos. Et venient.
 
 <p class="center"><span class="rubric">Lectio v.</span><!-- sic: for vi. --></p>
 
@@ -1716,12 +1696,7 @@ In tua patientia possedisti animam tuam, Lucia sponsa Christi: odisti quæ in mu
 
 <a id="s-luciae-r1"></a>℟. <span class="rubric">i.</span> Lucia virgo, quid a me petis, quod ipsa poteris præstare continuo matri tuæ? nam et fides tua illi subvenit, et ecce salvata est: \* Quia jucundum Deo in tua virginitate habitaculum præparasti. ℣. Sicut per me civitas Catanensium sublimatur a Christo, ita per te Syracusana civitas decorabitur. Quia.
 
-<a id="s-luciae-r2"></a>℟. <span class="rubric">ii.</span> Rogavi Dominum meum Jesum Christum, ut ignis iste non dominetur mei: \* Et im-
-
-<!-- pdf 0983 = p. 878 -->
-<span class="pagenum" id="pg-878">[878]</span>
-
-petravi a Domino inducias martyrii mei. ℣. Pro eo ut me diligerent, detrahebant mihi: ego autem orabam. Et.
+<a id="s-luciae-r2"></a>℟. <span class="rubric">ii.</span> Rogavi Dominum meum Jesum Christum, ut ignis iste non dominetur mei: \* Et impetravi <!-- pdf 0983 = p. 878 --><span class="pagenum" id="pg-878">[878]</span> a Domino inducias martyrii mei. ℣. Pro eo ut me diligerent, detrahebant mihi: ego autem orabam. Et.
 
 <a id="s-luciae-r3"></a>℟. <span class="rubric">iii.</span> Grata facta est a Domino in certamine, quia apud Deum et apud homines glorificata est: in conspectu principis loquebatur sapientiam: \* Et Dominus omnium dilexit eam. ℣. Adjuvabit eam Deus vultu suo: Deus in medio ejus non commovebitur. Et. Gloria Patri. Et.
 
@@ -2133,12 +2108,7 @@ Spiritus sanctus in te descendet: Maria, ne timeas, habebis in utero Filium Dei,
 
 <span class="lettrine">T</span>OTA invisibiliter Trinitas conceptionem operabitur in te: sola persona Filii Dei in corpore tuo nascitura, carnem assumet de te. Ideoque, quod concipietur ex te, quod nascetur ex te, quod prodiet ex te, quod germinabitur ex te, quod parturietur ex te Sanctum, vocabitur Filius Dei. Erit enim hic magnus, hic Deus virtutum, hic Rex omnium sæculorum, hic factor omnium rerum. Ecce beata tu inter mulieres, integra inter puerperas, Domina inter ancillas, Regina inter sorores. Ecce ex hoc beatam te dicent omnes generationes, beatam te noverunt omnes cœlestes Virtutes, beatam te prædicant omnes Vates, beatam te celebrant omnes Nationes. Beata tu fidei nostræ, beata tu animæ nostræ, beata dilectioni nostræ, beata præconiis et prædicationibus meis.
 
-<a id="expectatio-partus-r6"></a>℟. Docebit nos Dominus vias suas, et ambulabimus in semitis ejus: \* Quia de Sion exibit lex, et Verbum Domini
-
-<!-- pdf 0994 = p. 889 -->
-<span class="pagenum" id="pg-889">[889]</span>
-
-de Jerusalem. ℣. Venite, ascendamus ad montem Domini, et ad domum Dei Jacob. Quia. Gloria Patri. Quia.
+<a id="expectatio-partus-r6"></a>℟. Docebit nos Dominus vias suas, et ambulabimus in semitis ejus: \* Quia de Sion exibit lex, et Verbum Domini <!-- pdf 0994 = p. 889 --><span class="pagenum" id="pg-889">[889]</span> de Jerusalem. ℣. Venite, ascendamus ad montem Domini, et ad domum Dei Jacob. Quia. Gloria Patri. Quia.
 
 <p class="center"><span class="rubric">In tertio Nocturno.</span></p>
 
@@ -2767,12 +2737,7 @@ Et nunc, et in perpetuum. Amen.
 
 <span class="lettrine">N</span>EQUE enim ad instar priorum meus iste Jesus, nomen vacuum, aut inane portat. Non est in eo magni nominis umbra, sed veritas. Cœlitus siquidem inditum nomen Evangelista testatur: Quod vocatum est ab Angelo, priusquam in utero conciperetur. Et attende verbi profunditatem. Postquam natus est Jesus. Jesus vocatur ab hominibus, qui vocatus est ab Angelo, priusquam in utero conciperetur. Idem quippe et Angeli Salvator, et hominis: sed hominis ab incarnatione, Angeli ab initio creaturæ. Vocatum est, ait, nomen ejus Jesus, quod vocatum est ab Angelo. In ore ergo duorum, vel trium testium stat omne verbum; et ipsum, quod in Propheta abbreviatum manifestius in Evangelio legitur caro factum.
 
-<a id="ss-nominis-jesu-r8"></a>℟. Expectabo nomen tuum, Do-
-
-<!-- pdf 1011 = p. 906 -->
-<span class="pagenum" id="pg-906">[906]</span>
-
-mine, \* Quoniam bonum est in conspectu Sanctorum tuorum. ℣. Ut confiteamur nomini sancto tuo, et gloriemur in laude tua. Quoniam. Gloria Patri. Quoniam.
+<a id="ss-nominis-jesu-r8"></a>℟. Expectabo nomen tuum, Domine, <!-- pdf 1011 = p. 906 --><span class="pagenum" id="pg-906">[906]</span> \* Quoniam bonum est in conspectu Sanctorum tuorum. ℣. Ut confiteamur nomini sancto tuo, et gloriemur in laude tua. Quoniam. Gloria Patri. Quoniam.
 
 <a id="festum-felix-14-jan"></a>
 <p class="center"><span class="rubric">Pro S. Felice, Presb. et Mart.</span></p>
@@ -3116,12 +3081,7 @@ Tu es pastor ovium, princeps Apostolorum, tibi traditæ sunt claves regni cœlor
 
 <p class="center"><span class="rubric">Oratio.</span></p>
 
-<a id="s-priscae-oratio"></a><span class="lettrine">D</span>A, quæsumus omnipotens Deus; ut qui beatæ Priscæ, Virginis et Martyris tuæ, natalitia colimus, et annua so-
-
-<!-- pdf 1019 = p. 914 -->
-<span class="pagenum" id="pg-914">[914]</span>
-
-lemnitate lætemur, et tantæ fidei proficiamus exemplo. Per Dominum.
+<a id="s-priscae-oratio"></a><span class="lettrine">D</span>A, quæsumus omnipotens Deus; ut qui beatæ Priscæ, Virginis et Martyris tuæ, natalitia colimus, et annua solemnitate <!-- pdf 1019 = p. 914 --><span class="pagenum" id="pg-914">[914]</span> lætemur, et tantæ fidei proficiamus exemplo. Per Dominum.
 
 <a id="cathedra-s-petri-romae-matutinum"></a>
 <span class="rubric">Ad Matutinum, Invitatorium.</span> Tu es pastor ovium, princeps Apostolorum: \* Tibi tradidit Deus claves regni cœlorum. <span class="rubric">Ps.</span> [Venite. 1.](01-psalterium.md#psalmus-94)
@@ -3452,12 +3412,7 @@ Beata Agnes in medio flammarum expansis manibus orabat: Te deprecor, omnipotens,
 
 <a id="s-agnetis-r7"></a>℟. vii. Ipsi sum desponsata, cui Angeli serviunt, cujus pulchritudinem sol et luna mirantur: \* Ipsi soli servo fidem, ipsi me tota devotione committo. ℣. Dexteram meam, et collum meum cinxit lapidibus pretiosis: tradidit auribus meis inæstimabiles margaritas. Ipsi.
 
-<a id="s-agnetis-r8"></a>℟. viii. Omnipotens, adorande,
-
-<!-- pdf 1028 = p. 923 -->
-<span class="pagenum" id="pg-923">[923]</span>
-
-colende, et tremende, benedico te: \* Quia per Filium tuum unigenitum evasi minas hominum impiorum, et spurcitias diaboli impolluto calle transivi. ℣. Te confiteor labiis, te corde, te totis visceribus concupisco. Quia. Gloria Patri. Quia.
+<a id="s-agnetis-r8"></a>℟. viii. Omnipotens, adorande, <!-- pdf 1028 = p. 923 --><span class="pagenum" id="pg-923">[923]</span> colende, et tremende, benedico te: \* Quia per Filium tuum unigenitum evasi minas hominum impiorum, et spurcitias diaboli impolluto calle transivi. ℣. Te confiteor labiis, te corde, te totis visceribus concupisco. Quia. Gloria Patri. Quia.
 
 <a id="s-agnetis-laudes"></a>
 ### AD LAUDES,
@@ -3638,12 +3593,7 @@ Gloriosæ virginis Mariæ Desponsationem dignissimam recolamus, quæ et genitric
 
 <span class="lettrine">Q</span>UID enim prodesset diabolum a Deo vinci, nobis manentibus superbis? Necessario igitur desponsata est Maria Joseph, quando per hoc et a canibus sanctum absconditur, et a sponso virginitas comprobatur, et virginis tam verecundiæ parcitur, quam famæ providetur. Quid sapientius? Quid dignius divina providentia? Uno tali consilio secretis cœlestibus et admittitur testis, et excluditur hostis, et integra servatur fama Virginis matris:<!-- sic: colon for stop -->
 
-<a id="desponsatio-bmv-r6"></a>℟. Desponsatio tua, Dei genitrix Virgo, gaudium annuntiavit universo mundo: \* Ex te enim ortus est sol justitiæ, Christus Deus noster: Qui sol-
-
-<!-- pdf 1032 = p. 927 -->
-<span class="pagenum" id="pg-927">[927]</span>
-
-vens maledictionem, dedit benedictionem, et confundens mortem donavit nobis vitam sempiternam. ℣. Benedicta tu in mulieribus, et benedictus fructus ventris tui. Ex. Gloria Patri. Qui.
+<a id="desponsatio-bmv-r6"></a>℟. Desponsatio tua, Dei genitrix Virgo, gaudium annuntiavit universo mundo: \* Ex te enim ortus est sol justitiæ, Christus Deus noster: Qui solvens <!-- pdf 1032 = p. 927 --><span class="pagenum" id="pg-927">[927]</span> maledictionem, dedit benedictionem, et confundens mortem donavit nobis vitam sempiternam. ℣. Benedicta tu in mulieribus, et benedictus fructus ventris tui. Ex. Gloria Patri. Qui.
 
 <p class="center"><span class="rubric">In tertio Nocturno.</span></p>
 
@@ -3731,12 +3681,7 @@ Desponsatio tua, Dei Genitrix virgo, gaudium annuntiavit universo mundo: ex te e
 
 <p class="center"><span class="rubric">Oratio.</span></p>
 
-<a id="s-timothei-oratio"></a><span class="lettrine">I</span>NFIRMITATEM nostram respice, omnipotens Deus: et quia pondus propriæ actionis
-
-<!-- pdf 1034 = p. 929 -->
-<span class="pagenum" id="pg-929">[929]</span>
-
-gravat, beati Timothei, Martyris tui atque Pontificis, intercessio gloriosa nos protegat. Per Dominum.
+<a id="s-timothei-oratio"></a><span class="lettrine">I</span>NFIRMITATEM nostram respice, omnipotens Deus: et quia pondus propriæ actionis <!-- pdf 1034 = p. 929 --><span class="pagenum" id="pg-929">[929]</span> gravat, beati Timothei, Martyris tui atque Pontificis, intercessio gloriosa nos protegat. Per Dominum.
 
 <span class="rubric">In i. Nocturno Lectiones de Scriptura occurrente. In Quadrag.</span> [A Mileto. xxiv.](04-commune-sanctorum.md#commune-unius-martyris-i-nocturno)
 
@@ -3839,12 +3784,7 @@ Vade, Anania, et quære Saulum: ecce enim orat: quia vas electionis est mihi, ut
 
 <span class="lettrine">E</span>T tremens ac stupens, dixit: Domine, quid me vis facere? Et Dominus ad eum: Surge et ingredere civitatem, et ibi dicetur tibi, quid te oporteat facere. Viri autem illi qui comitabantur cum eo, stabant stupefacti, audientes quidem vocem, neminem autem videntes. Surrexit autem Saulus de terra, apertisque oculis nihil videbat. Ad manus autem illum trahentes, introduxerunt Damascum. Et erat ibi tribus diebus non videns, et non manducavit, neque bibit.
 
-<a id="conversio-s-pauli-r2"></a>℟. Bonum certamen certavi, cur-
-
-<!-- pdf 1036 = p. 931 -->
-<span class="pagenum" id="pg-931">[931]</span>
-
-sum consummavi, fidem servavi: \* Ideoque reposita est mihi corona justitiæ. ℣. Scio cui credidi, et certus sum quia potens est depositum meum servare in illum diem. Ideoque.
+<a id="conversio-s-pauli-r2"></a>℟. Bonum certamen certavi, cursum <!-- pdf 1036 = p. 931 --><span class="pagenum" id="pg-931">[931]</span> consummavi, fidem servavi: \* Ideoque reposita est mihi corona justitiæ. ℣. Scio cui credidi, et certus sum quia potens est depositum meum servare in illum diem. Ideoque.
 
 <p class="center"><span class="rubric">Lectio iii.</span></p>
 
@@ -3952,12 +3892,7 @@ Vos qui secuti estis me, sedebitis super sedes, judicantes duodecim tribus Israe
 
 <p class="center"><span class="rubric">Oratio.</span></p>
 
-<a id="conversio-s-pauli-oratio"></a><span class="lettrine">D</span>EUS, qui universum mundum beati Pauli Apostoli
-
-<!-- pdf 1039 = p. 934 -->
-<span class="pagenum" id="pg-934">[934]</span>
-
-prædicatione docuisti: da nobis quæsumus; ut qui ejus hodie Conversionem colimus, per ejus ad te exempla gradiamur. Per Dominum.
+<a id="conversio-s-pauli-oratio"></a><span class="lettrine">D</span>EUS, qui universum mundum beati Pauli Apostoli <!-- pdf 1039 = p. 934 --><span class="pagenum" id="pg-934">[934]</span> prædicatione docuisti: da nobis quæsumus; ut qui ejus hodie Conversionem colimus, per ejus ad te exempla gradiamur. Per Dominum.
 
 <span class="rubric">Et fit. com. S. Petri, Antiph.</span> Tu es pastor. ℣. Tu es Petrus. <span class="rubric">Oratio.</span> [Deus, qui beato. 930.](#conversio-s-pauli-commemoratio-s-petri-oratio)
 
@@ -4241,12 +4176,7 @@ Sancte Paule Apostole, prædicator veritatis et Doctor gentium, intercede pro no
 
 <p class="center"><span class="rubric">Oratio.</span></p>
 
-<a id="s-hyacinthae-de-mariscottis-oratio"></a><span class="lettrine">D</span>EUS, qui beatam Hyacintham Virginem tuam jugis mortificationis et charitatis victimam effecisti: ejus nobis
-
-<!-- pdf 1046 = p. 941 -->
-<span class="pagenum" id="pg-941">[941]</span>
-
-exemplo et intercessione concede; ut peccata nostra deflere, et te semper diligere valeamus. Per Dominum.
+<a id="s-hyacinthae-de-mariscottis-oratio"></a><span class="lettrine">D</span>EUS, qui beatam Hyacintham Virginem tuam jugis mortificationis et charitatis victimam effecisti: ejus nobis <!-- pdf 1046 = p. 941 --><span class="pagenum" id="pg-941">[941]</span> exemplo et intercessione concede; ut peccata nostra deflere, et te semper diligere valeamus. Per Dominum.
 
 <span class="rubric">Et fit com. S. Francisci, Antiph.</span> [O Doctor](04-commune-sanctorum.md#commune-doctorum-ad-magnificat)<!-- sic: stop omitted --> ℣. Justum. <span class="rubric">Oratio.</span> [Deus, qui, <span class="rubric">ut supra.</span> 939.](#s-francisci-salesii-oratio)
 
@@ -6276,12 +6206,7 @@ Ego dilecto meo, et ad me conversio ejus: inveni quem diligit anima mea, tenui e
 
 <p class="center"><span class="rubric">Oratio.</span></p>
 
-<a id="b-eustochii-oratio"></a><span class="lettrine">O</span>MNIPOTENS, et misericors Deus, qui vitam beatæ Eustochii Virginis, cum Christo absconditam, mirabiliter clarificasti: ejus precibus et
-
-<!-- pdf 1099 = p. 994 -->
-<span class="pagenum" id="pg-994">[994]</span>
-
-imitatione concede; ut in hoc sæculo pariter consepulti, ad vitam resurgere mereamur æternam. Per eumdem Dominum.
+<a id="b-eustochii-oratio"></a><span class="lettrine">O</span>MNIPOTENS, et misericors Deus, qui vitam beatæ Eustochii Virginis, cum Christo absconditam, mirabiliter clarificasti: ejus precibus et <!-- pdf 1099 = p. 994 --><span class="pagenum" id="pg-994">[994]</span> imitatione concede; ut in hoc sæculo pariter consepulti, ad vitam resurgere mereamur æternam. Per eumdem Dominum.
 
 <span class="rubric">In Quadrag. fit com. Feriæ.</span>
 
@@ -6471,12 +6396,7 @@ imitatione concede; ut in hoc sæculo pariter consepulti, ad vitam resurgere mer
 
 <p class="center"><span class="rubric">Oratio.</span></p>
 
-<a id="s-titi-oratio"></a><span class="lettrine">D</span>EUS, qui beatum Titum, Confessorem tuum atque
-
-<!-- pdf 1105 = p. 1000 -->
-<span class="pagenum" id="pg-1000">[1000]</span>
-
-Pontificem, apostolicis virtutibus decorasti: ejus meritis et intercessione concede; ut juste et pie viventes in hoc sæculo, ad cœlestem patriam pervenire mereamur. Per Dominum.
+<a id="s-titi-oratio"></a><span class="lettrine">D</span>EUS, qui beatum Titum, Confessorem tuum atque <!-- pdf 1105 = p. 1000 --><span class="pagenum" id="pg-1000">[1000]</span> Pontificem, apostolicis virtutibus decorasti: ejus meritis et intercessione concede; ut juste et pie viventes in hoc sæculo, ad cœlestem patriam pervenire mereamur. Per Dominum.
 
 <span class="rubric">Et fit com. B. Agnetis, Antiph.</span> [Veni sponsa.](04-commune-sanctorum.md#commune-virginum) ℣. Diffusa. <span class="rubric">Oratio.</span> [Deus, qui beatam Agnetem, <span class="rubric">ut supra.</span> 998.](#b-agnetis-pragensis-oratio)
 
@@ -7650,12 +7570,7 @@ Gaudia vitæ. Amen.
 
 <span class="lettrine">D</span>IXITQUE rursus Pharao ad Joseph: Ecce constitui te super universam terram Ægypti. Tulitque annulum de manu sua, et dedit eum in manu ejus: vestivitque eum stola byssina, et collo torquem auream circumposuit. Fecitque eum ascendere super currum suum secundum, clamante præcone, ut omnes coram eo genu flecterent, et præpositum esse scirent universæ terræ Ægypti. Dixitque Rex ad Joseph: Ego sum Pharao: Absque tuo imperio non movebit quisquam manum aut pedem in omni terra Ægypti.
 
-<a id="s-joseph-r3"></a>℟. Fecit me Dominus quasi Patrem Regis, et dominum universæ domus ejus: nolite pavere: \* Pro salute enim vestra misit me Deus ante vos in Ægyptum. ℣<!-- sic: stop omitted --> Venite ad me, et
-
-<!-- pdf 1135 = p. 1030 -->
-<span class="pagenum" id="pg-1030">[1030]</span>
-
-ego dabo vobis omnia bona Ægypti, et comedetis medullam terræ. Pro. Gloria Patri. Pro.
+<a id="s-joseph-r3"></a>℟. Fecit me Dominus quasi Patrem Regis, et dominum universæ domus ejus: nolite pavere: \* Pro salute enim vestra misit me Deus ante vos in Ægyptum. ℣<!-- sic: stop omitted --> Venite ad me, et <!-- pdf 1135 = p. 1030 --><span class="pagenum" id="pg-1030">[1030]</span> ego dabo vobis omnia bona Ægypti, et comedetis medullam terræ. Pro. Gloria Patri. Pro.
 
 <p class="center"><span class="rubric">In secundo Nocturno.</span></p>
 
@@ -8254,12 +8169,7 @@ Amen.
 
 <p class="center"><span class="rubric">Ad Benedictus, Antiph.</span></p>
 
-<a id="s-gabrielis-ad-benedictus"></a>Gabriel Angelus descendit ad Zachariam, et ait illi: Uxor tua pariet tibi filium, et vocabis
-
-<!-- pdf 1149 = p. 1044 -->
-<span class="pagenum" id="pg-1044">[1044]</span>
-
-nomen ejus Joannem; et multi in nativitate ejus gaudebunt: ipse enim præibit ante faciem Domini parare vias ejus.
+<a id="s-gabrielis-ad-benedictus"></a>Gabriel Angelus descendit ad Zachariam, et ait illi: Uxor tua pariet tibi filium, et vocabis <!-- pdf 1149 = p. 1044 --><span class="pagenum" id="pg-1044">[1044]</span> nomen ejus Joannem; et multi in nativitate ejus gaudebunt: ipse enim præibit ante faciem Domini parare vias ejus.
 
 <p class="center"><span class="rubric">Oratio.</span></p>
 
@@ -8551,12 +8461,7 @@ Ecce ancilla Domini.
 
 <p class="center"><span class="rubric">Oratio.</span></p>
 
-<a id="b-peregrini-oratio"></a><span class="lettrine">O</span>MNIPOTENS, et misericors Deus, qui nobis in beato Peregrino Confessore tuo insigne humilitatis exemplar tribuisti: præsta quæsumus; ut ipsius vestigiis inhærentes in terris, promissa humilibus præ-
-
-<!-- pdf 1155 = p. 1050 -->
-<span class="pagenum" id="pg-1050">[1050]</span>
-
-mia consequamur in cœlis. Per Dominum.
+<a id="b-peregrini-oratio"></a><span class="lettrine">O</span>MNIPOTENS, et misericors Deus, qui nobis in beato Peregrino Confessore tuo insigne humilitatis exemplar tribuisti: præsta quæsumus; ut ipsius vestigiis inhærentes in terris, promissa humilibus præmia <!-- pdf 1155 = p. 1050 --><span class="pagenum" id="pg-1050">[1050]</span> consequamur in cœlis. Per Dominum.
 
 <span class="rubric">Et fit com. B. Rizzerii, Antiph.</span> [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. <span class="rubric">Oratio</span> [<span class="rubric">ut supra.</span> 1048.](#b-rizzerii-oratio)
 
@@ -8945,12 +8850,7 @@ Amen.
 
 <span class="lettrine">N</span>ON miremini, fratres, quod Maria martyr in anima fuisse dicatur. Miretur, qui non meminerit se audivisse Paulum inter maxima gentium crimina memorantem, quod sine affectione fuissent. Longe id fuit a Mariæ visceribus: longe sit a servulis ejus. Sed forte quis dicat: Numquid non eum præscierat moriturum? Et indubitanter. Numquid non sperabat continuo resurrecturum? Et fideliter. Super hæc doluit crucifixum? Et vehementer. Alioquin quisnam tu, frater, aut unde tibi hæc sapientia, ut mireris plus Mariam compatientem, quam Mariæ filium patientem? Ille etiam mori corpore potuit, ista commori corde non potuit? Fecit illud charitas, qua majorem nemo habuit: fecit et hoc charitas, cui post illam similis altera non fuit.
 
-<a id="septem-dolorum-bmv-r6"></a>℟. Quis mihi det te fratrem
-
-<!-- pdf 1164 = p. 1059 -->
-<span class="pagenum" id="pg-1059">[1059]</span>
-
-meum sugentem ubera matris meæ et inhærendo lateri tuo, ut sanguis tuus sanguinem meum tangat, et tergat: \* Ut fons aquæ tuæ de scaturigine recti cordis, per venas boni operis, in finem æternæ felicitatis exiliat. ℣. Filii tui de longe venient, et filiæ tuæ de latere surgent. Ut. Gloria Patri. Ut.
+<a id="septem-dolorum-bmv-r6"></a>℟. Quis mihi det te fratrem <!-- pdf 1164 = p. 1059 --><span class="pagenum" id="pg-1059">[1059]</span> meum sugentem ubera matris meæ et inhærendo lateri tuo, ut sanguis tuus sanguinem meum tangat, et tergat: \* Ut fons aquæ tuæ de scaturigine recti cordis, per venas boni operis, in finem æternæ felicitatis exiliat. ℣. Filii tui de longe venient, et filiæ tuæ de latere surgent. Ut. Gloria Patri. Ut.
 
 <p class="center"><span class="rubric">In tertio Nocturno.</span></p>
 
@@ -9649,12 +9549,7 @@ Quo clemens animos beas. Amen.
 
 <p class="center"><span class="rubric">Oratio.</span></p>
 
-<a id="b-caroli-a-setia-oratio"></a><span class="lettrine">D</span>OMINE Jesu Christe, qui e sacrosancto Corpore tuo, divinæ charitatis jaculo emisso, Beati Caroli cor mirabiliter vulnerasti; ejus intercessione nos
-
-<!-- pdf 1180 = p. 1075 -->
-<span class="pagenum" id="pg-1075">[1075]</span>
-
-propitius respice, et tui amoris igne corda nostra clementer accende. Qui vivis...
+<a id="b-caroli-a-setia-oratio"></a><span class="lettrine">D</span>OMINE Jesu Christe, qui e sacrosancto Corpore tuo, divinæ charitatis jaculo emisso, Beati Caroli cor mirabiliter vulnerasti; ejus intercessione nos <!-- pdf 1180 = p. 1075 --><span class="pagenum" id="pg-1075">[1075]</span> propitius respice, et tui amoris igne corda nostra clementer accende. Qui vivis...
 
 <span class="rubric">Deinde fit com. B. Archangeli. Antiph.</span> [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. <span class="rubric">Oratio.</span> [Clementissime. <span class="rubric">ut supra.</span> 1073.](#b-archangeli-a-calataphimo-oratio)
 
@@ -10178,12 +10073,7 @@ Quid possumus dare viro isti sancto, qui venit tecum? Et respondens Tobias, dixi
 
 <span class="lettrine">S</span>UBITO patefacto mysterii cœlestis honore, voce Raphaelis Archangeli attoniti, Tobis et Tobias collapsi in terram proruerunt, vocem tremulam penitus occultaverunt quia vocem insolitam audierunt. Quid metuistis pater Tobis filiusque Tobias? Mercenarium habere cœlestem, et tamquam operarium locare terrestrem? Celavit vobis Angelus nomen: Azarias sum, inquit, Ananiæ magni filius: et non dixit, Ego sum Raphael Angelus: celavit in primo nomine dignitatem, ne faceret locatori terrorem. Si enim diceret, Ego sum Angelus, non esset Tobiæ mercenarius. Servata est dignitas nominis; ut postremo magnitudo claresceret dignitatis. Videte, charissimi, quantum sit eleemosynæ meritum. Angelum meruit habere operarium. Videtis quantum proficit mortuos sepelire; ut oblatio ejus per Angelum Raphaelem ad cœlestem ascenderet majestatem. Videtis, quia eleemosyna a morte liberat, et ipsa purgat peccata. Facit purgationem oculorum, liberat a tenebris peccatorum. Tobias via sua deducitur, Sara tot viris contristata, per Angelum matrimonio copulatur.
 
-<a id="s-raphaelis-r6"></a>℟. Ubi introieris domum tuam, dixit Angelus Raphael ad Tobiam, statim adora Dominum Deum tuum, et gratias agens ei accede ad Patrem tuum, et osculare eum: \* Statimque lini super oculos ejus ex felle isto piscis, quem portas tecum: scias
-
-<!-- pdf 1196 = p. 1091 -->
-<span class="pagenum" id="pg-1091">[1091]</span>
-
-enim quoniam mox aperientur oculi ejus, et videbit pater tuus lumen cœli, et in aspectu tuo gaudebit. ℣. Tolle tecum ex felle isto piscis, erit enim necessarium. Statimque. Gloria Patri. Statimque.
+<a id="s-raphaelis-r6"></a>℟. Ubi introieris domum tuam, dixit Angelus Raphael ad Tobiam, statim adora Dominum Deum tuum, et gratias agens ei accede ad Patrem tuum, et osculare eum: \* Statimque lini super oculos ejus ex felle isto piscis, quem portas tecum: scias <!-- pdf 1196 = p. 1091 --><span class="pagenum" id="pg-1091">[1091]</span> enim quoniam mox aperientur oculi ejus, et videbit pater tuus lumen cœli, et in aspectu tuo gaudebit. ℣. Tolle tecum ex felle isto piscis, erit enim necessarium. Statimque. Gloria Patri. Statimque.
 
 <p class="center"><span class="rubric">In tertio Nocturno.</span></p>
 
@@ -10418,12 +10308,7 @@ Pax vobis.
 
 <p class="center"><span class="rubric">Oratio.</span></p>
 
-<a id="b-andreae-hibernonii-oratio"></a><span class="lettrine">D</span>EUS, qui beatum Andream Confessorem tuum admirabilis innocentiæ et contem-
-
-<!-- pdf 1201 = p. 1096 -->
-<span class="pagenum" id="pg-1096">[1096]</span>
-
-plationis munere decorasti: ejus nobis precibus concede; ut inter mundi illecebras et pericula, tibi uni toto corde adhærere valeamus. Per Dominum.
+<a id="b-andreae-hibernonii-oratio"></a><span class="lettrine">D</span>EUS, qui beatum Andream Confessorem tuum admirabilis innocentiæ et contemplationis <!-- pdf 1201 = p. 1096 --><span class="pagenum" id="pg-1096">[1096]</span> munere decorasti: ejus nobis precibus concede; ut inter mundi illecebras et pericula, tibi uni toto corde adhærere valeamus. Per Dominum.
 
 <span class="rubric">Deinde fit com. S. Cyrilli Antiph.</span> [O Doctor.](04-commune-sanctorum.md#commune-doctorum-ad-magnificat) ℣. Justum. <span class="rubric">Oratio</span> [Da nobis, <span class="rubric">ut supra.</span> 1093.](#s-cyrilli-hierosolymitani-oratio)
 
@@ -11234,12 +11119,7 @@ Surrexit Dominus de Sepulchro: \* Alleluja. <span class="rubric">Ps.</span> [Ven
 
 <span class="lettrine">N</span>OTUM igitur sit vobis viri Fratres, quia per hunc vobis remissio peccatorum annuntiatur, et ab omnibus, quibus non potuistis in lege Moysi justificari; in hoc omnis, qui credit, justificatur. Videte ergo, ne superveniat vobis, quod dictum est in Prophetis: Videte contemptores, et admiramini et disperdimini, quia opus ego operor in diebus vestris. Opus, quod non credetis, si quis enarraverit vobis. Exeuntibus autem illis, rogabant, ut sequenti sabbato loquerentur sibi verba hæc. Cumque dimissa esset Synagoga, secuti sunt multi Judæorum, et colentium advenarum Paulum, et Barnabam: qui loquentes suadebant eis, ut permanerent in gratia Dei. Sequenti vero sabbato pene universa civitas convenit audire verbum Dei.
 
-<a id="ss-sepulchri-r3"></a>℟. Acceperunt Corpus Jesu et ligaverunt illud linteis cum aromatibus, et sepelierunt in monumento novo: <!-- asterisk not visible in scan -->In quo nondum quisquam positus fuerat, alleluja. ℣. Venit Joseph cum
-
-<!-- pdf 1223 = p. 1118 -->
-<span class="pagenum" id="pg-1118">[1118]</span>
-
-Nicodemo, et tulerunt Corpus Jesu et sepelierunt illud in monumento novo. In quo. Gloria Patri. In quo.
+<a id="ss-sepulchri-r3"></a>℟. Acceperunt Corpus Jesu et ligaverunt illud linteis cum aromatibus, et sepelierunt in monumento novo: <!-- asterisk not visible in scan -->In quo nondum quisquam positus fuerat, alleluja. ℣. Venit Joseph cum <!-- pdf 1223 = p. 1118 --><span class="pagenum" id="pg-1118">[1118]</span> Nicodemo, et tulerunt Corpus Jesu et sepelierunt illud in monumento novo. In quo. Gloria Patri. In quo.
 
 <p class="center"><span class="rubric">In secundo Nocturno.</span></p>
 
@@ -11262,12 +11142,7 @@ Nicodemo, et tulerunt Corpus Jesu et sepelierunt illud in monumento novo. In quo
 
 <span class="lettrine">S</span>IVE itaque hæc, sive alia quæcumque in hunc modum (prout in talibus in suo quisque abundat sensu) ex occasione Sepulchri christianis sensibus suggerantur, puto, quod non mediocris dulcedo devotionis infundatur cominus intuenti, nec parum proficitur, cernendo etiam corporalibus oculis corporalem locum Dominicæ quietis. Etsi quippe jam vacuum sacris Membris, plenum tamen nostris, et jucundis admodum Sacramentis. Nostris, inquam, nostris, si tamen tam ardenter amplectimur, quam indubitanter tenemus, quod Apostolus ait: Consepulti sumus enim per Baptismum in mortem, ut quomodo surrexit a mortuis Christus per gloriam Patris, ita et nos in novitate vitæ ambulemus. Si enim complantati facti sumus similitudini mortis ejus, simul et resurrectionis erimus.
 
-<a id="ss-sepulchri-r5"></a>℟. Angelus Domini locutus est mulieribus, dicens: quem quæritis? Jam surrexit: \* Venite et videte locum, alleluja. ℣. Jesum quæritis Nazarenum Crucifi-
-
-<!-- pdf 1224 = p. 1119 -->
-<span class="pagenum" id="pg-1119">[1119]</span>
-
-xum? Surrexit, non est hic. Venite.
+<a id="ss-sepulchri-r5"></a>℟. Angelus Domini locutus est mulieribus, dicens: quem quæritis? Jam surrexit: \* Venite et videte locum, alleluja. ℣. Jesum quæritis Nazarenum Crucifixum? <!-- pdf 1224 = p. 1119 --><span class="pagenum" id="pg-1119">[1119]</span> Surrexit, non est hic. Venite.
 
 <p class="center"><span class="rubric">Lectio vi.</span></p>
 
@@ -12813,12 +12688,7 @@ Angeli, Archangeli.
 
 <p class="center"><span class="rubric">Lectio ix.</span></p>
 
-<a id="ss-gordiani-et-epimachi-lectio"></a><span class="lettrine">G</span>ORDIANUS judex, cum ad eum Januarius Presbyter, ut condemnaretur, sub Juliano Apostata ductus esset, ab eodem in christiana Fide instructus, cum uxore, et quinquaginta tribus aliis ex eadem familia Romæ baptizatur. Quare Præfectus, relegato Januario, Gordianum a Clementiano Vicario includi jubet in carcerem: qui postea eumdem Gordianum vinctum catenis ad se accersitum, cum a fidei proposito deterrere non posset, plumbatis diu cæsum, capite plecti imperat. Cujus corpus ante Apollinis templum canibus objectum, noctu a Christianis via Latina sepelitur in eadem crypta, in quam Reliquiæ beati Epimachi
-
-<!-- pdf 1257 = p. 1152 -->
-<span class="pagenum" id="pg-1152">[1152]</span>
-
-martyris translatæ fuerant ab Alexandria: ubi is diu propter Christi confessionem constrictus in carcere, postremo combustus, martyrio coronatus est.
+<a id="ss-gordiani-et-epimachi-lectio"></a><span class="lettrine">G</span>ORDIANUS judex, cum ad eum Januarius Presbyter, ut condemnaretur, sub Juliano Apostata ductus esset, ab eodem in christiana Fide instructus, cum uxore, et quinquaginta tribus aliis ex eadem familia Romæ baptizatur. Quare Præfectus, relegato Januario, Gordianum a Clementiano Vicario includi jubet in carcerem: qui postea eumdem Gordianum vinctum catenis ad se accersitum, cum a fidei proposito deterrere non posset, plumbatis diu cæsum, capite plecti imperat. Cujus corpus ante Apollinis templum canibus objectum, noctu a Christianis via Latina sepelitur in eadem crypta, in quam Reliquiæ beati Epimachi <!-- pdf 1257 = p. 1152 --><span class="pagenum" id="pg-1152">[1152]</span> martyris translatæ fuerant ab Alexandria: ubi is diu propter Christi confessionem constrictus in carcere, postremo combustus, martyrio coronatus est.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
@@ -13021,12 +12891,7 @@ martyris translatæ fuerant ab Alexandria: ubi is diu propter Christi confession
 
 <p class="center"><span class="rubric">Lectio ix.</span></p>
 
-<a id="s-bonifacii-lectio"></a><span class="lettrine">B</span>ONIFACIUS, civis Romanus, quod cum Aglae nobili matrona impudice versatus esset, tanto illius intemperantiæ dolore captus est, ut pœnitentiæ causa se ad conquirenda et sepelienda Martyrum corpora contulerit. Itaque, relictis peregrinationis sociis, cum Tarsi multos propter christianæ Fidei professionem variis tormentis cruciatos vidisset, illorum vincula osculatus, eos vehementer hortabatur, ut constanter supplicia perferrent, quod brevem laborem sempiterna requies consecutura sit. Comprehensus igitur, ferreis ungulis excarnificatus est, cui etiam inter manuum ungues et carnem acuti calami sunt infixi, plumbumque liquefactum in os ejus infusum. Quibus in cruciatibus ea vox tantum Bonifacii audiebatur: Gratias tibi ago, Domine Jesu Christe, Filii Dei. Mox in ollam ferventis picis demisso capite conjectus est: unde cum inviolatus exisset, ira incensus judex, eum securi percuti jubet. Quo tempore magnus terræmotus factus est, ita ut multi infideles ad Christi Domini fidem converterentur. Eum sequenti die quærentes socii, cum martyrio affectum cognovissent, quingentis solidis ejus corpus redemerunt: et conditum unguentis, linteisque involutum, Romam portandum curarunt. Quod factum cum ab Angelo Aglae matrona, quæ et ipsa pœnitens se piis operibus addixerat, cognovisset, prodiens obviam sancto corpori, Ecclesiam ejus no-
-
-<!-- pdf 1263 = p. 1158 -->
-<span class="pagenum" id="pg-1158">[1158]</span>
-
-mine ædificavit: in qua corpus sepultum est Nonis Junii, cum ejus anima pridie Idus Maji apud Tarsum Ciliciæ urbem migrasset in cœlum, Diocletiano et Maximiano Imperatoribus,<!-- sic: comma for stop -->
+<a id="s-bonifacii-lectio"></a><span class="lettrine">B</span>ONIFACIUS, civis Romanus, quod cum Aglae nobili matrona impudice versatus esset, tanto illius intemperantiæ dolore captus est, ut pœnitentiæ causa se ad conquirenda et sepelienda Martyrum corpora contulerit. Itaque, relictis peregrinationis sociis, cum Tarsi multos propter christianæ Fidei professionem variis tormentis cruciatos vidisset, illorum vincula osculatus, eos vehementer hortabatur, ut constanter supplicia perferrent, quod brevem laborem sempiterna requies consecutura sit. Comprehensus igitur, ferreis ungulis excarnificatus est, cui etiam inter manuum ungues et carnem acuti calami sunt infixi, plumbumque liquefactum in os ejus infusum. Quibus in cruciatibus ea vox tantum Bonifacii audiebatur: Gratias tibi ago, Domine Jesu Christe, Filii Dei. Mox in ollam ferventis picis demisso capite conjectus est: unde cum inviolatus exisset, ira incensus judex, eum securi percuti jubet. Quo tempore magnus terræmotus factus est, ita ut multi infideles ad Christi Domini fidem converterentur. Eum sequenti die quærentes socii, cum martyrio affectum cognovissent, quingentis solidis ejus corpus redemerunt: et conditum unguentis, linteisque involutum, Romam portandum curarunt. Quod factum cum ab Angelo Aglae matrona, quæ et ipsa pœnitens se piis operibus addixerat, cognovisset, prodiens obviam sancto corpori, Ecclesiam ejus nomine <!-- pdf 1263 = p. 1158 --><span class="pagenum" id="pg-1158">[1158]</span> ædificavit: in qua corpus sepultum est Nonis Junii, cum ejus anima pridie Idus Maji apud Tarsum Ciliciæ urbem migrasset in cœlum, Diocletiano et Maximiano Imperatoribus,<!-- sic: comma for stop -->
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
@@ -13127,12 +12992,7 @@ mine ædificavit: in qua corpus sepultum est Nonis Junii, cum ejus anima pridie 
 
 <p class="center"><span class="rubric">Lectio ix.</span></p>
 
-<a id="s-ubaldi-lectio"></a><span class="lettrine">U</span>BALDUS, Eugubii in Umbria nobili genere natus, a primis annis pietate et litteris egregie est institutus: jamque ado-
-
-<!-- pdf 1266 = p. 1161 -->
-<span class="pagenum" id="pg-1161">[1161]</span>
-
-lescens, ut uxorem duceret, sæpe tentatus, numquam tamen a proposito servandæ virginitatis recessit. Sacerdos effectus, patrimonium suum pauperibus et Ecclesiis distribuit: et Canonicorum Regularium Ordinis sancti Augustini Institutum suscipiens, illud in patriam transtulit, atque in eo aliquamdiu sanctissime vixit. Cujus sanctitatis opinione evulgata, ab Honorio Secundo Summo Pontifice Ecclesiæ Eugubinæ invitus præficitur, et Episcopalis consecrationis munere decoratur. Ad suam itaque revertens Ecclesiam, cum de consueta vivendi ratione nihil admodum immutasset, in omni tamen virtutum genere eo magis eminere cœpit, quo efficacius aliorum etiam salutem verbo et exemplo procuraret, factus forma gregis ex animo. Nam victu parco, vestitu moderato, lectulo aspero et pauperrimo, Crucis mortificationem jugiter in suo corpore circumferebat, dum inexplebili orationis studio spiritum quotidie recrearet. Hinc admirabilem illam mansuetudinem est adeptus, qua gravissimas injurias et contumelias non modo æquanimiter tulit, verum etiam mirifico dilectionis affectu persecutores suos omni benignitatis testimonio complectebatur. Biennio antequam ex hac vita migraret, cum diutinis affligeretur infirmitatibus, inter acerbissimos corporis cruciatus, velut aurum in fornace purgatum, Deo gratias indesinenter agebat. Adveniente autem sacro Pentecostes die, cum multis annis Ecclesiam sibi commissam summa cum laude gubernasset, sanctis operibus ac miraculis clarus quievit in pace. Quem Cœlestinus Papa Tertius in Sanctorum numerum retulit. Ejus virtus præcipue in effugandis spiritibus immundis elucet. Corpus vero per tot sæcula incorruptum magna fidelium veneratione in patria colitur, quam non semel a præsenti discrimine liberavit.
+<a id="s-ubaldi-lectio"></a><span class="lettrine">U</span>BALDUS, Eugubii in Umbria nobili genere natus, a primis annis pietate et litteris egregie est institutus: jamque adolescens, <!-- pdf 1266 = p. 1161 --><span class="pagenum" id="pg-1161">[1161]</span> ut uxorem duceret, sæpe tentatus, numquam tamen a proposito servandæ virginitatis recessit. Sacerdos effectus, patrimonium suum pauperibus et Ecclesiis distribuit: et Canonicorum Regularium Ordinis sancti Augustini Institutum suscipiens, illud in patriam transtulit, atque in eo aliquamdiu sanctissime vixit. Cujus sanctitatis opinione evulgata, ab Honorio Secundo Summo Pontifice Ecclesiæ Eugubinæ invitus præficitur, et Episcopalis consecrationis munere decoratur. Ad suam itaque revertens Ecclesiam, cum de consueta vivendi ratione nihil admodum immutasset, in omni tamen virtutum genere eo magis eminere cœpit, quo efficacius aliorum etiam salutem verbo et exemplo procuraret, factus forma gregis ex animo. Nam victu parco, vestitu moderato, lectulo aspero et pauperrimo, Crucis mortificationem jugiter in suo corpore circumferebat, dum inexplebili orationis studio spiritum quotidie recrearet. Hinc admirabilem illam mansuetudinem est adeptus, qua gravissimas injurias et contumelias non modo æquanimiter tulit, verum etiam mirifico dilectionis affectu persecutores suos omni benignitatis testimonio complectebatur. Biennio antequam ex hac vita migraret, cum diutinis affligeretur infirmitatibus, inter acerbissimos corporis cruciatus, velut aurum in fornace purgatum, Deo gratias indesinenter agebat. Adveniente autem sacro Pentecostes die, cum multis annis Ecclesiam sibi commissam summa cum laude gubernasset, sanctis operibus ac miraculis clarus quievit in pace. Quem Cœlestinus Papa Tertius in Sanctorum numerum retulit. Ejus virtus præcipue in effugandis spiritibus immundis elucet. Corpus vero per tot sæcula incorruptum magna fidelium veneratione in patria colitur, quam non semel a præsenti discrimine liberavit.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
@@ -13166,12 +13026,7 @@ lescens, ut uxorem duceret, sæpe tentatus, numquam tamen a proposito servandæ 
 
 <p class="center"><span class="rubric">Capitulum. 1. Cor. 1. 26.</span></p>
 
-<a id="s-paschalis-baylon-capitulum"></a><span class="lettrine">V</span>IDETE vocationem vestram, fratres, quia non multi sapientes secundum carnem, non multi potentes, non multi nobiles: sed quæ stulta sunt mundi
-
-<!-- pdf 1267 = p. 1162 -->
-<span class="pagenum" id="pg-1162">[1162]</span>
-
-elegit Deus, ut confundat sapientes: et infirma mundi, ut confundat fortia.
+<a id="s-paschalis-baylon-capitulum"></a><span class="lettrine">V</span>IDETE vocationem vestram, fratres, quia non multi sapientes secundum carnem, non multi potentes, non multi nobiles: sed quæ stulta sunt mundi <!-- pdf 1267 = p. 1162 --><span class="pagenum" id="pg-1162">[1162]</span> elegit Deus, ut confundat sapientes: et infirma mundi, ut confundat fortia.
 
 <a id="hymnus-laeta-devote-celebret-minorum"></a>
 <p class="center"><span class="rubric">Hymnus.</span></p>
@@ -13665,12 +13520,7 @@ Omne per ævum. Amen.
 
 <p class="center"><span class="rubric">Oratio.</span></p>
 
-<a id="s-bernardini-oratio"></a><span class="lettrine">D</span>OMINE Jesu, qui beato Bernardino, Confessori tuo, eximium sancti nominis tui amorem tribuisti: ejus, quæsumus, meritis et intercessione
-
-<!-- pdf 1277 = p. 1172 -->
-<span class="pagenum" id="pg-1172">[1172]</span>
-
-spiritum nobis tuæ dilectionis benignus infunde. Qui vivis.
+<a id="s-bernardini-oratio"></a><span class="lettrine">D</span>OMINE Jesu, qui beato Bernardino, Confessori tuo, eximium sancti nominis tui amorem tribuisti: ejus, quæsumus, meritis et intercessione <!-- pdf 1277 = p. 1172 --><span class="pagenum" id="pg-1172">[1172]</span> spiritum nobis tuæ dilectionis benignus infunde. Qui vivis.
 
 <span class="rubric">Pro com. S. Ivonis, Antiph.</span> [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. <span class="rubric">Oratio.</span> [Deus, qui beatum Ivonem, <span class="rubric">ut supra.</span> 1169.](#s-ivonis-oratio)
 
@@ -14163,12 +14013,7 @@ Trinitas, summo celebranda plausu, \
 Te fide mentes resonoque linguæ \
 Carmine laudent. Amen.
 
-<a id="bmv-auxilium-christianorum-ad-benedictus"></a><span class="rubric">Ad Benedictus, Antiph.</span> Ad te, o sancta Dei Genitrix,
-
-<!-- pdf 1289 = p. 1184 -->
-<span class="pagenum" id="pg-1184">[1184]</span>
-
-clamavimus, et per te venit Domini auxilium nobis.
+<a id="bmv-auxilium-christianorum-ad-benedictus"></a><span class="rubric">Ad Benedictus, Antiph.</span> Ad te, o sancta Dei Genitrix, <!-- pdf 1289 = p. 1184 --><span class="pagenum" id="pg-1184">[1184]</span> clamavimus, et per te venit Domini auxilium nobis.
 
 <span class="rubric">Oratio.</span> [Omnipotens, <span class="rubric">ut supra.</span> 1180.](#bmv-auxilium-christianorum-oratio)
 
@@ -14245,12 +14090,7 @@ Omne per ævum. Amen.
 ℣. Ora pro nobis beate Pater noster Francisce. \
 ℟. Ut digni efficiamur promissionibus Christi.
 
-<a id="translatio-s-francisci-ad-magnificat-i"></a><span class="rubric">Ad Magnificat, Antiph.</span> Quasi stella matutina in medio nebulæ, et quasi luna plena in
-
-<!-- pdf 1290 = p. 1185 -->
-<span class="pagenum" id="pg-1185">[1185]</span>
-
-diebus suis lucet, et quasi sol refulgens, sic ille effulsit in templo Dei.
+<a id="translatio-s-francisci-ad-magnificat-i"></a><span class="rubric">Ad Magnificat, Antiph.</span> Quasi stella matutina in medio nebulæ, et quasi luna plena in <!-- pdf 1290 = p. 1185 --><span class="pagenum" id="pg-1185">[1185]</span> diebus suis lucet, et quasi sol refulgens, sic ille effulsit in templo Dei.
 
 <p class="center"><span class="rubric">Oratio.</span></p>
 
@@ -14687,12 +14527,7 @@ Gaudia vitæ. Amen.
 
 <p class="center"><span class="rubric">Pro S. Joanne, Lectio ix.</span></p>
 
-<a id="s-joannis-papae-lectio"></a><span class="lettrine">J</span>OANNES Etruscus, Justino seniore Imperatore, rexit Ecclesiam: ad quem profectus est Constantinopolim auxilii causa, quod Theodoricus rex hæreticus divexabat Italiam: cujus etiam iter Deus miraculis illustravit. Nam cum ei nobilis vir ad Chorinthum, equum, quo ejus uxor mansueto utebatur, itineris causa commodasset, factum est, ut domino postea remissus equus ita ferox evaderet, ut fremitu et totius corporis agitatione semper deinceps dominam expulerit, tamquam indignaretur mulierem recipere, ex quo sedisset in eo Jesu Christi Vicarius. Quamobrem illi equum Pontifici donaverunt. Sed illud majus miraculum, quod Constantinopoli in aditu portæ Aureæ, inspectante frequentissimo populo, qui una cum Imperatore Pontifici honoris causa occurrerat, cæco lumen restituit. Ad cujus pedes prostratus etiam Imperator, eum veneratus est. Rebus cum Imperatore compositis in Italiam rediit: statimque epistolam scripsit ad omnes
-
-<!-- pdf 1300 = p. 1195 -->
-<span class="pagenum" id="pg-1195">[1195]</span>
-
-Italiæ Episcopos, jubens eos Arianorum Ecclesias ad catholicum ritum consecrare, illud subjungens: Quia et nos quando fuimus Constantinopoli, tam pro Religione catholica, quam pro Regis Theodorici causa, quascumque illis in partibus eorum Ecclesias reperire potuimus, catholicas eas consecravimus. Quod iniquissimo animo ferens Theodoricus, dolo accersitum Pontificem Ravennam in carcerem conjecit: ubi squalore inediaque afflictus paucis diebus cessit e vita, cum sedisset annos duos, menses novem, dies quatuordecim: ordinatis eo tempore Episcopis quindecim. Paulo post moritur Theodoricus: quem quidam Eremita, ut scribit sanctus Gregorius, vidit inter Joannem Pontificem, et Symmachum patricium quem idem occiderat, demergi in ignem Liparitanum: ut videlicet illi, quibus mortem attulerat, tamquam judices essent ejus interitus. Joannis corpus Ravenna Romam portatum est, et in Basilica sancti Petri sepultum.
+<a id="s-joannis-papae-lectio"></a><span class="lettrine">J</span>OANNES Etruscus, Justino seniore Imperatore, rexit Ecclesiam: ad quem profectus est Constantinopolim auxilii causa, quod Theodoricus rex hæreticus divexabat Italiam: cujus etiam iter Deus miraculis illustravit. Nam cum ei nobilis vir ad Chorinthum, equum, quo ejus uxor mansueto utebatur, itineris causa commodasset, factum est, ut domino postea remissus equus ita ferox evaderet, ut fremitu et totius corporis agitatione semper deinceps dominam expulerit, tamquam indignaretur mulierem recipere, ex quo sedisset in eo Jesu Christi Vicarius. Quamobrem illi equum Pontifici donaverunt. Sed illud majus miraculum, quod Constantinopoli in aditu portæ Aureæ, inspectante frequentissimo populo, qui una cum Imperatore Pontifici honoris causa occurrerat, cæco lumen restituit. Ad cujus pedes prostratus etiam Imperator, eum veneratus est. Rebus cum Imperatore compositis in Italiam rediit: statimque epistolam scripsit ad omnes <!-- pdf 1300 = p. 1195 --><span class="pagenum" id="pg-1195">[1195]</span> Italiæ Episcopos, jubens eos Arianorum Ecclesias ad catholicum ritum consecrare, illud subjungens: Quia et nos quando fuimus Constantinopoli, tam pro Religione catholica, quam pro Regis Theodorici causa, quascumque illis in partibus eorum Ecclesias reperire potuimus, catholicas eas consecravimus. Quod iniquissimo animo ferens Theodoricus, dolo accersitum Pontificem Ravennam in carcerem conjecit: ubi squalore inediaque afflictus paucis diebus cessit e vita, cum sedisset annos duos, menses novem, dies quatuordecim: ordinatis eo tempore Episcopis quindecim. Paulo post moritur Theodoricus: quem quidam Eremita, ut scribit sanctus Gregorius, vidit inter Joannem Pontificem, et Symmachum patricium quem idem occiderat, demergi in ignem Liparitanum: ut videlicet illi, quibus mortem attulerat, tamquam judices essent ejus interitus. Joannis corpus Ravenna Romam portatum est, et in Basilica sancti Petri sepultum.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
@@ -14798,12 +14633,7 @@ Italiæ Episcopos, jubens eos Arianorum Ecclesias ad catholicum ritum consecrare
 
 <p class="center"><span class="rubric">Lectio ix.</span></p>
 
-<a id="b-herculani-lectio"></a><span class="lettrine">Q</span>UO tempore Minoriticus Ordo præclaris Ecclesiæ luminibus fulgebat, Bernardino Senensi et Joanne a Capistrano, nomen ei, et decus accessit Herculani. Honesta, ut fertur, familia progenitus Plagarii agri Perusini oppidi, Dei benedictionibus diluculo præventus, rerum humanarum vanitatem facile intellexit. Itaque ascensiones in corde suo ita disposuit, ut quæ sunt mundi despiceret, et ibi cor suum figeret, ubi vera sunt gaudia. Quod ut facilius assequeretur, opibus paternæ domus valedicens, inter Fratres Minores de Observantia adscribi humiliter petiit. Sarthiani in cœnobio sancti Francisci suum tyrocinium alacriter absolvit, ac solemnibus nuncupatis votis, iter perfectionis, quod susceperat, constantissime usque ad mortem est prosecutus. Presbyter constitutus, illico sese exhibuit ministrum Christi et fidelem dispensatorem mysteriorum Dei. Tanta autem pollebat sacræ eloquentiæ vi, ut sapientibus ætatis suæ admirationi esset. De divina præsertim passione disserebat, quam Aquilæ in Vestinis feria sexta majoris hebdomadæ fervidis adeo verbis enarravit, ut toto concionis
-
-<!-- pdf 1304 = p. 1199 -->
-<span class="pagenum" id="pg-1199">[1199]</span>
-
-spatio universus cœtus magno fletu ejularit. Nec minus animarum, quam corporum saluti consuluit. Aliquando enim quadragesimales conciones habens apud Lucenses, quum obsidione civitas premeretur, annonæque charitas accederet, nedum curavit famelicos sustentare, sed et cives ad constantiam est hortatus, et divinitus edoctus prædixit magnam frumenti copiam Paschali tempore allatum iri; quod quum factum esset, honesta fuit inita pax. Neque in Italia modo ad divini nominis gloriam labores exantlavit, sed cum Alberto Sarthianensi in Palestinam profectus pro sanctorum locorum recuperatione sategit. Inde reversus tum aliis virtutibus, tum maxime abstinentia, et austeritate vitæ eximius animam Domino reddidit anno circiter millesimo quadringentesimo quinquagesimo primo, in cœnobio quod ipse ædificaverat in territorio castri Plebis Foscianæ prope Castrum novum in Carfaniana provincia, sanctimoniæ et miraculorum fama præclarus. Multis honoribus post mortem cumulatus est, cultumque publicum ecclesiasticum assecutus; quem Pius Nonus Pontifex Maximus ex Sacrorum Rituum Congregationis consulto quarto Kalendas Aprilis anni millesimi octingentesimi sexagesimi ratum habuit et confirmavit.
+<a id="b-herculani-lectio"></a><span class="lettrine">Q</span>UO tempore Minoriticus Ordo præclaris Ecclesiæ luminibus fulgebat, Bernardino Senensi et Joanne a Capistrano, nomen ei, et decus accessit Herculani. Honesta, ut fertur, familia progenitus Plagarii agri Perusini oppidi, Dei benedictionibus diluculo præventus, rerum humanarum vanitatem facile intellexit. Itaque ascensiones in corde suo ita disposuit, ut quæ sunt mundi despiceret, et ibi cor suum figeret, ubi vera sunt gaudia. Quod ut facilius assequeretur, opibus paternæ domus valedicens, inter Fratres Minores de Observantia adscribi humiliter petiit. Sarthiani in cœnobio sancti Francisci suum tyrocinium alacriter absolvit, ac solemnibus nuncupatis votis, iter perfectionis, quod susceperat, constantissime usque ad mortem est prosecutus. Presbyter constitutus, illico sese exhibuit ministrum Christi et fidelem dispensatorem mysteriorum Dei. Tanta autem pollebat sacræ eloquentiæ vi, ut sapientibus ætatis suæ admirationi esset. De divina præsertim passione disserebat, quam Aquilæ in Vestinis feria sexta majoris hebdomadæ fervidis adeo verbis enarravit, ut toto concionis <!-- pdf 1304 = p. 1199 --><span class="pagenum" id="pg-1199">[1199]</span> spatio universus cœtus magno fletu ejularit. Nec minus animarum, quam corporum saluti consuluit. Aliquando enim quadragesimales conciones habens apud Lucenses, quum obsidione civitas premeretur, annonæque charitas accederet, nedum curavit famelicos sustentare, sed et cives ad constantiam est hortatus, et divinitus edoctus prædixit magnam frumenti copiam Paschali tempore allatum iri; quod quum factum esset, honesta fuit inita pax. Neque in Italia modo ad divini nominis gloriam labores exantlavit, sed cum Alberto Sarthianensi in Palestinam profectus pro sanctorum locorum recuperatione sategit. Inde reversus tum aliis virtutibus, tum maxime abstinentia, et austeritate vitæ eximius animam Domino reddidit anno circiter millesimo quadringentesimo quinquagesimo primo, in cœnobio quod ipse ædificaverat in territorio castri Plebis Foscianæ prope Castrum novum in Carfaniana provincia, sanctimoniæ et miraculorum fama præclarus. Multis honoribus post mortem cumulatus est, cultumque publicum ecclesiasticum assecutus; quem Pius Nonus Pontifex Maximus ex Sacrorum Rituum Congregationis consulto quarto Kalendas Aprilis anni millesimi octingentesimi sexagesimi ratum habuit et confirmavit.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
@@ -14863,12 +14693,7 @@ spatio universus cœtus magno fletu ejularit. Nec minus animarum, quam corporum 
 
 <p class="center"><span class="rubric">Lectio ix.</span></p>
 
-<a id="s-felicis-papae-lectio"></a><span class="lettrine">F</span>ELIX Romanus, patre Constantio, Aureliano Imperatore, præfuit Ecclesiæ. Consti-
-
-<!-- pdf 1306 = p. 1201 -->
-<span class="pagenum" id="pg-1201">[1201]</span>
-
-tuit, ut Missa supra memorias et sepulchra Martyrum celebraretur. Qui cum mense Decembri habuisset Ordinationes duas, et creasset Presbyteros novem, Diaconos quinque, Episcopos per diversa loca quinque, martyrio coronatus, via Aurelia sepelitur in Basilica, quam a se ædificatam dedicarat. Vixit in Pontificatu annos duos, menses quatuor, dies viginti novem.
+<a id="s-felicis-papae-lectio"></a><span class="lettrine">F</span>ELIX Romanus, patre Constantio, Aureliano Imperatore, præfuit Ecclesiæ. Constituit, <!-- pdf 1306 = p. 1201 --><span class="pagenum" id="pg-1201">[1201]</span> ut Missa supra memorias et sepulchra Martyrum celebraretur. Qui cum mense Decembri habuisset Ordinationes duas, et creasset Presbyteros novem, Diaconos quinque, Episcopos per diversa loca quinque, martyrio coronatus, via Aurelia sepelitur in Basilica, quam a se ædificatam dedicarat. Vixit in Pontificatu annos duos, menses quatuor, dies viginti novem.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
@@ -15497,12 +15322,7 @@ Beneplacitum est.
 
 <p class="center"><span class="rubric">Oratio.</span></p>
 
-<a id="s-norberti-oratio"></a><span class="lettrine">D</span>EUS, qui beatum Norbertum, Confessorem tuum atque Pontificem, verbi tui præ-
-
-<!-- pdf 1323 = p. 1218 -->
-<span class="pagenum" id="pg-1218">[1218]</span>
-
-conem eximium effecisti, et per eum Ecclesiam tuam nova prole fœcundasti: præsta, quæsumus; ut, ejusdem suffragantibus meritis, quod ore simul et opere docuit, te adjuvante exercere valeamus. Per Dominum.
+<a id="s-norberti-oratio"></a><span class="lettrine">D</span>EUS, qui beatum Norbertum, Confessorem tuum atque Pontificem, verbi tui præconem <!-- pdf 1323 = p. 1218 --><span class="pagenum" id="pg-1218">[1218]</span> eximium effecisti, et per eum Ecclesiam tuam nova prole fœcundasti: præsta, quæsumus; ut, ejusdem suffragantibus meritis, quod ore simul et opere docuit, te adjuvante exercere valeamus. Per Dominum.
 
 <span class="rubric">Et fit com. B. Pacifici, Antiph.</span> Hic vir. ℣. Justum. <span class="rubric">Oratio,</span> [Deus, qui beatum Pacificum, <span class="rubric">ut supra.</span> 1216.](#b-pacifici-a-ceredano-oratio)
 
@@ -15545,12 +15365,7 @@ conem eximium effecisti, et per eum Ecclesiam tuam nova prole fœcundasti: præs
 
 <p class="center"><span class="rubric">Oratio.</span></p>
 
-<a id="bb-stephani-raymundi-oratio"></a><span class="lettrine">D</span>EUS, pro cujus amore ac fidei tuendæ zelo beati Stephanus, Raymundus et Socii gladiis impiorum occubuere,
-
-<!-- pdf 1324 = p. 1219 -->
-<span class="pagenum" id="pg-1219">[1219]</span>
-
-præsta quæsumus, ut eorum suffragiis in fide stabiles, te semper ex animo diligamus. Per Dominum.
+<a id="bb-stephani-raymundi-oratio"></a><span class="lettrine">D</span>EUS, pro cujus amore ac fidei tuendæ zelo beati Stephanus, Raymundus et Socii gladiis impiorum occubuere, <!-- pdf 1324 = p. 1219 --><span class="pagenum" id="pg-1219">[1219]</span> præsta quæsumus, ut eorum suffragiis in fide stabiles, te semper ex animo diligamus. Per Dominum.
 
 <span class="rubric">Deinde fit com. S. Norberti, Antiph.</span> Amavit. ℣. Justum. <span class="rubric">Oratio,</span> [Deus, qui beatum Norbertum, <span class="rubric">ut supra.</span> 1217.](#s-norberti-oratio)
 
@@ -15766,12 +15581,7 @@ præsta quæsumus, ut eorum suffragiis in fide stabiles, te semper ex animo dili
 
 <p class="center"><span class="rubric">Oratio.</span></p>
 
-<a id="s-barnabae-oratio"></a><span class="lettrine">D</span>EUS, qui nos beati Barnabæ Apostoli tui meritis
-
-<!-- pdf 1331 = p. 1226 -->
-<span class="pagenum" id="pg-1226">[1226]</span>
-
-et intercessione lætificas: concede propitius; ut qui tua per eum beneficia poscimus, dono tuæ gratiæ consequamur. Per Dominum.
+<a id="s-barnabae-oratio"></a><span class="lettrine">D</span>EUS, qui nos beati Barnabæ Apostoli tui meritis <!-- pdf 1331 = p. 1226 --><span class="pagenum" id="pg-1226">[1226]</span> et intercessione lætificas: concede propitius; ut qui tua per eum beneficia poscimus, dono tuæ gratiæ consequamur. Per Dominum.
 
 <span class="rubric">Pro com. B. Jolentæ, Antiph.</span> Manum. ℣.<!-- stop not visible in scan --> Diffusa. <span class="rubric">Oratio,</span> [Omnipotens, <span class="rubric">ut supra.</span>](#b-jolentae-oratio)
 
@@ -18467,12 +18277,7 @@ Visitationem Virginis Mariæ celebremus, \* Christum ejus Filium adoremus Dominu
 
 <span class="lettrine">E</span>GO flos campi, et lilium convallium. Sicut lilium inter spinas, sic amica mea inter filias. Sicut malus inter ligna silvarum, sic dilectus meus inter filios. Sub umbra illius, quem desideraveram sedi, et fructus ejus dulcis gutturi meo. Introduxit me in cellam vinariam, ordinavit in me charitatem. Fulcite me floribus, stipate me malis: quia amore langueo. Læva ejus sub capite meo, et dextera illius amplexabitur me. Adjuro vos, filiæ Jerusalem, per capreas cervosque camporum, ne suscitetis, neque evigilare faciatis dilectam, quoadusque ipsa velit.
 
-<a id="visitatio-bmv-r1"></a>℟. Surge, propera, amica mea, formosa mea, et veni: jam enim
-
-<!-- pdf 1391 = p. 1286 -->
-<span class="pagenum" id="pg-1286">[1286]</span>
-
-hiems transiit, imber abiit, et recessit; \* Vox turturis audita est in terra nostra. ℣. Intravit Maria in domum Zachariæ, et salutavit Elisabeth. Vox.
+<a id="visitatio-bmv-r1"></a>℟. Surge, propera, amica mea, formosa mea, et veni: jam enim <!-- pdf 1391 = p. 1286 --><span class="pagenum" id="pg-1286">[1286]</span> hiems transiit, imber abiit, et recessit; \* Vox turturis audita est in terra nostra. ℣. Intravit Maria in domum Zachariæ, et salutavit Elisabeth. Vox.
 
 <p class="center"><span class="rubric">Lectio ii.</span></p>
 
@@ -19016,12 +18821,7 @@ Laudemus Deum nostrum, \* In sanctis operibus beatæ Elisabeth. <span class="rub
 
 <span class="rubric">Lect.</span> [Mulierem fortem. xcix.](04-commune-sanctorum.md#commune-nec-virginum-nec-martyrum-i-nocturno)
 
-<a id="s-elisabeth-portugalliae-r1"></a>℟. <span class="rubric">i.</span> Regali exorta progenie
-
-<!-- pdf 1404 = p. 1299 -->
-<span class="pagenum" id="pg-1299">[1299]</span>
-
-triumphat in cœlis Elisabeth, triplici circumdata varietate meritorum: \* Nam in terra in triplici vitæ gradu posteris imitanda virtutum reliquit exempla. ℣. Virginalem statum, conjugalem, et vidualem inoffenso pede cucurrit. Nam. <!-- stop after ℣ not visible in scan -->
+<a id="s-elisabeth-portugalliae-r1"></a>℟. <span class="rubric">i.</span> Regali exorta progenie <!-- pdf 1404 = p. 1299 --><span class="pagenum" id="pg-1299">[1299]</span> triumphat in cœlis Elisabeth, triplici circumdata varietate meritorum: \* Nam in terra in triplici vitæ gradu posteris imitanda virtutum reliquit exempla. ℣. Virginalem statum, conjugalem, et vidualem inoffenso pede cucurrit. Nam. <!-- stop after ℣ not visible in scan -->
 
 <a id="s-elisabeth-portugalliae-r2"></a>℟. <span class="rubric">ii.</span> Os suum aperuit sapientiæ, \* Et lex clementiæ in lingua ejus. ℣. Quoniam prævenisti eam in benedictionibus dulcedinis. Et.
 
@@ -21091,12 +20891,7 @@ Laudetur omne Trinitas per sæculum. Amen.
 
 <span class="lettrine">E</span>T exiens sequebatur eum, et nesciebat, quia verum est, quod fiebat per Angelum: existimabat autem se visum videre. Transeuntes autem primam et secundam custodiam, venerunt ad portam ferream, quæ ducit ad civitatem: quæ ultro aperta est eis. Et exeuntes processerunt vicum unum: et continuo discessit Angelus ab eo. Et Petrus ad se reversus, dixit: Nunc scio vere, quia misit Dominus Angelum suum, et eripuit me de manu Herodis et de omni expectatione plebis Judæorum.
 
-<a id="s-petri-ad-vincula-r3"></a>℟. Tu es Petrus, et super hanc petram ædificabo Ecclesiam meam, et portæ inferi non prævalebunt adversus eam: \* Et
-
-<!-- pdf 1455 = p. 1350 -->
-<span class="pagenum" id="pg-1350">[1350]</span>
-
-tibi dabo claves regni cœlorum. ℣. Quodcumque ligaveris super terram, erit ligatum et in cœlis: et quodcumque solveris super terram, erit solutum et in cœlis. Et. Gloria Patri. Et.
+<a id="s-petri-ad-vincula-r3"></a>℟. Tu es Petrus, et super hanc petram ædificabo Ecclesiam meam, et portæ inferi non prævalebunt adversus eam: \* Et <!-- pdf 1455 = p. 1350 --><span class="pagenum" id="pg-1350">[1350]</span> tibi dabo claves regni cœlorum. ℣. Quodcumque ligaveris super terram, erit ligatum et in cœlis: et quodcumque solveris super terram, erit solutum et in cœlis. Et. Gloria Patri. Et.
 
 <p class="center"><span class="rubric">In secundo Nocturno.</span></p>
 
@@ -21406,12 +21201,7 @@ Et ait: Ecce video cœlos apertos, et Filium hominis stantem a dextris Dei. Excl
 
 <span class="lettrine">Q</span>UIBUS auditis Jerosolymorum Antistes, finitimarum urbium Episcopis Presbyterisque convocatis, ad locum pergit: defossos loculos invenit, unde suavissimus odor efflabatur. Cujus rei fama commota magna hominum multitudo eo convenit, multique ex variis morbis ægroti ac debiles, sani et integri domum redierunt. Sacrum autem sancti Stephani corpus quod summa tunc celebritate in sanctam Ecclesiam Sion illatum est, sub Theodosio juniore Constantinopolim, inde Romam, Pelagio Primo summo Pontifice, translatum, in agro Verano in sepulchro sancti Laurentii Martyris collocatum est.
 
-<a id="inventio-s-stephani-r5"></a>℟. Impetum fecerunt unanimiter in eum, et ejecerunt eum extra civitatem, invocantem et dicentem: \* Domine Jesu, accipe spiritum meum. ℣. Et testes deposuerunt vestimenta sua secus pedes adolescentis, qui
-
-<!-- pdf 1464 = p. 1359 -->
-<span class="pagenum" id="pg-1359">[1359]</span>
-
-vocabatur Saulus: et lapidabant Stephanum invocantem et dicentem. Domine.
+<a id="inventio-s-stephani-r5"></a>℟. Impetum fecerunt unanimiter in eum, et ejecerunt eum extra civitatem, invocantem et dicentem: \* Domine Jesu, accipe spiritum meum. ℣. Et testes deposuerunt vestimenta sua secus pedes adolescentis, qui <!-- pdf 1464 = p. 1359 --><span class="pagenum" id="pg-1359">[1359]</span> vocabatur Saulus: et lapidabant Stephanum invocantem et dicentem. Domine.
 
 <p class="center">Ex libro S. Augustini Episcopi de civitate Dei.</p>
 
@@ -21695,12 +21485,7 @@ Ducat ad cœli gaudia. Amen.
 
 <span class="lettrine">E</span>RGO ad nihilum valet sal infatuatum nisi ut mittatur foras, et conculcetur ab hominibus. Non itaque calcatur ab hominibus, qui patitur persecutionem, sed qui persecutionem timendo infatuatur. Calcari enim non potest, nisi inferior: sed inferior non est, qui quamvis corpore multa in terra sustineat, corde tamen fixus in cœlo est.
 
-<a id="s-dominici-r8"></a>℟. O spem miram, quam dedisti mortis hora te flentibus! dum post mortem promisisti, te profuturum fratribus: \* Im-
-
-<!-- pdf 1470 = p. 1365 -->
-<span class="pagenum" id="pg-1365">[1365]</span>
-
-ple, pater, quod dixisti, nos tuis juvans precibus. ℣. Qui tot signis claruisti in ægrorum corporibus, nobis opem ferens Christi, ægris medere moribus. Imple. Gloria Patri. Imple.
+<a id="s-dominici-r8"></a>℟. O spem miram, quam dedisti mortis hora te flentibus! dum post mortem promisisti, te profuturum fratribus: \* Imple, <!-- pdf 1470 = p. 1365 --><span class="pagenum" id="pg-1365">[1365]</span> pater, quod dixisti, nos tuis juvans precibus. ℣. Qui tot signis claruisti in ægrorum corporibus, nobis opem ferens Christi, ægris medere moribus. Imple. Gloria Patri. Imple.
 
 <p class="center"><span class="rubric">Lectio ix.</span></p>
 
@@ -21942,12 +21727,7 @@ Christus Jesus, splendor Patris, et figura substantiæ ejus, portans omnia verbo
 
 <p class="center"><span class="rubric">Oratio.</span></p>
 
-<a id="ss-xysti-felicissimi-agapiti-oratio"></a><span class="lettrine">D</span>EUS, qui nos concedis sanctorum Martyrum tuorum
-
-<!-- pdf 1474 = p. 1369 -->
-<span class="pagenum" id="pg-1369">[1369]</span>
-
-Xysti, Felicissimi, et Agapiti natalitia colere: da nobis in æterna beatitudine de eorum societate gaudere. Per Dominum.
+<a id="ss-xysti-felicissimi-agapiti-oratio"></a><span class="lettrine">D</span>EUS, qui nos concedis sanctorum Martyrum tuorum <!-- pdf 1474 = p. 1369 --><span class="pagenum" id="pg-1369">[1369]</span> Xysti, Felicissimi, et Agapiti natalitia colere: da nobis in æterna beatitudine de eorum societate gaudere. Per Dominum.
 
 <a id="transfiguratio-matutinum"></a><p class="center"><span class="rubric">Ad Matutinum, Invitatorium.</span></p>
 
@@ -21984,12 +21764,7 @@ Summum Regem gloriæ, \* Christum adoremus. <span class="rubric">Ps.</span> [Ven
 
 <span class="lettrine">E</span>T hanc vocem nos audivimus de cœlo allatam, cum essemus cum ipso in monte sancto. Et habemus firmiorem propheticum sermonem: cui bene facitis attendentes, quasi lucernæ lucenti in caliginoso loco, donec dies elucescat, et lucifer oriatur in cordibus vestris: hoc primum intelligentes, quod omnis prophetia Scripturæ, propria interpretatione non fit. Non enim voluntate humana allata est aliquando prophetia: sed Spiritu sancto inspirati, locuti sunt sancti Dei homines.
 
-<a id="transfiguratio-r3"></a>℟. Videte qualem charitatem
-
-<!-- pdf 1475 = p. 1370 -->
-<span class="pagenum" id="pg-1370">[1370]</span>
-
-dedit nobis Deus Pater, \* Ut filii Dei nominemur, et simus. ℣. Scimus quoniam cum apparuerit, similes ei erimus, quoniam videbimus eum sicuti est. Ut. Gloria Patri. Ut.
+<a id="transfiguratio-r3"></a>℟. Videte qualem charitatem <!-- pdf 1475 = p. 1370 --><span class="pagenum" id="pg-1370">[1370]</span> dedit nobis Deus Pater, \* Ut filii Dei nominemur, et simus. ℣. Scimus quoniam cum apparuerit, similes ei erimus, quoniam videbimus eum sicuti est. Ut. Gloria Patri. Ut.
 
 <p class="center"><span class="rubric">In secundo Nocturno.</span></p>
 
@@ -22480,12 +22255,7 @@ Beatus Laurentius Christi Martyr triumphat coronatus in cœlis: \* Venite adorem
 
 <span class="lettrine">F</span>REMIT ergo prædo frustratus, et in odium religionis, quæ talem divitiarum usum instituisset, ardescens, direptionem thesauri potioris aggreditur, apud quem nullam denariorum substantiam reperisset: ut illud depositum, quo sacratius erat dives, auferret. Renuntiare Christo Laurentium jubet, et solidissimam illam levitici animi fortitudinem diris parat urgere suppliciis; quorum ubi prima nil obtinent, vehementiora succedunt. Laceros artus, et multa verberum sectione conscissos, subjecto præcipit igne torreri ut per cratem ferream, quæ jam de fervore continuo vim in se haberet urendi, conversorum alterna mutatione membrorum, fieret cruciatus vehementior, et pœna productior.
 
-<a id="s-laurentii-r5"></a>℟. Noli me derelinquere, pater
-
-<!-- pdf 1487 = p. 1382 -->
-<span class="pagenum" id="pg-1382">[1382]</span>
-
-sancte, quia thesauros tuos jam expendi. \* Non ego te desero, fili, neque derelinquo: sed majora tibi debentur pro fide Christi certamina. ℣. Nos quasi senes levioris pugnæ cursum recipimus, te autem quasi juvenem manet gloriosior de tyranno triumphus: post triduum me sequeris Sacerdotem Levita. Non.
+<a id="s-laurentii-r5"></a>℟. Noli me derelinquere, pater <!-- pdf 1487 = p. 1382 --><span class="pagenum" id="pg-1382">[1382]</span> sancte, quia thesauros tuos jam expendi. \* Non ego te desero, fili, neque derelinquo: sed majora tibi debentur pro fide Christi certamina. ℣. Nos quasi senes levioris pugnæ cursum recipimus, te autem quasi juvenem manet gloriosior de tyranno triumphus: post triduum me sequeris Sacerdotem Levita. Non.
 
 <p class="center"><span class="rubric">Lectio vi.</span></p>
 
@@ -22516,12 +22286,7 @@ sancte, quia thesauros tuos jam expendi. \* Non ego te desero, fili, neque derel
 
 <span class="lettrine">I</span>PSE Dominus Jesus erat granum mortificandum et multiplicandum: mortificandum infidelitate Judæorum, multiplicandum fide populorum. Jamvero exhortans ad passionis suæ sectanda vestigia: Qui amat, inquit, animam suam, perdet eam. Quod duobus modis intelligi potest. Qui amat, perdet: id est, si amas, perdes. Si cupis vitam tenere in Christo, noli mortem timere pro Christo. Item alio modo: Qui amat animam suam, perdet eam: noli amare, ne perdas: noli amare in hac vita, ne perdas in æterna vita.
 
-<a id="s-laurentii-r7"></a>℟. In craticula te Deum non negavi, \* Et ad ignem applicatus, te Dominum Jesum Christum confessus sum. ℣. Pro-
-
-<!-- pdf 1488 = p. 1383 -->
-<span class="pagenum" id="pg-1383">[1383]</span>
-
-basti, Domine, cor meum, et visitasti nocte. Et.
+<a id="s-laurentii-r7"></a>℟. In craticula te Deum non negavi, \* Et ad ignem applicatus, te Dominum Jesum Christum confessus sum. ℣. Probasti, <!-- pdf 1488 = p. 1383 --><span class="pagenum" id="pg-1383">[1383]</span> Domine, cor meum, et visitasti nocte. Et.
 
 <p class="center"><span class="rubric">Lectio viii.</span></p>
 
@@ -22815,12 +22580,7 @@ Virtus summa Paraclito. Amen.
 
 <span class="lettrine">C</span>UM mater Claræ, nomine Hortulana, nobilis femina civitatis Assisii in Umbria, nobilem hanc plantulam uteri sui gestaret in hortulo, et partui jam vicina ante crucem Crucifixum oraret attente, ut eam de partus periculo salubriter expediret, audivit vocem dicentem sibi: Ne paveas, mulier, quia quoddam lumen salva parturies, quod ipsum mundum clarius illustrabit. Quo edocta oraculo, jam natam infantulam, et sacri baptismatis unda renatam, Claram vocavit. Edita mox in lucem parvula Clara, tempestiva velut aurora, divinorum cœpit charismatum lumine clarescere, ac inter teneros annos laudabilium morum ingenua probitate clarere. Pietatis quidem suavitate repleta, tam ex dono naturæ, quam gratiæ, manum libenter extendebat ad pauperes. Et ut sacrificium suum gratius Deo foret, proprio corpusculo delicata subtrahebat cibaria, clamque per internuntios mittens reficiebat viscera pupillorum.
 
-<a id="s-clarae-r4"></a>℟. A civibus obsidio removetur ob lacrymas et preces sanctæ Claræ: \* Dum cinere, et cilicio jubet sorores optimas ad
-
-<!-- pdf 1493 = p. 1388 -->
-<span class="pagenum" id="pg-1388">[1388]</span>
-
-Deum exclamare. ℣. Orationum prælio meretur Gentes pessimas de claustro deturbare. Dum cinere.
+<a id="s-clarae-r4"></a>℟. A civibus obsidio removetur ob lacrymas et preces sanctæ Claræ: \* Dum cinere, et cilicio jubet sorores optimas ad <!-- pdf 1493 = p. 1388 --><span class="pagenum" id="pg-1388">[1388]</span> Deum exclamare. ℣. Orationum prælio meretur Gentes pessimas de claustro deturbare. Dum cinere.
 
 <p class="center"><span class="rubric">Lectio v.</span></p>
 
@@ -22866,12 +22626,7 @@ Deum exclamare. ℣. Orationum prælio meretur Gentes pessimas de claustro detur
 
 <span class="lettrine">I</span>NTELLIGAMUS ergo, charissimi, et ad omnes nos, idest, ad universam omnino Ecclesiam pertinere istam parabolam, non ad solos præpositos, nec ad solas plebes; sed prorsus ad omnes. Quare ergo quinque et quinque virgines? Istæ quinque et quinque virgines omnes omnino sunt animæ Christianorum. Sed ut dicamus vobis, quod Deo inspirante sentimus non qualescumque animæ, sed tales animæ, quæ habent Catholicam fidem, et habere videntur bona opera in Ecclesia Dei: et tamen ex ipsis quinque sunt prudentes, et quinque fatuæ. Quare ergo appellatæ sunt quinque, et quare virgines, prius videamus. Omnis anima in corpore ideo quinario numero censetur, quia quinque sensibus utitur. Qui ergo se abstinet ab illicito visu, ab illicito auditu, ab illicito odoratu, ab illicito gustatu, ab illicito tactu propter ipsam integritatem, virginis nomen accepit.
 
-<a id="s-clarae-r8"></a>℟. De pane pascit unico turbam Sororum pauperum: claret signo mirifico virtus signorum
-
-<!-- pdf 1495 = p. 1390 -->
-<span class="pagenum" id="pg-1390">[1390]</span>
-
-veterum: \* Dum cibat ex tam modico magni conventus numerum. ℣. Pro tenui viatico, mensa lætatur Superum, regno beatur cœlico pro vilitate cinerum. Dum. Gloria Patri. Dum.
+<a id="s-clarae-r8"></a>℟. De pane pascit unico turbam Sororum pauperum: claret signo mirifico virtus signorum <!-- pdf 1495 = p. 1390 --><span class="pagenum" id="pg-1390">[1390]</span> veterum: \* Dum cibat ex tam modico magni conventus numerum. ℣. Pro tenui viatico, mensa lætatur Superum, regno beatur cœlico pro vilitate cinerum. Dum. Gloria Patri. Dum.
 
 <p class="center"><span class="rubric">Lectio ix.</span></p>
 
@@ -23030,12 +22785,7 @@ Salve sponsa Dei, virgo sacra, planta Minorum: tu vas munditiæ, tu prævia form
 
 <p class="center"><span class="rubric">Oratio.</span></p>
 
-<a id="b-sanctes-oratio"></a><span class="lettrine">S</span>ALUTIS nostræ auctor omnipotens Deus, qui beatum Sanctem Confessorem tuum admirabili providentia a sæculi periculis ereptum in tui seque-
-
-<!-- pdf 1498 = p. 1393 -->
-<span class="pagenum" id="pg-1393">[1393]</span>
-
-lam venire fecisti: da nobis quæsumus; ut ejus precibus et meritis in tuo sancto servitio ferventes ab omnibus inimicorum nostrorum liberemur insidiis. Per Dominum.
+<a id="b-sanctes-oratio"></a><span class="lettrine">S</span>ALUTIS nostræ auctor omnipotens Deus, qui beatum Sanctem Confessorem tuum admirabili providentia a sæculi periculis ereptum in tui sequelam <!-- pdf 1498 = p. 1393 --><span class="pagenum" id="pg-1393">[1393]</span> venire fecisti: da nobis quæsumus; ut ejus precibus et meritis in tuo sancto servitio ferventes ab omnibus inimicorum nostrorum liberemur insidiis. Per Dominum.
 
 <span class="rubric">Et fit com. B. Petri, Antiph.</span> [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. <span class="rubric">Oratio,</span> [Deus, charitatis, <span class="rubric">ut supra.</span> 1391.](#b-petri-a-molleano-oratio)
 
@@ -23189,12 +22939,7 @@ Venite, adoremus Regem regum: \* Cujus hodie ad æthereum Virgo Mater assumpta e
 
 <span class="lettrine">H</span>ODIE Virgo immaculata, quæ nullis terrenis inquinata est affectibus, sed cœlestibus educata cogitationibus, non in terram reversa est, sed cum esset animatum cœlum, in cœlestibus tabernaculis collocatur. Ex qua enim omnibus vera vita manavit, quomodo illa mortem gustaret? Sed cedit legi latæ ab eo, quem genuit, et ut filia veteris Adam, veterem sententiam subiit: (nam et ejus Filius, qui est vita ipsa eam non recusavit:) ut autem Dei viventis mater, ad illum ipsum digne assumitur.
 
-<a id="assumptio-bmv-r5"></a>℟. Beatam me dicent omnes
-
-<!-- pdf 1502 = p. 1397 -->
-<span class="pagenum" id="pg-1397">[1397]</span>
-
-generationes: \* Quia fecit mihi Dominus magna, qui potens est, et sanctum nomen ejus. ℣. Et misericordia ejus a progenie in progenies timentibus eum. Quia.
+<a id="assumptio-bmv-r5"></a>℟. Beatam me dicent omnes <!-- pdf 1502 = p. 1397 --><span class="pagenum" id="pg-1397">[1397]</span> generationes: \* Quia fecit mihi Dominus magna, qui potens est, et sanctum nomen ejus. ℣. Et misericordia ejus a progenie in progenies timentibus eum. Quia.
 
 <p class="center"><span class="rubric">Lectio vi.</span></p>
 
@@ -23555,12 +23300,7 @@ Hodie Maria Virgo \* cœlos ascendit: gaudete, quia cum Christo regnat in ætern
 
 <p class="center"><span class="rubric">Oratio.</span></p>
 
-<a id="s-agapiti-oratio"></a><span class="lettrine">L</span>ÆTETUR Ecclesia tua, Deus, beati Agapiti Martyris tui
-
-<!-- pdf 1510 = p. 1405 -->
-<span class="pagenum" id="pg-1405">[1405]</span>
-
-confisa suffragiis: atque ejus precibus gloriosis et devota permaneat, et secura consistat. Per Dominum.
+<a id="s-agapiti-oratio"></a><span class="lettrine">L</span>ÆTETUR Ecclesia tua, Deus, beati Agapiti Martyris tui <!-- pdf 1510 = p. 1405 --><span class="pagenum" id="pg-1405">[1405]</span> confisa suffragiis: atque ejus precibus gloriosis et devota permaneat, et secura consistat. Per Dominum.
 
 <span class="rubric">In i. Nocturno Lectiones de Scriptura occurrente.</span>
 
@@ -23870,12 +23610,7 @@ confisa suffragiis: atque ejus precibus gloriosis et devota permaneat, et secura
 
 <p class="center"><span class="rubric">Lectio ix.</span></p>
 
-<a id="ss-timothei-hippolyti-symphoriani-lectio-ix"></a><span class="lettrine">T</span>IMOTHEUS Antiochenus, Romam veniens, Melchiade Summo Pontifice, cum per annum ibi Christi fidem prædicasset, a Tarquinio Urbis præfecto conjicitur in vincula, et post diuturnas carceris ærumnas ad idola perducitur, ut eis sacrificet. Quam impietatem summa libertate detestatus, acerbissime cæditur, et excarnificatum corpus viva calce perfunditur. In quibus aliisque suppliciis constans martyr capite plectitur. Corpus via Ostiensi prope sepulchrum beati Pauli Apostoli sepelitur. Quo die etiam Alexandro Imperatore, apud Ostia Tiberina Hippolytus Episcopus Portuensis, ob præclaram fidei confessionem, manibus pedibusque ligatis, in altam foveam
-
-<!-- pdf 1519 = p. 1414 -->
-<span class="pagenum" id="pg-1414">[1414]</span>
-
-aquis plenam præcipitatus martyrio coronatus est, et ibidem a Christianis sepultus. Quo item die, Aureliano Imperatore propter eamdem fidem Augustoduni Symphorianus adolescens varie tortus est. Qui dum ad ultimum supplicium duceretur, matrem ita clamantem audiens: Nate, nate, memento æternæ vitæ, cœlum suspice, et ibi regnantem intuere: tibi enim vita non eripitur, sed mutatur in melius: fortiter Jesu Christi causa carnifici collum præbuit. [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
+<a id="ss-timothei-hippolyti-symphoriani-lectio-ix"></a><span class="lettrine">T</span>IMOTHEUS Antiochenus, Romam veniens, Melchiade Summo Pontifice, cum per annum ibi Christi fidem prædicasset, a Tarquinio Urbis præfecto conjicitur in vincula, et post diuturnas carceris ærumnas ad idola perducitur, ut eis sacrificet. Quam impietatem summa libertate detestatus, acerbissime cæditur, et excarnificatum corpus viva calce perfunditur. In quibus aliisque suppliciis constans martyr capite plectitur. Corpus via Ostiensi prope sepulchrum beati Pauli Apostoli sepelitur. Quo die etiam Alexandro Imperatore, apud Ostia Tiberina Hippolytus Episcopus Portuensis, ob præclaram fidei confessionem, manibus pedibusque ligatis, in altam foveam <!-- pdf 1519 = p. 1414 --><span class="pagenum" id="pg-1414">[1414]</span> aquis plenam præcipitatus martyrio coronatus est, et ibidem a Christianis sepultus. Quo item die, Aureliano Imperatore propter eamdem fidem Augustoduni Symphorianus adolescens varie tortus est. Qui dum ad ultimum supplicium duceretur, matrem ita clamantem audiens: Nate, nate, memento æternæ vitæ, cœlum suspice, et ibi regnantem intuere: tibi enim vita non eripitur, sed mutatur in melius: fortiter Jesu Christi causa carnifici collum præbuit. [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
 <span class="rubric">In Laudibus fit com. SS. Timothei, et Soc. Mart. Antiph.</span> [Vestri capilli.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. Exultabunt. <span class="rubric">Oratio,</span> [Auxilium, <span class="rubric">ut sup.</span> 1411.](#ss-timothei-hippolyti-symphoriani-oratio)
 
@@ -24383,12 +24118,7 @@ In lege Domini congregationem judicavit, et cognitus est in verbis suis fidelis.
 
 <p class="center"><span class="rubric">Oratio.</span></p>
 
-<a id="b-timothei-a-monticulo-oratio"></a><span class="lettrine">D</span>EUS, qui nos beati Timothei Confessoris tui annua
-
-<!-- pdf 1530 = p. 1425 -->
-<span class="pagenum" id="pg-1425">[1425]</span>
-
-solemnitate lætificas: concede propitius; ut cujus natalitia colimus, etiam actiones imitemur. Per Dominum.
+<a id="b-timothei-a-monticulo-oratio"></a><span class="lettrine">D</span>EUS, qui nos beati Timothei Confessoris tui annua <!-- pdf 1530 = p. 1425 --><span class="pagenum" id="pg-1425">[1425]</span> solemnitate lætificas: concede propitius; ut cujus natalitia colimus, etiam actiones imitemur. Per Dominum.
 
 <span class="rubric">Ubi Festum S. Hyacinthi celebratur die xxvi. pro comm. B. Timothei dicitur ad Vesperas, Oratio,</span> [Adesto, Domine, supplicationibus, <span class="rubric">de com. Conf. non Pont.</span> lxxviii.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-oratio-adesto)
 
@@ -24440,12 +24170,7 @@ solemnitate lætificas: concede propitius; ut cujus natalitia colimus, etiam act
 
 <p class="center"><span class="rubric">Lectio ix.</span></p>
 
-<a id="b-timothei-a-monticulo-lectio-ix"></a><span class="lettrine">T</span>IMOTHEUS in oppido Monticuli, prope urbem Aquilæ honesto genere natus, ut animum a mundi illecebris servaret incolumem Deoque unice inserviret, adhuc juvenis Ordini Sancti Francisci inter Fratres Minores, quos vocant de Observantia, nomen dedit. Regularis disciplinæ severissimus cultor, ac cœlestium rerum contemplator assiduus, humilitate, abstinentia, patientia aliisque
-
-<!-- pdf 1532 = p. 1427 -->
-<span class="pagenum" id="pg-1427">[1427]</span>
-
-religiosi hominis virtutibus ita excelluit, ut omnibus admirationi esset, et Sacrum faciens supernas quoque visiones promeruisse feratur. Cum autem ad sexagesimum vitæ annum illustria dedisset sanctitatis exempla, Ocræ inter fines Aquilanæ Diœceseos spiritum Deo reddidit anno reparatæ salutis millesimo quingentesimo quarto, ibique in Ecclesia sui Ordinis honorifice conditus est. Cultum statim a morte illi a circumstantibus populis exhibitum, Pius Nonus Pontifex Maximus ex Sacrorum Rituum Congregationis consulto ratum habuit et confirmavit, ejusque festum in memorata Diœcesi cum Officio et Missa celebrari permisit. [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
+<a id="b-timothei-a-monticulo-lectio-ix"></a><span class="lettrine">T</span>IMOTHEUS in oppido Monticuli, prope urbem Aquilæ honesto genere natus, ut animum a mundi illecebris servaret incolumem Deoque unice inserviret, adhuc juvenis Ordini Sancti Francisci inter Fratres Minores, quos vocant de Observantia, nomen dedit. Regularis disciplinæ severissimus cultor, ac cœlestium rerum contemplator assiduus, humilitate, abstinentia, patientia aliisque <!-- pdf 1532 = p. 1427 --><span class="pagenum" id="pg-1427">[1427]</span> religiosi hominis virtutibus ita excelluit, ut omnibus admirationi esset, et Sacrum faciens supernas quoque visiones promeruisse feratur. Cum autem ad sexagesimum vitæ annum illustria dedisset sanctitatis exempla, Ocræ inter fines Aquilanæ Diœceseos spiritum Deo reddidit anno reparatæ salutis millesimo quingentesimo quarto, ibique in Ecclesia sui Ordinis honorifice conditus est. Cultum statim a morte illi a circumstantibus populis exhibitum, Pius Nonus Pontifex Maximus ex Sacrorum Rituum Congregationis consulto ratum habuit et confirmavit, ejusque festum in memorata Diœcesi cum Officio et Missa celebrari permisit. [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
 <span class="rubric">Si transferatur, dicitur sequens</span>
 
@@ -24562,12 +24287,7 @@ Misso Herodes spiculatore, præcepit amputari caput Joannis in carcere: quo audi
 
 <span class="lettrine">T</span>U ergo accinge lumbos tuos, et surge, et loquere ad eos omnia, quæ ego præcipio tibi. Ne formides a facie eorum, nec enim timere te faciam vultum eorum. Ego quippe dedi te hodie in civitatem munitam, et in columnam ferream, et in murum æreum super omnem terram, regibus Juda, principibus ejus et sacerdotibus, et populo terræ. Et bellabunt adversum te, et non prævalebunt: quia ego tecum sum, ait Dominus, ut liberem te.
 
-<a id="decollatio-s-joannis-r3"></a>℟. Puellæ saltanti imperavit ma-
-
-<!-- pdf 1535 = p. 1430 -->
-<span class="pagenum" id="pg-1430">[1430]</span>
-
-ter: \* Nihil aliud petas, nisi caput Joannis. \* Et contristatus est rex propter jusjurandum, et propter simul discumbentes. ℣. Ait puella matri suæ. Quid petam? at illa ait: Nihil. Gloria. Patri. Et. <!-- sic: two asterisks printed; the repetend is "Et" -->
+<a id="decollatio-s-joannis-r3"></a>℟. Puellæ saltanti imperavit mater: <!-- pdf 1535 = p. 1430 --><span class="pagenum" id="pg-1430">[1430]</span> \* Nihil aliud petas, nisi caput Joannis. \* Et contristatus est rex propter jusjurandum, et propter simul discumbentes. ℣. Ait puella matri suæ. Quid petam? at illa ait: Nihil. Gloria. Patri. Et. <!-- sic: two asterisks printed; the repetend is "Et" -->
 
 <p class="center"><span class="rubric">In secundo Nocturno.</span></p>
 
@@ -24724,12 +24444,7 @@ Misit rex incredulus ministros detestabiles, et amputari jussit caput Joannis Ba
 
 <p class="center"><span class="rubric">Oratio.</span></p>
 
-<a id="s-raymundi-nonnati-oratio"></a><span class="lettrine">D</span>EUS, qui in liberandis fidelibus tuis ab impiorum
-
-<!-- pdf 1539 = p. 1434 -->
-<span class="pagenum" id="pg-1434">[1434]</span>
-
-captivitate beatum Raymundum Confessorem tuum mirabilem effecisti: ejus nobis intercessione concede; ut a peccatorum vinculis absoluti, quæ tibi sunt placita, liberis mentibus exequamur<!-- stop not visible in scan --> Per Dominum.
+<a id="s-raymundi-nonnati-oratio"></a><span class="lettrine">D</span>EUS, qui in liberandis fidelibus tuis ab impiorum <!-- pdf 1539 = p. 1434 --><span class="pagenum" id="pg-1434">[1434]</span> captivitate beatum Raymundum Confessorem tuum mirabilem effecisti: ejus nobis intercessione concede; ut a peccatorum vinculis absoluti, quæ tibi sunt placita, liberis mentibus exequamur<!-- stop not visible in scan --> Per Dominum.
 
 <span class="rubric">Et fit com. S. Rosæ, Antiph.</span> [Veni, Sponsa.](04-commune-sanctorum.md#commune-virginum) ℣. Diffusa. <span class="rubric">Oratio,</span> [Bonorum, <span class="rubric">ut supra.</span> 1432.](#s-rosae-limanae-oratio)
 
@@ -25176,12 +24891,7 @@ Nativitatem Virginis Mariæ celebremus: \* Christum ejus Filium adoremus Dominum
 
 <span class="lettrine">O</span>SCULETUR me osculo oris sui: quia meliora sunt ubera tua vino, fragrantia unguentis optimis. Oleum effusum nomen tuum: ideo adolescentulæ dilexerunt te. Trahe me: post te curremus in odorem unguentorum tuorum. Introduxit me Rex in cellaria sua: exultabimus, et lætabimur in te, memores uberum tuorum super vinum: recti diligunt te. Nigra sum, sed formosa, filiæ Jerusalem, sicut tabernacula Cedar, sicut pelles Salomonis.
 
-<a id="nativitas-bmv-r1"></a>℟. Hodie nata est beata Virgo Maria ex progenie David: \* Per quam salus mundi credentibus apparuit, cujus vita
-
-<!-- pdf 1552 = p. 1447 -->
-<span class="pagenum" id="pg-1447">[1447]</span>
-
-gloriosa lucem dedit sæculo. ℣. Nativitatem beatæ Mariæ Virginis cum gaudio celebremus. Per.
+<a id="nativitas-bmv-r1"></a>℟. Hodie nata est beata Virgo Maria ex progenie David: \* Per quam salus mundi credentibus apparuit, cujus vita <!-- pdf 1552 = p. 1447 --><span class="pagenum" id="pg-1447">[1447]</span> gloriosa lucem dedit sæculo. ℣. Nativitatem beatæ Mariæ Virginis cum gaudio celebremus. Per.
 
 <p class="center"><span class="rubric">Lectio ii.</span></p>
 
@@ -25552,12 +25262,7 @@ Nativitas tua, Dei Genitrix Virgo, gaudium annuntiavit universo mundo: ex te eni
 
 <p class="center"><span class="rubric">Lectio ix.</span></p>
 
-<a id="ss-proti-et-hyacinthi-lectio-ix"></a><span class="lettrine">P</span>ROTUS et Hyacinthus fratres, beatæ Eugeniæ virginis eunuchi, una cum illa ab Heleno Episcopo baptizati, ac studiis dediti divinarum Litte-
-
-<!-- pdf 1562 = p. 1457 -->
-<span class="pagenum" id="pg-1457">[1457]</span>
-
-rarum, aliquamdiu in Ægypto in monasterio mira humilitate et vitæ sanctitate vixerunt. Sed postea sanctam virginem Eugeniam Romam prosecuti, Gallieno Imperatore, in Urbe propter christianæ fidei professionem comprehensi sunt. A quibus cum nullo modo impetrari posset, ut christianam religionem deserentes, deos colerent, acerbis verberibus cæsi, securi feriuntur tertio Idus Septembris. [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
+<a id="ss-proti-et-hyacinthi-lectio-ix"></a><span class="lettrine">P</span>ROTUS et Hyacinthus fratres, beatæ Eugeniæ virginis eunuchi, una cum illa ab Heleno Episcopo baptizati, ac studiis dediti divinarum Litterarum, <!-- pdf 1562 = p. 1457 --><span class="pagenum" id="pg-1457">[1457]</span> aliquamdiu in Ægypto in monasterio mira humilitate et vitæ sanctitate vixerunt. Sed postea sanctam virginem Eugeniam Romam prosecuti, Gallieno Imperatore, in Urbe propter christianæ fidei professionem comprehensi sunt. A quibus cum nullo modo impetrari posset, ut christianam religionem deserentes, deos colerent, acerbis verberibus cæsi, securi feriuntur tertio Idus Septembris. [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
 <span class="rubric">In Laudibus fit com. Oct. Nativitatis B. M. V.</span>
 
@@ -26101,12 +25806,7 @@ Per signum Crucis.
 
 <p class="center"><span class="rubric">Lectio ix.</span></p>
 
-<a id="s-nicomedis-lectio-ix"></a><span class="lettrine">N</span>ICOMEDES Presbyter, persequente Christianos Domitiano Imperatore, quod corpus Feliculæ virginis propter confessionem christianæ fidei a Flacco Comite interfectæ sepelisset, comprehendi jussus est: ductusque ad statuas deorum, cum eis sacrificare velle (quod facere jubebatur) constanter negavisset, propterea quod sacrificium uni Deo vero, qui regnat in cœlis, deberetur; plumbatis cæsus, in eo martyrio animam Deo reddidit. Cujus corpus cum idem Comes in profluentem Tiberim projici imperasset, Justus Nicomedis
-
-<!-- pdf 1574 = p. 1469 -->
-<span class="pagenum" id="pg-1469">[1469]</span>
-
-Clericus diligenter conquisitum, ad muros Urbis, via Nomentana honorifice in sepulchro condidit. [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
+<a id="s-nicomedis-lectio-ix"></a><span class="lettrine">N</span>ICOMEDES Presbyter, persequente Christianos Domitiano Imperatore, quod corpus Feliculæ virginis propter confessionem christianæ fidei a Flacco Comite interfectæ sepelisset, comprehendi jussus est: ductusque ad statuas deorum, cum eis sacrificare velle (quod facere jubebatur) constanter negavisset, propterea quod sacrificium uni Deo vero, qui regnat in cœlis, deberetur; plumbatis cæsus, in eo martyrio animam Deo reddidit. Cujus corpus cum idem Comes in profluentem Tiberim projici imperasset, Justus Nicomedis <!-- pdf 1574 = p. 1469 --><span class="pagenum" id="pg-1469">[1469]</span> Clericus diligenter conquisitum, ad muros Urbis, via Nomentana honorifice in sepulchro condidit. [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
 <span class="rubric">In Laudibus fit com. S. Nicomedis, Mart. Antiph.</span> [Qui odit.](04-commune-sanctorum.md#commune-unius-martyris) <span class="rubric">℣.</span> [Justus.](04-commune-sanctorum.md#commune-unius-martyris) <span class="rubric">Oratio,</span> [Adesto, Domine, <span class="rubric">ut supra.</span> 1467.](#s-nicomedis-oratio)
 
@@ -26312,12 +26012,7 @@ Amen.
 
 <span class="lettrine">M</span>ARIA Mater Domini ante Crucem Filii stabat. Nullus me hoc docuit, nisi sanctus Joannes Evangelista, Mundum<!-- sic: comma before capital --> alii concussum in Passione Domini conscripserunt, cœlum tenebris obductum, refugisse solem, in Paradisum Latronem, sed post piam confessionem, receptum. Joannes docuit, quod alii non docuerunt, quemadmodum in Cruce positus Matrem appellaverit. Pluris putatur, quod victor suppliciorum, pietatis officia Matri exhibebat, quam quod regnum cœleste donabat. Nam si religiosum est, quod Latroni donatur venia; multo uberioris pietatis est, quod a Filio Mater tanto affectu honoratur.
 
-<a id="septem-dolorum-bmv-r8-p1472"></a>℟. In toto corde tuo gemitus Matris tuæ ne obliviscaris: \*
-
-<!-- pdf 1578 = p. 1473 -->
-<span class="pagenum" id="pg-1473">[1473]</span>
-
-Ut perficiatur propitiatio et benedictio. ℣. Ave, Princeps generosa, Martyrumque prima rosa, Virginumque lilium. Ut. Gloria Patri. Ut.
+<a id="septem-dolorum-bmv-r8-p1472"></a>℟. In toto corde tuo gemitus Matris tuæ ne obliviscaris: \* <!-- pdf 1578 = p. 1473 --><span class="pagenum" id="pg-1473">[1473]</span> Ut perficiatur propitiatio et benedictio. ℣. Ave, Princeps generosa, Martyrumque prima rosa, Virginumque lilium. Ut. Gloria Patri. Ut.
 
 <span class="rubric">Lectio ix. de Homilia Dominicæ occurrentis.</span>
 
@@ -26677,12 +26372,7 @@ Pro perenni custodia. Amen.
 
 <span class="lettrine">O</span>STENSO qualiter Christus secundum fidem est cognoscendus, hic secundo ostenditur qualiter per crucem est imitandus, quia fides mortua est sine operibus. Quoniam autem difficile est portare crucem, ideo ad hoc invitat quadruplici consideratione: scilicet ex consideratione sui exempli, proprii periculi, futuri judicii, et regni divini, ut, si non movent monita, moveant exempla vel saltem pericula, vel certe futura judicia, vel tandem promissa. Primo igitur invitat consideratione sui exempli, cum dixit, dicebat ad omnes: Si quis vult ad me venire, id est, me imitari, ad quod non cogo, sed invito; ideo dicit: Si quis vult. Si volueris mandata servare, conservabunt te. Sequitur: apposui tibi aquam et ignem; ad quod volueris porrige manum tuam.
 
-<a id="impressio-stigmatum-r7"></a>℟. Carnis spicam contemptus
-
-<!-- pdf 1585 = p. 1480 -->
-<span class="pagenum" id="pg-1480">[1480]</span>
-
-area Franciscus terens, calcans terrea: \* Granum purum, excussa palea, summi regis intrat in horrea. ℣. Vivo pani morte junctus, vita vivit, vita functus. Granum.
+<a id="impressio-stigmatum-r7"></a>℟. Carnis spicam contemptus <!-- pdf 1585 = p. 1480 --><span class="pagenum" id="pg-1480">[1480]</span> area Franciscus terens, calcans terrea: \* Granum purum, excussa palea, summi regis intrat in horrea. ℣. Vivo pani morte junctus, vita vivit, vita functus. Granum.
 
 <span class="rubric">Benedictio,</span> Cujus festum colimus, <span class="rubric">etiam quando fit Offic. per Annum.</span>
 
@@ -27016,12 +26706,7 @@ Amen.
 
 <p class="center"><span class="rubric">Lectio ix.</span></p>
 
-<a id="ss-januarii-et-soc-lectio-ix"></a><span class="lettrine">S</span>ED usque in finem perseverantibus salus reservata est: ac tum per omnes orbis partes viris apostolicis dispersis, Evangelii veritas prædicabitur. Et
-
-<!-- pdf 1593 = p. 1488 -->
-<span class="pagenum" id="pg-1488">[1488]</span>
-
-cum universis fuerit cognitio sacramenti cœlestis invecta, tum Jerusalem occasus et finis incumbet: ut prædicationis fidem et infidelium pœna, et metus civitatis erutæ consequatur. Hæc igitur in eam, ut fuerant prædicta, perfecta sunt: et lapidatis, fugatis, peremptis Apostolis, fame, bello, captivitate consumpta est. Ac tum fuit digna non esse, cum, ejectis prædicatoribus Christi, indignam Dei prædicatione se præbuit.
+<a id="ss-januarii-et-soc-lectio-ix"></a><span class="lettrine">S</span>ED usque in finem perseverantibus salus reservata est: ac tum per omnes orbis partes viris apostolicis dispersis, Evangelii veritas prædicabitur. Et <!-- pdf 1593 = p. 1488 --><span class="pagenum" id="pg-1488">[1488]</span> cum universis fuerit cognitio sacramenti cœlestis invecta, tum Jerusalem occasus et finis incumbet: ut prædicationis fidem et infidelium pœna, et metus civitatis erutæ consequatur. Hæc igitur in eam, ut fuerant prædicta, perfecta sunt: et lapidatis, fugatis, peremptis Apostolis, fame, bello, captivitate consumpta est. Ac tum fuit digna non esse, cum, ejectis prædicatoribus Christi, indignam Dei prædicatione se præbuit.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
@@ -27224,12 +26909,7 @@ cum universis fuerit cognitio sacramenti cœlestis invecta, tum Jerusalem occasu
 
 <p class="center"><span class="rubric">Lectio ix.</span></p>
 
-<a id="s-thomae-de-villanova-lectio-ix"></a><span class="lettrine">C</span>UM Maximianus Imperator, ducto in Galliam exercitu, in finibus Sedunorum sacrificii causa constitisset, Thebæorum legio, ne se impiorum sacrorum societate contaminaret, a reliquis copiis discessit. Quare Imperator misit ad eos milites, qui suo nomine nuntiarent, ut si salvi esse vellent, in castra ad sacrificia redirent. Qui se christiana religione impediri responderunt. Quorum responsum ille indignissime ferens,
-
-<!-- pdf 1598 = p. 1493 -->
-<span class="pagenum" id="pg-1493">[1493]</span>
-
-majori iracundia, quam antea, exarsit. Itaque immissa parte exercitus in Thebæos, decimum quemque eorum primum occidi jussit: quod martyrium sua sponte, maximeque hortatore Mauritio, ferre maluerunt, quam imperata facere nefarii Imperatoris: ac deinde reliquos omnes constantissime Christum prædicantes, decimo Kalendas Octobris, ab universo exercitu trucidari imperat.
+<a id="s-thomae-de-villanova-lectio-ix"></a><span class="lettrine">C</span>UM Maximianus Imperator, ducto in Galliam exercitu, in finibus Sedunorum sacrificii causa constitisset, Thebæorum legio, ne se impiorum sacrorum societate contaminaret, a reliquis copiis discessit. Quare Imperator misit ad eos milites, qui suo nomine nuntiarent, ut si salvi esse vellent, in castra ad sacrificia redirent. Qui se christiana religione impediri responderunt. Quorum responsum ille indignissime ferens, <!-- pdf 1598 = p. 1493 --><span class="pagenum" id="pg-1493">[1493]</span> majori iracundia, quam antea, exarsit. Itaque immissa parte exercitus in Thebæos, decimum quemque eorum primum occidi jussit: quod martyrium sua sponte, maximeque hortatore Mauritio, ferre maluerunt, quam imperata facere nefarii Imperatoris: ac deinde reliquos omnes constantissime Christum prædicantes, decimo Kalendas Octobris, ab universo exercitu trucidari imperat.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
@@ -27308,12 +26988,7 @@ Amen.
 
 <p class="center"><span class="rubric">Oratio.</span></p>
 
-<a id="s-theclae-oratio"></a><span class="lettrine">D</span>A, quæsumus omnipotens Deus: ut, qui beatæ Theclæ, Virginis et Martyris tuæ,
-
-<!-- pdf 1599 = p. 1494 -->
-<span class="pagenum" id="pg-1494">[1494]</span>
-
-natalitia colimus, et annua solemnitate lætemur, et tantæ fidei proficiamus exemplo. Per Dominum.
+<a id="s-theclae-oratio"></a><span class="lettrine">D</span>A, quæsumus omnipotens Deus: ut, qui beatæ Theclæ, Virginis et Martyris tuæ, <!-- pdf 1599 = p. 1494 --><span class="pagenum" id="pg-1494">[1494]</span> natalitia colimus, et annua solemnitate lætemur, et tantæ fidei proficiamus exemplo. Per Dominum.
 
 <a id="inventio-corporis-s-clarae-matutinum"></a><span class="rubric">Ad Matutinum Invitatorium.</span> Christum Jesum coronantem Sponsam, \* Venite, adoremus. <span class="rubric">Psalm.</span> [Venite. 1.](01-psalterium.md#invitatorium-venite)
 
@@ -27696,12 +27371,7 @@ Veni de Libano.
 
 <p class="center"><span class="rubric">Lectio ix.</span></p>
 
-<a id="b-luciae-a-calatajerone-lectio-ix"></a><span class="lettrine">C</span>YPRIANUS primum magus postea martyr, cum Justinam christianam virginem,
-
-<!-- pdf 1608 = p. 1503 -->
-<span class="pagenum" id="pg-1503">[1503]</span>
-
-quam juvenis quidam ardenter amabat, cantionibus ac veneficiis ad ejus libidinis assensum allicere conaretur, dæmonem consuluit, quanam id re consequi posset. Cui dæmon respondit, nullam illi artem processuram adversus eos, qui vere Christum colerent. Quo responso commotus Cyprianus, vehementer dolere cœpit vitæ superioris institutum. Itaque relictis magicis artibus, se totum ad Christi Domini fidem convertit. Quam ob causam una cum virgine Justina comprehensus est, et ambo colaphis flagellisque cæsi sunt: mox in carcerem conjecti, si forte sententiam commutarent: Verum inde postea emissi, cum in christiana religione constantissimi reperirentur, in sartaginem plenam ferventis picis, adipis, et ceræ injecti sunt. Demum Nicomediæ securi feriuntur. Quorum projecta corpora cum sex dies inhumata jacuissent, noctu quidam nautæ clam ea in navem imposita Romam portaverunt: ac primum in prædio Rufinæ nobilis feminæ sepulta sunt, postea translata in Urbem, in Basilica Constantiniana condita sunt prope Baptisterium.
+<a id="b-luciae-a-calatajerone-lectio-ix"></a><span class="lettrine">C</span>YPRIANUS primum magus postea martyr, cum Justinam christianam virginem, <!-- pdf 1608 = p. 1503 --><span class="pagenum" id="pg-1503">[1503]</span> quam juvenis quidam ardenter amabat, cantionibus ac veneficiis ad ejus libidinis assensum allicere conaretur, dæmonem consuluit, quanam id re consequi posset. Cui dæmon respondit, nullam illi artem processuram adversus eos, qui vere Christum colerent. Quo responso commotus Cyprianus, vehementer dolere cœpit vitæ superioris institutum. Itaque relictis magicis artibus, se totum ad Christi Domini fidem convertit. Quam ob causam una cum virgine Justina comprehensus est, et ambo colaphis flagellisque cæsi sunt: mox in carcerem conjecti, si forte sententiam commutarent: Verum inde postea emissi, cum in christiana religione constantissimi reperirentur, in sartaginem plenam ferventis picis, adipis, et ceræ injecti sunt. Demum Nicomediæ securi feriuntur. Quorum projecta corpora cum sex dies inhumata jacuissent, noctu quidam nautæ clam ea in navem imposita Romam portaverunt: ac primum in prædio Rufinæ nobilis feminæ sepulta sunt, postea translata in Urbem, in Basilica Constantiniana condita sunt prope Baptisterium.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
@@ -27890,12 +27560,7 @@ Sæclum per omne gloria. Amen.
 ℣. Stetit Angelus juxta aram templi. \
 ℟. Habens thuribulum aureum in manu sua.
 
-<a id="dedicatio-s-michaelis-ad-magnificat-i"></a><span class="rubric">Ad Magnificat, Antiph.</span> Dum sacrum mysterium cerneret Joannes, Archangelus Mi-
-
-<!-- pdf 1613 = p. 1508 -->
-<span class="pagenum" id="pg-1508">[1508]</span>
-
-chael tuba cecinit: Ignosce, Domine Deus noster, qui aperis librum, et solvis signacula ejus, alleluja.
+<a id="dedicatio-s-michaelis-ad-magnificat-i"></a><span class="rubric">Ad Magnificat, Antiph.</span> Dum sacrum mysterium cerneret Joannes, Archangelus Michael <!-- pdf 1613 = p. 1508 --><span class="pagenum" id="pg-1508">[1508]</span> tuba cecinit: Ignosce, Domine Deus noster, qui aperis librum, et solvis signacula ejus, alleluja.
 
 <span class="rubric">Oratio</span> [<span class="rubric">ut ad Laudes.</span>](#dedicatio-s-michaelis-oratio)<!-- stop not visible in scan -->
 
@@ -27928,12 +27593,7 @@ chael tuba cecinit: Ignosce, Domine Deus noster, qui aperis librum, et solvis si
 
 <span class="lettrine">D</span>IE autem vigesima et quarta mensis primi eram juxta fluvium magnum, qui est Tigris. Et levavi oculos meos, et vidi: et ecce vir unus vestitus lineis, et renes ejus accincti auro obrizo, et corpus ejus quasi chrysolithus, et facies ejus velut species fulguris, et oculi ejus ut lampas ardens: et brachia ejus, et quæ deorsum sunt usque ad pedes, quasi species æris candentis: et vox sermonum ejus ut vox multitudinis. Vidi autem ego Daniel solus visionem: porro viri, qui erant mecum, non viderunt: sed terror nimius irruit super eos, et fugerunt in absconditum. Ego autem relictus solus vidi visionem grandem hanc: et non remansit in me fortitudo, sed et species mea immutata est in me, et emarcui, nec habui quidquam virium.
 
-<a id="dedicatio-s-michaelis-r2"></a>℟. Stetit Angelus juxta aram templi, habens thuribulum aureum in manu sua: et data sunt ei incensa multa: \* Et ascendit fumus aromatum de manu Angeli in conspectu Domini. ℣. In conspectu Angelorum psallam tibi: adorabo ad tem-
-
-<!-- pdf 1614 = p. 1509 -->
-<span class="pagenum" id="pg-1509">[1509]</span>
-
-plum sanctum tuum, et confitebor nomini tuo, Domine. Et.
+<a id="dedicatio-s-michaelis-r2"></a>℟. Stetit Angelus juxta aram templi, habens thuribulum aureum in manu sua: et data sunt ei incensa multa: \* Et ascendit fumus aromatum de manu Angeli in conspectu Domini. ℣. In conspectu Angelorum psallam tibi: adorabo ad templum <!-- pdf 1614 = p. 1509 --><span class="pagenum" id="pg-1509">[1509]</span> sanctum tuum, et confitebor nomini tuo, Domine. Et.
 
 <p class="center"><span class="rubric">Lectio iii.</span></p>
 
@@ -28454,12 +28114,7 @@ Regnat gloria sæcula. Amen.
 
 <p class="center"><span class="rubric">Lectio ix.</span></p>
 
-<a id="ss-angelorum-custodum-lectio-ix"></a><span class="lettrine">V</span>IDETE, ne contemnatis unum de pusillis istis, qui credunt in me. Aptissimum vinculum mutui amoris imposuit, ad eos præcipue, qui vere in Domino credidissent. Pusillorum enim Angeli quotidie Deum vident: quia Filius hominis venit salvare, quæ perdita sunt. Ergo et Filius hominis salvat,
-
-<!-- pdf 1627 = p. 1522 -->
-<span class="pagenum" id="pg-1522">[1522]</span>
-
-et Deum Angeli vident: et Angeli pusillorum præsunt fidelium orationibus. Præesse Angelos absoluta auctoritas est. Salvatorum igitur per Christum orationes Angeli quotidie Deo offerunt. Ergo periculose ille contemnitur, cujus desideria ac postulationes ad æternum et invisibilem Deum ambitioso Angelorum famulatu ac ministerio pervehuntur.
+<a id="ss-angelorum-custodum-lectio-ix"></a><span class="lettrine">V</span>IDETE, ne contemnatis unum de pusillis istis, qui credunt in me. Aptissimum vinculum mutui amoris imposuit, ad eos præcipue, qui vere in Domino credidissent. Pusillorum enim Angeli quotidie Deum vident: quia Filius hominis venit salvare, quæ perdita sunt. Ergo et Filius hominis salvat, <!-- pdf 1627 = p. 1522 --><span class="pagenum" id="pg-1522">[1522]</span> et Deum Angeli vident: et Angeli pusillorum præsunt fidelium orationibus. Præesse Angelos absoluta auctoritas est. Salvatorum igitur per Christum orationes Angeli quotidie Deo offerunt. Ergo periculose ille contemnitur, cujus desideria ac postulationes ad æternum et invisibilem Deum ambitioso Angelorum famulatu ac ministerio pervehuntur.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
@@ -28713,12 +28368,7 @@ Amen.
 ℣. Ora pro nobis, beate Pater noster Francisce. \
 ℟. Ut digni efficiamur, <span class="rubric">etc.</span>
 
-<a id="s-p-n-francisci-ad-magnificat-i"></a><span class="rubric">Ad Magnificat, Antiph.</span> O stupor, et gaudium, o judex homo mentium, tu nostræ militiæ currus et auriga. Ignea præsentibus transfiguratum Fratribus, in solari specie vexit te
-
-<!-- pdf 1631 = p. 1526 -->
-<span class="pagenum" id="pg-1526">[1526]</span>
-
-quadriga. In te signis radians, in te ventura nuntians, requievit spiritus duplex Prophetarum. Tuis adsta posteris, Pater Francisce, miseris: nam increscunt gemitus ovium tuarum.
+<a id="s-p-n-francisci-ad-magnificat-i"></a><span class="rubric">Ad Magnificat, Antiph.</span> O stupor, et gaudium, o judex homo mentium, tu nostræ militiæ currus et auriga. Ignea præsentibus transfiguratum Fratribus, in solari specie vexit te <!-- pdf 1631 = p. 1526 --><span class="pagenum" id="pg-1526">[1526]</span> quadriga. In te signis radians, in te ventura nuntians, requievit spiritus duplex Prophetarum. Tuis adsta posteris, Pater Francisce, miseris: nam increscunt gemitus ovium tuarum.
 
 <span class="rubric">Oratio</span> [<span class="rubric">ut ad Laudes.</span>](#s-p-n-francisci-oratio)
 
@@ -28794,12 +28444,7 @@ Amen.
 
 <span class="lettrine">S</span>I spiritu vivimus, spiritu et ambulemus. Non efficiamur inanis gloriæ cupidi, invicem provocantes, invicem invidentes. Fratres, etsi præoccupatus fuerit homo in aliquo delicto, vos, qui spirituales estis, hujusmodi instruite in spiritu lenitatis, considerans teipsum, ne et tu tenteris. Alter alterius onera portate, et sic adimplebitis legem Christi. Nam si quis existimat se aliquid esse, cum nihil sit, ipse se seducit. Opus autem suum probet unusquisque, et sic in semetipso tantum gloriam habebit, et non in altero. Unusquisque enim onus suum portabit. Communicet autem is, qui catechizatur verbo, ei qui se catechizat in omnibus bonis.
 
-<a id="s-p-n-francisci-r1"></a>℟. Franciscus ut in publicum cessat negotiari, in agrum mox Dominicum secedit meditari: \*
-
-<!-- pdf 1632 = p. 1527 -->
-<span class="pagenum" id="pg-1527">[1527]</span>
-
-Inventum evangelicum thesaurum vult mercari. ℣. Deum quid agat unicum consultans, audit cœlicum insigne sibi dari. Inventum.
+<a id="s-p-n-francisci-r1"></a>℟. Franciscus ut in publicum cessat negotiari, in agrum mox Dominicum secedit meditari: \* <!-- pdf 1632 = p. 1527 --><span class="pagenum" id="pg-1527">[1527]</span> Inventum evangelicum thesaurum vult mercari. ℣. Deum quid agat unicum consultans, audit cœlicum insigne sibi dari. Inventum.
 
 <p class="center"><span class="rubric">Lectio ii.</span></p>
 
@@ -29103,12 +28748,7 @@ Ad cœnam Agni providi. Amen.
 
 <p class="center"><span class="rubric">Lectio ix.</span></p>
 
-<a id="ss-placidi-et-soc-lectio-ix"></a><span class="lettrine">P</span>LACIDUS Romæ, Tertullo patre in primis nobili natus, puer Deo oblatus, et sancto Benedicto traditus, tantum ejus disciplina et monasticæ vitæ institutis profecit, ut inter præcipuos illius discipulos numeretur. Ab eo in Siciliam missus, monasterium et Ecclesiam in honorem sancti Joannis Baptistæ prope Messanæ portum construxit, ubi cum monachis admirabili sanctitate vixit. Ejus visendi causa cum eo venissent Eutychius et Victorinus illius fratres, et Flavia virgo soror, eodem tempore illuc appulit immanis quidam pirata, Manucha nomine, qui capto monasterio, cum Placidum et ceteros nullo modo adducere potuisset, ut Christum negarent; ipsum, fratresque illius, ac sororem crudeliter necari jussit. Cum quibus etiam Donatus, Firma-
-
-<!-- pdf 1639 = p. 1534 -->
-<span class="pagenum" id="pg-1534">[1534]</span>
-
-tus Diaconus, Faustus, aliique triginta monachi martyrii agonem feliciter consummarunt tertio Nonas Octobris, anno salutis quingentesimo trigesimo nono.
+<a id="ss-placidi-et-soc-lectio-ix"></a><span class="lettrine">P</span>LACIDUS Romæ, Tertullo patre in primis nobili natus, puer Deo oblatus, et sancto Benedicto traditus, tantum ejus disciplina et monasticæ vitæ institutis profecit, ut inter præcipuos illius discipulos numeretur. Ab eo in Siciliam missus, monasterium et Ecclesiam in honorem sancti Joannis Baptistæ prope Messanæ portum construxit, ubi cum monachis admirabili sanctitate vixit. Ejus visendi causa cum eo venissent Eutychius et Victorinus illius fratres, et Flavia virgo soror, eodem tempore illuc appulit immanis quidam pirata, Manucha nomine, qui capto monasterio, cum Placidum et ceteros nullo modo adducere potuisset, ut Christum negarent; ipsum, fratresque illius, ac sororem crudeliter necari jussit. Cum quibus etiam Donatus, Firmatus <!-- pdf 1639 = p. 1534 --><span class="pagenum" id="pg-1534">[1534]</span> Diaconus, Faustus, aliique triginta monachi martyrii agonem feliciter consummarunt tertio Nonas Octobris, anno salutis quingentesimo trigesimo nono.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
@@ -30397,12 +30037,7 @@ Nos ad superna gaudia. Amen.
 
 <span class="lettrine">P</span>ETRUS Alcantaræ in Hispania nobilibus parentibus natus, a teneris annis futuræ sanctitatis indicia præbuit. Decimo sexto ætatis anno Ordinem Minorum ingressus, se omnium virtutum exemplar exhibuit. Tum munus concionatoris ex obedientia exercens, innumeros a vitiis ad veram pœnitentiam traduxit. Primævum sancti Francisci Institutum exactissime reparare cupiens, ope divina fretus, et Apostolica munitus auctoritate, angustissimum et pauperrimum cœnobium Observantium Discalceatorum juxta Pedrosum fundavit: quod vitæ genus asperrimum ibi feliciter cœptum, per diversas Hispaniæ provincias usque ad Indias mirifice propagatum fuit. Sanctæ Teresiæ, cujus probaverat spiritum, in promovenda Carmelitarum reformatione adjutor fuit. Ipsa autem a Deo edocta, quod Petri nomine quisquam nihil peteret, quin protinus exaudiretur, ejus precibus se commendare, et ipsum adhuc viventem Sanctum appellare consuevit.
 
-<a id="s-petri-de-alcantara-r4"></a>℟. Minister Christi fuit in laboribus plurimis, in plagis supra modum, in itineribus sæpe, periculis fluminum, periculis in solitudine, \* In ærumnis, in vigiliis, et in jejuniis multis, in fame et siti, in frigore et
-
-<!-- pdf 1668 = p. 1563 -->
-<span class="pagenum" id="pg-1563">[1563]</span>
-
-nuditate. \
+<a id="s-petri-de-alcantara-r4"></a>℟. Minister Christi fuit in laboribus plurimis, in plagis supra modum, in itineribus sæpe, periculis fluminum, periculis in solitudine, \* In ærumnis, in vigiliis, et in jejuniis multis, in fame et siti, in frigore et <!-- pdf 1668 = p. 1563 --><span class="pagenum" id="pg-1563">[1563]</span> nuditate. \
 ℣. In omnibus exhibuit semetipsum sicut Dei ministrum, in multa patientia. In ærumnis.
 
 <p class="center"><span class="rubric">Lectio v.</span></p>
@@ -31051,12 +30686,7 @@ Da, supplicante Cantio, \
 
 <p class="center"><span class="rubric">Oratio.</span></p>
 
-<a id="s-evaristi-oratio"></a><span class="lettrine">I</span>NFIRMITATEM nostram respice, omnipotens Deus: et quia pondus propriæ actionis gra-
-
-<!-- pdf 1683 = p. 1578 -->
-<span class="pagenum" id="pg-1578">[1578]</span>
-
-vat, beati Evaristi, Martyris tui atque Pontificis, intercessio gloriosa nos protegat. Per Dominum.
+<a id="s-evaristi-oratio"></a><span class="lettrine">I</span>NFIRMITATEM nostram respice, omnipotens Deus: et quia pondus propriæ actionis gravat, <!-- pdf 1683 = p. 1578 --><span class="pagenum" id="pg-1578">[1578]</span> beati Evaristi, Martyris tui atque Pontificis, intercessio gloriosa nos protegat. Per Dominum.
 
 <span class="rubric">In i. Nocturno Lectiones de Scriptura occurrente.</span>
 
@@ -31257,12 +30887,7 @@ vat, beati Evaristi, Martyris tui atque Pontificis, intercessio gloriosa nos pro
 
 <p class="center"><span class="rubric">Oratio.</span></p>
 
-<a id="b-paulae-mantuanae-oratio"></a><span class="lettrine">D</span>EUS, qui beatam Paulam Virginem Crucifixi Filii tui
-
-<!-- pdf 1688 = p. 1583 -->
-<span class="pagenum" id="pg-1583">[1583]</span>
-
-pœnas assidua meditatione recolentem puritatis nobis, et pœnitentiæ exemplar præbuisti: concede propitius; ut ejus intercessione, carnem crucifigentes, in amplexu Dominicæ crucis feliciter expirare possimus. Per eumdem Dominum.
+<a id="b-paulae-mantuanae-oratio"></a><span class="lettrine">D</span>EUS, qui beatam Paulam Virginem Crucifixi Filii tui <!-- pdf 1688 = p. 1583 --><span class="pagenum" id="pg-1583">[1583]</span> pœnas assidua meditatione recolentem puritatis nobis, et pœnitentiæ exemplar præbuisti: concede propitius; ut ejus intercessione, carnem crucifigentes, in amplexu Dominicæ crucis feliciter expirare possimus. Per eumdem Dominum.
 
 <span class="rubric">In i. Nocturno Lectiones de Scriptura occurrente.</span>
 
@@ -31548,12 +31173,7 @@ In sempiterna sæcula. Amen.
 
 <span class="lettrine">S</span>I quæritur, quid significet mons, bene intelligitur significare majora præcepta justitiæ, quia minora erant, quæ Judæis data sunt. Unus tamen Deus per sanctos Prophetas, et famulos suos secundum ordinatissimam distributionem temporum, dedit minora præcepta populo, quem adhuc timore alligari oportebat: et per Filium suum majora populo, quem charitate jam liberari convenerat. Cum autem minora minoribus, majora majoribus dantur, ab eo dantur, qui solus novit congruentem suis temporibus generi humano exhibere medicinam.
 
-<a id="omnium-sanctorum-r7"></a>℟. Sint lumbi vestri præcincti
-
-<!-- pdf 1696 = p. 1591 -->
-<span class="pagenum" id="pg-1591">[1591]</span>
-
-et lucernæ ardentes in manibus vestris: \* Et vos similes hominibus expectantibus dominum suum, quando revertatur a nuptiis. \
+<a id="omnium-sanctorum-r7"></a>℟. Sint lumbi vestri præcincti <!-- pdf 1696 = p. 1591 --><span class="pagenum" id="pg-1591">[1591]</span> et lucernæ ardentes in manibus vestris: \* Et vos similes hominibus expectantibus dominum suum, quando revertatur a nuptiis. \
 ℣. Vigilate ergo, quia nescitis qua hora Dominus vester venturus sit. Et.
 
 <span class="rubric">Benedictio.</span> Quorum festum colimus.
@@ -31584,12 +31204,7 @@ et lucernæ ardentes in manibus vestris: \* Et vos similes hominibus expectantib
 
 <p class="center"><span class="rubric">Capitulum. Apoc. 7.</span></p>
 
-<a id="omnium-sanctorum-capitulum-laudes"></a><span class="lettrine">E</span>CCE ego Joannes vidi alterum Angelum ascendentem ab ortu solis, habentem signum Dei vivi: et clamavit voce magna quatuor Angelis, quibus
-
-<!-- pdf 1697 = p. 1592 -->
-<span class="pagenum" id="pg-1592">[1592]</span>
-
-datum est nocere terræ et mari, dicens: Nolite nocere terræ et mari, neque arboribus, quoadusque signemus servos Dei nostri in frontibus eorum.
+<a id="omnium-sanctorum-capitulum-laudes"></a><span class="lettrine">E</span>CCE ego Joannes vidi alterum Angelum ascendentem ab ortu solis, habentem signum Dei vivi: et clamavit voce magna quatuor Angelis, quibus <!-- pdf 1697 = p. 1592 --><span class="pagenum" id="pg-1592">[1592]</span> datum est nocere terræ et mari, dicens: Nolite nocere terræ et mari, neque arboribus, quoadusque signemus servos Dei nostri in frontibus eorum.
 
 <p class="center"><span class="rubric">Hymnus.</span></p>
 
@@ -32314,12 +31929,7 @@ Hymnus omnibus.
 
 <p class="center"><span class="rubric">Oratio.</span></p>
 
-<a id="s-mennae-oratio"></a><span class="lettrine">P</span>RÆSTA, quæsumus, omnipotens Deus: ut qui beati Mennæ Martyris tui natalitia colimus, intercessione ejus, in
-
-<!-- pdf 1715 = p. 1610 -->
-<span class="pagenum" id="pg-1610">[1610]</span>
-
-tui nominis amore roboremur. Per Dominum nostrum.
+<a id="s-mennae-oratio"></a><span class="lettrine">P</span>RÆSTA, quæsumus, omnipotens Deus: ut qui beati Mennæ Martyris tui natalitia colimus, intercessione ejus, in <!-- pdf 1715 = p. 1610 --><span class="pagenum" id="pg-1610">[1610]</span> tui nominis amore roboremur. Per Dominum nostrum.
 
 <a id="s-martini-matutinum"></a><span class="rubric">Ad Matutinum, Invitatorium.</span> Laudemus Deum nostrum, \* In confessione beati Martini. <span class="rubric">Ps.</span> [Venite. 1.](01-psalterium.md#invitatorium-venite)
 
@@ -32557,12 +32167,7 @@ Amen.
 
 <span class="lettrine">V</span>ERBUM Crucis pereuntibus quidem stultitia est: iis autem, qui salvi fiunt, idest nobis, Dei virtus est. Scriptum est enim: Perdam sapientiam sapientium, et prudentiam prudentium reprobabo. Ubi sapiens? Ubi scriba? Ubi conquisitor hujus sæculi? Nonne stultam fecit Deus sapientiam hujus mundi? Nam quia in Dei sapientia non cognovit mundus per sapientiam Deum: placuit Deo per stultitiam prædicationis salvos facere credentes. Quoniam et Judæi signa petunt, et Græci sapientiam quærunt: nos autem prædicamus Christum crucifixum: Judæis quidem scandalum, Gentibus autem stultitiam, ipsis autem vocatis Judæis atque Græcis Christum Dei virtutem, et Dei sapientiam: quia quod stultum est Dei, sapientius est hominibus; et quod infirmum est Dei, fortius est hominibus.
 
-<a id="s-didaci-r1"></a>℟. Beatus Didacus in adolescentia sua cœpit Deo servire
-
-<!-- pdf 1720 = p. 1615 -->
-<span class="pagenum" id="pg-1615">[1615]</span>
-
-in timore et simplicitate: \* Corpus suum castigans, et in servitutem redigens. \
+<a id="s-didaci-r1"></a>℟. Beatus Didacus in adolescentia sua cœpit Deo servire <!-- pdf 1720 = p. 1615 --><span class="pagenum" id="pg-1615">[1615]</span> in timore et simplicitate: \* Corpus suum castigans, et in servitutem redigens. \
 ℣. Pœnitentis habitu suscepto in solitarium locum secessit. Corpus.
 
 <p class="center"><span class="rubric">Lectio ii.</span></p>
@@ -32811,12 +32416,7 @@ Amen.
 
 <p class="center"><span class="rubric">Oratio.</span></p>
 
-<a id="b-gabrielis-ferretti-oratio"></a><span class="lettrine">D</span>EUS, qui a sede Majestatis tuæ humilia benignus respicis, et alta a longe cognoscis: concede famulis tuis; ut beati Gabrielis Confessoris tui meritis et exemplo mundi vanitatem ac sæculi desideria abnegantes, promissa humilibus
-
-<!-- pdf 1726 = p. 1621 -->
-<span class="pagenum" id="pg-1621">[1621]</span>
-
-præmia consequi mereamur. Per Dominum.
+<a id="b-gabrielis-ferretti-oratio"></a><span class="lettrine">D</span>EUS, qui a sede Majestatis tuæ humilia benignus respicis, et alta a longe cognoscis: concede famulis tuis; ut beati Gabrielis Confessoris tui meritis et exemplo mundi vanitatem ac sæculi desideria abnegantes, promissa humilibus <!-- pdf 1726 = p. 1621 --><span class="pagenum" id="pg-1621">[1621]</span> præmia consequi mereamur. Per Dominum.
 
 <span class="rubric">Pro com. S. Martini Papæ et Mart. Antiph.</span> [Qui vult.](04-commune-sanctorum.md#commune-unius-martyris) ℣. [Justus.](04-commune-sanctorum.md#commune-unius-martyris) <span class="rubric">Oratio,</span> Deus, qui nos, <span class="rubric">ut supra.</span> [1620.](#s-martini-papae-oratio)
 
@@ -33083,12 +32683,7 @@ præmia consequi mereamur. Per Dominum.
 
 <p class="center"><span class="rubric">Oratio.</span></p>
 
-<a id="s-elisabeth-hungariae-oratio"></a><span class="lettrine">T</span>UORUM corda fidelium, Deus miserator, illustra: et
-
-<!-- pdf 1734 = p. 1629 -->
-<span class="pagenum" id="pg-1629">[1629]</span>
-
-beatæ Elisabeth precibus gloriosis fac nos prospera mundi despicere, et cœlesti semper consolatione gaudere. Per Dominum.
+<a id="s-elisabeth-hungariae-oratio"></a><span class="lettrine">T</span>UORUM corda fidelium, Deus miserator, illustra: et <!-- pdf 1734 = p. 1629 --><span class="pagenum" id="pg-1629">[1629]</span> beatæ Elisabeth precibus gloriosis fac nos prospera mundi despicere, et cœlesti semper consolatione gaudere. Per Dominum.
 
 <span class="rubric">Et fit com. Dedicat. Antiph. ℣. et Oratio de Comm.</span> [cxiv.](04-commune-sanctorum.md#commune-dedicationis-ecclesiae-laudes)
 
@@ -33674,12 +33269,7 @@ Temperat orbem. Amen.
 
 <p class="center"><span class="rubric">Oratio.</span></p>
 
-<a id="s-leonardi-oratio"></a><span class="lettrine">D</span>EUS, qui in obstinatis peccatorum cordibus ad pœnitentiam flectendis beatum Leonardum Confessorem tuum
-
-<!-- pdf 1749 = p. 1644 -->
-<span class="pagenum" id="pg-1644">[1644]</span>
-
-opere ac sermone potentem effecisti: da quæsumus; ut per ejus preces et merita e cordibus nostris contritionis lacrymas elicere valeamus. Per Dominum.
+<a id="s-leonardi-oratio"></a><span class="lettrine">D</span>EUS, qui in obstinatis peccatorum cordibus ad pœnitentiam flectendis beatum Leonardum Confessorem tuum <!-- pdf 1749 = p. 1644 --><span class="pagenum" id="pg-1644">[1644]</span> opere ac sermone potentem effecisti: da quæsumus; ut per ejus preces et merita e cordibus nostris contritionis lacrymas elicere valeamus. Per Dominum.
 
 <a id="s-leonardi-matutinum"></a><span class="rubric">Ad Matutinum, Invitatorium.</span> Deum qui dat verbum evangelizantibus, \* Venite adoremus. <span class="rubric">Psalm.</span> [Venite. 1.](01-psalterium.md#invitatorium-venite)
 
@@ -33737,12 +33327,7 @@ opere ac sermone potentem effecisti: da quæsumus; ut per ejus preces et merita 
 
 <span class="lettrine">L</span>EONARDUS in Portu Mauritio ad ora Ligustica Italiæ ortus est parentibus pietate egregiis potius, quam genere claris; qui puerum animam sortitum bonam, divina favente gratia, in timore Domini omni cura instituerunt. Mirandum erat eum in templo vel domi videre aut audire, sive fervidas ad Deum effundere preces, sive hortari coætaneos ad religionis aliarumque virtutum opera exercenda. Adolescens studiorum causa Romam missus ad instar novi sideris in Gregoriano Collegio tum litterarum ac scientiarum profectu, tum potissimum vitæ sanctitate effulsit. Jam de virtute in virtutem quotidie magis progrediens, ut intimius Deo inserviret ac proximorum utilitati vacaret, de religioso instituto amplectendo cogitavit. Et licet patruus pro viribus niteretur ut hunc nepotem apprime carum ab hujusmodi consilio retraheret, ipse tamen, ejusdem blanditiis minisque posthabitis, Fratrum Minorum excalceatorum rigidioris observantiæ consortio cooptari obtinuit, eorum præsertim modestia captus, ac extrema paupertate.
 
-<a id="s-leonardi-r4"></a>℟. Quasi rosa plantata super rivos aquarum fructificavit: \*
-
-<!-- pdf 1751 = p. 1646 -->
-<span class="pagenum" id="pg-1646">[1646]</span>
-
-Et quasi libanus odorem suavitatis dedit. \
+<a id="s-leonardi-r4"></a>℟. Quasi rosa plantata super rivos aquarum fructificavit: \* <!-- pdf 1751 = p. 1646 --><span class="pagenum" id="pg-1646">[1646]</span> Et quasi libanus odorem suavitatis dedit. \
 ℣. Aperuit diluculo in oratione os suum ad Dominum. Et.
 
 <p class="center"><span class="rubric">Lectio v.</span></p>

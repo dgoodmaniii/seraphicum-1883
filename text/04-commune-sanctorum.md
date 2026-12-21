@@ -1534,12 +1534,7 @@ Pater noster <span class="rubric">Absolutio</span> Ipsius pietas. ℣. Jube, dom
 
 <span class="lettrine">T</span>RIUMPHALIS beati Martyris N. dies hodie nobis anniversaria celebritate recurrit: cujus glorificatione sicut congaudet Ecclesia, sic ejus proponit sequenda vestigia. Si enim compatimur, et conglorificabimur. In cujus glorioso agone duo nobis præcipue consideranda sunt, indurata videlicet tortóris sævitia, et Martyris invicta patientia. Sævitia tortóris, ut eam detestemur: patientia Martyris, ut eam imitemur. Audi Psalmistam adversus malitiam increpantem: Noli æmulari in malignantibus, quoniam tamquam fœnum velociter arescent. Quod autem adversus malignantes patientia exhibenda sit, audi Apostolum suadentem: Patientia vobis necessaria est, ut reportetis promissiones.
 
-<a id="commune-unius-martyris-r4"></a>℟. Honestum fecit illum Do-
-
-<!-- pdf 1788 = p. xxvii -->
-<span class="pagenum" id="pg-xxvii">[xxvii]</span>
-
-minus et custodivit eum ab inimicis, et a seductoribus tutavit illum: \* Et dedit illi claritatem æternam. \
+<a id="commune-unius-martyris-r4"></a>℟. Honestum fecit illum Dominus <!-- pdf 1788 = p. xxvii --><span class="pagenum" id="pg-xxvii">[xxvii]</span> et custodivit eum ab inimicis, et a seductoribus tutavit illum: \* Et dedit illi claritatem æternam. \
 ℣. Descenditque cum illo in foveam: et in vinculis non dereliquit eum. Et dedit.
 
 <span class="rubric">Benedictio.</span> Christus perpetuæ.
@@ -3231,12 +3226,7 @@ Pater noster. <span class="rubric">Absolutio.</span> Exaudi, Domine. ℣. Jube, 
 
 <span class="lettrine">O</span>PORTET enim Episcopum sine crimine esse, sicut Dei dispensatorem: non superbum, non iracundum, non vinolentum, non percussorem, non turpis lucri cupidum; sed hospitalem, benignum, sobrium, justum, sanctum, continentem, amplectentem eum, qui secundum doctrinam est, fidelem sermonem: ut potens sit exhortari in doctrina sana, et eos qui contradicunt arguere. Sunt enim multi etiam inobedientes, vaniloqui, et seductores: maxime qui de circumcisione sunt, quos oportet redargui: qui universas domos subvertunt, docentes quæ non oportet, turpis lucri gratia.
 
-<a id="commune-confessoris-pontificis-r2"></a>℟. Ecce sacerdos magnus, qui in diebus suis placuit Deo: \*
-
-<!-- pdf 1818 = p. lvii -->
-<span class="pagenum" id="pg-lvii">[lvii]</span>
-
-Ideo jurejurando fecit illum Dominus crescere in plebem suam. \
+<a id="commune-confessoris-pontificis-r2"></a>℟. Ecce sacerdos magnus, qui in diebus suis placuit Deo: \* <!-- pdf 1818 = p. lvii --><span class="pagenum" id="pg-lvii">[lvii]</span> Ideo jurejurando fecit illum Dominus crescere in plebem suam. \
 ℣. Benedictionem omnium gentium dedit illi, et testamentum suum confirmavit super caput ejus. Ideo.
 
 <span class="rubric">Benedictio.</span> Spiritus sancti gratia.
@@ -6077,12 +6067,7 @@ Pater noster. <span class="rubric">Absolutio</span><!-- stop not visible in scan
 
 <span class="lettrine">S</span>ACERDOTES autem stabant in officiis suis: et Levitæ in organis carminum Domini, quæ fecit David rex ad laudandum Dominum: Quoniam in æternum misericordia ejus, hymnos David canentes per manus suas. Porro Sacerdotes canebant tubis ante eos, cunctusque Israel stabat. Sanctificavit quoque Salomon medium atrii ante templum Domini: obtulerat enim ibi holocausta et adipes pacificorum, quia altare æneum, quod fecerat, non poterat sustinere holocausta et sacrificia et adipes. Fecit ergo Salomon solemnitatem in tempore illo septem diebus, et omnis Israel cum eo, ecclesia magna valde, ab introitu Emath usque ad torrentem Ægypti. Fecitque die octavo collectam, eo quod dedicasset altare septem diebus, et solemnitatem celebrasset diebus septem.
 
-<a id="commune-dedicationis-ecclesiae-r2"></a>℟. Fundata est domus Domini
-
-<!-- pdf 1868 = p. cvii -->
-<span class="pagenum" id="pg-cvii">[cvii]</span>
-
-supra verticem montium, et exaltata est super omnes colles: \* Et venient ad eam omnes gentes, et dicent: Gloria tibi, Domine: \
+<a id="commune-dedicationis-ecclesiae-r2"></a>℟. Fundata est domus Domini <!-- pdf 1868 = p. cvii --><span class="pagenum" id="pg-cvii">[cvii]</span> supra verticem montium, et exaltata est super omnes colles: \* Et venient ad eam omnes gentes, et dicent: Gloria tibi, Domine: \
 ℣. Venientes autem venient cum exultatione, portantes manipulos suos. Et.
 
 <span class="rubric">Benedictio.</span> Spiritus sancti gratia.

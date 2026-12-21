@@ -6,7 +6,7 @@ This is a transcription of the *Breviarium Romano-Seraphicum* (Rome, 1883) from 
 
 | File | Contents | Printed pages |
 |---|---|---|
-| [text/00-praefatio.md](text/00-praefatio.md) | Flyleaf note, title, bulls and decrees, calendar, rubrics, tables | I–XCIX, [C] |
+| [text/00-praefatio.md](text/00-praefatio.md) | Title, bulls and decrees, calendar, rubrics, tables | I–XCIX, [C] |
 | [text/01-psalterium.md](text/01-psalterium.md) | Psalterium dispositum per hebdomadam | 1–131 |
 | [text/02-proprium-de-tempore.md](text/02-proprium-de-tempore.md) | Proprium de Tempore | 133–834 |
 | [text/03-proprium-sanctorum.md](text/03-proprium-sanctorum.md) | Proprium Sanctorum (29 Nov.–Nov.) | 835–1656 |
@@ -53,7 +53,7 @@ The rest of the book was checked automatically for other non-text graphics, and 
 
 - **Missing leaf.** One leaf, pp. 420–421 (*De Pretiosissimo Sanguine*, I. Nocturn), is missing from the scan. Its place is marked in the text. See `work/gaps.txt`.
 - **Pages out of order.** The scan has pp. 151–152 after pp. 153–154. The assembled text follows the printed order. See `work/page-order.txt`.
-- **Manuscript notes.** The front flyleaf has a handwritten provenance note in English (the copy belonged to "Sister Cherubina", in the world Fanny Steinmetz [?]). It is transcribed at the head of the front matter in a `<div class="manuscript">`. One marginal manuscript correction, on p. 1580, is recorded in a comment.
+- **Manuscript note.** One marginal manuscript correction, on p. 1580, is recorded in a comment.
 
 ## Working files and regeneration
 

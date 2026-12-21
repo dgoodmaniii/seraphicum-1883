@@ -105,12 +105,7 @@ In sæculorum sæcula. Amen.
 
 <span class="lettrine">T</span>ERRA vestra deserta, civitates vestræ succensæ igni: regionem vestram coram vobis alieni devorant, et desolabitur sicut in vastitate hostili. Et derelinquetur filia Sion, ut umbraculum in vinea, et sicut tugurium in cucumerario, et sicut civitas, quæ vastatur. Nisi Dominus exercituum reliquisset nobis semen, quasi Sodoma fuissemus, et quasi Gomorrha similes essemus.
 
-<a id="dominica-i-adventus-r3"></a>℟. Missus est Gabriel Angelus ad Mariam Virginem desponsatam Joseph, nuntians ei verbum: et expavescit Virgo de lumine. Ne timeas, Maria, invenisti gratiam apud Dominum: \* Ecce concipies, et paries, et vocabitur Altissimi Filius. ℣. Dabit ei Dominus Deus sedem David patris ejus, et regnabit in
-
-<!-- pdf 0242 = p. 135 -->
-<span class="pagenum" id="pg-135">[135]</span>
-
-domo Jacob in æternum. Ecce. Gloria Patri. Ecce.
+<a id="dominica-i-adventus-r3"></a>℟. Missus est Gabriel Angelus ad Mariam Virginem desponsatam Joseph, nuntians ei verbum: et expavescit Virgo de lumine. Ne timeas, Maria, invenisti gratiam apud Dominum: \* Ecce concipies, et paries, et vocabitur Altissimi Filius. ℣. Dabit ei Dominus Deus sedem David patris ejus, et regnabit in <!-- pdf 0242 = p. 135 --><span class="pagenum" id="pg-135">[135]</span> domo Jacob in æternum. Ecce. Gloria Patri. Ecce.
 
 <span class="rubric">Sic semper dicitur</span> Gloria Patri <span class="rubric">in fine ultimi Responsorii cujuslibet Nocturni, nisi aliter notetur.</span>
 
@@ -288,12 +283,7 @@ S. 8. de jej. x mensis, et eleem.</span></p>
 
 <span class="lettrine">P</span>ROPTER hoc ait Dominus Deus exercituum fortis Israel: Heu, consolabor super hostibus meis, et vindicabor de inimicis meis. Et convertam manum meam ad te, et excoquam ad purum scoriam tuam, et auferam omne stannum tuum. Et restituam judices tuos, ut fuerunt prius, et consiliarios tuos sicut antiquitus: post hæc vocaberis civitas justi, urbs fidelis. Sion in judicio redimetur, et reducent eam in justitia: et conteret scelestos, et peccatores simul: et qui dereliquerunt Dominum, consumentur.
 
-<a id="feria-ii-hebd-i-adventus-r3"></a>℟. Alieni non transibunt per
-
-<!-- pdf 0246 = p. 139 -->
-<span class="pagenum" id="pg-139">[139]</span>
-
-Jerusalem amplius: \* Nam in illa die stillabunt montes dulcedinem, et colles fluent lac et mel, dicit Dominus. ℣. Deus a Libano veniet, et Sanctus de monte umbroso et condenso. Nam. Gloria Patri. Nam.
+<a id="feria-ii-hebd-i-adventus-r3"></a>℟. Alieni non transibunt per <!-- pdf 0246 = p. 139 --><span class="pagenum" id="pg-139">[139]</span> Jerusalem amplius: \* Nam in illa die stillabunt montes dulcedinem, et colles fluent lac et mel, dicit Dominus. ℣. Deus a Libano veniet, et Sanctus de monte umbroso et condenso. Nam. Gloria Patri. Nam.
 
 <span class="rubric">Ad Laudes, Antiph. et Ps.</span> [Miserere,](01-psalterium.md#psalterium-feria-ii-laudes) <span class="rubric">cum reliquis de Psalterio. 49.</span>
 
@@ -892,12 +882,7 @@ Ser. 2. de jejun. x. mensis, et collectis.</span></p>
 
 <span class="lettrine">Q</span>UOD temporis ratio, et devotionis nostræ admonet consuetudo, pastorali vobis, dilectissimi, sollicitudine prædicamus, decimi mensis celebrandum esse jejunium, quo pro consummata perceptione omnium fructuum dignissime largitori eorum Deo continentiæ libamen offertur. Quid enim potest efficacius esse jejunio, cujus observantia appropinquamus Deo, et resistentes diabolo, vitia blanda superamus?
 
-<a id="dominica-iii-adventus-r4"></a>℟. Ægypte, noli flere: quia Dominator tuus veniet tibi, ante
-
-<!-- pdf 0261 = p. 152 (leaf scanned after pp. 153-154; see ../page-order.txt) -->
-<span class="pagenum" id="pg-152">[152]</span>
-
-cujus conspectum movebuntur abyssi, \* Liberare populum suum de manu potentiæ. ℣. Ecce veniet Dominus exercituum, Deus tuus cum potestate magna. Liberare.
+<a id="dominica-iii-adventus-r4"></a>℟. Ægypte, noli flere: quia Dominator tuus veniet tibi, ante <!-- pdf 0261 = p. 152 (leaf scanned after pp. 153-154; see ../page-order.txt) --><span class="pagenum" id="pg-152">[152]</span> cujus conspectum movebuntur abyssi, \* Liberare populum suum de manu potentiæ. ℣. Ecce veniet Dominus exercituum, Deus tuus cum potestate magna. Liberare.
 
 <p class="center"><span class="rubric">Lectio v.</span></p>
 
@@ -1015,12 +1000,7 @@ cujus conspectum movebuntur abyssi, \* Liberare populum suum de manu potentiæ. 
 
 <a id="antiphona-o-radix-jesse"></a><span class="rubric">19. Antiph.</span> O Radix Jesse, qui stas in signum populorum, super quem continebunt reges os suum, quem gentes deprecabuntur: veni ad liberandum nos, jam noli tardare.
 
-<a id="antiphona-o-clavis-david"></a><span class="rubric">20. Antiph.</span> O Clavis David,
-
-<!-- pdf 0262 = p. 155 -->
-<span class="pagenum" id="pg-155">[155]</span>
-
-et sceptrum domus Israel; qui aperis, et nemo claudit; claudis, et nemo aperit: veni, et educ vinctum de domo carceris, sedentem in tenebris, et umbra mortis.
+<a id="antiphona-o-clavis-david"></a><span class="rubric">20. Antiph.</span> O Clavis David, <!-- pdf 0262 = p. 155 --><span class="pagenum" id="pg-155">[155]</span> et sceptrum domus Israel; qui aperis, et nemo claudit; claudis, et nemo aperit: veni, et educ vinctum de domo carceris, sedentem in tenebris, et umbra mortis.
 
 <a id="antiphona-o-oriens"></a><span class="rubric">21. Antiph.</span> O Oriens, splendor lucis æternæ, et sol justitiæ: veni et illumina sedentes in tenebris, et umbra mortis.
 
@@ -1384,12 +1364,7 @@ et sceptrum domus Israel; qui aperis, et nemo claudit; claudis, et nemo aperit: 
 
 <span class="lettrine">L</span>ÆTABITUR deserta, et invia, et exultabit solitudo, et florebit quasi lilium. Germinans germinabit, et exultabit lætabunda et laudans: gloria Libani data est ei, decor Carmeli, et Saron: ipsi videbunt gloriam Domini, et decorem Dei nostri. Confortate manus dissolutas, et genua debilia roborate. Dicite pusillanimis: Confortamini, et nolite timere: ecce Deus vester ultionem adducet retributionis: Deus ipse veniet, et salvabit vos. Tunc aperientur oculi cæcorum, et aures surdorum patebunt. Tunc saliet sicut cervus claudus, et aperta erit lingua mutorum: quia scissæ sunt in deserto aquæ, et torrentes in solitudine. Et quæ erat arida, erit in stagnum, et sitiens in fontes aquarum.
 
-<a id="dominica-iv-adventus-r1"></a>℟. Canite tuba in Sion, vocate gentes, annuntiate populis, et dicite:<!-- sic: asterisk omitted --> Ecce Deus Salvator noster adveniet. ℣. Annuntiate,
-
-<!-- pdf 0270 = p. 163 -->
-<span class="pagenum" id="pg-163">[163]</span>
-
-et auditum facite: loquimini, et clamate. Ecce.
+<a id="dominica-iv-adventus-r1"></a>℟. Canite tuba in Sion, vocate gentes, annuntiate populis, et dicite:<!-- sic: asterisk omitted --> Ecce Deus Salvator noster adveniet. ℣. Annuntiate, <!-- pdf 0270 = p. 163 --><span class="pagenum" id="pg-163">[163]</span> et auditum facite: loquimini, et clamate. Ecce.
 
 <p class="center"><span class="rubric">Lectio ii.</span></p>
 
@@ -3128,12 +3103,7 @@ In sempiterna sæcula. Amen.
 
 <span class="lettrine">S</span>TATUE tibi speculam, pone tibi amaritudines, dirige cor tuum in viam rectam, in qua ambulasti: revértere, virgo Israel, revértere ad civitates tuas istas. Usquequo deliciis dissolvéris, filia vaga? quia creavit Dominus novum super terram: Femina circúmdabit virum. Hæc dicit Dominus exercituum Deus Israel: Adhuc dicent verbum istud in terra Juda, et in urbibus ejus, cum convertero captivitatem eorum. Benedicat tibi Dominus, pulchritudo justitiæ, mons sanctus.
 
-<a id="ss-innocentium-r3"></a>℟. Adoraverunt viventem in sæcula sæculorum: \* Mittentes
-
-<!-- pdf 0304 = p. 197 -->
-<span class="pagenum" id="pg-197">[197]</span>
-
-coronas suas ante thronum Domini Dei sui. ℣<!-- sic: no stop --> Et ceciderunt in conspectu throni in facies suas: et benedixerunt viventem in sæcula sæculorum. Mittentes. Gloria Patri. Mittentes.
+<a id="ss-innocentium-r3"></a>℟. Adoraverunt viventem in sæcula sæculorum: \* Mittentes <!-- pdf 0304 = p. 197 --><span class="pagenum" id="pg-197">[197]</span> coronas suas ante thronum Domini Dei sui. ℣<!-- sic: no stop --> Et ceciderunt in conspectu throni in facies suas: et benedixerunt viventem in sæcula sæculorum. Mittentes. Gloria Patri. Mittentes.
 
 <p class="center"><span class="rubric">In secundo Nocturno.</span></p>
 
@@ -3519,12 +3489,7 @@ Hi sunt, qui cum mulieribus non sunt coinquinati: Virgines enim sunt, et sequunt
 
 <span class="lettrine">V</span>IDES uberem in omnes gratiam, Domini generatione diffusam, et prophetiam incredulis negatam esse, non justis. Ecce et Simeon prophetat, in ruinam et resurrectionem plurimorum venisse Dominum Jesum Christum, ut justorum iniquorumque merita discernat: et pro nostrorum qualitate factorum, judex verus et justus aut supplicia decernat, aut præmia.
 
-<a id="dominica-infra-octavam-nativitatis-r7"></a>℟. Verbum caro factum est, et
-
-<!-- pdf 0313 = p. 206 -->
-<span class="pagenum" id="pg-206">[206]</span>
-
-habitavit in nobis: \* Et vidimus gloriam ejus, gloriam quasi unigeniti a Patre, plenum gratiæ et veritatis. ℣<!-- sic: no stop --> Omnia per ipsum facta sunt, et sine ipso factum est nihil. Et vidimus.
+<a id="dominica-infra-octavam-nativitatis-r7"></a>℟. Verbum caro factum est, et <!-- pdf 0313 = p. 206 --><span class="pagenum" id="pg-206">[206]</span> habitavit in nobis: \* Et vidimus gloriam ejus, gloriam quasi unigeniti a Patre, plenum gratiæ et veritatis. ℣<!-- sic: no stop --> Omnia per ipsum facta sunt, et sine ipso factum est nihil. Et vidimus.
 
 <p class="center"><span class="rubric">Lectio viii.</span></p>
 
@@ -3733,12 +3698,7 @@ Christus natus est nobis, \* Venite, adoremus. <span class="rubric">Ps.</span> [
 
 <span class="lettrine">B</span>EATITUDO ergo hæc in circumcisione tantum manet, an etiam in præputio? Dicimus enim quia reputata est Abrahæ fides ad justitiam. Quomodo ergo reputata est, in circumcisione, an in præputio? Non in circumcisione, sed in præputio. Et signum accepit circumcisionis, signaculum justitiæ fidei, quæ est in præputio; ut sit pater omnium credentium per præputium, ut reputetur et illis ad justitiam: et sit pater circumcisionis, non iis tantum qui sunt ex circumcisione, sed et iis qui sectantur vestigia fidei, quæ est in præputio patris nostri Abrahæ.
 
-<a id="circumcisio-domini-r3"></a>℟. Benedictus qui venit in nomine Domini, Deus Dominus, et illuxit nobis, <!-- sic: asterisk omitted -->Alleluja, alleluja. ℣. Hæc dies quam fecit Dominus, exultemus et lætemur
-
-<!-- pdf 0318 = p. 211 -->
-<span class="pagenum" id="pg-211">[211]</span>
-
-in ea. Alleluja. Gloria Patri. Alleluja.
+<a id="circumcisio-domini-r3"></a>℟. Benedictus qui venit in nomine Domini, Deus Dominus, et illuxit nobis, <!-- sic: asterisk omitted -->Alleluja, alleluja. ℣. Hæc dies quam fecit Dominus, exultemus et lætemur <!-- pdf 0318 = p. 211 --><span class="pagenum" id="pg-211">[211]</span> in ea. Alleluja. Gloria Patri. Alleluja.
 
 <p class="center"><span class="rubric">In secundo Nocturno.</span></p>
 
@@ -3768,12 +3728,7 @@ in ea. Alleluja. Gloria Patri. Alleluja.
 
 <span class="lettrine">I</span>N utráque ergo natura idem est Dei Filius, nostra suscipiens, et propria non amittens: in homine hominem rénovans, in se incommutabilis persevérans. Deitas enim, quæ illi cum Patre communis est, nullum detrimentum omnipotentiæ súbiit, nec Dei formam servi forma violavit: quia summa, et sempiterna essentia, quæ se ad humani generis inclinavit salutem, nos quidem in suam gloriam transtulit, sed quod erat esse non destitit. Unde cum Unigenitus Dei minorem se Patre confitetur, cui se dicit æqualem, veritatem in se formæ utriusque demonstrat: ut et humanam probet imparilitas: et divinam declaret æqualitas.
 
-<a id="circumcisio-domini-r6"></a>℟. Benedicta et venerabilis es,
-
-<!-- pdf 0319 = p. 212 -->
-<span class="pagenum" id="pg-212">[212]</span>
-
-Virgo Maria, quæ sine tactu pudoris inventa es Mater Salvatoris: \* Jacebat in præsepio, et fulgebat in cœlo. ℣<!-- sic: no stop --> Domine, audivi auditum tuum, et timui: consideravi opera tua, et expavi: in medio duorum animalium. Jacebat. Gloria Patri. Jacebat.
+<a id="circumcisio-domini-r6"></a>℟. Benedicta et venerabilis es, <!-- pdf 0319 = p. 212 --><span class="pagenum" id="pg-212">[212]</span> Virgo Maria, quæ sine tactu pudoris inventa es Mater Salvatoris: \* Jacebat in præsepio, et fulgebat in cœlo. ℣<!-- sic: no stop --> Domine, audivi auditum tuum, et timui: consideravi opera tua, et expavi: in medio duorum animalium. Jacebat. Gloria Patri. Jacebat.
 
 <p class="center"><span class="rubric">In tertio Nocturno.</span></p>
 
@@ -5834,12 +5789,7 @@ Fili, quid fecisti nobis sic? \* Ego et Pater tuus dolentes quærebamus te. Quid
 
 <span class="lettrine">B</span>EATI Pauli Epistolarum lectionem dum assidue ausculto, perque hebdomadas singulas bis sæpe, et ter et quater, quotiescumque sanctorum Martyrum memorias celebramus, gaudio exulto, tuba illa spirituali perfruens, et excitor, ac desiderio incalesco, vocem mihi amicam agnoscens, et fere præsentem ipsum intueri: et disserentem audire videor. Sed tamen doleo, et moleste fero, quod virum hunc non omnes, sicut par est, cognoscunt: verum ita illum nonnulli ignorant, ut ne Epistolarum quidem ejus numerum plane sciant. Hoc vero non imperitia facit; sed quod nolint beati hujus viri scripta assidue in manibus habere.
 
-<a id="dominica-ii-post-epiphaniam-r4"></a>℟. Notas mihi fecisti, Domine, vias vitæ: \* Adimplebis me, lætitia cum vultu tuo: delecta
-
-<!-- pdf 0364 = p. 257 -->
-<span class="pagenum" id="pg-257">[257]</span>
-
-tiones in dextera tua usque in finem. ℣. Tu es qui restitues hæreditatem meam mihi. Adimplebis.
+<a id="dominica-ii-post-epiphaniam-r4"></a>℟. Notas mihi fecisti, Domine, vias vitæ: \* Adimplebis me, lætitia cum vultu tuo: delecta <!-- pdf 0364 = p. 257 --><span class="pagenum" id="pg-257">[257]</span> tiones in dextera tua usque in finem. ℣. Tu es qui restitues hæreditatem meam mihi. Adimplebis.
 
 <p class="center"><span class="rubric">Lectio v.</span></p>
 
@@ -5945,12 +5895,7 @@ Deficiente vino, \* jussit Jesus impleri hydrias aqua, quæ in vinum conversa es
 
 <span class="lettrine">A</span>UDENTES igitur semper, scientes quoniam dum sumus in corpore, peregrinamur a Domino; (per fidem enim ambulamus, et non per speciem) audemus autem, et bonam voluntatem habemus magis peregrinari a corpore, et præsentes esse ad Dominum. Et ideo contendimus sive absentes, sive præsentes, placere illi. Omnes enim nos manifestari oportet, ante tribúnal Christi, ut referat unusquisque propria corporis, prout gessit, sive bonum, sive malum.
 
-<a id="feria-iii-post-epiphaniam-r2"></a>℟. Statuit Dominus supra petram pedes meos, et direxit gressus meos Deus: \* Et misit in os meum canticum no
-
-<!-- pdf 0367 = p. 260 -->
-<span class="pagenum" id="pg-260">[260]</span>
-
-vum. ℣. Exaudivit preces meas: et eduxit me de lacu miseriæ. Et misit.
+<a id="feria-iii-post-epiphaniam-r2"></a>℟. Statuit Dominus supra petram pedes meos, et direxit gressus meos Deus: \* Et misit in os meum canticum no <!-- pdf 0367 = p. 260 --><span class="pagenum" id="pg-260">[260]</span> vum. ℣. Exaudivit preces meas: et eduxit me de lacu miseriæ. Et misit.
 
 <p class="center"><span class="rubric">Lectio iii.</span></p>
 
@@ -6018,12 +5963,7 @@ vum. ℣. Exaudivit preces meas: et eduxit me de lacu miseriæ. Et misit.
 
 <span class="lettrine">S</span>I gloriari oportet (non éxpedit quidem) veniam autem ad visiones et revelationes Domini. Scio hominem in Christo ante annos quatuordecim (sive in corpore nescio, sive extra corpus nescio, Deus scit:) raptum hujusmodi usque ad tertium cœlum. Et scio hujusmodi hominem (sive in corpore, sive extra corpus nescio, Deus scit:) quoniam raptus est in Paradisum: et audivit arcana verba, quæ non licet homini loqui.
 
-<a id="feria-vi-post-epiphaniam-r1"></a>℟. Confitebor tibi, Domine
-
-<!-- pdf 0369 = p. 262 -->
-<span class="pagenum" id="pg-262">[262]</span>
-
-Deus, in toto corde meo, et honorificabo nomen tuum in æternum: \* Quia misericordia tua, Domine, magna est super me. ℣. Deus meus es tu, et confitebor tibi: Deus meus es tu, et exaltabo te. Quia.
+<a id="feria-vi-post-epiphaniam-r1"></a>℟. Confitebor tibi, Domine <!-- pdf 0369 = p. 262 --><span class="pagenum" id="pg-262">[262]</span> Deus, in toto corde meo, et honorificabo nomen tuum in æternum: \* Quia misericordia tua, Domine, magna est super me. ℣. Deus meus es tu, et confitebor tibi: Deus meus es tu, et exaltabo te. Quia.
 
 <p class="center"><span class="rubric">Lectio ii.</span></p>
 
@@ -7524,12 +7464,7 @@ Dominus custodiat introitum tuum, et exitum tuum \* ex hoc nunc, et usque in sæ
 
 <span class="lettrine">S</span>ICUT verus Pontifex obtulit preces: nam in Evangelio sæpe legitur orasse, et maxime apud Lucam, qui Sacerdotis in eo descripsit personam. Sed et quidquid ipse egit in carne, preces et supplicationes fuerunt pro hominibus. Tota vita sua Patrem oravit de resurrectione carnis suæ, ac de nostra salute, et instante jam passione, obtulit supplicationes, id est, humillimas, et instantissimas orationes, cum summa devotione cordis, et affectione, quando factus in agonia prolixius orabat, et factus est sudor ejus sicut guttæ sanguinis decurrentis in terram. Et has preces, supplicationesque obtulit, id est, obviam tulit Patri, per exauditionem sibi obvianti. Obtulit eas ad eum, qui posset illum a morte salvum facere, id est, resuscitare, ad eum, quem scivit esse sufficientem ut salvaret eum, id est, immortalem et impassibilem faceret eripiendo a morte, ut nec anima remaneret in inferno, nec caro putresceret in sepulchro.
 
-<a id="de-oratione-dnjc-r5"></a>℟. Oratio humiliantis se nubes penetrabit: <!-- sic: asterisk omitted -->Et donec propin-
-
-<!-- pdf 0406 = p. 299 -->
-<span class="pagenum" id="pg-299">[299]</span>
-
-quet non consolabitur. ℣. Et non discedet, donec Altissimus aspiciat. Et donec.
+<a id="de-oratione-dnjc-r5"></a>℟. Oratio humiliantis se nubes penetrabit: <!-- sic: asterisk omitted -->Et donec propinquet <!-- pdf 0406 = p. 299 --><span class="pagenum" id="pg-299">[299]</span> non consolabitur. ℣. Et non discedet, donec Altissimus aspiciat. Et donec.
 
 <p class="center"><span class="rubric">Lectio vi.</span></p>
 
@@ -7943,12 +7878,7 @@ Dixit Dominus ad Noe: \* Finis universæ carnis venit coram me: fac tibi arcam d
 
 <span class="lettrine">H</span>ABES, quia iratus Dominus est: quoniam quamvis cogitaret, hoc est sciret, quia homo positus in terræ regione, carnem portans, sine peccato esse non possit (terra enim velut quidam tentationum locus est, caroque corruptelæ illecébra): tamen cum haberent mentem rationis capacem, virtutemque animæ infusam corpori, sine consideratione aliqua in lapsum ruerunt, ex quo revocare se nollent. Neque enim Deus cogitat sicut homines, ut aliqua ei nova succedat sententia, neque irascitur quasi mutabilis: sed ideo hæc leguntur, et exprimatur peccatorum nostrorum acerbitas, quæ divinam meruerit offensam: tamquam eo usque increverit culpa, ut etiam Deus, qui naturaliter non movetur aut ira, aut odio, aut passione ulla, provocatus videatur ad iracundiam.
 
-<a id="dominica-in-sexagesima-r4"></a>℟. Ædificavit Noe altare Domino, offerens super illud ho-
-
-<!-- pdf 0415 = p. 308 -->
-<span class="pagenum" id="pg-308">[308]</span>
-
-locaustum: odoratusque est Dominus odorem suavitatis, et benedixit ei, dicens: \* Crescite, et multiplicamini, et replete terram. ℣. Ecce ego statuam pactum meum vobiscum, et cum semine vestro post vos. Crescite.
+<a id="dominica-in-sexagesima-r4"></a>℟. Ædificavit Noe altare Domino, offerens super illud holocaustum: <!-- pdf 0415 = p. 308 --><span class="pagenum" id="pg-308">[308]</span> odoratusque est Dominus odorem suavitatis, et benedixit ei, dicens: \* Crescite, et multiplicamini, et replete terram. ℣. Ecce ego statuam pactum meum vobiscum, et cum semine vestro post vos. Crescite.
 
 <p class="center"><span class="rubric">Lectio v.</span></p>
 
@@ -9154,12 +9084,7 @@ Stans autem Jesus \* jussit cæcum adduci ad se, et ait illi: Quid vis ut faciam
 
 <span class="lettrine">A</span>SCENDIT ergo Abram de Ægypto, ipse et uxor ejus, et omnia quæ habebat, et Lot cum eo, ad Australem plagam. Erat autem dives valde in possessione auri et argenti. Reversusque est per iter quo venerat, a Meridie in Bethel, usque ad locum ubi prius fixerat tabernaculum inter Bethel et Hai: in loco altaris quod fecerat prius, et invocavit ibi nomen Domini. Sed et Lot qui erat cum Abram, fuerunt greges ovium, et armenta, et tabernacula. Nec poterat eos capere terra, ut habitarent simul; erat quippe substantia eorum multa, et nequibant habitare communiter.
 
-<a id="feria-ii-post-quinquagesimam-r1"></a>℟. Movens Abram tabernaculum
-
-<!-- pdf 0439 = p. 332 -->
-<span class="pagenum" id="pg-332">[332]</span>
-
-suum, venit et habitavit juxta convallem Mambre: \* Ædificavitque ibi altare Domino. ℣. Dixit autem Dominus ad eum: Leva oculos tuos, et vide: omnem terram quam conspicis tibi dabo, et semini tuo in sempiternum. Ædificavitque.
+<a id="feria-ii-post-quinquagesimam-r1"></a>℟. Movens Abram tabernaculum <!-- pdf 0439 = p. 332 --><span class="pagenum" id="pg-332">[332]</span> suum, venit et habitavit juxta convallem Mambre: \* Ædificavitque ibi altare Domino. ℣. Dixit autem Dominus ad eum: Leva oculos tuos, et vide: omnem terram quam conspicis tibi dabo, et semini tuo in sempiternum. Ædificavitque.
 
 <p class="center"><span class="rubric">Lectio ii.</span></p>
 
@@ -10975,12 +10900,7 @@ Visionem, quam vidistis, \* nemini dixeritis, donec a mortuis resurgat Filius ho
 
 <span class="lettrine">D</span>IXITQUE Isaac, Accede huc, ut tangam te, fili mi, et probem utrum tu sis filius meus Esau, an non. Accessit ille ad patrem, et palpato eo, dixit Isaac: Vox quidem, vox Jacob est: sed manus, manus sunt Esau. Et non cognovit eum, quia pilosæ manus similitudinem majoris expresserant. Benedicens ergo illi, ait: Tu es filius meus Esau? Respondit: Ego sum. At ille: Affer mihi, inquit, cibos de venatione tua, fili mi, ut benedicat tibi anima mea. Quos cum oblatos comedisset, obtulit ei etiam vinum. Quo hausto, dixit ad eum: Accede ad me, et da mihi osculum, fili mi. Accessit, et osculatus est eum. Statimque ut sensit vestimentorum illius fragrantiam, benedicens illi, ait: Ecce odor filii mei sicut odor agri pleni, cui benedixit Dominus. Det tibi Deus de rore cœli, et de pinguedine terræ abundantiam frumenti, et vini. Et serviant tibi populi, et adorent te tribus: esto dominus fratrum tuorum, et incurventur ante te filii matris tuæ. Qui maledixerit tibi, sit ille maledictus: et qui benedixerit tibi, benedictionibus repleatur.
 
-<a id="dominica-ii-in-quadragesima-r3"></a>℟. Det tibi Deus de rore cœli, et de pinguedine terræ abundantiam: serviant tibi tribus, et populi: \* Esto dominus fratrum tuorum. ℣. Et incurventur
-
-<!-- pdf 0476 = p. 369 -->
-<span class="pagenum" id="pg-369">[369]</span>
-
-ante te filii matris tuæ. Esto. Gloria Patri. Esto.
+<a id="dominica-ii-in-quadragesima-r3"></a>℟. Det tibi Deus de rore cœli, et de pinguedine terræ abundantiam: serviant tibi tribus, et populi: \* Esto dominus fratrum tuorum. ℣. Et incurventur <!-- pdf 0476 = p. 369 --><span class="pagenum" id="pg-369">[369]</span> ante te filii matris tuæ. Esto. Gloria Patri. Esto.
 
 <p class="center"><span class="rubric">In secundo Nocturno.</span></p>
 
@@ -11995,12 +11915,7 @@ Dixit autem pater ad servos suos: \* Cito proferte stolam primam, et induite ill
 
 <span class="lettrine">I</span>NVIDEBANT ei igitur fratres sui: pater vero rem tacitus considerabat. Cumque fratres illius in pascendis gregibus patris morarentur in Sichem, dixit ad eum Israel: Fratres tui pascunt oves in Sichimis; veni, mittam te ad eos. Quo respondente, Præsto sum, ait ei: Vade, et vide si cuncta prospera sint erga fratres tuos, et pecora: et renuntia mihi quid agatur. Missus de valle Hebron, venit in Sichem: invenitque eum vir errantem in agro, et interrogavit quid quæreret: At ille respondit: Fratres meos quæro, indica mihi ubi pascant greges. Dixitque ei vir: Recesserunt de loco isto: audivi autem eos dicentes: Eamus in Dothain. Perrexit ergo Joseph post fratres suos, et invénit eos in Dothain. Qui cum vidissent eum procul, antequam accederet ad eos, cogitaverunt illum occidere; et mutuo loquebantur: Ecce somniator venit: venite, occidamus eum, et mittamus in cisternam veterem, dicemusque: Fera pessima devoravit eum: et tunc apparebit quid illi prosint somnia sua.
 
-<a id="dominica-iii-in-quadragesima-r2"></a>℟. Dixit Judas fratribus suis: Ecce Ismahelitæ transeunt: venite,
-
-<!-- pdf 0496 = p. 389 -->
-<span class="pagenum" id="pg-389">[389]</span>
-
-venúmdetur, et manus nostræ non polluantur: \* Caro enim, et frater noster est. ℣. Quid enim prodest, si occiderimus fratrem nostrum, et celaverimus sanguinem ipsius? melius est, ut venúmdetur. Caro.
+<a id="dominica-iii-in-quadragesima-r2"></a>℟. Dixit Judas fratribus suis: Ecce Ismahelitæ transeunt: venite, <!-- pdf 0496 = p. 389 --><span class="pagenum" id="pg-389">[389]</span> venúmdetur, et manus nostræ non polluantur: \* Caro enim, et frater noster est. ℣. Quid enim prodest, si occiderimus fratrem nostrum, et celaverimus sanguinem ipsius? melius est, ut venúmdetur. Caro.
 
 <p class="center"><span class="rubric">Lectio iii.</span></p>
 
@@ -12044,12 +11959,7 @@ venúmdetur, et manus nostræ non polluantur: \* Caro enim, et frater noster est
 
 <span class="lettrine">D</span>ÆMONIACUS iste apud Matthæum non solum mutus, sed et cæcus fuisse narratur: curatusque dicitur a Domino, ita ut loqueretur, et videret. Tria ergo signa simul in uno homine perpetrata sunt: cæcus videt, mutus loquitur, possessus a dæmone liberatur. Quod et tunc quidem carnaliter factum est: sed et quotidie completur in conversione credentium: ut expulso primum dæmone, fidei lumen aspiciant: deinde ad laudes Dei tacentia prius ora laxentur. Quidam autem ex eis dixerunt: In Beelzebub, principe dæmoniorum, ejicit dæmonia. Non hæc aliqui de turba, sed Pharisæi calumniabantur et Scribæ, sicut alii Evangelistæ testantur.
 
-<a id="dominica-iii-in-quadragesima-r7"></a>℟. Merito hæc patimur, quia peccavimus in fratrem nostrum, videntes angustias animæ ejus, dum deprecaretur nos, et non
-
-<!-- pdf 0498 = p. 391 -->
-<span class="pagenum" id="pg-391">[391]</span>
-
-audivimus: \* Idcirco venit super nos tribulatio. ℣. Dixit Ruben fratribus suis: Numquid non dixi vobis: Nolite peccare in puerum, et non audistis me? Idcirco.
+<a id="dominica-iii-in-quadragesima-r7"></a>℟. Merito hæc patimur, quia peccavimus in fratrem nostrum, videntes angustias animæ ejus, dum deprecaretur nos, et non <!-- pdf 0498 = p. 391 --><span class="pagenum" id="pg-391">[391]</span> audivimus: \* Idcirco venit super nos tribulatio. ℣. Dixit Ruben fratribus suis: Numquid non dixi vobis: Nolite peccare in puerum, et non audistis me? Idcirco.
 
 <p class="center"><span class="rubric">Lectio viii.</span></p>
 
@@ -12163,12 +12073,7 @@ Extollens vocem \* quædam mulier de turba, dixit: Beatus venter qui te portavit
 
 <span class="lettrine">E</span>T multi leprosi erant in Judæa temporibus Elisæi Prophetæ: et nemo eorum mundatus est, nisi Naaman Syrus. Evidenter hic sermo nos Domini salutaris informat, et ad studium venerandæ divinitatis hortatur: quod nemo sanatus ostenditur, et maculosi morbo corporis absolutus, nisi qui religioso officio studuit sanitati. Non enim dormientibus divina beneficia, sed observantibus deferuntur. Diximus in libro alio in vidua illa, ad quam Elias directus est, typum Ecclesiæ præmissum. Populus Ecclesiam congregavit, ut sequatur populus ille ex alienigenis congregatus. Populus ille ante leprosus, populus ille ante maculosus, priusquam mystico baptizaretur in flumine, idem post sacramenta baptismatis maculis corporis, et mentis ablútus, jam non lepra, sed immaculata virgo cœpit esse sine ruga.
 
-<a id="feria-ii-hebdomadae-iii-quadragesimae-r3"></a>℟. Dixit Joseph undecim fratribus suis: Ego sum Joseph, quem vendidistis in Ægyptum:
-
-<!-- pdf 0501 = p. 394 -->
-<span class="pagenum" id="pg-394">[394]</span>
-
-adhuc vivit pater noster senior, de quo dixeratis mihi? \* Ite, adducite eum ad me, ut possit vivere. ℣. Biennium enim est, quod cœpit esse fames in terra, et adhuc restant anni quinque quibus nec arari poterit, nec meti. Ite. Gloria Patri. Ite.
+<a id="feria-ii-hebdomadae-iii-quadragesimae-r3"></a>℟. Dixit Joseph undecim fratribus suis: Ego sum Joseph, quem vendidistis in Ægyptum: <!-- pdf 0501 = p. 394 --><span class="pagenum" id="pg-394">[394]</span> adhuc vivit pater noster senior, de quo dixeratis mihi? \* Ite, adducite eum ad me, ut possit vivere. ℣. Biennium enim est, quod cœpit esse fames in terra, et adhuc restant anni quinque quibus nec arari poterit, nec meti. Ite. Gloria Patri. Ite.
 
 <p class="center"><span class="rubric">Ad Benedictus, Antiph.</span></p>
 
@@ -12670,12 +12575,7 @@ Terribili et ei qui aufert spiritum principum, \* terribili apud reges terræ.
 
 <span class="lettrine">V</span>IDE quomodo hoc flore rosæ floruerit optima vitis nostra, rubicundus Jesus<!-- sic: stop omitted --> Vide totum corpus, sícubi rosæ sanguineæ florem non invenias. Inspice manum unam, et alteram, si florem rosæ non invenias in utraque. Inspice pedem unum, et alterum; numquid non rosei? Inspice lateris aperturam, quia nec illa caret rosa, quamvis ipsa subrubea sit, propter mixturam aquæ; quia, sicut narrat Evangelista, cum unus militum lancea latus ejus perforasset, exivit sanguis et aqua.
 
-<a id="de-quinque-plagis-r5"></a>℟. Per hominem mors, et per
-
-<!-- pdf 0510 = p. 403 -->
-<span class="pagenum" id="pg-403">[403]</span>
-
-hominem resurrectio mortuorum:<!-- sic: asterisk omitted --> Et sicut in Adam omnes peccaverunt, ita in Christo omnes vivificabuntur. ℣. Novissime autem inimica destruetur mors. Et sicut.
+<a id="de-quinque-plagis-r5"></a>℟. Per hominem mors, et per <!-- pdf 0510 = p. 403 --><span class="pagenum" id="pg-403">[403]</span> hominem resurrectio mortuorum:<!-- sic: asterisk omitted --> Et sicut in Adam omnes peccaverunt, ita in Christo omnes vivificabuntur. ℣. Novissime autem inimica destruetur mors. Et sicut.
 
 <p class="center">Ex eodem divo Bernardo.</p>
 
@@ -12793,12 +12693,7 @@ Judicabit orbem terrarum in justitia, \* et populos in æquitate.
 
 <span class="lettrine">C</span>UM ab immanibus Judæis omnis in Christum expleta esset impietas, nec quidquam jam ad summam crudelitatem reliquum esset, ad extremum caro Christi sanctissima proprium quiddam ac naturale rursus patitur. Multis enim ac variis doloribus exsiccata, siti torquetur. Graves siquidem dolores magnam ad sitim commovendam vim habent, naturali quodam et inexplicabili calore humidum consumentes, et igneis ardoribus præcordia urentes.
 
-<a id="de-quinque-plagis-r7"></a>℟. Manifestata est gratia Dei per illuminationem Salvatoris
-
-<!-- pdf 0512 = p. 405 -->
-<span class="pagenum" id="pg-405">[405]</span>
-
-nostri Jesu Christi. \* Qui destruxit mortem, illuminavit autem vitam in incorruptionem. ℣. Liberavit, et vocavit nos vocatione sua sancta per gratiam, quæ data est nobis in Christo. Qui.
+<a id="de-quinque-plagis-r7"></a>℟. Manifestata est gratia Dei per illuminationem Salvatoris <!-- pdf 0512 = p. 405 --><span class="pagenum" id="pg-405">[405]</span> nostri Jesu Christi. \* Qui destruxit mortem, illuminavit autem vitam in incorruptionem. ℣. Liberavit, et vocavit nos vocatione sua sancta per gratiam, quæ data est nobis in Christo. Qui.
 
 <p class="center"><span class="rubric">Lectio viii.</span></p>
 
@@ -13801,12 +13696,7 @@ Et reddet illis iniquitatem ipsorum, et in malitia eorum disperdet eos: \* dispe
 
 <span class="lettrine">V</span>IGILANTI verbo Evangelista usus est, ut non diceret: Latus ejus percussit, aut vulneravit, aut quid aliud, sed, aperuit: ut illic quodammodo vitæ ostium panderetur, unde sacramenta Ecclesiæ manaverunt, sine quibus ad vitam, quæ vera vita est, non intratur. Ille Sanguis qui fusus est in remissionem fusus est peccatorum. Aqua illa salutare temperat poculum, hæc et lavacrum præstat et potum. Hoc prænuntiabat quod Noe in latere arcæ ostium facere jussus est, qua intrarent animalia, quæ non erant diluvio peritura, quibus præfigurabatur Ecclesia. Propter hoc prima mulier facta est de latere viri dormientis, et appellata est vita, materque vivorum. Magnum quippe significavit bonum, ante magnum prævaricationis malum. Hic secundus Adam, inclinato capite, in cruce dormivit, ut inde formaretur ei conjux, quæ de latere dormientis effluxit. O mors, unde mortui reviviscunt! Quid isto Sanguine mundius? Quid vulnere isto salubrius?
 
-<a id="de-pretiosissimo-sanguine-r7"></a>℟. Hic est, qui venit per aquam
-
-<!-- pdf 0532 = p. 427 -->
-<span class="pagenum" id="pg-427">[427]</span>
-
-et sanguinem, Jesus Christus: \* Non in aqua solum, sed in aqua et sanguine. ℣. In die illa erit fons patens domui David, et habitantibus Jerusalem in ablutionem peccatoris. Non.
+<a id="de-pretiosissimo-sanguine-r7"></a>℟. Hic est, qui venit per aquam <!-- pdf 0532 = p. 427 --><span class="pagenum" id="pg-427">[427]</span> et sanguinem, Jesus Christus: \* Non in aqua solum, sed in aqua et sanguine. ℣. In die illa erit fons patens domui David, et habitantibus Jerusalem in ablutionem peccatoris. Non.
 
 <p class="center"><span class="rubric">Lectio viii.</span></p>
 
@@ -14159,12 +14049,7 @@ Laudet universitas. Amen.
 
 <span class="lettrine">E</span>T dixit Dominus ad me: Noli dicere, Puer sum, quoniam ad omnia, quæ mittam te, ibis: et universa, quæcumque mandavero tibi, loqueris. Ne timeas a facie eorum: quia tecum ego sum, ut eruam te, dicit Dominus. Et misit Dominus manum suam, et tetigit os meum, et dixit Dominus ad me: Ecce dedi verba mea in ore tuo: ecce constitui te hodie super gentes, et super regna, ut evellas, et destruas, et disperdas, et díssipes, et ædifices, et plantes. Et factum est verbum Domini ad me, dicens: Quid tu vides, Jeremia? Et dixi: Virgam vigilantem ego video. Et dixit Dominus ad me: Bene vidisti, quia vigilabo ego super verbo meo, ut faciam illud. Et factum est verbum Domini secundo ad me, dicens: Quid tu vides? Et dixi: Ollam succensam ego video, et faciem ejus a facie Aquilonis.
 
-<a id="dominica-de-passione-r2"></a>℟. Multiplicati sunt qui tribulant me, et dicunt: Non est salus illi in Deo ejus: \* Exurge, Domine, salvum me fac,
-
-<!-- pdf 0538 = p. 433 -->
-<span class="pagenum" id="pg-433">[433]</span>
-
-Deus meus. ℣. Ne quando dicat inimicus meus: Prævalui adversus eum. Exurge.
+<a id="dominica-de-passione-r2"></a>℟. Multiplicati sunt qui tribulant me, et dicunt: Non est salus illi in Deo ejus: \* Exurge, Domine, salvum me fac, <!-- pdf 0538 = p. 433 --><span class="pagenum" id="pg-433">[433]</span> Deus meus. ℣. Ne quando dicat inimicus meus: Prævalui adversus eum. Exurge.
 
 <p class="center"><span class="rubric">Lectio iii.</span></p>
 
@@ -14726,12 +14611,7 @@ Pater juste, \* mundus te non cognovit: ego autem novi te, quia tu me misisti.
 
 <span class="lettrine">F</span>EFELLIT ergo illum malignitas sua: intulit supplicium Filio Dei, quod cunctis filiis hominum in remedium verteretur. Fudit sanguinem justum, qui reconciliando mundo et pretium esset, et poculum. Suscepit Dominus, quod secundum propositum suæ voluntatis elegit. Admisit in se impias manus furentium: quæ dum proprio incumbunt sceleri, famulatæ sunt Redemptori. Cujus etiam circa interfectores suos tanta erat pietatis affectio, ut de cruce supplicans Patri, non se vindicari, sed illis postularet ignosci.
 
-<a id="dominica-in-palmis-r6"></a>℟.<!-- sic: printed R. --> Noli esse mihi, Domine, alienus: parce mihi in die mala; confundantur omnes, qui me persequuntur,<!-- sic: asterisk omitted --> Et non con-
-
-<!-- pdf 0551 = p. 446 -->
-<span class="pagenum" id="pg-446">[446]</span>
-
-fundar ego. ℣. Confundantur omnes inimici mei, qui quærunt animam meam. Et non. Noli.
+<a id="dominica-in-palmis-r6"></a>℟.<!-- sic: printed R. --> Noli esse mihi, Domine, alienus: parce mihi in die mala; confundantur omnes, qui me persequuntur,<!-- sic: asterisk omitted --> Et non confundar <!-- pdf 0551 = p. 446 --><span class="pagenum" id="pg-446">[446]</span> ego. ℣. Confundantur omnes inimici mei, qui quærunt animam meam. Et non. Noli.
 
 <p class="center"><span class="rubric">In tertio Nocturno.</span></p>
 
@@ -15472,12 +15352,7 @@ Ne obliviscaris voces inimicorum tuorum: \* superbia eorum qui te oderunt, ascen
 
 <span class="lettrine">E</span>XAUDI, Deus, orationem meam, et ne despexeris deprecationem meam: intende mihi, et exaudi me. Satagentis, solliciti, in tribulatione positi, verba sunt ista. Orat multa patiens, de malo liberari desiderans. Superest ut videamus in quo malo sit: et cum dicere cœperit, agnoscamus ibi nos esse: ut communicata tribulatione, conjungamus orationem. Contristatus sum, inquit, in exercitatione mea, et conturbatus sum. Ubi contristatus? Ubi conturbatus? in exercitatione mea, inquit. Homines malos, quos patitur, commemoratus est: eamdemque passionem malorum hominum, exercitationem suam dixit. Ne putetis gratis esse malos in hoc mundo, et nihil boni de illis agere Deum. Omnis malus aut ideo vivit, ut corrigatur: aut ideo vivit, ut per illum bonus exerceatur.
 
-<a id="feria-v-in-coena-domini-r4"></a>℟. Amicus meus osculi me tradidit signo; quem osculatus fuero,
-
-<!-- pdf 0566 = p. 461 -->
-<span class="pagenum" id="pg-461">[461]</span>
-
-ipse est, tenete eum: hoc malum fecit signum, qui per osculum adimplevit homicidium: \* Infelix prætermisit pretium sanguinis, et in fine laqueo se suspendit. ℣. Bonum erat ei, si natus non fuisset homo ille. Infelix.
+<a id="feria-v-in-coena-domini-r4"></a>℟. Amicus meus osculi me tradidit signo; quem osculatus fuero, <!-- pdf 0566 = p. 461 --><span class="pagenum" id="pg-461">[461]</span> ipse est, tenete eum: hoc malum fecit signum, qui per osculum adimplevit homicidium: \* Infelix prætermisit pretium sanguinis, et in fine laqueo se suspendit. ℣. Bonum erat ei, si natus non fuisset homo ille. Infelix.
 
 <p class="center"><span class="rubric">Lectio v.</span></p>
 
@@ -15615,12 +15490,7 @@ Deduxisti sicut oves populum tuum, \* in manu Moysi et Aaron.
 
 <span class="lettrine">E</span>GO enim accepi a Dominó quod et tradidi vobis, quoniam Dominus Jesus in qua nocte tradebatur, accepit panem, et gratias agens fregit et dixit: Accipite, et manducate: hoc est corpus meum, quod pro vobis tradetur: hoc facite in meam commemorationem. Similiter et calicem, postquam cœnavit, dicens: Hic calix novum testamentum est in meò sanguine. Hoc facite quotiescumque bibetis, in meam commemorationem. Quotiescumque enim manducabitis panem hunc, et calicem bibetis, mortem Domini annuntiabitis donec veniat.
 
-<a id="feria-v-in-coena-domini-r8"></a>℟. Una hora non potuistis vigilare mecum, qui exhortabamini mori pro me? \* Vel Judam non videtis, quomodo non dormit, sed festinat tradere me
-
-<!-- pdf 0569 = p. 464 -->
-<span class="pagenum" id="pg-464">[464]</span>
-
-Judæis? ℣. Quid dormítis? surgite, et orate, ne intretis in tentationem. Vel Judam.
+<a id="feria-v-in-coena-domini-r8"></a>℟. Una hora non potuistis vigilare mecum, qui exhortabamini mori pro me? \* Vel Judam non videtis, quomodo non dormit, sed festinat tradere me <!-- pdf 0569 = p. 464 --><span class="pagenum" id="pg-464">[464]</span> Judæis? ℣. Quid dormítis? surgite, et orate, ne intretis in tentationem. Vel Judam.
 
 <p class="center"><span class="rubric">Lectio ix.</span></p>
 
@@ -17146,12 +17016,7 @@ Elongasti a me amicum, et proximum: \* et notos meos a miseria.
 
 <span class="lettrine">L</span>ECTO enim omni mandato legis a Moyse universo populo: accipiens sanguinem vitulorum, et hircorum, cum aqua et lana coccinea, et hyssopo; ipsum quoque librum, et omnem populum aspersit, dicens: Hic sanguis testamenti, quod mandavit ad vos Deus. Etiam tabernaculum, et omnia vasa ministerii sanguine similiter aspersit. Et omnia pene in sanguine secundum legem mundantur: et sine sanguinis effusione non fit remissio.
 
-<a id="sabbato-sancto-r9"></a>℟. Sepulto Domino, signatum est monumentum, volventes lapidem ad ostium monumenti: \*
-
-<!-- pdf 0595 = p. 490 -->
-<span class="pagenum" id="pg-490">[490]</span>
-
-Ponentes milites, qui custodirent illum. ℣. Accedentes principes sacerdotum ad Pilatum, petierunt illum. Ponentes. Sepulto.
+<a id="sabbato-sancto-r9"></a>℟. Sepulto Domino, signatum est monumentum, volventes lapidem ad ostium monumenti: \* <!-- pdf 0595 = p. 490 --><span class="pagenum" id="pg-490">[490]</span> Ponentes milites, qui custodirent illum. ℣. Accedentes principes sacerdotum ad Pilatum, petierunt illum. Ponentes. Sepulto.
 
 <a id="sabbato-sancto-laudes"></a>
 ### AD LAUDES.
@@ -17387,12 +17252,7 @@ Pater noster. <span class="rubric">Absolutio</span> [Exaudi, Domine.](00-praefat
 
 <span class="lettrine">A</span>UDISTIS, fratres charissimi, quod sanctæ mulieres, quæ Dominum fuerant secutæ, cum aromatibus ad monumentum venerunt, et ei, quem viventem dilexerant, etiam mortuo, studio humanitatis obsequuntur. Sed res gesta aliquid in sancta Ecclesia signat gerendum. Sic quippe necesse est ut audiamus quæ facta sunt, quatenus cogitemus etiam, quæ nobis sint ex eorum imitatione facienda. Et nos ergo in eum, qui est mortuus, credentes, si odore virtutum referti, cum opinione bonorum operum Dominum quærimus, ad monumentum profecto illius cum aromatibus venímus. Illæ autem mulieres Angelos vident, quæ cum aromatibus venerunt, quia videlicet illæ mentes supernos cives aspiciunt, quæ cum virtutum odoribus ad Dominum per sancta desideria proficiscuntur. Tu autem Domine.
 
-<a id="dominica-resurrectionis-r1"></a>℟. Angelus Domini descendit de cœlo, et accedens revolvit lapidem, et super eum sedit, et dixit mulieribus: \* Nolite
-
-<!-- pdf 0599 = p. 494 -->
-<span class="pagenum" id="pg-494">[494]</span>
-
-timere: scio enim quia crucifixum quæritis: jam surrexit: venite, et videte locum, ubi positus erat Dominus, alleluja. ℣. Et introeuntes in monumentum, viderunt juvenem sedentem in dextris, coopertum stola candida, et obstupuerunt: qui dixit illis. Nolite. Gloria Patri. <span class="rubric">Et repetitur</span> ℟. Angelus Domini. <span class="rubric">usque ad</span> ℣.
+<a id="dominica-resurrectionis-r1"></a>℟. Angelus Domini descendit de cœlo, et accedens revolvit lapidem, et super eum sedit, et dixit mulieribus: \* Nolite <!-- pdf 0599 = p. 494 --><span class="pagenum" id="pg-494">[494]</span> timere: scio enim quia crucifixum quæritis: jam surrexit: venite, et videte locum, ubi positus erat Dominus, alleluja. ℣. Et introeuntes in monumentum, viderunt juvenem sedentem in dextris, coopertum stola candida, et obstupuerunt: qui dixit illis. Nolite. Gloria Patri. <span class="rubric">Et repetitur</span> ℟. Angelus Domini. <span class="rubric">usque ad</span> ℣.
 
 <span class="rubric">Deinde dicitur</span> ℣. Jube domne, benedicere. <span class="rubric">Benedictio.</span> [Divinum auxilium.](00-praefatio.md#benedictio-8)
 
@@ -17630,12 +17490,7 @@ Pater noster. <span class="rubric">Absolutio</span> [Exaudi, Domine.](00-praefat
 
 <span class="lettrine">M</span>ARIA Magdalene, quæ fuerat in civitate peccatrix, amando veritatem, lavit lacrymis maculas criminis, et vox Veritatis impletur, qua dicitur: Dimissa sunt ei peccata multa, quia dilexit multum. Quæ enim prius frigida peccando remanserat, postmodum amando fortiter ardebat. Nam postquam venit ad monumentum, ibique corpus Dominicum non invenit, sublatum credidit, atque discipulis nuntiavit: qui venientes viderunt, atque ita esse ut mulier dixerat, crediderunt. Et de eis protinus scriptum est: Abierunt ergo discipuli ad semetipsos: ac deinde subjungitur: Maria autem stabat ad monumentum foris plorans.
 
-<a id="feria-v-infra-octavam-paschae-r1"></a>℟. Tulerunt Dominum meum, et nescio ubi posuerunt eum. Dicunt ei Angeli: Mulier quid ploras? surrexit sicut dixit: \* Præcedet vos in Galilæam: ibi eum videbitis, alleluja, alleluja. ℣. Cum ergo fleret, inclinavit se, et prospexit in monumentum:
-
-<!-- pdf 0605 = p. 500 -->
-<span class="pagenum" id="pg-500">[500]</span>
-
-et vidit duos Angelos in albis, sedentes, qui dicunt ei. Præcedet.
+<a id="feria-v-infra-octavam-paschae-r1"></a>℟. Tulerunt Dominum meum, et nescio ubi posuerunt eum. Dicunt ei Angeli: Mulier quid ploras? surrexit sicut dixit: \* Præcedet vos in Galilæam: ibi eum videbitis, alleluja, alleluja. ℣. Cum ergo fleret, inclinavit se, et prospexit in monumentum: <!-- pdf 0605 = p. 500 --><span class="pagenum" id="pg-500">[500]</span> et vidit duos Angelos in albis, sedentes, qui dicunt ei. Præcedet.
 
 <span class="rubric">Benedictio.</span> [Divinum auxilium.](00-praefatio.md#benedictio-8)
 
@@ -18250,12 +18105,7 @@ Ego sum pastor ovium: \* ego sum via, veritas, et vita: ego sum pastor bonus, et
 
 <span class="lettrine">E</span>T exinde postulaverunt Regem: et dedit illis Deus Saul, filium Cis, virum de tribu Benjamin, annis quadraginta. Et amoto illo, suscitavit illis David regem: cui testimoninm<!-- sic: for testimonium --> perhibens, dixit: Inveni David, filium Jesse, virum secundum cor meum, qui faciet omnes voluntates meas. Hujus Deus ex semine secundum promissionem eduxit Israel Salvatorem Jesum, prædicante Joanne ante faciem adventus ejus baptismum pœnitentiæ omni populo Israel. Cum impleret autem Joannes cursum suum, dicebat: Quem me arbitramini esse, non sum ego, sed ecce venit post me, cujus non sum dignus calceamenta pedum solvere.
 
-<a id="dominica-ii-post-pascha-r2"></a>℟. De ore prudentis procedit mel, alleluja: dulcedo mellis est sub lingua ejus, alleluja: \* Favus distillans labia ejus, alleluja, alleluja. ℣. Sapientia requiescit in corde ejus, et pru-
-
-<!-- pdf 0621 = p. 516 -->
-<span class="pagenum" id="pg-516">[516]</span>
-
-dentia in sermone oris illius. Favus.
+<a id="dominica-ii-post-pascha-r2"></a>℟. De ore prudentis procedit mel, alleluja: dulcedo mellis est sub lingua ejus, alleluja: \* Favus distillans labia ejus, alleluja, alleluja. ℣. Sapientia requiescit in corde ejus, et prudentia <!-- pdf 0621 = p. 516 --><span class="pagenum" id="pg-516">[516]</span> in sermone oris illius. Favus.
 
 <p class="center"><span class="rubric">Lectio iii.</span></p>
 
@@ -18310,12 +18160,7 @@ dentia in sermone oris illius. Favus.
 
 <span class="lettrine">O</span>STENSA nobis est de contemptu mortis via, quam sequamur: apposita est forma, cui imprimamur. Primum nobis est, exteriora nostra misericorditer ovibus ejus impendere: postremum vero, si necesse sit, etiam mortem nostram pro eisdem ovibus ministrare. A primo autem hoc minimo pervenitur ad postremum majus. Sed cum incomparabiliter longe sit melior anima, qua vivimus, quam terrena substantia, quam exterius possidemus: qui non dat pro ovibus substantiam suam, quando pro his daturus est animam suam?
 
-<a id="dominica-ii-post-pascha-r8"></a>℟. Surrexit pastor bonus, qui animam suam posuit pro ovibus suis, et pro grege suo mori dignatus est: \* Alleluja, alleluja, alleluja. ℣. Etenim Pascha nostrum immolatus est
-
-<!-- pdf 0623 = p. 518 -->
-<span class="pagenum" id="pg-518">[518]</span>
-
-Christus. Alleluja. Gloria Patri. Alleluja.
+<a id="dominica-ii-post-pascha-r8"></a>℟. Surrexit pastor bonus, qui animam suam posuit pro ovibus suis, et pro grege suo mori dignatus est: \* Alleluja, alleluja, alleluja. ℣. Etenim Pascha nostrum immolatus est <!-- pdf 0623 = p. 518 --><span class="pagenum" id="pg-518">[518]</span> Christus. Alleluja. Gloria Patri. Alleluja.
 
 <a id="dominica-ii-post-pascha-lectio-ix"></a>
 <p class="center"><span class="rubric">Lectio ix.</span></p>
@@ -18600,12 +18445,7 @@ Modicum et non videbitis me, \* dicit Dominus: iterum modicum, et videbitis me, 
 
 <span class="lettrine">D</span>IEBUS his sanctis resurrectioni Domini dedicatis, quantum donante ipso possumus, de carnis resurrectione tractemus. Hæc enim est fides nostra: hoc donum in Domini nostri Jesu Christi nobis carne promissum est, et in ipso præcessit exemplum. Voluit enim nobis, quod promisit in fine, non solum prænuntiare, sed etiam demonstrare. Illi quidem qui tunc fuerunt, cum illum viderent et cum expavescerent, et spiritum se videre crederent, soliditatem corporis tenuerunt. Locutus est enim non solum verbis ad aures eorum, sed etiam specie ad oculos eorum: parumque erat se præbere cernendum, nisi etiam offerret pertractandum, atque palpandum.
 
-<a id="dominica-iii-post-pascha-r4"></a>℟. Locutus est ad me unus ex septem Angelis, dicens: Veni, ostendam tibi novam nuptam;
-
-<!-- pdf 0631 = p. 526 -->
-<span class="pagenum" id="pg-526">[526]</span>
-
-sponsam Agni: \* Et vidi Jerusalem descendentem de cœlo, ornatam monilibus suis, alleluja, alleluja, alleluja. ℣. Et sustulit me in spiritu in montem magnum et altum. Et.
+<a id="dominica-iii-post-pascha-r4"></a>℟. Locutus est ad me unus ex septem Angelis, dicens: Veni, ostendam tibi novam nuptam; <!-- pdf 0631 = p. 526 --><span class="pagenum" id="pg-526">[526]</span> sponsam Agni: \* Et vidi Jerusalem descendentem de cœlo, ornatam monilibus suis, alleluja, alleluja, alleluja. ℣. Et sustulit me in spiritu in montem magnum et altum. Et.
 
 <p class="center"><span class="rubric">Lectio v.</span></p>
 
@@ -18633,12 +18473,7 @@ sponsam Agni: \* Et vidi Jerusalem descendentem de cœlo, ornatam monilibus suis
 
 <span class="lettrine">M</span>ODICUM est hoc totum spatium quo præsens pervolat sæculum. Unde dicit idem ipse Evangelista in Epistola sua: Novissima hora est. Ideo namque addidit: Quia vado ad Patrem: quod ad priorem sententiam referendum est, ubi ait: Modicum, et jam non videbitis me: non ad posteriorem, ubi ait: Et iterum modicum, et videbitis me. Eundo quippe ad Patrem, facturus erat, ut eum non viderent. Ac per hoc non ideo dictum est, quia fuerat moriturus, et donec resurgeret, ab eorum aspectibus recessurus: sed quod esset iturus ad Patrem, quod fecit posteaquam resurrexit, et cum eis per quadraginta dies conversatus, ascendit in cœlum.
 
-<a id="dominica-iii-post-pascha-r7"></a>℟. Decantabat populus Israel,
-
-<!-- pdf 0632 = p. 527 -->
-<span class="pagenum" id="pg-527">[527]</span>
-
-alleluja, et universa multitudo Jacob canebat legitime: \* Et David cum cantoribns<!-- sic: for cantoribus --> citharam percutiebat in domo Domini, et laudes Deo canebat, alleluja, alleluja. ℣. Sanctificati sunt ergo Sacerdotes, et Levitæ: et universus Israel deducebat arcam fœderis Domini in jubilo. Et.
+<a id="dominica-iii-post-pascha-r7"></a>℟. Decantabat populus Israel, <!-- pdf 0632 = p. 527 --><span class="pagenum" id="pg-527">[527]</span> alleluja, et universa multitudo Jacob canebat legitime: \* Et David cum cantoribns<!-- sic: for cantoribus --> citharam percutiebat in domo Domini, et laudes Deo canebat, alleluja, alleluja. ℣. Sanctificati sunt ergo Sacerdotes, et Levitæ: et universus Israel deducebat arcam fœderis Domini in jubilo. Et.
 
 <p class="center"><span class="rubric">Lectio viii.</span></p>
 
@@ -19787,12 +19622,7 @@ Principes populorum congregati sunt cum Deo Abraham: \* quoniam dii fortes terr�
 
 <span class="lettrine">U</span>NDE beatissimi Apostoli omnesque discipuli, qui et de exitu crucis fuerant trepidi, et de fide resurrectionis ambigui, ita sunt veritate perspicua roborati, ut Domino in cœlorum eunte sublimia, non solum nulla afficerentur tristitia, sed etiam magno gaudio replerentur. Et revera magna, et ineffabilis erat causa gaudendi, cum in conspectu sanctæ multitudinis super omnium creaturarum cœlestium dignitatem, humani generis natura conscenderet, supergressura angelicos ordines, et ultra Archangelorum altitudines elevanda: nec ullis sublimitatibus modum suæ provectionis habitura, nisi æterni Patris recepta consessu, illius gloriæ sociaretur in throno, cujus naturæ copulabatur in Filio.
 
-<a id="in-ascensione-domini-r5"></a>℟. Non turbetur cor vestrum: ego vado ad Patrem, et cum assumptus fuero a vobis, mit-
-
-<!-- pdf 0659 = p. 554 -->
-<span class="pagenum" id="pg-554">[554]</span>
-
-tam vobis, alleluja. \* Spiritum veritatis, et gaudebit cor vestrum, alleluja. ℣. Et rogabo Patrem, et alium Paraclitum dabit vobis. Spiritum.
+<a id="in-ascensione-domini-r5"></a>℟. Non turbetur cor vestrum: ego vado ad Patrem, et cum assumptus fuero a vobis, mittam <!-- pdf 0659 = p. 554 --><span class="pagenum" id="pg-554">[554]</span> vobis, alleluja. \* Spiritum veritatis, et gaudebit cor vestrum, alleluja. ℣. Et rogabo Patrem, et alium Paraclitum dabit vobis. Spiritum.
 
 <p class="center"><span class="rubric">Lectio vi.</span></p>
 
@@ -21265,12 +21095,7 @@ Accipite spiritum sanctum: quorum remiseritis peccata, remittuntur eis, alleluja
 
 <p class="center"><span class="rubric">Ad Primam.</span></p>
 
-<a id="responsorium-breve-primae-pentecostes"></a>℟. br. Christe, Fili Dei vivi, miserere nobis. \* Alleluja, alleluja. Christe. ℣. Qui sedes ad
-
-<!-- pdf 0693 = p. 588 -->
-<span class="pagenum" id="pg-588">[588]</span>
-
-dexteram Patris. Alleluja, alleluja. Gloria Patri. Christe. ℣. Exurge, Christe, adjuva nos, alleluja. ℟. Et libera nos propter nomen tuum, alleluja.
+<a id="responsorium-breve-primae-pentecostes"></a>℟. br. Christe, Fili Dei vivi, miserere nobis. \* Alleluja, alleluja. Christe. ℣. Qui sedes ad <!-- pdf 0693 = p. 588 --><span class="pagenum" id="pg-588">[588]</span> dexteram Patris. Alleluja, alleluja. Gloria Patri. Christe. ℣. Exurge, Christe, adjuva nos, alleluja. ℟. Et libera nos propter nomen tuum, alleluja.
 
 <p class="center"><span class="rubric">Ad Tertiam. Hymnus.</span></p>
 
@@ -21815,12 +21640,7 @@ In sempiterna sæcula. Amen.
 
 <p class="center"><span class="rubric">Serm. 5. in Evang. Matthæi de verbis Domini, post init.</span></p>
 
-<a id="dominica-i-post-pentecosten-homilia"></a><span class="lettrine">D</span>UO sunt opera misericordiæ, quæ nos liberant, quæ breviter ipse Dominus posuit in Evangelio: Dimittite, et dimittetur vobis: Date, et dabitur vobis. Dimittite, et dimittetur vobis, ad ignoscendum pertinet. Date, et dabitur vobis, ad præstandum beneficium pertinet. Quod ait de ignoscendo, et tu vis tibi ignosci quod peccas, et habes alium, cui tu possis ignoscere. Rursus, quod pertinet ad tribuendum beneficium, petit a te mendicus, et tu es Dei mendicus. Omnes enim quando oramus, mendici Dei sumus, ante januam magni patris familias stamus, imo et prosternimur, supplices ingemiscimus, aliquid volentes accipere: et ipsum aliquid ipse Deus est. Quid a te petit mendicus? Panem. Et tu quid petis a Deo, nisi Christum
-
-<!-- pdf 0707 = p. 602 -->
-<span class="pagenum" id="pg-602">[602]</span>
-
-qui dicit: Ego sum panis vivus, qui de cœlo descendi? Ignosci vobis vultis? ignoscite. Remittite, et remittetur vobis. Accipere vultis? date, et dabitur vobis.
+<a id="dominica-i-post-pentecosten-homilia"></a><span class="lettrine">D</span>UO sunt opera misericordiæ, quæ nos liberant, quæ breviter ipse Dominus posuit in Evangelio: Dimittite, et dimittetur vobis: Date, et dabitur vobis. Dimittite, et dimittetur vobis, ad ignoscendum pertinet. Date, et dabitur vobis, ad præstandum beneficium pertinet. Quod ait de ignoscendo, et tu vis tibi ignosci quod peccas, et habes alium, cui tu possis ignoscere. Rursus, quod pertinet ad tribuendum beneficium, petit a te mendicus, et tu es Dei mendicus. Omnes enim quando oramus, mendici Dei sumus, ante januam magni patris familias stamus, imo et prosternimur, supplices ingemiscimus, aliquid volentes accipere: et ipsum aliquid ipse Deus est. Quid a te petit mendicus? Panem. Et tu quid petis a Deo, nisi Christum <!-- pdf 0707 = p. 602 --><span class="pagenum" id="pg-602">[602]</span> qui dicit: Ego sum panis vivus, qui de cœlo descendi? Ignosci vobis vultis? ignoscite. Remittite, et remittetur vobis. Accipere vultis? date, et dabitur vobis.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
@@ -21881,12 +21701,7 @@ Laus, et perennis gloria.
 
 <span class="rubric">Capit.</span> [O altitudo divitiarum, <span class="rubric">ut supra.</span>](#in-festo-ss-trinitatis-capitulum)
 
-<a id="responsorium-breve-tertiae-trinitatis"></a>℟. br. Benedicamus Patrem, et Filium, \* Cum sancto Spiritu. Benedicamus. ℣. Laudemus, et superexaltemus eum in sæcula. Cum. Gloria Patri. Benedicamus. ℣. Benedictus es, Domine,
-
-<!-- pdf 0708 = p. 603 -->
-<span class="pagenum" id="pg-603">[603]</span>
-
-in firmamento cœli. ℟. Et laudabilis, et gloriosus in sæcula.
+<a id="responsorium-breve-tertiae-trinitatis"></a>℟. br. Benedicamus Patrem, et Filium, \* Cum sancto Spiritu. Benedicamus. ℣. Laudemus, et superexaltemus eum in sæcula. Cum. Gloria Patri. Benedicamus. ℣. Benedictus es, Domine, <!-- pdf 0708 = p. 603 --><span class="pagenum" id="pg-603">[603]</span> in firmamento cœli. ℟. Et laudabilis, et gloriosus in sæcula.
 
 <p class="center"><span class="rubric">Ad Sextam, Antiph.</span></p>
 
@@ -22665,12 +22480,7 @@ Pinguis est panis.
 
 <p class="center"><span class="rubric">Capitulum. 1. Cor. 11. f</span></p>
 
-<a id="in-festo-corporis-christi-capitulum-sextae"></a><span class="lettrine">Q</span>UOTIESCUMQUE enim manducabitis panem hunc, et calicem bibetis, mortem
-
-<!-- pdf 0723 = p. 618 -->
-<span class="pagenum" id="pg-618">[618]</span>
-
-Domini annuntiabitis donec veniat.
+<a id="in-festo-corporis-christi-capitulum-sextae"></a><span class="lettrine">Q</span>UOTIESCUMQUE enim manducabitis panem hunc, et calicem bibetis, mortem <!-- pdf 0723 = p. 618 --><span class="pagenum" id="pg-618">[618]</span> Domini annuntiabitis donec veniat.
 
 <a id="responsorium-breve-sextae-corporis-christi"></a>℟. br. Cibavit illos ex adipe frumenti, \* Alleluja, alleluja. Cibavit. ℣. Et de petra, melle saturavit eos. Alleluja, alleluja. Gloria Patri. Cibavit. ℣. Educas panem de terra, alleluja. ℟. Et vinum lætificet cor hominis, alleluja.
 
@@ -23641,12 +23451,7 @@ Prævaluit David in Philisthæum \* in funda et lapide, in nomine Domini.
 
 <span class="lettrine">V</span>ENIT ergo David, et invénit Judæorum populum contra diabolum præliantem: et cum nullus esset, qui præsumeret ad singulare certamen accedere, ille, qui figuram Christi gerebat, processit ad prælium, tulit baculum in manu sua, et exiit contra Goliath. Et in illo quidem tunc figuratum est, quod in Domino Jesu Christo completum est. Venit enim verus David Christus, qui contra spiritalem Goliath, id est contra diabolum pugnaturus, crucem suam ipse portavit. Videte, fratres, ubi David Goliath percusserit: in fronte utique, ubi crucis signaculum non habebat. Sicut enim baculus crucis typum habuit, ita etiam et lapis ille, de quo percussus est, Christum Dominum figurabat.
 
-<a id="dominica-iv-post-pentecosten-r6"></a>℟. Ego te tuli de domo patris tui, dicit Dominus, et posui te pascere gregem populi mei: \* Et fui tecum in omnibus ubicumque ambulasti, firmans regnum tuum in æternum. ℣. Fecique tibi nomen grande, juxta nomen magnorum, qui sunt in terra: et requiem dedi tibi ab
-
-<!-- pdf 0752 = p. 647 -->
-<span class="pagenum" id="pg-647">[647]</span>
-
-omnibus inimicis tuis. Et. Gloria Patri. Et.
+<a id="dominica-iv-post-pentecosten-r6"></a>℟. Ego te tuli de domo patris tui, dicit Dominus, et posui te pascere gregem populi mei: \* Et fui tecum in omnibus ubicumque ambulasti, firmans regnum tuum in æternum. ℣. Fecique tibi nomen grande, juxta nomen magnorum, qui sunt in terra: et requiem dedi tibi ab <!-- pdf 0752 = p. 647 --><span class="pagenum" id="pg-647">[647]</span> omnibus inimicis tuis. Et. Gloria Patri. Et.
 
 <a id="rubrica-homilia-dominicae-iv-post-pentecosten"></a><span class="rubric">In iii. Nocturno Lectiones de</span> [<span class="rubric">Homilia Evang. Dominicæ iv. post Pentecosten, quæ habentur inferius.</span>](#dominica-iv-post-pentecosten-homilia)
 
@@ -23675,12 +23480,7 @@ omnibus inimicis tuis. Et. Gloria Patri. Et.
 
 <span class="lettrine">D</span>IXITQUE David ad Saul: Pascebat servus tuus patris sui gregem, et veniebat leo, vel ursus, et tollebat arietem de medio gregis: et persequebar eos, et percutiebam, eruebamque de ore eorum: et illi consurgebant adversum me, et apprehendebam mentum eorum, et suffocabam, interficiebamque eos. Nam et leonem et ursum interfeci ego servus tuus: erit igitur et Philisthæus hic incircumcisus quasi unus ex eis.
 
-<a id="feria-ii-hebd-iv-post-pentecosten-r3"></a>℟. Audi, Domine, hymnum et orationem, quam servus tuus orat coram te hodie: ut sint oculi tui aperti, et aures tuæ intentæ \* Super domum istam
-
-<!-- pdf 0753 = p. 648 -->
-<span class="pagenum" id="pg-648">[648]</span>
-
-die ac nocte. ℣. Respice, Domine, de Sanctuario tuo, et de excelso cœlorum habitaculo. Super. Gloria Patri. Super.
+<a id="feria-ii-hebd-iv-post-pentecosten-r3"></a>℟. Audi, Domine, hymnum et orationem, quam servus tuus orat coram te hodie: ut sint oculi tui aperti, et aures tuæ intentæ \* Super domum istam <!-- pdf 0753 = p. 648 --><span class="pagenum" id="pg-648">[648]</span> die ac nocte. ℣. Respice, Domine, de Sanctuario tuo, et de excelso cœlorum habitaculo. Super. Gloria Patri. Super.
 
 <a id="feria-iii-hebd-iv-post-pentecosten"></a>
 ## FERIA TERTIA.
@@ -24235,12 +24035,7 @@ Unxerunt Salomonem \* Sadoc Sacerdos, et Nathan propheta regem in Gihon, et asce
 
 <span class="lettrine">D</span>IXIT itaque Nathan ad Bethsabee matrem Salomonis: Num audisti, quod regnaverit Adonias, filius Haggith, et dominus noster David hoc ignorat? Nunc ergo veni, accipe consilium a me, et salva animam tuam, filiique tui Salomonis. Vade et ingredere ad regem David, et dic ei: Nonne tu, domine mi rex, jurasti mihi ancillæ tuæ, dicens: Salomon, filius tuus, regnabit post me, et ipse sedebit in solio meo? quare ergo regnat Adonias? Et adhuc ibi te loquente cum rege ego veniam post te, et complebo sermones tuos. Ingressa est itaque Bethsabee ad regem in cubiculum.
 
-<a id="dominica-vii-post-pentecosten-r3"></a>℟. Dominus, qui eripuit me de ore leonis, et de manu bestiæ liberavit me: \* Ipse me eripiet de manibus inimicorum meorum. ℣. Misit Deus misericordiam suam, et veritatem suam: animam meam eripuit
-
-<!-- pdf 0770 = p. 665 -->
-<span class="pagenum" id="pg-665">[665]</span>
-
-de medio catulorum leonum. Ipse. Gloria Patri. Ipse.
+<a id="dominica-vii-post-pentecosten-r3"></a>℟. Dominus, qui eripuit me de ore leonis, et de manu bestiæ liberavit me: \* Ipse me eripiet de manibus inimicorum meorum. ℣. Misit Deus misericordiam suam, et veritatem suam: animam meam eripuit <!-- pdf 0770 = p. 665 --><span class="pagenum" id="pg-665">[665]</span> de medio catulorum leonum. Ipse. Gloria Patri. Ipse.
 
 <p class="center"><span class="rubric">In secundo Nocturno.</span></p>
 
@@ -24262,12 +24057,7 @@ de medio catulorum leonum. Ipse. Gloria Patri. Ipse.
 
 <span class="lettrine">N</span>EC hoc dico, quod in juvenibus, et adhuc solidioris ætatis, his dumtaxat, qui labore, et ardentissimo studio, vitæ quoque sanctimonia, et orationis ad Dominum Jesum frequentia scientiam consecuti sunt, frigeat sapientia, quæ in plerisque senibus ætate marcescit: sed quod adolescentia multa corporis bella sustineat, et inter incentiva vitiorum, et carnis titillationes, quasi ignis in lignis viridibus suffocetur, ut suum non possit explicare fulgorem. Senectus vero rursus eorum, qui adolescentiam suam honestis artibus instruxerunt, et in lege Domini meditati sunt die ac nocte, ætate fit doctior, usu tritior, processu temporis sapientior, et veterum studiorum dulcissimos fructus metit.
 
-<a id="dominica-vii-post-pentecosten-r6"></a>℟. Ego te tuli de domo patris tui, dicit Dominus, et posui te pascere gregem populi mei: <!-- sic: asterisk omitted --> Et fui tecum in omnibus ubicumque ambulasti, firmans regnum tuum in æternum. ℣. Fecique tibi nomen grande
-
-<!-- pdf 0771 = p. 666 -->
-<span class="pagenum" id="pg-666">[666]</span>
-
-juxta nomen magnorum, qui sunt in terra: et requiem dedi tibi ab omnibus inimicis tuis. Et. Gloria Patri. Et.
+<a id="dominica-vii-post-pentecosten-r6"></a>℟. Ego te tuli de domo patris tui, dicit Dominus, et posui te pascere gregem populi mei: <!-- sic: asterisk omitted --> Et fui tecum in omnibus ubicumque ambulasti, firmans regnum tuum in æternum. ℣. Fecique tibi nomen grande <!-- pdf 0771 = p. 666 --><span class="pagenum" id="pg-666">[666]</span> juxta nomen magnorum, qui sunt in terra: et requiem dedi tibi ab omnibus inimicis tuis. Et. Gloria Patri. Et.
 
 <a id="dominica-vii-post-pentecosten-r7"></a>℟. <span class="rubric">vii.</span> Peccavi super numerum arenæ maris, et multiplicata sunt peccata mea, et non sum dignus videre altitudinem cœli præ multitudine iniquitatis meæ: quoniam irritavi iram tuam, \* Et malum coram te feci. ℣. Quoniam iniquitatem meam ego cognosco, et delictum meum contra me est semper, quia tibi soli peccavi. Et.
 
@@ -24444,12 +24234,7 @@ Exaudisti, \* Domine, orationem servi tui, ut ædificarem templum nomini tuo.
 
 <span class="lettrine">E</span>XPLETIS autem annis viginti postquam ædificaverat Salomon duas domos, id est, domum Domini, et domum regis (Hiram rege Tyri præbente Salomoni ligna cédrina, et abiegna, et aurum juxta omne quod opus habuerat), tunc dedit Salomon Hiram viginti oppida in terra Galilææ. Et egressus est Hiram de Tyro, ut videret oppida, quæ dederat ei Salomon, et non placuerunt ei, et ait: Hæccine sunt civitates, quas dedisti mihi, frater? Et appellavit eas Terram Chabul, usque in diem hanc. Misit quoque Hiram ad regem Salomon centum viginti talenta auri.
 
-<a id="dominica-viii-post-pentecosten-r3"></a>℟. Dominus, qui eripuit me de ore leonis, et de manu bestiæ liberavit me: \* Ipse me eripiet de manibus inimicorum meorum. ℣. Misit Deus misericordiam suam, et veritatem suam: animam meam eripuit de medio
-
-<!-- pdf 0776 = p. 671 -->
-<span class="pagenum" id="pg-671">[671]</span>
-
-catulorum leonum. Ipse. Gloria Patri. Ipse.
+<a id="dominica-viii-post-pentecosten-r3"></a>℟. Dominus, qui eripuit me de ore leonis, et de manu bestiæ liberavit me: \* Ipse me eripiet de manibus inimicorum meorum. ℣. Misit Deus misericordiam suam, et veritatem suam: animam meam eripuit de medio <!-- pdf 0776 = p. 671 --><span class="pagenum" id="pg-671">[671]</span> catulorum leonum. Ipse. Gloria Patri. Ipse.
 
 <p class="center"><span class="rubric">In secundo Nocturno.</span></p>
 
@@ -24673,12 +24458,7 @@ Dum tolleret Dominus \* Eliam per turbinem in cœlum, Eliseus clamabat: Pater mi
 
 ℟. [Ego te tuli. 671.](#dominica-viii-post-pentecosten-r6)
 
-<a id="dominica-ix-post-pentecosten-r7"></a>℟. <span class="rubric">vii.</span> Peccavi super numerum
-
-<!-- pdf 0782 = p. 677 -->
-<span class="pagenum" id="pg-677">[677]</span>
-
-arenæ maris, et multiplicata sunt peccata mea: et non sum dignus videre altitudinem cœli præ multitudine iniquitatis meæ: quoniam irritavi iram tuam, \* Et malum coram te feci. ℣. Quoniam iniquitatem meam ego cognosco, et delictum meum contra me est semper, quia tibi soli peccavi. Et.
+<a id="dominica-ix-post-pentecosten-r7"></a>℟. <span class="rubric">vii.</span> Peccavi super numerum <!-- pdf 0782 = p. 677 --><span class="pagenum" id="pg-677">[677]</span> arenæ maris, et multiplicata sunt peccata mea: et non sum dignus videre altitudinem cœli præ multitudine iniquitatis meæ: quoniam irritavi iram tuam, \* Et malum coram te feci. ℣. Quoniam iniquitatem meam ego cognosco, et delictum meum contra me est semper, quia tibi soli peccavi. Et.
 
 <a id="dominica-ix-post-pentecosten-r8"></a>℟. <span class="rubric">viii.</span> Duo Seraphim clamabant alter ad alterum: \*<!-- sic: superfluous asterisk --> Sanctus, sanctus, sanctus, Dominus Deus Sabaoth: \* Plena est omnis terra gloria ejus. ℣. Tres sunt qui testimonium dant in cœlo: Pater, Verbum, et Spiritus sanctus; et hi tres unum sunt. Sanctus. Gloria Patri. Plena.
 
@@ -24841,12 +24621,7 @@ Fecit Joas \* rectum coram Domino cunctis diebus, quibus docuit eum Jojada sacer
 
 <span class="lettrine">C</span>UMQUE issent, ut sepelirent eam non invenerunt, nisi calvariam, et pedes, et summas manus. Reversique nuntiaverunt ei. Et ait Jehu: Sermo Domini est, quem locutus est per servum suum Eliam Thesbiten, dicens: In agro Jezrahel cómedent canes carnes Jezabel, et erunt carnes Jezabel sicut stercus super faciem terræ in agro Jezrahel, ita ut prætereuntes dicant: Hæccine est illa Jezabel? Erant autem Achab septuaginta filii in Samaria: scripsit ergo Jehu litteras, et misit in Samariam, ad optimates civitatis, et ad majores natu, et ad nutritios Achab, dicens: Statim ut acceperitis litteras has, qui habetis filios domini vestri, et currus, et equos, et civitates firmas, et arma, eligite meliorem, et eum qui vobis placuerit de filiis domini vestri, et eum ponite super solium patris sui, et pugnate pro domo domini vestri.
 
-<a id="dominica-x-post-pentecosten-r2"></a>℟. Deus omnium exauditor est,
-
-<!-- pdf 0787 = p. 682 -->
-<span class="pagenum" id="pg-682">[682]</span>
-
-ipse misit Angelum suum, et tulit me de ovibus patris mei: \* Et unxit me unctione misericordiæ suæ. ℣. Dominus, qui eripuit me de ore leonis, et de manu bestiæ liberavit me. Et.
+<a id="dominica-x-post-pentecosten-r2"></a>℟. Deus omnium exauditor est, <!-- pdf 0787 = p. 682 --><span class="pagenum" id="pg-682">[682]</span> ipse misit Angelum suum, et tulit me de ovibus patris mei: \* Et unxit me unctione misericordiæ suæ. ℣. Dominus, qui eripuit me de ore leonis, et de manu bestiæ liberavit me. Et.
 
 <p class="center"><span class="rubric">Lectio iii.</span></p>
 
@@ -25052,12 +24827,7 @@ Obsecro, Domine, \* memento, quæso, quomodo ambulaverim coram te in veritate, e
 
 <span class="lettrine">D</span>IXERAT autem Ezechías ad Isaiam: Quod erit signum quia Dominus me sanabit, et quia ascensurus sum die tertia templum Domini? Cui ait Isaias: Hoc erit signum a Domino, quod facturus sit Dominus sermonem, quem locutus est: Vis ut ascendat umbra decem lineis an ut revertatur totidem gradibus? Et ait Ezechias: Facile est umbram crescere decem lineis: nec hoc volo ut fiat, sed ut revertatur retrorsum decem gradibus. Invocavit itaque Isaias Propheta Dominum, et reduxit umbram per lineas, quibus jam descenderat in horologio Achaz, retrorsum decem gradibus.
 
-<a id="dominica-xi-post-pentecosten-r3"></a>℟. Dominus, qui eripuit me de ore leonis, et de manu bestiæ liberavit me: \* Ipse me eripiet de manibus inimicorum
-
-<!-- pdf 0793 = p. 688 -->
-<span class="pagenum" id="pg-688">[688]</span>
-
-meorum. ℣. Misit Deus misericordiam suam, et veritatem suam: animam meam eripuit de medio catulorum leonum. Ipse. Gloria Patri. Ipse.
+<a id="dominica-xi-post-pentecosten-r3"></a>℟. Dominus, qui eripuit me de ore leonis, et de manu bestiæ liberavit me: \* Ipse me eripiet de manibus inimicorum <!-- pdf 0793 = p. 688 --><span class="pagenum" id="pg-688">[688]</span> meorum. ℣. Misit Deus misericordiam suam, et veritatem suam: animam meam eripuit de medio catulorum leonum. Ipse. Gloria Patri. Ipse.
 
 <p class="center"><span class="rubric">In secundo Nocturno.</span></p>
 
@@ -25081,12 +24851,7 @@ meorum. ℣. Misit Deus misericordiam suam, et veritatem suam: animam meam eripu
 
 <span class="lettrine">F</span>LEVIT autem fletu magno, propter promissionem Domini ad David, quam videbat in sua morte perituram. Eo enim tempore Ezechias filios non habebat: nam post mortem ejus Manasses, cum duodecim esset annorum, regnare cœpit in Judæa: ex quo perspicuum est, post tertium annum concessæ vitæ Manassen esse generatum. Ergo iste omnis est fletus, quod desperabat Christum de suo semine nasciturum. Alii asserunt, quamvis sanctos viros morte terreri propter incertum judicii, et ignorationem sententiæ Dei, quam sedem habituri sint.
 
-<a id="dominica-xi-post-pentecosten-r6"></a>℟. Ego te tuli de domo patris tui, dicit Dominus, et posui te pascere gregem populi mei: \*
-
-<!-- pdf 0794 = p. 689 -->
-<span class="pagenum" id="pg-689">[689]</span>
-
-Et fui tecum in omnibus ubicumque ambulasti, firmans regnum tuum in æternum. ℣. Fecique tibi nomen grande juxta nomen magnorum, qui sunt in terra: et requiem dedi tibi ab omnibus inimicis tuis. Et. Gloria Patri. Et.
+<a id="dominica-xi-post-pentecosten-r6"></a>℟. Ego te tuli de domo patris tui, dicit Dominus, et posui te pascere gregem populi mei: \* <!-- pdf 0794 = p. 689 --><span class="pagenum" id="pg-689">[689]</span> Et fui tecum in omnibus ubicumque ambulasti, firmans regnum tuum in æternum. ℣. Fecique tibi nomen grande juxta nomen magnorum, qui sunt in terra: et requiem dedi tibi ab omnibus inimicis tuis. Et. Gloria Patri. Et.
 
 <a id="dominica-xi-post-pentecosten-r7"></a>℟. <span class="rubric">vii.</span> Peccavi super numerum arenæ maris, et multiplicata sunt peccata mea, et non sum dignus videre altitudinem cœli præ multitudine iniquitatis meæ: quoniam irritavi iram tuam, \* Et malum coram te feci. ℣. Quoniam iniquitatem meam ego cognosco, et delictum meum contra me est semper, quia tibi soli pecacavi<!-- sic: for peccavi -->. Et.
 
@@ -26265,12 +26030,7 @@ Cum audisset Job \* nuntiorum verba, sustinuit patienter, et ait: Si bona suscep
 
 <span class="lettrine">V</span>IR erat in terra Hus, nomine Job, et erat vir ille simplex et rectus, ac timens Deum, et recedens a malo. Natique sunt ei septem filii, et tres filiæ. Et fuit possessio ejus septem millia ovium, et tria millia camelorum, quingenta quoque juga boum, et quingentæ asinæ, ac familia multa nimis: eratque vir ille magnus inter omnes Orientales.
 
-<a id="dominica-i-septembris-r1"></a>℟. Si bona suscepimus de manu Dei, mala autem quare non sustineamus? \* Dominus dedit, Dominus abstulit: sicut Domino placuit, ita factum est;
-
-<!-- pdf 0825 = p. 720 -->
-<span class="pagenum" id="pg-720">[720]</span>
-
-sit nomen Domini benedictum. ℣. Nudus egressus sum de utero matris meæ, et nudus revertar illuc. Dominus.
+<a id="dominica-i-septembris-r1"></a>℟. Si bona suscepimus de manu Dei, mala autem quare non sustineamus? \* Dominus dedit, Dominus abstulit: sicut Domino placuit, ita factum est; <!-- pdf 0825 = p. 720 --><span class="pagenum" id="pg-720">[720]</span> sit nomen Domini benedictum. ℣. Nudus egressus sum de utero matris meæ, et nudus revertar illuc. Dominus.
 
 <p class="center"><span class="rubric">Lectio ii.</span></p>
 
@@ -26323,12 +26083,7 @@ sit nomen Domini benedictum. ℣. Nudus egressus sum de utero matris meæ, et nu
 
 <span class="lettrine">C</span>UM autem quadam die filii, et filiæ ejus comederent, et biberent vinum in domo fratris sui primogeniti, nuntius venit ad Job, qui diceret: Boves arabant, et asinæ pascebantur juxta eos, et irruerunt Sabæi, tuleruntque omnia, et pueros percusserunt gladio, et evasi ego solus, ut nuntiarem tibi. Cumque adhuc ille loqueretur, venit alter, et dixit: Ignis Dei cecidit e cœlo, et tactas oves, puerosque consumpsit, et effugi ego solus ut nuntiarem tibi.
 
-<a id="feria-ii-hebd-i-septembris-r1"></a>℟. Versa est in luctum cithara
-
-<!-- pdf 0827 = p. 722 -->
-<span class="pagenum" id="pg-722">[722]</span>
-
-mea, et organum meum in vocem flentium: <!-- sic: asterisk omitted --> Parce mihi, Domine: nihil enim sunt dies mei. ℣. Cutis mea denigrata est super me, et ossa mea aruerunt. Parce.
+<a id="feria-ii-hebd-i-septembris-r1"></a>℟. Versa est in luctum cithara <!-- pdf 0827 = p. 722 --><span class="pagenum" id="pg-722">[722]</span> mea, et organum meum in vocem flentium: <!-- sic: asterisk omitted --> Parce mihi, Domine: nihil enim sunt dies mei. ℣. Cutis mea denigrata est super me, et ossa mea aruerunt. Parce.
 
 <p class="center"><span class="rubric">Lectio ii.</span></p>
 
@@ -26510,12 +26265,7 @@ In omnibus his \* non peccavit Job labiis suis, neque stultum aliquid contra Deu
 
 <a id="dominica-ii-septembris-r7"></a>℟. <span class="rubric">vii.</span> Quis mihi tribuat, ut in inferno protegas me, et abscondas me, donec pertranseat furor tuus, Domine, nisi tu, qui solus es Deus? \* Et constituas mihi tempus, in quo recorderis mei. ℣. Numquid sicut dies hominis, dies tui, ut quæras iniquitatem meam: cum sit nemo qui de manu tua possit eruere? Et constituas.
 
-<a id="dominica-ii-septembris-r8"></a>℟. <span class="rubric">viii.</span> Duo Seraphim clamabant alter ad alterum: \* San-
-
-<!-- pdf 0832 = p. 727 -->
-<span class="pagenum" id="pg-727">[727]</span>
-
-ctus, sanctus, sanctus Dominus Deus Sabaoth: \* Plena est omnis terra gloria ejus. ℣. Tres sunt, qui testimonium dant in cœlo: Pater, Verbum, et Spiritus sanctus; et hi tres unum sunt. Sanctus. Gloria Patri. Plena.
+<a id="dominica-ii-septembris-r8"></a>℟. <span class="rubric">viii.</span> Duo Seraphim clamabant alter ad alterum: \* Sanctus, <!-- pdf 0832 = p. 727 --><span class="pagenum" id="pg-727">[727]</span> sanctus, sanctus Dominus Deus Sabaoth: \* Plena est omnis terra gloria ejus. ℣. Tres sunt, qui testimonium dant in cœlo: Pater, Verbum, et Spiritus sanctus; et hi tres unum sunt. Sanctus. Gloria Patri. Plena.
 
 <a id="feria-ii-hebd-ii-septembris"></a>
 ## FERIA SECUNDA.
@@ -26679,12 +26429,7 @@ Ne reminiscaris, \* Domine, delicta mea, vel parentum meorum: neque vindictam su
 
 <span class="lettrine">D</span>ENIQUE cum irent omnes ad vitulos aureos, quos Jeroboam fecerat rex Israel, hic solus fugiebat consortia omnium, sed pergebat in Jerusalem ad templum Domini, et ibi adorabat Dominum Deum Israel, omnia primitiva sua, et decimas suas fideliter offerens, ita ut in tertio anno proselytis, et advenis ministraret omnem decimationem. Hæc et his similia secundum legem Dei puerulus observabat. Cum vero factus esset vir, accepit uxorem Annam de tribu sua, genuitque ex ea filium nomen suum imponens ei: quem ab infantia timere Deum docuit, et abstinere ab omni peccato.
 
-<a id="dominica-iii-septembris-r2"></a>℟. Omni tempore benedic Deum, et pete ab eo, ut vias tuas
-
-<!-- pdf 0836 = p. 731 -->
-<span class="pagenum" id="pg-731">[731]</span>
-
-dirigat. \* Et in omni tempore consilia tua in ipso permaneant. ℣. Inquire, ut facias quæ placita sunt illi in veritate, et in tota virtute tua. Et.
+<a id="dominica-iii-septembris-r2"></a>℟. Omni tempore benedic Deum, et pete ab eo, ut vias tuas <!-- pdf 0836 = p. 731 --><span class="pagenum" id="pg-731">[731]</span> dirigat. \* Et in omni tempore consilia tua in ipso permaneant. ℣. Inquire, ut facias quæ placita sunt illi in veritate, et in tota virtute tua. Et.
 
 <p class="center"><span class="rubric">Lectio iii.</span></p>
 
@@ -27149,12 +26894,7 @@ Domine Rex \* omnipotens, in ditione tua cuncta sunt posita, et non est qui poss
 
 <span class="lettrine">C</span>UMQUE implerentur dies convivii, invitavit omnem populum, qui inventus est in Susan, a maximo usque ad minimum: et jussit septem diebus convivium præparari in vestibulo horti, et nemoris, quod regio cultu, et manu cónsitum erat. Et pendebant ex omni parte tentoria aerii coloris, et carbásini, ac hyacinthini, sustentata funibus byssinis, atque purpureis, qui eburneis circulis inserti erant et columnis marmoreis fulciebantur. Lectuli quoque aurei, et argentei, super pavimentum smaragdino et pario stratum lapide, dispositi erant: quod mira varietate pictura decorabat.
 
-<a id="dominica-v-septembris-r2"></a>℟. Conforta me, Rex, sanctorum
-
-<!-- pdf 0849 = p. 744 -->
-<span class="pagenum" id="pg-744">[744]</span>
-
-principatum tenens: \* Et da sermonem rectum, et bene sonantem in os meum. ℣. Domine Rex universæ potestatis, converte consilium eorum super eos. Et.
+<a id="dominica-v-septembris-r2"></a>℟. Conforta me, Rex, sanctorum <!-- pdf 0849 = p. 744 --><span class="pagenum" id="pg-744">[744]</span> principatum tenens: \* Et da sermonem rectum, et bene sonantem in os meum. ℣. Domine Rex universæ potestatis, converte consilium eorum super eos. Et.
 
 <p class="center"><span class="rubric">Lectio iii.</span></p>
 
@@ -27346,12 +27086,7 @@ Adaperiat Dominus \* cor vestrum in lege sua: et in præceptis suis, et faciat p
 
 <span class="lettrine">E</span>T factum est, postquam percussit Alexander Philippi Macedo, qui primus regnavit in Græcia, egressus de terra Cethim, Darium regem Persarum, et Medorum, constituit prælia multa, et obtinuit omnium munitiones, et interfecit reges terræ. Et pertransiit usque ad fines terræ: et accepit spolia multitudinis gentium, et siluit terra in conspectu ejus. Et congregavit virtutem, et exercitum fortem nimis, et exaltatum est, et elevatum cor ejus. Et obtinuit regiones gentium, et tyrannos: et facti sunt illi in tributum. Et post hæc decidit in lectum, et cognovit quia moreretur. Et vocavit pueros suos nobiles, qui secum erant nutriti a juventute, et divisit illis regnum suum, cum adhuc viveret.
 
-<a id="dominica-i-octobris-r1"></a>℟. Adaperiat Dominus cor vestrum in lege sua, et in præceptis suis, et faciat pacem in
-
-<!-- pdf 0855 = p. 750 -->
-<span class="pagenum" id="pg-750">[750]</span>
-
-diebus vestris: \* Concedat vobis salutem, et redimat vos a a<!-- sic: "a" repeated --> malis. ℣. Exaudiat Dominus orationes vestras, et reconcilietur vobis, nec vos deserat in tempore malo. Concedat.
+<a id="dominica-i-octobris-r1"></a>℟. Adaperiat Dominus cor vestrum in lege sua, et in præceptis suis, et faciat pacem in <!-- pdf 0855 = p. 750 --><span class="pagenum" id="pg-750">[750]</span> diebus vestris: \* Concedat vobis salutem, et redimat vos a a<!-- sic: "a" repeated --> malis. ℣. Exaudiat Dominus orationes vestras, et reconcilietur vobis, nec vos deserat in tempore malo. Concedat.
 
 <p class="center"><span class="rubric">Lectio ii.</span></p>
 
@@ -28150,12 +27885,7 @@ Tua est potentia \* tuum regnum, Domine, tu es super omnes gentes: da pacem, Dom
 
 <span class="lettrine">I</span>GITUR Eleazarus, unus de primoribus Scribarum, vir ætate provectus, et vultu decorus, aperto ore hians compellebatur carnem porcinam manducare. At ille gloriosissimam mortem magis quam odibilem vitam complectens, voluntarie præibat ad supplicium. Intuens autem quemadmodum oporteret accedere, patienter sustinens, destinavit non admittere illicita propter vitæ amorem. Hi autem, qui astabant, iniqua miseratione commoti, propter antiquam viri amicitiam, tollentes eum secreto rogabant afferri carnes, quibus vesci ei licebat, ut simularetur manducasse, sicut rex imperaverat, de sacrificii carnibus: ut, hoc facto, a morte liberaretur: et propter veterem viri amicitiam, hanc in eo faciebant humanitatem.
 
-<a id="dominica-v-octobris-r1"></a>℟. Adaperiat Dominus cor ve-
-
-<!-- pdf 0880 = p. 775 -->
-<span class="pagenum" id="pg-775">[775]</span>
-
-strum in lege sua, et in præceptis suis, et faciat pacem in diebus vestris: \* Concedat vobis salutem, et redimat vos a malis. ℣. Exaudiat Dominus orationes vestras, et reconcilietur vobis, nec vos deserat in tempore malo. Concedat.
+<a id="dominica-v-octobris-r1"></a>℟. Adaperiat Dominus cor vestrum <!-- pdf 0880 = p. 775 --><span class="pagenum" id="pg-775">[775]</span> in lege sua, et in præceptis suis, et faciat pacem in diebus vestris: \* Concedat vobis salutem, et redimat vos a malis. ℣. Exaudiat Dominus orationes vestras, et reconcilietur vobis, nec vos deserat in tempore malo. Concedat.
 
 <p class="center"><span class="rubric">Lectio ii.</span></p>
 
@@ -28195,12 +27925,7 @@ strum in lege sua, et in præceptis suis, et faciat pacem in diebus vestris: \* 
 
 <a id="dominica-v-octobris-r7"></a>℟. <span class="rubric">vii.</span> Refulsit sol in clypeos aureos, et resplenduerunt montes ab eis: \* Et fortitudo gentium dissipata est. ℣. Erat enim exercitus magnus valde, et fortis: et appropiavit Judas, et exercitus ejus in prælio. Et.
 
-<a id="dominica-v-octobris-r8"></a>℟. <span class="rubric">viii<!-- sic: stop omitted --></span> Duo Seraphim clamabant alter ad alterum: \* San-
-
-<!-- pdf 0882 = p. 777 -->
-<span class="pagenum" id="pg-777">[777]</span>
-
-ctus, sanctus, sanctus Dominus Deus Sabaoth: \* Plena est omnis terra gloria ejus. ℣. Tres sunt qui testimonium dant in cœlo: Pater, Verbum, et Spiritus sanctus; et hi tres unum sunt. Sanctus. Gloria Patri. Plena.
+<a id="dominica-v-octobris-r8"></a>℟. <span class="rubric">viii<!-- sic: stop omitted --></span> Duo Seraphim clamabant alter ad alterum: \* Sanctus, <!-- pdf 0882 = p. 777 --><span class="pagenum" id="pg-777">[777]</span> sanctus, sanctus Dominus Deus Sabaoth: \* Plena est omnis terra gloria ejus. ℣. Tres sunt qui testimonium dant in cœlo: Pater, Verbum, et Spiritus sanctus; et hi tres unum sunt. Sanctus. Gloria Patri. Plena.
 
 <a id="feria-ii-hebd-v-octobris"></a>
 ## FERIA SECUNDA.
@@ -28404,12 +28129,7 @@ Vidi Dominum \* sedentem super solium excelsum, et plena erat omnis terra majest
 
 <a id="dominica-i-novembris-r7"></a>℟. <span class="rubric">vii.</span> Laudabilis populus, \* Quem Dominus exercituum benedixit, dicens: Opus manuum mearum tu es, hæreditas mea Israel. ℣. Beata gens, cujus est Dominus Deus, populus electus in hæreditatem. Quem.
 
-<a id="dominica-i-novembris-r8"></a>℟. <span class="rubric">viii.</span> Duo Seraphim clamabant alter ad alterum: <!-- sic: asterisk omitted --> Sanctus, sanctus, sanctus Dominus Deus Sabaoth: <!-- sic: asterisk omitted --> Plena est om-
-
-<!-- pdf 0889 = p. 784 -->
-<span class="pagenum" id="pg-784">[784]</span>
-
-nis terra gloria ejus. ℣. Tres sunt, qui testimonium dant in cœlo: Pater, Verbum et Spiritus sanctus; et hi tres unum sunt. Sanctus. Gloria Patri. Plena.
+<a id="dominica-i-novembris-r8"></a>℟. <span class="rubric">viii.</span> Duo Seraphim clamabant alter ad alterum: <!-- sic: asterisk omitted --> Sanctus, sanctus, sanctus Dominus Deus Sabaoth: <!-- sic: asterisk omitted --> Plena est omnis <!-- pdf 0889 = p. 784 --><span class="pagenum" id="pg-784">[784]</span> terra gloria ejus. ℣. Tres sunt, qui testimonium dant in cœlo: Pater, Verbum et Spiritus sanctus; et hi tres unum sunt. Sanctus. Gloria Patri. Plena.
 
 <span class="rubric">Infra Hebdomadam Feria iv. dicuntur ℟℟. ibi assignata: in Sabbato autem dicitur primum ℟<!-- sic: stop omitted --></span> [Laudabilis,](#dominica-i-novembris-r7) <span class="rubric">ii. et iii. Feriæ ii. sequentis.</span>
 
@@ -28445,12 +28165,7 @@ nis terra gloria ejus. ℣. Tres sunt, qui testimonium dant in cœlo: Pater, Ver
 
 <span class="lettrine">E</span>T dixit ad me: Fili hominis, quodcumque inveneris, cómede: cómede volumen istud, et vadens loquere filios Israel. Et aperui os meum, et cibavit me volumine illo, et dixit ad me: Fili hominis, venter tuus cómedet, et viscera tua complebuntur volumine isto, quod ego do tibi. Et comédi illud: et factum est in ore meo sicut mel dulce. Et dixit ad me: Fili hominis, vade ad domum Israel, et loquéris verba mea ad eos.
 
-<a id="feria-iii-hebd-i-novembris-r1"></a>℟. A facie furoris tui, Deus, conturbata est omnis terra: \*
-
-<!-- pdf 0890 = p. 785 -->
-<span class="pagenum" id="pg-785">[785]</span>
-
-Sed miserere, Domine, et ne facias consummationem. ℣. Domine Dominus noster, quam admirabile est nomen tuum! Sed.
+<a id="feria-iii-hebd-i-novembris-r1"></a>℟. A facie furoris tui, Deus, conturbata est omnis terra: \* <!-- pdf 0890 = p. 785 --><span class="pagenum" id="pg-785">[785]</span> Sed miserere, Domine, et ne facias consummationem. ℣. Domine Dominus noster, quam admirabile est nomen tuum! Sed.
 
 <p class="center"><span class="rubric">Lectio ii.</span></p>
 
@@ -29011,12 +28726,7 @@ Qui cœlorum \* continens thronum, et abyssos intueritis, Domine Rex regum, mont
 
 <span class="lettrine">O</span>SEE Propheta, quanto profundius quidem loquitur, tanto operosius penetratur. Sed aliquid inde sumendum est, et hic ex nostra promissione ponendum. Et erit, inquit, in loco, quo dictum est eis: Non populus meus vos, vocabuntur et ipsi filii Dei vivi. Hoc testimonium propheticum de vocatione populi gentium, qui prius non pertinebat ad Deum, etiam Apostoli intellexerunt.
 
-<a id="dominica-iv-novembris-r4"></a>℟. Super muros tuos, Jerusalem, constitui custodes: \* Tota die, et nocte non tacebunt lau-
-
-<!-- pdf 0907 = p. 802 -->
-<span class="pagenum" id="pg-802">[802]</span>
-
-dare nomen Domini. ℣. Prædicabunt populis fortitudinem meam, et annuntiabunt gentibus gloriam meam. Tota.
+<a id="dominica-iv-novembris-r4"></a>℟. Super muros tuos, Jerusalem, constitui custodes: \* Tota die, et nocte non tacebunt laudare <!-- pdf 0907 = p. 802 --><span class="pagenum" id="pg-802">[802]</span> nomen Domini. ℣. Prædicabunt populis fortitudinem meam, et annuntiabunt gentibus gloriam meam. Tota.
 
 <p class="center"><span class="rubric">Lectio v.</span></p>
 
@@ -30013,12 +29723,7 @@ Tulit ergo \* paralyticus lectum suum, in quo jacebat, magnificans Deum; et omni
 
 <p class="center"><span class="rubric">Oratio.</span></p>
 
-<a id="dominica-xix-post-pentecosten-oratio"></a><span class="lettrine">O</span>MNIPOTENS et misericors Deus, universa nobis ad-
-
-<!-- pdf 0931 = p. 826 -->
-<span class="pagenum" id="pg-826">[826]</span>
-
-versantia propitiatus exclude; ut mente et corpore pariter expediti, quæ tua sunt, liberis mentibus exequamur. Per Dominum.
+<a id="dominica-xix-post-pentecosten-oratio"></a><span class="lettrine">O</span>MNIPOTENS et misericors Deus, universa nobis adversantia <!-- pdf 0931 = p. 826 --><span class="pagenum" id="pg-826">[826]</span> propitiatus exclude; ut mente et corpore pariter expediti, quæ tua sunt, liberis mentibus exequamur. Per Dominum.
 
 <p class="center">Lectio sancti Evang. secundum Matthæum.</p>
 
@@ -30056,12 +29761,7 @@ Intravit autem Rex, \* ut videret discumbentes: et vidit ibi hominem non vestitu
 
 <p class="center"><span class="rubric">Oratio.</span></p>
 
-<a id="dominica-xx-post-pentecosten-oratio"></a><span class="lettrine">L</span>ARGIRE, quæsumus Domine, fidelibus tuis indulgentiam placatus et pacem: ut pariter ab omnibus mundentur offensis, et
-
-<!-- pdf 0932 = p. 827 -->
-<span class="pagenum" id="pg-827">[827]</span>
-
-secura tibi mente deserviant. Per Dominum.
+<a id="dominica-xx-post-pentecosten-oratio"></a><span class="lettrine">L</span>ARGIRE, quæsumus Domine, fidelibus tuis indulgentiam placatus et pacem: ut pariter ab omnibus mundentur offensis, et <!-- pdf 0932 = p. 827 --><span class="pagenum" id="pg-827">[827]</span> secura tibi mente deserviant. Per Dominum.
 
 <p class="center">Lectio sancti Evang. secundum Joannem.</p>
 
