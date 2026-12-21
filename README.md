@@ -21,9 +21,11 @@ The text is CommonMark/GFM with a small set of inline HTML. All of it is semanti
 
 - **Rubrics** are marked as `<span class="rubric">…</span>`, including when a rubric is a whole paragraph. A centred rubric line is `<p class="center"><span class="rubric">…</span></p>`. Colour is not recorded. GitHub's own viewer drops the class, so rubrics show there as plain text. Render with the stylesheet (e.g. `pandoc -c breviarium.css`) to see them distinguished.
 - **Lettrines** (large or decorated initials) are marked as `<span class="lettrine">D</span>EUS, qui…`. There are 6,215 of them.
-- **Page numbers** of the printed book are shown in square brackets, `<span class="pagenum" id="pg-123">[123]</span>`.
-  - Ids: `pg-f-XXXVI` in the front matter, `pg-123` in the main body, `pg-xii` in the Commune and appendix, and `pg-suppl-…` in the supplements.
-  - Where a paragraph or verse runs over a page, the marker sits inline at the break. A word hyphenated across the page is completed before the marker.
+- **Page numbers** of the printed book are not shown in `text/`: the text runs on continuously.
+  - Every page start has an invisible anchor, `<a id="pg-123"></a>`, so a printed page can be found by searching or linking. Ids: `pg-f-XXXVI` in the front matter, `pg-123` in the main body, `pg-xii` in the Commune and appendix, and `pg-suppl-…` in the supplements.
+  - A paragraph, verse or hyphenated word that runs over a page is rejoined, with the anchor at the break.
+  - Each break also carries an HTML comment giving the PDF page (`<!-- pdf 1307 = p. 1202 -->`).
+  - The page files in `work/pages/` keep visible markers (`<span class="pagenum" id="pg-123">[123]</span>`) for proofreading against the scan.
 - **Psalms, canticles and hymns**: each verse line ends with a hard break (` \`) and stanzas are separated by blank lines. The asterisk at the mediant is `\*` and the flex is `†`.
 - **Versicles and responses** are written ℣. and ℟. A responsory is `℟. … \* …` followed by `℣. …`.
 - **Italic** print is `*…*`. Spelling, accents and æ/œ are kept exactly as printed.

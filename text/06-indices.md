@@ -3,7 +3,7 @@
 <p class="nav">[← 05-officia-et-preces.md](05-officia-et-preces.md) | [Contents](README.md) | [07-supplementum.md →](07-supplementum.md)</p>
 
 <!-- pdf 1942 = p. clxxxi -->
-<span class="pagenum" id="pg-clxxxi">[clxxxi]</span>
+<a id="pg-clxxxi"></a>
 
 <a id="index"></a>
 <a id="index-psalmorum-canticorum-hymnorum"></a>
@@ -113,7 +113,7 @@
 - 32 Exultate, justi, in Domino . . . [44](01-psalterium.md#psalmus-32)
 
 <!-- pdf 1943 = p. clxxxii -->
-<span class="pagenum" id="pg-clxxxii">[clxxxii]</span>
+<a id="pg-clxxxii"></a>
 
 - 67 Exurgat Deus, et dissipentur . . . pag. [66](01-psalterium.md#psalmus-67)
 
@@ -253,7 +253,7 @@
 - Aspice ut Verbum Patris a supernis. . . . [294](02-proprium-de-tempore.md#hymnus-aspice-ut-verbum-patris)
 
 <!-- pdf 1944 = p. clxxxiii -->
-<span class="pagenum" id="pg-clxxxiii">[clxxxiii]</span>
+<a id="pg-clxxxiii"></a>
 
 - Aspice infami Deus ipse . . . pag. [314](02-proprium-de-tempore.md#hymnus-aspice-infami-deus-ipse-ligno)
 - Athleta Christi nobilis. . . . [1175](03-proprium-sanctorum.md#hymnus-athleta-christi-nobilis)
@@ -371,7 +371,7 @@
 - Nox atra rerum contegit . . . [70](01-psalterium.md#hymnus-nox-atra)
 
 <!-- pdf 1945 = p. clxxxiv -->
-<span class="pagenum" id="pg-clxxxiv">[clxxxiv]</span>
+<a id="pg-clxxxiv"></a>
 
 - Nox et tenebræ et nubila. . . . pag. [69](01-psalterium.md#hymnus-nox-et-tenebrae)
 - Nullis te genitor blanditiis trahit. . . . [1082](03-proprium-sanctorum.md#hymnus-nullis-te-genitor)
@@ -476,7 +476,7 @@
 - Voce lætanti, modulis canoris. . . . [1309](03-proprium-sanctorum.md#hymnus-voce-laetanti-modulis-canoris)
 
 <!-- pdf 1946 = p. clxxxv -->
-<span class="pagenum" id="pg-clxxxv">[clxxxv]</span>
+<a id="pg-clxxxv"></a>
 
 <a id="index-alphabeticus"></a>
 # INDEX ALPHABETICUS sanctorum qui in hoc Breviario continentur
@@ -569,7 +569,7 @@
 - Canutus rex et mart. 19 Jan. . . . [917](03-proprium-sanctorum.md#festum-canutus)
 
 <!-- pdf 1947 = p. clxxxvi -->
-<span class="pagenum" id="pg-clxxxvi">[clxxxvi]</span>
+<a id="pg-clxxxvi"></a>
 
 - Carolus episc. et conf. 4 Nov. . . . pag. [1596](03-proprium-sanctorum.md#festum-carolus)
 - Carolus a Setia conf. 10 Apr. . . . [1074](03-proprium-sanctorum.md#festum-carolus-a-setia)
@@ -671,7 +671,7 @@
 - Franciscus Xaverius conf. 3 Dec. . . . [847](03-proprium-sanctorum.md#festum-franciscus-xaverius)
 
 <!-- pdf 1948 = p. clxxxvii -->
-<span class="pagenum" id="pg-clxxxvii">[clxxxvii]</span>
+<a id="pg-clxxxvii"></a>
 
 - Gabriel archangelus, 24 Mart. . . . pag. [1038](03-proprium-sanctorum.md#festum-gabriel-archangelus)
 - Gabriel Ferretti conf. 14 Nov. . . . [1620](03-proprium-sanctorum.md#festum-gabriel-ferretti)
@@ -765,7 +765,7 @@
 - Laurentius Justinianus episc. et conf. 7 Sept. . . . [1444](03-proprium-sanctorum.md#festum-laurentius-justinianus)
 
 <!-- pdf 1949 = p. clxxxviii -->
-<span class="pagenum" id="pg-clxxxviii">[clxxxviii]</span>
+<a id="pg-clxxxviii"></a>
 
 - Leo I. papa, conf. et doct. 11 Apr. . . . pag. [1076](03-proprium-sanctorum.md#festum-leo-i)
 - Leo II. papa et conf. 28 Junii. . . . [1266](03-proprium-sanctorum.md#festum-leo-ii)
@@ -863,7 +863,7 @@
 - Patrocinium S. Joseph, Dom. III. post Pascha . . . [1121](03-proprium-sanctorum.md#festum-patrocinium-s-joseph)
 
 <!-- pdf 1950 = p. clxxxix -->
-<span class="pagenum" id="pg-clxxxix">[clxxxix]</span>
+<a id="pg-clxxxix"></a>
 
 - Paula Gambara Costa vid. 29 Martii. . . . pag. [1052](03-proprium-sanctorum.md#festum-paula-gambara-costa)
 - Paula Mantuana virg. 29 Oct. . . . [1582](03-proprium-sanctorum.md#festum-paula-mantuana)
@@ -968,7 +968,7 @@
 - Thomas Cantuariensis episc. et mart. 29 Dec. . . . [201](02-proprium-de-tempore.md#p201-s-thomae-cantuariensis)
 
 <!-- pdf 1951 = p. cxc (printed "clxl") -->
-<span class="pagenum" id="pg-cxc">[cxc]</span> <!-- sic: page number printed clxl -->
+<a id="pg-cxc"></a> <!-- sic: page number printed clxl -->
 
 - Thomas de Aquino conf. et doct. 7 Martii . . . pag. [1008](03-proprium-sanctorum.md#festum-thomas-de-aquino)
 - Tiburtius et soc. mart. 14 Apr. . . . [1083](03-proprium-sanctorum.md#festum-tiburtius-et-soc)

@@ -41,7 +41,7 @@ Markup:
 - Section headings "Ad Tit. X. ... Num. n." are `####` with id `rp-ad-tit-<roman>[-num-n]` and link to the rg paragraph.
 - Page order: some leaves are scanned out of printed order (see page-order.txt). Assemble by printed page number, not pdf number.
 
-Assembly (tools/assemble.py): pages in printed order -> text/NN-*.md; paragraphs and verses broken by a page
+Assembly (tools/assemble.py): pages in printed order -> text/NN-*.md; visible page markers become invisible `<a id="pg-ID"></a>` anchors; paragraphs and verses broken by a page
 are rejoined with the page marker inline; links to ids in another section file become `file.md#id`.
 Checks: `python3 tools/linkcheck.py work/pages` must report 0 missing, 0 dups.
 Unresolvable references (texts not printed in this volume) are left as plain text, or linked to the nearest

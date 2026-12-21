@@ -3,7 +3,7 @@
 <p class="nav">[← 00-praefatio.md](00-praefatio.md) | [Contents](README.md) | [02-proprium-de-tempore.md →](02-proprium-de-tempore.md)</p>
 
 <!-- pdf 0108 = p. 1 (unnumbered) -->
-<span class="pagenum" id="pg-1">[1]</span>
+<a id="pg-1"></a>
 
 <a id="psalterium-initium"></a><a id="psalterium"></a>
 # PSALTERIUM DISPOSITUM PER HEBDOMADAM CUM ORDINARIO OFFICII DE TEMPORE
@@ -48,7 +48,7 @@ Sicut erat in principio, et nunc, et semper, et in sæcula sæculorum. Amen. All
 <a id="invitatorium-venite"></a><a id="psalmus-94"></a>
 <p class="center"><span class="rubric">Psalmus 94.</span></p>
 
-<span class="lettrine">V</span>enite, exultemus Domino: jubilemus Deo salutari nostro; <!-- pdf 0109 = p. 2 --><span class="pagenum" id="pg-2">[2]</span> præoccupemus faciem ejus in confessione, et in psalmis jubilemus ei.
+<span class="lettrine">V</span>enite, exultemus Domino: jubilemus Deo salutari nostro; <!-- pdf 0109 = p. 2 --><a id="pg-2"></a> præoccupemus faciem ejus in confessione, et in psalmis jubilemus ei.
 
 Adoremus Dominum, qui fecit nos.
 
@@ -132,7 +132,7 @@ Voce concordi Domino canamus\
 Dulciter hymnos.
 
 <!-- pdf 0110 = p. 3 -->
-<span class="pagenum" id="pg-3">[3]</span>
+<a id="pg-3"></a>
 
 Ut pio Regi pariter canentes,\
 Cum suis Sanctis mereamur aulam\
@@ -238,7 +238,7 @@ Jejuniorum munera. Amen.
 <a id="invitatorium-tp"></a><span class="rubric">Tempore Paschali, Invitatorium.</span> Surrexit Dominus vere, \* Alleluja. <span class="rubric">Psalmus</span> [Venite. 1.](#invitatorium-venite)
 
 <!-- pdf 0111 = p. 4 -->
-<span class="pagenum" id="pg-4">[4]</span>
+<a id="pg-4"></a>
 
 <a id="hymnus-rex-sempiterne"></a>
 <p class="center"><span class="rubric">Hymnus.</span></p>
@@ -335,7 +335,7 @@ Ego autem constitutus sum Rex ab eo super Sion montem sanctum ejus, \* prædican
 Dominus dixit ad me: \* Filius meus es tu: ego hodie genui te.
 
 <!-- pdf 0112 = p. 5 -->
-<span class="pagenum" id="pg-5">[5]</span>
+<a id="pg-5"></a>
 
 Postula a me, et dabo tibi gentes hæreditatem tuam, \* et possessionem tuam terminos terræ.
 
@@ -410,7 +410,7 @@ Domine Deus meus, si feci istud, \* si est iniquitas in manibus meis.
 
 Si reddidi retribuentibus, mihi mala, \* decidam merito ab inimicis meis inanis.
 
-Persequatur inimicus animam meam, et comprehendat, et conculcet <!-- pdf 0113 = p. 6 --><span class="pagenum" id="pg-6">[6]</span> in terra vitam meam, \* et gloriam meam in pulverem deducat.
+Persequatur inimicus animam meam, et comprehendat, et conculcet <!-- pdf 0113 = p. 6 --><a id="pg-6"></a> in terra vitam meam, \* et gloriam meam in pulverem deducat.
 
 Exurge, Domine, in ira tua: \* et exaltare in finibus inimicorum meorum.
 
@@ -478,7 +478,7 @@ Periit memoria eorum cum sonitu: \* et Dominus in æternum permanet.
 
 Paravit in judicio thronum suum: \* et ipse judicabit orbem terræ in æquitate, judicabit populos in justitia.
 
-Et factus est Dominus refugium <!-- pdf 0114 = p. 7 --><span class="pagenum" id="pg-7">[7]</span> pauperi: \* adjutor in opportunitatibus, in tribulatione.
+Et factus est Dominus refugium <!-- pdf 0114 = p. 7 --><a id="pg-7"></a> pauperi: \* adjutor in opportunitatibus, in tribulatione.
 
 Et sperent in te qui noverunt nomen tuum: \* quoniam non dereliquisti quærentes te, Domine.
 
@@ -545,7 +545,7 @@ Dominus regnabit in æternum, et in sæculum sæculi: \* peribitis gentes de ter
 Desiderium pauperum exaudivit Dominus: \* præparationem cordis eorum audivit auris tua.
 
 <!-- pdf 0115 = p. 8 -->
-<span class="pagenum" id="pg-8">[8]</span>
+<a id="pg-8"></a>
 
 Judicare pupillo et humili, \* ut non apponat ultra magnificare se homo super terram.
 
@@ -613,7 +613,7 @@ Exultabit cor meum in salutari tuo: cantabo Domino, qui bona tribuit mihi: \* et
 
 <span class="lettrine">D</span>ixit insipiens in corde suo: \* Non est Deus.
 
-Corrupti sunt, et abominabiles facti sunt in studiis suis: \* non <!-- pdf 0116 = p. 9 --><span class="pagenum" id="pg-9">[9]</span> est qui faciat bonum, non est usque ad unum.
+Corrupti sunt, et abominabiles facti sunt in studiis suis: \* non <!-- pdf 0116 = p. 9 --><a id="pg-9"></a> est qui faciat bonum, non est usque ad unum.
 
 Dominus de cœlo prospexit super filios hominum, \* ut videat si est intelligens, aut requirens Deum.
 
@@ -681,7 +681,7 @@ Qui facit hæc, \* non movebitur in æternum.
 <span class="rubric">Deinde Leguntur Lect. cum</span>
 
 <!-- pdf 0117 = p. 10 -->
-<span class="pagenum" id="pg-10">[10]</span>
+<a id="pg-10"></a>
 
 <span class="rubric">℟℟., ut in Proprio de Tempore assignantur.</span>
 
@@ -755,7 +755,7 @@ Projicientes me, nunc circumdederunt me: \* oculos suos statuerunt declinare in 
 Susceperunt me sicut leo paratus ad prædam: \* et sicut catulus leonis habitans in abditis.
 
 <!-- pdf 0118 = p. 11 -->
-<span class="pagenum" id="pg-11">[11]</span>
+<a id="pg-11"></a>
 
 Exurge, Domine, præveni eum, et supplanta eum: \* eripe animam meam ab impio, frameam tuam ab inimicis manus tuæ.
 
@@ -823,7 +823,7 @@ Prævenerunt me in die afflictionis meæ: \* et factus est Dominus protector meu
 Et eduxit me in latitudinem: \* salvum me fecit, quoniam voluit me.
 
 <!-- pdf 0119 = p. 12 -->
-<span class="pagenum" id="pg-12">[12]</span>
+<a id="pg-12"></a>
 
 Et retribuet mihi Dominus secundum justitiam meam, \* et secundum puritatem manuum mearum retribuet mihi.
 
@@ -890,7 +890,7 @@ Propterea confitebor tibi in nationibus, Domine: \* et nomini tuo psalmum dicam.
 Magnificans salutes Regis ejus, et faciens misericordiam Christo suo David, \* et semini ejus usque in sæculum.
 
 <!-- pdf 0120 = p. 13 -->
-<span class="pagenum" id="pg-13">[13]</span>
+<a id="pg-13"></a>
 
 <span class="rubric">In Adventu, Antiph.</span> Ecce venio cito, et merces mea mecum est, dicit Dominus: dare unicuique secundum opera sua.
 
@@ -961,7 +961,7 @@ Domine, adjutor meus, \* et redemptor meus.
 <span class="rubric">Per Annum, Antiph.</span> Non sunt loquelæ, neque sermones, quorum non audiantur voces eorum. <span class="rubric">Antiph.</span> Exaudiat.
 
 <!-- pdf 0121 = p. 14 -->
-<span class="pagenum" id="pg-14">[14]</span>
+<a id="pg-14"></a>
 
 <a id="psalmus-19"></a>
 <p class="center"><span class="rubric">Psalmus 19.</span></p>
@@ -1031,7 +1031,7 @@ Exaltare, Domine, in virtute tua: \* cantabimus et psallemus virtutes tuas.
 ℣. Exaltare, Domine, in virtute tua.
 
 <!-- pdf 0122 = p. 15 -->
-<span class="pagenum" id="pg-15">[15]</span>
+<a id="pg-15"></a>
 
 ℟. Cantabimus et psallemus virtutes tuas.
 
@@ -1086,7 +1086,7 @@ In te, Domine, speravi: non confundar in æternum.
 <span class="lettrine">D</span>eus, in adjutorium meum intende.
 
 <!-- pdf 0123 = p. 16 -->
-<span class="pagenum" id="pg-16">[16]</span>
+<a id="pg-16"></a>
 
 ℟. Domine, ad adjuvandum me festina.
 
@@ -1160,7 +1160,7 @@ Ut cognoscamus in terra viam tuam; \* in omnibus gentibus salutare tuum.
 Confiteantur tibi populi, Deus: \* confiteantur tibi populi omnes.
 
 <!-- pdf 0124 = p. 17 -->
-<span class="pagenum" id="pg-17">[17]</span>
+<a id="pg-17"></a>
 
 Lætentur, et exultent gentes: \* quoniam judicas populos in æquitate, et gentes in terra dirigis.
 
@@ -1224,7 +1224,7 @@ Benedictus es, Domine, in firmamento cœli: \* et laudabilis, et gloriosus, et s
 <span class="rubric">Antiph.</span> Alleluja.
 
 <!-- pdf 0125 = p. 18 -->
-<span class="pagenum" id="pg-18">[18]</span>
+<a id="pg-18"></a>
 
 <a id="psalmus-148"></a>
 <p class="center"><span class="rubric">Psalmus 148.</span></p>
@@ -1305,7 +1305,7 @@ Laudate eum in cymbalis benesonantibus: laudate eum in cymbalis jubilationis: \*
 <span class="lettrine">B</span>enedictio, et claritas, et sapientia, et gratiarum actio, honor, et virtus, et fortitudo Deo nostro, in sæcula sæculorum. Amen. ℟. Deo gratias.
 
 <!-- pdf 0126 = p. 19 -->
-<span class="pagenum" id="pg-19">[19]</span>
+<a id="pg-19"></a>
 
 <span class="rubric">Sic respondetur in fine omnium Capit.</span>
 
@@ -1414,7 +1414,7 @@ Sancto simul Paraclito,\
 In sæculorum sæcula. Amen.
 
 <!-- pdf 0127 = p. 20 -->
-<span class="pagenum" id="pg-20">[20]</span>
+<a id="pg-20"></a>
 
 ℣. Vox clamantis in deserto: Parate viam Domini. ℟. Rectas facite semitas ejus.
 
@@ -1514,7 +1514,7 @@ Ad dandam scientiam salutis plebi ejus: \* in remissionem peccatorum eorum:
 
 Per viscera misericordiæ Dei nostri: \* in quibus visitavit nos oriens ex alto.
 
-Illuminare his, qui in tenebris, <!-- pdf 0128 = p. 21 --><span class="pagenum" id="pg-21">[21]</span> et in umbra mortis sedent: \* ad dirigendos pedes nostros in viam pacis.
+Illuminare his, qui in tenebris, <!-- pdf 0128 = p. 21 --><a id="pg-21"></a> et in umbra mortis sedent: \* ad dirigendos pedes nostros in viam pacis.
 
 Gloria Patri.
 
@@ -1593,7 +1593,7 @@ De tribulatione invocavi Dominum: \* et exaudivit me in latitudine Dominus.
 Dominus mihi adjutor: \* non timebo quid faciat mihi homo.
 
 <!-- pdf 0129 = p. 22 -->
-<span class="pagenum" id="pg-22">[22]</span>
+<a id="pg-22"></a>
 
 Dominus mihi adjutor: \* et ego despiciam inimicos meos.
 
@@ -1667,7 +1667,7 @@ In toto corde meo exquisivi te: \* ne repellas me a mandatis tuis.
 In corde meo abscondi eloquia tua: \* ut non peccem tibi.
 
 <!-- pdf 0130 = p. 23 -->
-<span class="pagenum" id="pg-23">[23]</span>
+<a id="pg-23"></a>
 
 Benedictus es Domine: \* doce me justificationes tuas.
 
@@ -1745,7 +1745,7 @@ Similiter omnipotens Pater, omnipotens Filius, \* omnipotens Spiritus sanctus.
 Et tamen non tres omnipotentes; \* sed unus omnipotens.
 
 <!-- pdf 0131 = p. 24 -->
-<span class="pagenum" id="pg-24">[24]</span>
+<a id="pg-24"></a>
 
 Ita Deus Pater, Deus Filius, \* Deus Spiritus sanctus.
 
@@ -1813,7 +1813,7 @@ Hæc est fides catholica: \* quam nisi quisque fideliter, firmiterque crediderit
 <a id="responsorium-breve-primae"></a>℟. <span class="rubric">breve:</span> Christe, Fili Dei vivi, \* Miserere nobis. <span class="rubric">Et repetitur:</span>
 
 <!-- pdf 0132 = p. 25 -->
-<span class="pagenum" id="pg-25">[25]</span>
+<a id="pg-25"></a>
 
 Christe, Fili Dei vivi, miserere nobis.
 
@@ -1896,7 +1896,7 @@ Christe, Fili Dei vivi, miserere nobis.
 ℟. Quemadmodum speravimus in te.
 
 <!-- pdf 0133 = p. 26 -->
-<span class="pagenum" id="pg-26">[26]</span>
+<a id="pg-26"></a>
 
 ℣. Domine, exaudi orationem meam.
 
@@ -1979,7 +1979,7 @@ Oremus. <span class="rubric">Oratio.</span>
 <span class="lettrine">Q</span>UÆRITE Dominum, dum inveniri potest: invocate eum, dum prope est. Tu autem.
 
 <!-- pdf 0134 = p. 27 -->
-<span class="pagenum" id="pg-27">[27]</span>
+<a id="pg-27"></a>
 
 <a id="lectio-brevis-primae-passionis"></a>
 <span class="rubric">A Dominica Passionis usque ad Feriam v. in Cœna Domini exclusive. Isa. 50. 6.</span>
@@ -2056,7 +2056,7 @@ Neque irrideant me inimici mei: \* etenim universi, qui sustinent te, non confun
 
 Confundantur omnes iniqua agentes \* supervacue.
 
-Vias tuas, Domine, demonstra <!-- pdf 0135 = p. 28 --><span class="pagenum" id="pg-28">[28]</span> mihi: \* et semitas tuas edoce me.
+Vias tuas, Domine, demonstra <!-- pdf 0135 = p. 28 --><a id="pg-28"></a> mihi: \* et semitas tuas edoce me.
 
 Dirige me in veritate tua, et doce me: \* quia tu es Deus salvator meus, et te sustinui tota die.
 
@@ -2134,7 +2134,7 @@ Pes meus stetit in directo: \* in ecclesiis benedicam te, Domine.
 
 <span class="lettrine">D</span>OMINUS regit me, et nihil mihi deerit: \* in loco pascuæ ibi me collocavit.
 
-Super aquam refectionis educavit <!-- pdf 0136 = p. 29 --><span class="pagenum" id="pg-29">[29]</span> me: \* animam meam convertit.
+Super aquam refectionis educavit <!-- pdf 0136 = p. 29 --><a id="pg-29"></a> me: \* animam meam convertit.
 
 Deduxit me super semitas justitiæ, \* propter nomen suum.
 
@@ -2209,7 +2209,7 @@ Timeat eum omne semen Israel: \* quoniam non sprevit, neque despexit deprecation
 Nec avertit faciem suam a me: \* et cum clamarem ad eum, exaudivit me.
 
 <!-- pdf 0137 = p. 30 -->
-<span class="pagenum" id="pg-30">[30]</span>
+<a id="pg-30"></a>
 
 Apud te laus mea in ecclesia magna: \* vota mea reddam in conspectu timentium eum.
 
@@ -2268,7 +2268,7 @@ Annuntiabitur Domino generatio ventura: \* et annuntiabunt cœli justitiam ejus 
 ℣. Eripe me de inimicis meis, Deus meus.
 
 <!-- pdf 0138 = p. 31 -->
-<span class="pagenum" id="pg-31">[31]</span>
+<a id="pg-31"></a>
 
 ℟. Et ab insurgentibus in me libera me.
 
@@ -2366,7 +2366,7 @@ Amen.
 
 <span class="lettrine">L</span>EGEM pone mihi, Domine, viam justificationum tuarum: \* et exquiram eam semper.
 
-Da mihi intellectum, et scrutabor <!-- pdf 0139 = p. 32 --><span class="pagenum" id="pg-32">[32]</span> legem tuam: \* et custodiam illam in toto corde meo.
+Da mihi intellectum, et scrutabor <!-- pdf 0139 = p. 32 --><a id="pg-32"></a> legem tuam: \* et custodiam illam in toto corde meo.
 
 Deduc me in semitam mandatorum tuorum: \* quia ipsam volui.
 
@@ -2436,7 +2436,7 @@ Priusquam humiliarer ego deliqui: \* propterea eloquium tuum custodivi.
 
 Bonus es tu: \* et in bonitate tua doce me justificationes tuas.
 
-Multiplicata est super me iniquitas superborum: \* ego autem in <!-- pdf 0140 = p. 33 --><span class="pagenum" id="pg-33">[33]</span> toto corde meo scrutabor mandata tua.
+Multiplicata est super me iniquitas superborum: \* ego autem in <!-- pdf 0140 = p. 33 --><a id="pg-33"></a> toto corde meo scrutabor mandata tua.
 
 Coagulatum est sicut lac cor eorum: \* ego vero legem tuam meditatus sum.
 
@@ -2507,7 +2507,7 @@ Oremus. <span class="rubric">Oratio conveniens.</span>
 <span class="rubric">Tempore Adv. in ferial. Offic. Antiph. de Laudib. Dominicæ, aut ex propriis Laud.</span>
 
 <!-- pdf 0141 = p. 34 -->
-<span class="pagenum" id="pg-34">[34]</span>
+<a id="pg-34"></a>
 
 <a id="capitulum-ecce-dies-veniunt"></a>
 <p class="center"><span class="rubric">Capitulum. Jer. 23. 5.</span></p>
@@ -2576,7 +2576,7 @@ Amen.
 <span class="rubric">Tempore Quadrages. Antiph.</span> Commendemus nosmetipsos.
 
 <!-- pdf 0142 = p. 35 -->
-<span class="pagenum" id="pg-35">[35]</span>
+<a id="pg-35"></a>
 
 <span class="rubric">Tempore Passionis, Antiph.</span> Popule meus.
 
@@ -2652,7 +2652,7 @@ Inclinavi cor meum ad faciendas justificationes tuas in æternum: \* propter ret
 Adjutor, et susceptor meus es tu: \* et in verbum tuum supersperavi.
 
 <!-- pdf 0143 = p. 36 -->
-<span class="pagenum" id="pg-36">[36]</span>
+<a id="pg-36"></a>
 
 Declinate a me, maligni: \* et scrutabor mandata Dei mei.
 
@@ -2721,7 +2721,7 @@ Propterea ad omnia mandata tua dirigebar: \* omnem viam iniquam odio habui. <spa
 <a id="capitulum-derelinquat-impius"></a>
 <p class="center"><span class="rubric">Capitulum. Isa. 55. 7.</span></p>
 
-<span class="lettrine">D</span>ERELINQUAT impius viam suam, et vir iniquus cogitationes suas, et revertatur ad Dominum, et miserebitur ejus: <!-- pdf 0144 = p. 37 --><span class="pagenum" id="pg-37">[37]</span> et ad Deum nostrum, quoniam multus est ad ignoscendum.
+<span class="lettrine">D</span>ERELINQUAT impius viam suam, et vir iniquus cogitationes suas, et revertatur ad Dominum, et miserebitur ejus: <!-- pdf 0144 = p. 37 --><a id="pg-37"></a> et ad Deum nostrum, quoniam multus est ad ignoscendum.
 
 ℟. <span class="rubric">br.</span> Scapulis suis, \* Obumbrabit tibi. Scapulis. ℣. Et sub pennis ejus sperabis. Obumbrabit. Gloria. Scapulis.
 
@@ -2804,7 +2804,7 @@ Gressus meos dirige secundum eloquium tuum: \* et non dominetur mei omnis injust
 
 Redime me a calumniis hominum: \* ut custodiam mandata tua.
 
-Faciem tuam illumina super <!-- pdf 0145 = p. 38 --><span class="pagenum" id="pg-38">[38]</span> servum tuum: \* et doce me justificationes tuas.
+Faciem tuam illumina super <!-- pdf 0145 = p. 38 --><a id="pg-38"></a> servum tuum: \* et doce me justificationes tuas.
 
 Exitus aquarum deduxerunt oculi mei: \* quia non custodierunt legem tuam.
 
@@ -2875,7 +2875,7 @@ Servavi mandata tua, et testimonia tua: \* quia omnes viæ meæ in conspectu tuo
 Appropinquet deprecatio mea in conspectu tuo, Domine: \* juxta eloquium tuum da mihi intellectum.
 
 <!-- pdf 0146 = p. 39 -->
-<span class="pagenum" id="pg-39">[39]</span>
+<a id="pg-39"></a>
 
 Intret postulatio mea in conspectu tuo: \* secundum eloquium tuum eripe me.
 
@@ -2950,7 +2950,7 @@ Erravi sicut ovis, quæ periit: \* quære servum tuum, quia mandata tua non sum 
 ℟. <span class="rubric">brev.</span> Ne perdas cum impiis, \* Deus, animam meam. Ne perdas.
 
 <!-- pdf 0147 = p. 40 -->
-<span class="pagenum" id="pg-40">[40]</span>
+<a id="pg-40"></a>
 
 ℣. Et cum viris sanguinum vitam meam. Deus. Ne perdas. ℣. Eripe me, Domine, ab homine malo. ℟. A viro iniquo eripe me.
 
@@ -3037,7 +3037,7 @@ In petra exaltavit me: \* et nunc exaltavit caput meum super inimicos meos.
 Circuivi, et immolavi in tabernaculo ejus hostiam vociferationis:
 
 <!-- pdf 0148 = p. 41 -->
-<span class="pagenum" id="pg-41">[41]</span>
+<a id="pg-41"></a>
 
 \* cantabo, et psalmum dicam Domino.
 
@@ -3108,7 +3108,7 @@ Et comminuet eas tamquam vitulum Libani: \* et dilectus quemadmodum filius unico
 Vox Domini intercidentis flammam ignis: \* vox Domini concutientis desertum, et commovebit Dominus desertum Cades.
 
 <!-- pdf 0149 = p. 42 -->
-<span class="pagenum" id="pg-42">[42]</span>
+<a id="pg-42"></a>
 
 Vox Domini præparantis cervos, et revelabit condensa: \* et in templo ejus omnes dicent gloriam.
 
@@ -3180,7 +3180,7 @@ Quoniam defecit in dolore vita mea, \* et anni mei in gemitibus.
 
 Infirmata est in paupertate virtus mea: \* et ossa mea conturbata sunt.
 
-Super omnes inimicos meos factus sum opprobrium, et vicinis <!-- pdf 0150 = p. 43 --><span class="pagenum" id="pg-43">[43]</span> meis valde: \* et timor notis meis.
+Super omnes inimicos meos factus sum opprobrium, et vicinis <!-- pdf 0150 = p. 43 --><a id="pg-43"></a> meis valde: \* et timor notis meis.
 
 Qui videbant me, foras fugerunt a me: \* oblivioni datus sum, tamquam mortuus a corde.
 
@@ -3246,7 +3246,7 @@ In camo, et fræno maxillas eorum constringe, \* qui non approximant ad te.
 Multa flagella peccatoris: \* sperantem autem in Domino misericordia circúmdabit.
 
 <!-- pdf 0151 = p. 44 -->
-<span class="pagenum" id="pg-44">[44]</span>
+<a id="pg-44"></a>
 
 Lætamini in Domino, et exultate justi; \* et gloriamini omnes recti corde.
 
@@ -3320,7 +3320,7 @@ Immittet Angelus Domini in circuitu timentium eum: \* et eripiet eos.
 
 Gustate, et videte quoniam suavis est Dominus: \* beatus vir, qui sperat in eo.
 
-Timete Dominum, omnes sancti <!-- pdf 0152 = p. 45 --><span class="pagenum" id="pg-45">[45]</span> ejus: \* quoniam non est inopia timentibus eum.
+Timete Dominum, omnes sancti <!-- pdf 0152 = p. 45 --><a id="pg-45"></a> ejus: \* quoniam non est inopia timentibus eum.
 
 Divites eguerunt, et esurierunt: \* inquirentes autem Dominum non minuentur omni bono.
 
@@ -3392,7 +3392,7 @@ Et adversum me lætati sunt, et convenerunt: \* congregata sunt super me flagell
 Dissipati sunt, nec compuncti; tentaverunt me, subsannaverunt me subsannatione: \* frenduerunt super me dentibus suis.
 
 <!-- pdf 0153 = p. 46 -->
-<span class="pagenum" id="pg-46">[46]</span>
+<a id="pg-46"></a>
 
 Domine, quando respicies? \* restitue animam meam a malignitate eorum, a leonibus unicam meam.
 
@@ -3465,7 +3465,7 @@ Spera in Domino, et fac bonitatem: \* et inhabita terram, et pasceris in divitii
 Delectare in Domino: \* et dabit tibi petitiones cordis tui.
 
 <!-- pdf 0154 = p. 47 -->
-<span class="pagenum" id="pg-47">[47]</span>
+<a id="pg-47"></a>
 
 Revela Domino viam tuam, et spera in eo: \* et ipse faciet.
 
@@ -3533,7 +3533,7 @@ Expecta Dominum, et custodi viam ejus: et exaltabit te, ut hæreditate capias te
 
 Vidi impium superexaltatum, \* et elevatum sicut cedros Libani.
 
-Et transivi, et ecce non erat: \* <!-- pdf 0155 = p. 48 --><span class="pagenum" id="pg-48">[48]</span> et quæsivi eum, et non est inventus locus ejus.
+Et transivi, et ecce non erat: \* <!-- pdf 0155 = p. 48 --><a id="pg-48"></a> et quæsivi eum, et non est inventus locus ejus.
 
 Custodi innocentiam, et vide æquitatem: \* quoniam sunt reliquiæ homini pacifico.
 
@@ -3598,7 +3598,7 @@ Intende in adjutorium meum, \* Domine Deus salutis meæ.
 
 <span class="rubric">In Adventu,</span> ℣. Ex Sion species decoris ejus. ℟. Deus noster manifeste veniet.
 
-<span class="rubric">In Quadrag.</span> ℣. Ipse liberavit <!-- pdf 0156 = p. 49 --><span class="pagenum" id="pg-49">[49]</span> me de laqueo venantium. ℟. Et a verbo aspero.
+<span class="rubric">In Quadrag.</span> ℣. Ipse liberavit <!-- pdf 0156 = p. 49 --><a id="pg-49"></a> me de laqueo venantium. ℟. Et a verbo aspero.
 
 <span class="rubric">Tempore Passionis</span> ℣. Erue a framea, Deus, animam meam. ℟. Et de manu canis unicam meam.
 
@@ -3666,7 +3666,7 @@ Quoniam, si voluisses sacrificium, dedissem utique: \* holocaustis non delectabe
 Sacrificium Deo spiritus contribulatus:
 
 <!-- pdf 0157 = p. 50 -->
-<span class="pagenum" id="pg-50">[50]</span>
+<a id="pg-50"></a>
 
 \* cor contritum, et humiliatum, Deus, non despicies.
 
@@ -3747,7 +3747,7 @@ Exulta, et lauda, habitatio Sion: \* quia magnus in medio tui sanctus Israel.
 <span class="rubric">Capitulum sequens dicitur in feriali Officio, ab Oct. Pentec. usque ad Adventum, et ab Oct. Epiphaniæ usque ad Dominicam</span>
 
 <!-- pdf 0158 = p. 51 -->
-<span class="pagenum" id="pg-51">[51]</span>
+<a id="pg-51"></a>
 
 <span class="rubric">i. Quadragesimæ: aliis temporibus habentur propria.</span>
 
@@ -3851,7 +3851,7 @@ Amen.
 ℣. Oremus pro fidelibus defunctis.
 
 <!-- pdf 0159 = p. 52 -->
-<span class="pagenum" id="pg-52">[52]</span>
+<a id="pg-52"></a>
 
 ℟. Requiem æternam dona eis Domine, et lux perpetua luceat eis.
 
@@ -3951,7 +3951,7 @@ Posui ori meo custodiam, \* cum consisteret peccator adversum me.
 Obmutui, et humiliatus sum, et silui a bonis: \* et dolor meus renovatus est.
 
 <!-- pdf 0160 = p. 53 -->
-<span class="pagenum" id="pg-53">[53]</span>
+<a id="pg-53"></a>
 
 Concaluit cor meum intra me: \* et in meditatione mea exardescet ignis.
 
@@ -4019,7 +4019,7 @@ Tu autem Domine, ne longe facias miserationes tuas a me: \* misericordia tua, et
 Quoniam circumdederunt me mala, quorum non est numerus: \* comprehenderunt me iniquitates meæ, et non potui ut viderem.
 
 <!-- pdf 0161 = p. 54 -->
-<span class="pagenum" id="pg-54">[54]</span>
+<a id="pg-54"></a>
 
 Multiplicatæ sunt super capillos capitis mei: \* et cor meum dereliquit me.
 
@@ -4087,7 +4087,7 @@ In voce exultationis, et confessionis, \* sonus epulantis.
 
 Quare tristis es, anima mea? \* et quare conturbas me?
 
-Spera in Deo, quoniam adhuc <!-- pdf 0162 = p. 55 --><span class="pagenum" id="pg-55">[55]</span> confitebor illi: \* salutare vultus mei, et Deus meus.
+Spera in Deo, quoniam adhuc <!-- pdf 0162 = p. 55 --><a id="pg-55"></a> confitebor illi: \* salutare vultus mei, et Deus meus.
 
 Ad meipsum anima mea conturbata est: \* propterea memor ero tui de terra Jordanis, et Hermoniim a monte modico.
 
@@ -4156,7 +4156,7 @@ Et non recessit retro cor nostrum: \* et declinasti semitas nostras a via tua.
 
 Quoniam humiliasti nos in loco afflictionis, \* et cooperuit nos umbra mortis.
 
-Si obliti sumus nomen Dei nostri <!-- pdf 0163 = p. 56 --><span class="pagenum" id="pg-56">[56]</span> \* et si expandimus manus nostras ad Deum alienum.
+Si obliti sumus nomen Dei nostri <!-- pdf 0163 = p. 56 --><a id="pg-56"></a> \* et si expandimus manus nostras ad Deum alienum.
 
 Nonne Deus requiret ista? \* ipse enim novit abscondita cordis.
 
@@ -4227,7 +4227,7 @@ Propterea non timebimus dum turbabitur terra, \* et transferentur montes in cor 
 Sonuerunt, et turbatæ sunt aquæ eorum: \* conturbati sunt montes in fortitudine ejus.
 
 <!-- pdf 0164 = p. 57 -->
-<span class="pagenum" id="pg-57">[57]</span>
+<a id="pg-57"></a>
 
 Fluminis impetus lætificat civitatem Dei: \* sanctificavit tabernaculum suum Altissimus.
 
@@ -4307,7 +4307,7 @@ Quoniam hic est Deus, Deus noster, in æternum et in sæculum sæculi: \* ipse r
 Quique terrigenæ, et filii hominum: \* simul in unum dives, et pauper.
 
 <!-- pdf 0165 = p. 58 -->
-<span class="pagenum" id="pg-58">[58]</span>
+<a id="pg-58"></a>
 
 Os meum loquetur sapientiam: \* et meditatio cordis mei prudentiam.
 
@@ -4378,7 +4378,7 @@ Quoniam meæ sunt omnes feræ silvarum, \* jumenta in montibus, et boves.
 
 Cognovi omnia volatilia cœli: \* et pulchritudo agri mecum est.
 
-Si esuríero non dicam tibi: \* <!-- pdf 0166 = p. 59 --><span class="pagenum" id="pg-59">[59]</span> meus est enim orbis terræ, et plenitudo ejus.
+Si esuríero non dicam tibi: \* <!-- pdf 0166 = p. 59 --><a id="pg-59"></a> meus est enim orbis terræ, et plenitudo ejus.
 
 Numquid manducabo carnes taurorum? \* aut sanguinem hircorum potabo?
 
@@ -4446,7 +4446,7 @@ Confitebor tibi in sæculum, quia fecisti: \* et expectabo nomen tuum, quoniam b
 ℟. Coronam de lapide pretioso.
 
 <!-- pdf 0167 = p. 60 -->
-<span class="pagenum" id="pg-60">[60]</span>
+<a id="pg-60"></a>
 
 <span class="rubric">Pro pluribus Martyribus,</span> ℣. Exultent justi in conspectu Dei. ℟. Et delectentur in lætitia.
 
@@ -4517,7 +4517,7 @@ Quia non infernus confitebitur tibi, neque mors laudabit te: \* non expectabunt 
 
 Vivens vivens ipse confitebitur tibi, sicut et ego hodie: \* pater filiis notam faciet veritatem tuam.
 
-Domine, salvum me fac, \* et <!-- pdf 0168 = p. 61 --><span class="pagenum" id="pg-61">[61]</span> psalmos nostros cantabimus cunctis diebus vitæ nostræ in domo Domini.
+Domine, salvum me fac, \* et <!-- pdf 0168 = p. 61 --><a id="pg-61"></a> psalmos nostros cantabimus cunctis diebus vitæ nostræ in domo Domini.
 
 <span class="rubric">Antiph.</span> Cunctis diebus vitæ nostræ salvos nos fac, Domine.
 
@@ -4617,7 +4617,7 @@ Omnes declinaverunt, simul inutiles facti sunt: \* non est qui faciat bonum, non
 
 Nonne scient omnes, qui operantur iniquitatem, \* qui devorant plebem meam ut cibum panis?
 
-Deum non invocaverunt: \* illic <!-- pdf 0169 = p. 62 --><span class="pagenum" id="pg-62">[62]</span> trepidaverunt timore, ubi non erat timor.
+Deum non invocaverunt: \* illic <!-- pdf 0169 = p. 62 --><a id="pg-62"></a> trepidaverunt timore, ubi non erat timor.
 
 Quoniam Deus dissipavit ossa eorum, qui hominibus placent: \* confusi sunt, quoniam Deus sprevit eos.
 
@@ -4690,7 +4690,7 @@ Viri sanguinum, et dolosi non dimidiabunt dies suos: \* ego autem sperabo in te,
 <span class="lettrine">M</span>ISERERE mei, Deus, quoniam conculcavit me homo: \* tota die impugnans tribulavit me.
 
 <!-- pdf 0170 = p. 63 -->
-<span class="pagenum" id="pg-63">[63]</span>
+<a id="pg-63"></a>
 
 Conculcaverunt me inimici mei tota die: \* quoniam multi bellantes adversum me.
 
@@ -4765,7 +4765,7 @@ Furor illis secundum similitudinem serpentis: \* sicut aspidis surdæ, et obtura
 Quæ non exaudiet vocem incantantium: \* et venefici incantantis sapienter.
 
 <!-- pdf 0171 = p. 64 -->
-<span class="pagenum" id="pg-64">[64]</span>
+<a id="pg-64"></a>
 
 Deus conteret dentes eorum in ore ipsorum: \* molas leonum confringet Dominus.
 
@@ -4840,7 +4840,7 @@ Dedisti metuentibus te significationem: \* ut fugiant a facie arcus.
 Ut liberentur dilecti tui: \* salvum fac dextera tua, et exaudi me.
 
 <!-- pdf 0172 = p. 65 -->
-<span class="pagenum" id="pg-65">[65]</span>
+<a id="pg-65"></a>
 
 Deus locutus est in sancto suo: \* Lætabor, et partibor Sichimam, et convallem tabernaculorum metibor.
 
@@ -4912,7 +4912,7 @@ Semel locutus est Deus, duo hæc audivi, quia potestas Dei est, et tibi, Domine,
 <span class="lettrine">E</span>XAUDI, Deus, orationem meam, cum deprecor: \* a timore inimici eripe animam meam.
 
 <!-- pdf 0173 = p. 66 -->
-<span class="pagenum" id="pg-66">[66]</span>
+<a id="pg-66"></a>
 
 Protexisti me a conventu malignantium: \* a multitudine operantium iniquitatem.
 
@@ -4986,7 +4986,7 @@ Benedictus Deus, \* qui non amovit orationem meam, et misericordiam suam a me.
 
 Sicut deficit fumus, deficiant: \* sicut fluit cera a facie ignis, sic pereant peccatores a facie Dei
 
-Et justi epulentur, et exultent <!-- pdf 0174 = p. 67 --><span class="pagenum" id="pg-67">[67]</span> in conspectu Dei: \* et delectentur in lætitia.
+Et justi epulentur, et exultent <!-- pdf 0174 = p. 67 --><a id="pg-67"></a> in conspectu Dei: \* et delectentur in lætitia.
 
 Cantate Deo, psalmum dicite nomini ejus: \* iter facite ei, qui ascendit super occasum: Dominus nomen illi.
 
@@ -5051,7 +5051,7 @@ Increpa feras arundinis congregatio taurorum in vaccis populorum: \* ut excludan
 Dissipa gentes, quæ bella volunt: venient legati ex Ægypto:
 
 <!-- pdf 0175 = p. 68 -->
-<span class="pagenum" id="pg-68">[68]</span>
+<a id="pg-68"></a>
 
 \* Æthiopia præveniet manus ejus Deo.
 
@@ -5113,7 +5113,7 @@ Præparans montes in virtute tua, accinctus potentia: \* qui conturbas profundum
 
 Turbabuntur gentes, et timebunt, qui habitant terminos, a signis tuis: \* exitus matutini, et vespere delectabis.
 
-Visitasti terram, et inebriasti <!-- pdf 0176 = p. 69 --><span class="pagenum" id="pg-69">[69]</span> eam: \* multiplicasti locupletare eam.
+Visitasti terram, et inebriasti <!-- pdf 0176 = p. 69 --><a id="pg-69"></a> eam: \* multiplicasti locupletare eam.
 
 Flumen Dei repletum est aquis, parasti cibum illorum: \* quoniam ita est præparatio ejus.
 
@@ -5198,7 +5198,7 @@ Tu, vera lux cœlestium,\
 Vultu sereno illumina.
 
 <!-- pdf 0177 = p. 70 -->
-<span class="pagenum" id="pg-70">[70]</span>
+<a id="pg-70"></a>
 
 Deo Patri sit gloria,\
 Ejusque soli Filio,\
@@ -5289,7 +5289,7 @@ Ego vero orationem meam ad te, Domine: \* tempus beneplaciti, Deus.
 
 In multitudine misericordiæ tuæ exaudi me, \* in veritate salutis tuæ.
 
-Eripe me de luto, ut non infigar: \* libera me ab iis, qui oderunt <!-- pdf 0178 = p. 71 --><span class="pagenum" id="pg-71">[71]</span> me, et de profundis aquarum.
+Eripe me de luto, ut non infigar: \* libera me ab iis, qui oderunt <!-- pdf 0178 = p. 71 --><a id="pg-71"></a> me, et de profundis aquarum.
 
 Non me demergat tempestas aquæ, neque absorbeat me profundum: \* neque urgeat super me puteus os suum.
 
@@ -5361,7 +5361,7 @@ Adjutor meus, et liberator meus es tu: \* Domine, ne moreris.
 <span class="rubric">Antiph.</span> Esto mihi.
 
 <!-- pdf 0179 = p. 72 -->
-<span class="pagenum" id="pg-72">[72]</span>
+<a id="pg-72"></a>
 
 <a id="psalmus-70"></a>
 <p class="center"><span class="rubric">Psalmus 70.</span></p>
@@ -5432,7 +5432,7 @@ Judicabit pauperes populi, et salvos faciet filios pauperum: \* et humiliabit ca
 Et permanebit cum sole, et ante lunam, \* in generatione et generationem.
 
 <!-- pdf 0180 = p. 73 -->
-<span class="pagenum" id="pg-73">[73]</span>
+<a id="pg-73"></a>
 
 Descendet sicut pluvia in vellus: \* et sicut stillicidia stillantia super terram.
 
@@ -5508,7 +5508,7 @@ Donec intrem in sanctuarium Dei: \* et intelligam in novissimis eorum.
 Verumtamen propter dolos posuisti eis: \* dejecisti eos, dum allevarentur.
 
 <!-- pdf 0181 = p. 74 -->
-<span class="pagenum" id="pg-74">[74]</span>
+<a id="pg-74"></a>
 
 Quomodo facti sunt in desolationem, subito defecerunt: \* perierunt propter iniquitatem suam.
 
@@ -5578,7 +5578,7 @@ Respice in testamentum tuum: \* quia repleti sunt, qui obscurati sunt, terræ do
 Ne avertatur humilis factus confusus:
 
 <!-- pdf 0182 = p. 75 -->
-<span class="pagenum" id="pg-75">[75]</span>
+<a id="pg-75"></a>
 
 \* pauper et inops laudabunt nomen tuum.
 
@@ -5657,7 +5657,7 @@ Anticipaverunt vigilias oculi mei: \* turbatus sum, et non sum locutus.
 
 Cogitavi dies antiquos, \* et annos æternos in mente habui.
 
-Et meditatus sum nocte cum <!-- pdf 0183 = p. 76 --><span class="pagenum" id="pg-76">[76]</span> corde meo, \* et exercitabar et scopebam spiritum meum.
+Et meditatus sum nocte cum <!-- pdf 0183 = p. 76 --><a id="pg-76"></a> corde meo, \* et exercitabar et scopebam spiritum meum.
 
 Numquid in æternum projiciet Deus; \* aut non apponet ut complacitior sit adhuc?
 
@@ -5731,7 +5731,7 @@ Et eduxit aquam de petra: \* et deduxit tamquam flumina aquas.
 Et apposuerunt adhuc peccare ei: \* in iram excitaverunt excelsum in inaquoso.
 
 <!-- pdf 0184 = p. 77 -->
-<span class="pagenum" id="pg-77">[77]</span>
+<a id="pg-77"></a>
 
 Et tentaverunt Deum in cordibus suis: \* ut peterent escas animabus suis.
 
@@ -5802,7 +5802,7 @@ Et tradidit grandini jumenta eorum: \* et possessionem eorum igni.
 Misit in eos iram indignationis suæ: \* indignationem, et iram et tribulationem; immissiones per angelos malos.
 
 <!-- pdf 0185 = p. 78 -->
-<span class="pagenum" id="pg-78">[78]</span>
+<a id="pg-78"></a>
 
 Viam fecit semitæ iræ suæ, non pepercit a morte animabus eorum: \* et jumenta eorum in morte conclusit.
 
@@ -5869,7 +5869,7 @@ Facti sumus opprobrium vicinis nostris: \* subsannatio et illusio his, qui in ci
 
 Usquequo, Domine, irascéris in finem: \* accendetur velut ignis zelus tuus?
 
-Effunde iram tuam in gentes <!-- pdf 0186 = p. 79 --><span class="pagenum" id="pg-79">[79]</span> quæ te non noverunt: \* et in regna quæ nomen tuum non invocaverunt:
+Effunde iram tuam in gentes <!-- pdf 0186 = p. 79 --><a id="pg-79"></a> quæ te non noverunt: \* et in regna quæ nomen tuum non invocaverunt:
 
 Quia comederunt Jacob: \* et locum ejus desolaverunt.
 
@@ -5937,7 +5937,7 @@ Domine Deus virtutum, converte nos: \* et ostende faciem tuam, et salvi erimus.
 <span class="rubric">Per Annum,</span> ℣. Gaudebunt labia mea, cum cantavero tibi. ℟. Et anima mea, quam redemisti.
 
 <!-- pdf 0187 = p. 80 -->
-<span class="pagenum" id="pg-80">[80]</span>
+<a id="pg-80"></a>
 
 <span class="rubric">In Adventu,</span> ℣. Ex Sion species decoris ejus. ℟. Deus noster manifeste veniet.
 
@@ -6006,7 +6006,7 @@ Lætati sumus pro diebus, quibus nos humiliasti: \* annis, quibus vidimus mala.
 Respice in servos tuos, et in opera tua: \* et dirige filios eorum.
 
 <!-- pdf 0188 = p. 81 -->
-<span class="pagenum" id="pg-81">[81]</span>
+<a id="pg-81"></a>
 
 Et sit splendor Domini Dei nostri super nos, et opera manuum nostrarum dirige super nos: \* et opus manuum nostrarum dirige.
 
@@ -6072,7 +6072,7 @@ Filii autem Israel ambulaverunt per siccum \* in medio ejus.
 <span class="rubric">Ps.</span> [Laudate Dominum de cœlis. 18.](#psalmus-148)
 
 <!-- pdf 0189 = p. 82 -->
-<span class="pagenum" id="pg-82">[82]</span>
+<a id="pg-82"></a>
 
 <p class="center"><span class="rubric">Capitulum. Rom. 13. d.</span></p>
 
@@ -6176,7 +6176,7 @@ In tribulatione invocasti me, et liberavi te: \* exaudivi te in abscondito tempe
 Audi populus meus, et contestabor te: \* Israel, si audieris me, non erit in te deus recens, neque adorabis deum alienum.
 
 <!-- pdf 0190 = p. 83 -->
-<span class="pagenum" id="pg-83">[83]</span>
+<a id="pg-83"></a>
 
 Ego enim sum Dominus Deus tuus, qui eduxi te de terra Ægypti: \* dilata os tuum, et implebo illud.
 
@@ -6248,7 +6248,7 @@ Ita persequéris illos in tempestate tua: \* et in ira tua turbabis eos.
 
 Imple facies eorum ignominia: \* et quærent nomen tuum, Domine.
 
-Erubescant, et conturbentur in <!-- pdf 0191 = p. 84 --><span class="pagenum" id="pg-84">[84]</span> sæculum sæculi: \* et confundantur, et pereant.
+Erubescant, et conturbentur in <!-- pdf 0191 = p. 84 --><a id="pg-84"></a> sæculum sæculi: \* et confundantur, et pereant.
 
 Et cognoscant quia nomen tibi Dominus: \* tu solus Altissimus in omni terra.
 
@@ -6323,7 +6323,7 @@ Justitia ante eum ambulabit: \* et ponet in via gressus suos.
 
 Custodi animam meam, quoniam sanctus sum: \* salvum fac servum tuum, Deus meus, sperantem in te.
 
-Miserere mei, Domine, quoniam <!-- pdf 0192 = p. 85 --><span class="pagenum" id="pg-85">[85]</span> ad te clamavi tota die: \* lætifica animam servi tui, quoniam ad te, Domine, animam meam levavi.
+Miserere mei, Domine, quoniam <!-- pdf 0192 = p. 85 --><a id="pg-85"></a> ad te clamavi tota die: \* lætifica animam servi tui, quoniam ad te, Domine, animam meam levavi.
 
 Quoniam tu, Domine, suavis et mitis: \* et multæ misericordiæ omnibus invocantibus te.
 
@@ -6390,7 +6390,7 @@ Posuerunt me in lacu inferiori: \* in tenebrosis, et in umbra mortis.
 Super me confirmatus est furor tuus: \* et omnes fluctus tuos induxisti super me.
 
 <!-- pdf 0193 = p. 86 -->
-<span class="pagenum" id="pg-86">[86]</span>
+<a id="pg-86"></a>
 
 Longe fecisti notos meos a me: \* posuerunt me abominationem sibi.
 
@@ -6458,7 +6458,7 @@ Domine, in lumine vultus tui ambulabunt, et in nomine tuo exultabunt tota die: \
 Quoniam gloria virtutis eorum tu es: \* et in beneplacito tuo exaltabitur cornu nostrum.
 
 <!-- pdf 0194 = p. 87 -->
-<span class="pagenum" id="pg-87">[87]</span>
+<a id="pg-87"></a>
 
 Quia Domini est assumptio nostra, \* et sancti Israel regis nostri.
 
@@ -6524,7 +6524,7 @@ Ubi sunt misericordiæ tuæ antiquæ, Domine: \* sicut jurasti David in veritate
 
 Memor esto, Domine, opprobrii servorum tuorum \* (quod continui in sinu meo) multarum gentium.
 
-Quod exprobraverunt inimici tui, Domine, \* quod exprobraverunt <!-- pdf 0195 = p. 88 --><span class="pagenum" id="pg-88">[88]</span> commutationem Christi tui.
+Quod exprobraverunt inimici tui, Domine, \* quod exprobraverunt <!-- pdf 0195 = p. 88 --><a id="pg-88"></a> commutationem Christi tui.
 
 Benedictus Dominus in æternum: \* fiat, fiat.
 
@@ -6599,7 +6599,7 @@ Confessio, et pulchritudo in conspectu ejus: \* sanctimonia et magnificentia in 
 Afferte Domino, patriæ gentium, afferte Domino gloriam et honorem: \* afferte Domino gloriam nomini ejus.
 
 <!-- pdf 0196 = p. 89 -->
-<span class="pagenum" id="pg-89">[89]</span>
+<a id="pg-89"></a>
 
 Tollite hostias, et introite in atria ejus: \* adorate Dominum in atrio sancto ejus.
 
@@ -6669,7 +6669,7 @@ Lætamini justi in Domino: \* et confitemini memoriæ sanctificationis ejus.
 <span class="rubric">Pro Confessore non Pontifice,</span> ℣. Os justi meditabitur sapientiam.
 
 <!-- pdf 0197 = p. 90 -->
-<span class="pagenum" id="pg-90">[90]</span>
+<a id="pg-90"></a>
 
 ℟. Et lingua ejus loquetur judicium.
 
@@ -6751,7 +6751,7 @@ Qui ascendes super equos tuos: \* et quadrigæ tuæ salvatio.
 Suscitans suscitabis arcum tuum:
 
 <!-- pdf 0198 = p. 91 -->
-<span class="pagenum" id="pg-91">[91]</span>
+<a id="pg-91"></a>
 
 \* juramenta tribubus quæ locutus es.
 
@@ -6840,7 +6840,7 @@ Amen.
 <span class="rubric">Preces, quando dicuntur, habentur supra in [Feria ij. 51.](#preces-feriales-laudes)</span>
 
 <!-- pdf 0199 = p. 92 -->
-<span class="pagenum" id="pg-92">[92]</span>
+<a id="pg-92"></a>
 
 <a id="psalterium-sabbato-matutinum"></a>
 ## SABBATO AD MATUTINUM.
@@ -6929,7 +6929,7 @@ Exaltate Dominum Deum nostrum, et adorate in monte sancto ejus: \* quoniam sanct
 <span class="rubric">Antiph.</span> Quia mirabilia fecit Dominus.
 
 <!-- pdf 0200 = p. 93 -->
-<span class="pagenum" id="pg-93">[93]</span>
+<a id="pg-93"></a>
 
 <a id="rubrica-jubilate-sabbato"></a>
 <span class="rubric">Sequens Antiph., et Psalmus</span> Jubilate, <span class="rubric">hic prætermittitur, quando dicitur in Laudibus, ut in Sabbatis, in quibus fit Officium de S. Maria, et in Vigilia Nativ. Domini in Sabbato occurrente, et ejus loco dicitur Antiph. et Ps.</span> [Bonum est confiteri,](#psalmus-91) <span class="rubric">ut infra.</span>
@@ -7001,7 +7001,7 @@ Superbo oculo et insatiabili corde, \* cum hoc non edebam.
 
 Oculi mei ad fideles terræ, ut sedeant mecum: \* ambulans in via immaculata, hic mihi ministrabat.
 
-Non habitabit in medio domus <!-- pdf 0201 = p. 94 --><span class="pagenum" id="pg-94">[94]</span> mæ <!-- sic: for meæ --> qui facit superbiam: \* qui loquitur iniqua, non direxit in conspectu oculorum meorum.
+Non habitabit in medio domus <!-- pdf 0201 = p. 94 --><a id="pg-94"></a> mæ <!-- sic: for meæ --> qui facit superbiam: \* qui loquitur iniqua, non direxit in conspectu oculorum meorum.
 
 In matutino interficiebam omnes peccatores terræ: \* ut disperderem de civitate Domini omnes operantes iniquitatem.
 
@@ -7073,7 +7073,7 @@ Et sicut opertorium mutabis eos, et mutabuntur: \* tu autem idem ipse es, et ann
 Filii servorum tuorum habitabunt: \* et semen eorum in sæculum dirigetur.
 
 <!-- pdf 0202 = p. 95 -->
-<span class="pagenum" id="pg-95">[95]</span>
+<a id="pg-95"></a>
 
 <a id="psalmus-102"></a>
 <p class="center"><span class="rubric">Psalmus 102.</span></p>
@@ -7144,7 +7144,7 @@ Qui fundasti terram super stabilitatem suam: \* non inclinabitur in sæculum sæ
 Abyssus sicut vestimentum, amictus ejus: \* super montes stabunt aquæ.
 
 <!-- pdf 0203 = p. 96 -->
-<span class="pagenum" id="pg-96">[96]</span>
+<a id="pg-96"></a>
 
 Ab increpatione tua fugient: \* a voce tonitrui tui formidabunt.
 
@@ -7218,7 +7218,7 @@ Quærite Dominum, et confirmamini: \* quærite faciem ejus semper.
 Mementote mirabilium ejus, quæ fecit: \* prodigia ejus, et judicia oris ejus.
 
 <!-- pdf 0204 = p. 97 -->
-<span class="pagenum" id="pg-97">[97]</span>
+<a id="pg-97"></a>
 
 Semen Abraham, servi ejus. <!-- sic: for ": *" --> filii Jacob electi ejus.
 
@@ -7288,7 +7288,7 @@ Expandit nubem in protectionem eorum, \* et ignem ut luceret eis per noctem.
 
 Petierunt, et venit coturnix: \* et pane cœli saturavit eos.
 
-Dirupit petram, et fluxerunt aquæ: \* abierunt in sicco flumina; <!-- pdf 0205 = p. 98 --><span class="pagenum" id="pg-98">[98]</span> Quoniam memor fuit verbi sancti sui, \* quod habuit ad Abraham puerum suum.
+Dirupit petram, et fluxerunt aquæ: \* abierunt in sicco flumina; <!-- pdf 0205 = p. 98 --><a id="pg-98"></a> Quoniam memor fuit verbi sancti sui, \* quod habuit ad Abraham puerum suum.
 
 Et eduxit populum suum in exultatione, \* et electos suos in lætitia.
 
@@ -7357,7 +7357,7 @@ Et elevavit manum suam super eos: \* ut prosterneret eos in deserto:
 
 Et ut dejiceret semen eorum in nationibus: \* et dispergeret eos in regionibus.
 
-Et initiati sunt Beelphegor: \* et <!-- pdf 0206 = p. 99 --><span class="pagenum" id="pg-99">[99]</span> comederunt sacrificia mortuorum.
+Et initiati sunt Beelphegor: \* et <!-- pdf 0206 = p. 99 --><a id="pg-99"></a> comederunt sacrificia mortuorum.
 
 Et irritaverunt eum in adinventionibus suis; \* et multiplicata est in eis ruina.
 
@@ -7425,7 +7425,7 @@ Quia exacerbaverunt eloquia Dei; \* et consilium Altissimi irritaverunt.
 Et humiliatum est in laboribus cor eorum: \* infirmati sunt, nec fuit qui adjuvaret.
 
 <!-- pdf 0207 = p. 100 -->
-<span class="pagenum" id="pg-100">[100]</span>
+<a id="pg-100"></a>
 
 Et clamaverunt ad Dominum cum tribularentur: \* et de necessitatibus eorum liberavit eos.
 
@@ -7498,7 +7498,7 @@ Quis sapiens, et custodiet hæc: \* et intelliget misericordias Domini?
 
 <span class="lettrine">P</span>ARATUM cor meum, Deus, paratum cor meum: \* cantabo, et psallam in gloria mea.
 
-Exurge, gloria mea, exurge, <!-- pdf 0208 = p. 101 --><span class="pagenum" id="pg-101">[101]</span> psalterium, et cithara: \* exurgam diluculo.
+Exurge, gloria mea, exurge, <!-- pdf 0208 = p. 101 --><a id="pg-101"></a> psalterium, et cithara: \* exurgam diluculo.
 
 Confitebor tibi in populis, Domine: \* et psallam tibi in nationibus.
 
@@ -7566,7 +7566,7 @@ Fiat ei sicut vestimentum, quo operitur: \* et sicut zona, qua semper præcingit
 Hoc opus eorum, qui detrahunt mihi apud Dominum: \* et qui loquuntur mala adversus animam meam.
 
 <!-- pdf 0209 = p. 102 -->
-<span class="pagenum" id="pg-102">[102]</span>
+<a id="pg-102"></a>
 
 Et tu, Domine, Domine, fac mecum propter nomen tuum: \* quia suavis est misericordia tua.
 
@@ -7641,7 +7641,7 @@ Et exaltabitur sicut unicornis cornu meum: \* et senectus mea in misericordia ub
 Et despexit oculus meus inimicos meos: \* et in insurgentibus in me malignantibus audiet auris mea.
 
 <!-- pdf 0210 = p. 103 -->
-<span class="pagenum" id="pg-103">[103]</span>
+<a id="pg-103"></a>
 
 Justus ut palma florebit: \* sicut cedrus Libani multiplicabitur.
 
@@ -7714,7 +7714,7 @@ Novi recentesque venerunt, \* quos non coluerunt patres eorum.
 
 Deum, qui te genuit, dereliquisti, \* et oblitus es Domini creatoris tui.
 
-Vidit Dominus, et ad iracundiam <!-- pdf 0211 = p. 104 --><span class="pagenum" id="pg-104">[104]</span> concitatus est: \* quia provocaverunt eum filii sui, et filiæ.
+Vidit Dominus, et ad iracundiam <!-- pdf 0211 = p. 104 --><a id="pg-104"></a> concitatus est: \* quia provocaverunt eum filii sui, et filiæ.
 
 Et ait: Abscondam faciem meam ab eis, \* et considerabo novissima eorum.
 
@@ -7780,7 +7780,7 @@ Levabo ad cœlum manum meam, et dicam: \* Vivo ego in æternum.
 
 Si acuero ut fulgur gladium meum, \* et arripuerit judicium manus mea:
 
-Reddam ultionem hostibus meis, <!-- pdf 0212 = p. 105 --><span class="pagenum" id="pg-105">[105]</span> \* et his qui oderunt me, retribuam.
+Reddam ultionem hostibus meis, <!-- pdf 0212 = p. 105 --><a id="pg-105"></a> \* et his qui oderunt me, retribuam.
 
 Inebriabo sagittas meas sanguine, \* et gladius meus devorabit carnes.
 
@@ -7871,7 +7871,7 @@ Magna opera Domini: \* exquisita in omnes voluntates ejus.
 Confessio et magnificentia opus ejus: \* et justitia ejus manet in sæculum sæculi.
 
 <!-- pdf 0213 = p. 106 -->
-<span class="pagenum" id="pg-106">[106]</span>
+<a id="pg-106"></a>
 
 Memoriam fecit mirabilium suorum, misericors et miserator Dominus: \* escam dedit timentibus se.
 
@@ -7951,7 +7951,7 @@ Mare vidit et fugit: \* Jordanis conversus est retrorsum.
 Montes exultaverunt ut arietes: \* et colles sicut agni ovium.
 
 <!-- pdf 0214 = p. 107 -->
-<span class="pagenum" id="pg-107">[107]</span>
+<a id="pg-107"></a>
 
 Quid est tibi, mare, quod fugisti; \* et tu, Jordanis, quia conversus es retrorsum?
 
@@ -8042,7 +8042,7 @@ Amen.
 ℟. Sicut incensum in conspectu tuo.
 
 <!-- pdf 0215 = p. 108 -->
-<span class="pagenum" id="pg-108">[108]</span>
+<a id="pg-108"></a>
 
 <a id="rubrica-hymnus-lucis-creator"></a>
 <span class="rubric">Prædictus Hymnus cum suo ℣. dicitur a Dominica ii. post Epiph. usque ad Dom. 1. Quadrag., et a Dominica iii. post Pentec. usque ad Adventum. Capit. vero prædictum dicitur in eisdem Dominicis post Pentec. et Epiph. usque ad Septuag. tantum. Dicitur etiam in feriali Officio ab Octava Pentec. usque ad Adventum et ab Octava Epiph. usque ad Dom. i. Quadrag. Similiter et Versiculi. Antiphonæ autem cum Psalmis semper dicuntur ut supra, quando fit Officium de Dominica, exceptis Dominicis Adventus, quæ haben <!-- sic --> Antiphonas proprias.</span>
@@ -8118,7 +8118,7 @@ Calicem salutaris accipiam: \* et nomen Domini invocabo.
 Vota mea Domino reddam coram omni populo ejus: \* pretiosa in conspectu Domini mors sanctorum ejus.
 
 <!-- pdf 0216 = p. 109 -->
-<span class="pagenum" id="pg-109">[109]</span>
+<a id="pg-109"></a>
 
 O Domine, quia ego servus tuus: \* ego servus tuus, et filius ancillæ tuæ.
 
@@ -8211,7 +8211,7 @@ Hæc vana cuncta proterat:\
 Hanc falsa nulla comprimant <!-- sic: no stop -->
 
 Præsta, Pater piissime,\
-Patrique compar Unice, <!-- pdf 0217 = p. 110 --><span class="pagenum" id="pg-110">[110]</span> Cum Spiritu Paraclito,\
+Patrique compar Unice, <!-- pdf 0217 = p. 110 --><a id="pg-110"></a> Cum Spiritu Paraclito,\
 Regnans per omne sæculum.\
 Amen.
 
@@ -8289,7 +8289,7 @@ Cum irasceretur furor eorum in nos: \* forsitan aqua absorbuisset nos.
 
 Torrentem pertransivit anima nostra: \* forsitan pertransisset anima nostra aquam intolerabilem.
 
-Benedictus Dominus, \* qui non <!-- pdf 0218 = p. 111 --><span class="pagenum" id="pg-111">[111]</span> dedit nos in captionem dentibus eorum.
+Benedictus Dominus, \* qui non <!-- pdf 0218 = p. 111 --><a id="pg-111"></a> dedit nos in captionem dentibus eorum.
 
 Anima nostra sicut passer erepta est: \* de laqueo venantium:
 
@@ -8381,7 +8381,7 @@ Amen.
 <span class="rubric">Ad Magnificat Antiph.</span> Exultet spiritus meus in Deo salutari meo.
 
 <!-- pdf 0219 = p. 112 -->
-<span class="pagenum" id="pg-112">[112]</span>
+<a id="pg-112"></a>
 
 <span class="rubric">Preces, quando dicendæ sun<!-- sic -->, habentur supra in [Feria ij. 51.](#preces-feriales-laudes)</span>
 
@@ -8471,7 +8471,7 @@ A custodia matutina usque ad noctem: \* speret Israel in Domino.
 Quia apud Dominum misericordia: \* et copiosa apud eum redemptio.
 
 <!-- pdf 0220 = p. 113 -->
-<span class="pagenum" id="pg-113">[113]</span>
+<a id="pg-113"></a>
 
 Et ipse redimet Israel, \* ex omnibus iniquitatibus ejus.
 
@@ -8567,7 +8567,7 @@ Sacerdotes tui induantur justitiam, \* et sancti tui exultent.
 
 Propter David servum tuum, \* non avertas faciem Christi tui.
 
-Juravit Dominus David veritatem, et non frustrabitur eam: \* <!-- pdf 0221 = p. 114 --><span class="pagenum" id="pg-114">[114]</span> de fructu ventris tui ponam super sedem tuam.
+Juravit Dominus David veritatem, et non frustrabitur eam: \* <!-- pdf 0221 = p. 114 --><a id="pg-114"></a> de fructu ventris tui ponam super sedem tuam.
 
 Si custodierint filii tui testamentum meum, \* et testimonia mea hæc, quæ docebo eos.
 
@@ -8643,7 +8643,7 @@ Aures habent, et non audient: \* neque enim est spiritus in ore ipsorum.
 
 Similes illis fiant qui faciunt ea: \* et omnes, qui confidunt in eis.
 
-Domus Israel, benedicite Domino: <!-- pdf 0222 = p. 115 --><span class="pagenum" id="pg-115">[115]</span> \* domus Aaron, benedicite Domino.
+Domus Israel, benedicite Domino: <!-- pdf 0222 = p. 115 --><a id="pg-115"></a> \* domus Aaron, benedicite Domino.
 
 Domus Levi, benedicite Domino: \* qui timetis Dominum, benedicite Domino.
 
@@ -8715,7 +8715,7 @@ Confitemini Domino dominorum: \* quoniam in æternum misericordia ejus.
 <span class="rubric">Antiph.</span> Hymnum cantate.
 
 <!-- pdf 0223 = p. 116 -->
-<span class="pagenum" id="pg-116">[116]</span>
+<a id="pg-116"></a>
 
 <a id="psalmus-136"></a>
 <p class="center"><span class="rubric">Psalmus 136.</span></p>
@@ -8812,7 +8812,7 @@ Confiteantur tibi, Domine, omnes reges terræ: \* quia audierunt omnia verba ori
 Et cantent in viis Domini: \* quoniam magna est gloria Domini.
 
 <!-- pdf 0224 = p. 117 -->
-<span class="pagenum" id="pg-117">[117]</span>
+<a id="pg-117"></a>
 
 Quoniam excelsus Dominus, et humilia respicit: \* et alta a longe cognoscit.
 
@@ -8882,7 +8882,7 @@ Et vide, si via iniquitatis in me est: \* et deduc me in via æterna.
 
 <span class="lettrine">E</span>RIPE me, Domine, ab homine malo: \* a viro iniquo eripe me.
 
-Qui cogitaverunt iniquitates in <!-- pdf 0225 = p. 118 --><span class="pagenum" id="pg-118">[118]</span> corde: \* tota die constituebant prælia.
+Qui cogitaverunt iniquitates in <!-- pdf 0225 = p. 118 --><a id="pg-118"></a> corde: \* tota die constituebant prælia.
 
 Acuerunt linguas suas sicut serpentis: \* venenum aspidum sub labiis eorum.
 
@@ -8952,7 +8952,7 @@ In deficiendo ex me spiritum meum: \* et tu cognovisti semitas meas.
 
 In via hac, qua ambulabam, \* absconderunt laqueum mihi.
 
-Considerabam ad dexteram, et <!-- pdf 0226 = p. 119 --><span class="pagenum" id="pg-119">[119]</span> videbam: \* et non erat qui cognosceret me.
+Considerabam ad dexteram, et <!-- pdf 0226 = p. 119 --><a id="pg-119"></a> videbam: \* et non erat qui cognosceret me.
 
 Periit fuga a me, \* et non est qui requirat animam meam.
 
@@ -9039,7 +9039,7 @@ Quorum os locutum est vanitatem: \* et dextera eorum, dextera iniquitatis.
 
 Deus, canticum novum cantabo tibi: \* in psalterio decachordo psallam tibi.
 
-Qui das salutem regibus; \* qui <!-- pdf 0227 = p. 120 --><span class="pagenum" id="pg-120">[120]</span> redemisti David servum tuum de gladio maligno: eripe me.
+Qui das salutem regibus; \* qui <!-- pdf 0227 = p. 120 --><a id="pg-120"></a> redemisti David servum tuum de gladio maligno: eripe me.
 
 Et erue me de manu filiorum alienorum, quorum os locutum est vanitatem: \* et dextera eorum, dextera iniquitatis.
 
@@ -9111,7 +9111,7 @@ Laudationem Domini loquetur os meum: \* et benedicat omnis caro nomini sancto ej
 <span class="rubric">Antiph.</span> Laudabo.
 
 <!-- pdf 0228 = p. 121 -->
-<span class="pagenum" id="pg-121">[121]</span>
+<a id="pg-121"></a>
 
 <a id="psalmus-145"></a>
 <p class="center"><span class="rubric">Psalmus 145.</span></p>
@@ -9191,7 +9191,7 @@ Qui annuntiat verbum suum Jacob: \* justitias, et judicia sua Israel.
 Non fecit taliter omni nationi: \* et judicia sua non manifestavit eis.
 
 <!-- pdf 0229 = p. 122 -->
-<span class="pagenum" id="pg-122">[122]</span>
+<a id="pg-122"></a>
 
 <span class="rubric">Antiph.</span> Lauda, Jerusalem, Dominum.
 
@@ -9270,7 +9270,7 @@ Amen.
 
 <span class="rubric">Ad Vesperas et Laudes, Antiph.</span> Sancta Maria, succurre miseris, juva pusillanimes, refove flebiles, ora pro populo, interveni pro clero, intercede pro devoto fœmineo sexu: sentiant omnes tuum juvamen quicumque celebrant tuam sanctam commemorationem.
 
-℣. Ora pro nobis, sancta Dei <!-- pdf 0230 = p. 123 --><span class="pagenum" id="pg-123">[123]</span> Genitrix. ℟. Ut digni efficiamur promissionibus Christi.
+℣. Ora pro nobis, sancta Dei <!-- pdf 0230 = p. 123 --><a id="pg-123"></a> Genitrix. ℟. Ut digni efficiamur promissionibus Christi.
 
 <span class="rubric">Quando vero occurrit Officium per Annum S. Bonaventuræ, vel S. Antonii, aut S. Claræ, quia in Laudibus, vel in Vesperis dictus est ℣.</span> Ora pro nobis, <span class="rubric">ejus loco dicatur ℣.</span> Dignare me laudare te, Virgo sacrata. ℟. Da mihi virtutem contra hostes tuos.
 
@@ -9321,7 +9321,7 @@ Amen.
 
 ℣. Ora pro nobis, beate Pater noster Francisce. ℟. Ut digni efficiamur promissionibus Christi.
 
-<span class="rubric">Sed quando ℣.</span> Ora pro nobis, <span class="rubric">dictus fuerit, tunc dicitur ℣.</span> Signasti, Domine, servum tuum <!-- pdf 0231 = p. 124 --><span class="pagenum" id="pg-124">[124]</span> Franciscum. ℟. Signis redemptionis nostræ.
+<span class="rubric">Sed quando ℣.</span> Ora pro nobis, <span class="rubric">dictus fuerit, tunc dicitur ℣.</span> Signasti, Domine, servum tuum <!-- pdf 0231 = p. 124 --><a id="pg-124"></a> Franciscum. ℟. Signis redemptionis nostræ.
 
 <span class="rubric">Ad Laudes, Antiph.</span> Sancte Francisce propera, veni Pater, accelera ad populum, qui premitur, et teritur sub onere, palea, luto, latere, et sepulto Ægyptio sub sabulo, nos libera, carnis extincto vitio. <span class="rubric">℣. ut supra.</span>
 
@@ -9373,7 +9373,7 @@ Amen.
 
 <span class="lettrine">F</span>RATRES, sobrii estote, et vigilate: quia adversarius vester diabolus tamquam leo rugiens circuit, quærens quem devoret: cui resistite fortes in fide. Tu autem, Domine, miserere nobis. ℟. Deo gratias.
 
-℣. Adjutorium nostrum in nomine <!-- pdf 0232 = p. 125 --><span class="pagenum" id="pg-125">[125]</span> Domini. ℟. Qui fecit cœlum et terram. Pater noster, <span class="rubric">dicitur totum secreto.</span>
+℣. Adjutorium nostrum in nomine <!-- pdf 0232 = p. 125 --><a id="pg-125"></a> Domini. ℟. Qui fecit cœlum et terram. Pater noster, <span class="rubric">dicitur totum secreto.</span>
 
 <span class="rubric">Deinde Hebdomadarius facit Confessionem, et alia, ut habetur in [Psalterio ad Primam. 25](#confiteor) Et facta Absolutione, dicitur ℣.</span>
 
@@ -9442,7 +9442,7 @@ Verumtamen oculis tuis considerabis: \* et retributionem peccatorum videbis.
 
 Quoniam tu es, Domine, spes mea: \* altissimum posuisti refugium tuum.
 
-Non accedet ad te malum; \* <!-- pdf 0233 = p. 126 --><span class="pagenum" id="pg-126">[126]</span> et flagellum non appropinquabit tabernaculo tuo.
+Non accedet ad te malum; \* <!-- pdf 0233 = p. 126 --><a id="pg-126"></a> et flagellum non appropinquabit tabernaculo tuo.
 
 Quoniam Angelis suis mandavit de te: \* ut custodiant te in omnibus viis tuis.
 
@@ -9522,7 +9522,7 @@ Lumen ad revelationem gentium, \* et gloriam plebis tuæ Israel.
 
 Gloria Patri.
 
-<span class="rubric">Antiph.</span> Salva nos, Domine, vigilantes, custodi nos dormientes, <!-- pdf 0234 = p. 127 --><span class="pagenum" id="pg-127">[127]</span> ut vigilemus cum Christo et requiescamus in pace.
+<span class="rubric">Antiph.</span> Salva nos, Domine, vigilantes, custodi nos dormientes, <!-- pdf 0234 = p. 127 --><a id="pg-127"></a> ut vigilemus cum Christo et requiescamus in pace.
 
 <span class="rubric">Tempore Pasch. additur</span> Alleluja.
 
@@ -9560,7 +9560,7 @@ Sumens illud Ave, peccatorum miserere.
 
 <p class="center"><span class="rubric">Oremus. Oratio.</span></p>
 
-<span class="lettrine">D</span>EUS, qui salutis æternæ, beatæ Mariæ virginitate <!-- pdf 0235 = p. 128 --><span class="pagenum" id="pg-128">[128]</span> fœcunda, humano generi præmia præstitisti: tribue, quæsumus; ut ipsam pro nobis intercedere sentiamus, per quam meruimus auctorem vitæ suscipere Dominum nostrum Jesum Christum Filium tuum. ℟. Amen
+<span class="lettrine">D</span>EUS, qui salutis æternæ, beatæ Mariæ virginitate <!-- pdf 0235 = p. 128 --><a id="pg-128"></a> fœcunda, humano generi præmia præstitisti: tribue, quæsumus; ut ipsam pro nobis intercedere sentiamus, per quam meruimus auctorem vitæ suscipere Dominum nostrum Jesum Christum Filium tuum. ℟. Amen
 
 <a id="ave-regina-caelorum"></a>
 <span class="rubric">Post Purificationem, id est, a fine Completorii illius diei ij. Februarii inclusive, etiam quando transfertur Festum Purificationis beatæ Mariæ Virginis, vel habet Oct. usque ad Feriam quintam in Cœna Domini exclusive, Antiph.</span>
@@ -9613,7 +9613,7 @@ Ora pro nobis Deum, alleluia.
 <span class="rubric">Si post Completorium immediate</span>
 
 <!-- pdf 0236 = p. 129 -->
-<span class="pagenum" id="pg-129">[129]</span>
+<a id="pg-129"></a>
 
 <span class="rubric">sequatur Matutinum, tunc bis dicatur,</span> Pater noster, Ave, Maria, <span class="rubric">et</span> Credo, <span class="rubric">quia Completorium, quod est finis Officii, sic terminari debet, et ante Matutinum iterum repetitur pro principio Officii sequentis diei.</span>
 
@@ -9626,7 +9626,7 @@ Ora pro nobis Deum, alleluia.
 <hr>
 
 <!-- pdf 0237 = p. 130 (page number not printed) -->
-<span class="pagenum" id="pg-130">[130]</span>
+<a id="pg-130"></a>
 
 <a id="antiphonae-post-completorium"></a>
 ## ANTIPHONÆ ET ORATIONES DICENDÆ POST COMPLETORIUM.
@@ -9661,7 +9661,7 @@ Ora pro nobis Deum, alleluia.
 <a id="suffragia-pro-benefactoribus"></a>
 ### SUFFRAGIA
 
-<span class="rubric">Pro benefactoribus nostris dicenda post Completorium Feriæ ij., Feriæ iv., et Feriæ vj. quando Officium non est duplex. Ps.</span> [Deus misereatur nostri](#psalmus-66) <!-- pdf 0238 = p. 131 --><span class="pagenum" id="pg-131">[131]</span> et benedicat, [16.](#psalmus-66) <span class="rubric">et in fine dicitur</span> Gloria Patri.
+<span class="rubric">Pro benefactoribus nostris dicenda post Completorium Feriæ ij., Feriæ iv., et Feriæ vj. quando Officium non est duplex. Ps.</span> [Deus misereatur nostri](#psalmus-66) <!-- pdf 0238 = p. 131 --><a id="pg-131"></a> et benedicat, [16.](#psalmus-66) <span class="rubric">et in fine dicitur</span> Gloria Patri.
 
 <span class="rubric">Deinde dicitur Psalm.</span> [De profundis. 112.](#psalmus-129) <span class="rubric">cum</span> Requiem æternam. <span class="rubric">Postea dicitur</span> Pater noster, <span class="rubric">secreto</span> ℣. Et ne nos inducas in tentationem: ℟. Sed libera nos a malo. ℣. Oremus pro benefactoribus nostris. ℟. Retribuere dignare, Domine, omnibus nobis bona facientibus propter nomen tuum vitam æternam. Amen. ℣. Oremus pro fidelibus defunctis. ℟. Requiem æternam dona eis, Domine, et lux perpetua luceat eis. ℣. Requiescant in pace. ℟. Amen. ℣. Domine, exaudi orationem meam. ℟. Et clamor meus ad te veniat. ℣. Dominus vobiscum. ℟. Et cum spiritu tuo.
 

@@ -3,7 +3,7 @@
 <p class="nav">[← 04-commune-sanctorum.md](04-commune-sanctorum.md) | [Contents](README.md) | [06-indices.md →](06-indices.md)</p>
 
 <!-- pdf 1897 = p. cxxxvi (page number not printed) -->
-<span class="pagenum" id="pg-cxxxvi">[cxxxvi]</span>
+<a id="pg-cxxxvi"></a>
 
 <a id="officium-parvum-bmv"></a>
 # OFFICIUM PARVUM BEATÆ MARIÆ VIRGINIS.
@@ -44,7 +44,7 @@ Kyrie eleison. Christe, eleison. Kyrie, eleison. ℣. Dominus vobiscum. ℟. Et 
 
 <p class="center"><span class="rubric">Oratio.</span></p>
 
-<span class="lettrine">P</span>ROTEGE, Domine, populum tuum, et Apostolorum tuorum Petri et Pauli, et aliorum Apostolorum patrocinio confidentem, <!-- pdf 1898 = p. cxxxvii --><span class="pagenum" id="pg-cxxxvii">[cxxxvii]</span> perpetua defensione conserva.
+<span class="lettrine">P</span>ROTEGE, Domine, populum tuum, et Apostolorum tuorum Petri et Pauli, et aliorum Apostolorum patrocinio confidentem, <!-- pdf 1898 = p. cxxxvii --><a id="pg-cxxxvii"></a> perpetua defensione conserva.
 
 <span class="lettrine">O</span>MNES Sancti tui, quæsumus Domine, nos ubique adjuvent: ut, dum eorum merita recolimus, patrocinia sentiamus: et pacem tuam nostris concede temporibus, et ab Ecclesia tua cunctam repelle nequitiam: iter, actus, et voluntates nostras, et omnium famulorum tuorum, in salutis tuæ prosperitate dispone: benefactoribus nostris sempiterna bona retribue: et omnibus fidelibus defunctis requiem æternam concede. Per Dominum.
 
@@ -121,7 +121,7 @@ Kyrie, eleison. Christe, eleison. Kyrie, eleison. ℣. Dominus vobiscum. ℟. Et
 <span class="lettrine">P</span>RECIBUS et meritis beatæ Mariæ semper Virginis, et omnium Sanctorum, perducat nos Dominus ad regna cœlorum. ℟. Amen.
 
 <!-- pdf 1899 = p. cxxxviii -->
-<span class="pagenum" id="pg-cxxxviii">[cxxxviii]</span>
+<a id="pg-cxxxviii"></a>
 
 ℣. Jube domne, benedicere. <span class="rubric">Benedictio.</span> Nos cum prole pia benedicat Virgo Maria. \
 ℟. Amen.
@@ -170,7 +170,7 @@ Kyrie, eleison. Christe, eleison. Kyrie, eleison. ℣. Dominus vobiscum. ℟. Et
 
 <span class="lettrine">V</span>IDERUNT eam filiæ Sion, et beatissimam prædicaverunt et reginæ laudaverunt eam. ℟. Deo gratias.
 
-<span class="rubric">Hymnus.</span> [O gloriosa Virginum. <!-- pdf 1900 = p. cxxxix --><span class="pagenum" id="pg-cxxxix">[cxxxix]</span> cxxxiv.](04-commune-sanctorum.md#hymnus-o-gloriosa-virginum) ℣. Benedicta tu in mulieribus. ℟. Et benedictus fructus ventris tui.
+<span class="rubric">Hymnus.</span> [O gloriosa Virginum. <!-- pdf 1900 = p. cxxxix --><a id="pg-cxxxix"></a> cxxxiv.](04-commune-sanctorum.md#hymnus-o-gloriosa-virginum) ℣. Benedicta tu in mulieribus. ℟. Et benedictus fructus ventris tui.
 
 <a id="officium-parvum-bmv-ad-benedictus"></a>
 <p class="center"><span class="rubric">Ad Benedictus, Antiph.</span></p>
@@ -230,7 +230,7 @@ Kyrie, eleison. Christe, eleison. Kyrie, eleison. ℣. Dominus vobiscum. ℟. Et
 
 <p class="center"><span class="rubric">Oratio.</span></p>
 
-<span class="lettrine">D</span>EUS, qui salutis æternæ, beatæ Mariæ virginitate fœcunda, humano generi præmia præstitisti: tribue, quæsumus; ut ipsam pro nobis intercedere sentiamus, per quam meruimus auctorem vitæ suscipere, Dominum nostrum Jesum Christum <!-- pdf 1901 = p. cxl --><span class="pagenum" id="pg-cxl">[cxl]</span> Filium tuum. Qui tecum vivit et regnat.
+<span class="lettrine">D</span>EUS, qui salutis æternæ, beatæ Mariæ virginitate fœcunda, humano generi præmia præstitisti: tribue, quæsumus; ut ipsam pro nobis intercedere sentiamus, per quam meruimus auctorem vitæ suscipere, Dominum nostrum Jesum Christum <!-- pdf 1901 = p. cxl --><a id="pg-cxl"></a> Filium tuum. Qui tecum vivit et regnat.
 
 <a id="officium-parvum-bmv-sexta"></a>
 ### AD SEXTAM.
@@ -303,7 +303,7 @@ Kyrie, eleison. Christe, eleison. Kyrie, eleison. ℣. Dominus vobiscum. ℟. Et
 <span class="rubric">Hæc Oratio dicitur ad omnes Horas, sed cum conclusione in-
 
 <!-- pdf 1902 = p. cxli -->
-<span class="pagenum" id="pg-cxli">[cxli]</span>
+<a id="pg-cxli"></a>
 
 <span class="rubric">tegra, scilicet.</span> Per eumdem Dominum nostrum Jesum Christum Filium tuum. Qui tecum vivit.
 
@@ -346,7 +346,7 @@ Kyrie, eleison. Christe, eleison. Kyrie, eleison. ℣. Dominus vobiscum. ℟. Et
 
 <p class="center"><span class="rubric">Lectio iii.</span></p>
 
-<span class="lettrine">D</span>IXIT autem Maria ad Angelum: Quomodo fiet istud, quoniam virum non cognosco? <!-- pdf 1903 = p. cxlii (printed "clxii") --><span class="pagenum" id="pg-cxlii">[cxlii]</span><!-- sic: page number printed clxii --> Et respondens Angelus dixit ei: Spiritus sanctus superveniet in te et virtus Altissimi obumbrabit tibi. Ideoque et quod nascetur ex te Sanctum, vocabitur Filius Dei. Et ecce Elisabeth, cognata tua, et ipsa concepit filium in senectute sua: et hic mensis sextus est illi, quæ vocatur sterilis, quia non erit impossibile apud Deum omne verbum. Dixit autem Maria: Ecce ancilla Domini, fiat mihi secundum verbum tuum. Tu autem, Domine.
+<span class="lettrine">D</span>IXIT autem Maria ad Angelum: Quomodo fiet istud, quoniam virum non cognosco? <!-- pdf 1903 = p. cxlii (printed "clxii") --><a id="pg-cxlii"></a><!-- sic: page number printed clxii --> Et respondens Angelus dixit ei: Spiritus sanctus superveniet in te et virtus Altissimi obumbrabit tibi. Ideoque et quod nascetur ex te Sanctum, vocabitur Filius Dei. Et ecce Elisabeth, cognata tua, et ipsa concepit filium in senectute sua: et hic mensis sextus est illi, quæ vocatur sterilis, quia non erit impossibile apud Deum omne verbum. Dixit autem Maria: Ecce ancilla Domini, fiat mihi secundum verbum tuum. Tu autem, Domine.
 
 <a id="officium-parvum-bmv-adventu-r3"></a>℟. Suscipe verbum, virgo Maria, quod tibi a Domino per Angelum transmissum est: concipies, et paries Deum pariter et hominem, Ut benedicta dicaris inter omnes mulieres.<!-- asterisk not printed --> \
 ℣. Paries quidem filium, et virginitatis non patiéris detrimentum: efficiéris gravida, et eris Mater semper intacta. Ut. Gloria Patri. Ut.
@@ -402,7 +402,7 @@ Ave Maria.
 
 <span class="rubric">Capit.</span> [Egredietur, <span class="rubric">ut ad Laudes.</span>](#officium-parvum-bmv-adventu-capitulum-laudes)
 
-℣. Diffusa est gratia in labiis tuis. ℟. Propterea benedixit te <!-- pdf 1904 = p. cxliii (printed "clxiii") --><span class="pagenum" id="pg-cxliii">[cxliii]</span><!-- sic: page number printed clxiii --> Deus in æternum. Kyrie, eleison, <span class="rubric">etc. ut supra.</span>
+℣. Diffusa est gratia in labiis tuis. ℟. Propterea benedixit te <!-- pdf 1904 = p. cxliii (printed "clxiii") --><a id="pg-cxliii"></a><!-- sic: page number printed clxiii --> Deus in æternum. Kyrie, eleison, <span class="rubric">etc. ut supra.</span>
 
 <p class="center"><span class="rubric">Ad Sextam, Antiph.</span></p>
 
@@ -465,7 +465,7 @@ Mirabile mysterium declaratur hodie: innovantur naturæ, Deus homo factus est: i
 <span class="rubric">Et dicitur ad omnes Horas, et in eis additur:</span> Qui tecum vivit et regnat, <span class="rubric">etc.</span>
 
 <!-- pdf 1905 = p. cxliv (printed "clxiv") -->
-<span class="pagenum" id="pg-cxliv">[cxliv]</span><!-- sic: page number printed clxiv -->
+<a id="pg-cxliv"></a><!-- sic: page number printed clxiv -->
 
 <span class="rubric">Deinde pro Sanctis, et reliquum Officium in aliis Horis, ut supra ante Adventum.</span> [cxxxvi.](#officium-parvum-bmv-commemoratio-sanctorum)
 
@@ -481,7 +481,7 @@ Mirabile mysterium declaratur hodie: innovantur naturæ, Deus homo factus est: i
 <span class="rubric">Antiphonis autem, Versibus, et Responsoriis non additur in fine</span> Alleluja.
 
 <!-- pdf 1906 = p. cxlv (page number not printed) -->
-<span class="pagenum" id="pg-cxlv">[cxlv]</span>
+<a id="pg-cxlv"></a>
 
 <a id="officium-defunctorum"></a>
 # OFFICIUM DEFUNCTORUM
@@ -538,7 +538,7 @@ Sagittæ potentis acutæ, \* cum carbonibus desolatoriis.
 Heu mihi, quia incolatus meus prolongatus est: habitavi cum habitantibus Cedar: \* multum incola fuit anima mea.
 
 <!-- pdf 1907 = p. cxlvi -->
-<span class="pagenum" id="pg-cxlvi">[cxlvi]</span>
+<a id="pg-cxlvi"></a>
 
 Cum his, qui odérunt pacem, eram pacificus: \* cum loquebar illis, impugnabant me gratis.
 
@@ -614,7 +614,7 @@ Si ambulavero in medio tribulationis, vivificabis me: \* et super iram inimicoru
 Dominus retribuet pro me: \* Domine misericordia tua in sæculum: opera manuum tuarum ne despicias.
 
 <!-- pdf 1908 = p. cxlvii -->
-<span class="pagenum" id="pg-cxlvii">[cxlvii]</span>
+<a id="pg-cxlvii"></a>
 
 <span class="rubric">Antiph.</span> Opera manuum tuarum, Domine, ne despicias.
 
@@ -664,7 +664,7 @@ Regnabit Dominus in sæcula, Deus tuus Sion, \* in generationem et generationem.
 
 <span class="rubric">In die vero Commem. omnium fidelium Defunct. quando dicitur hæc ultima tantum Oratio, dicitur:</span> Qui vivis et regnas cum Deo Patre in unitate Spiritus sancti Deus, per omnia sæcula sæculorum. ℟. Amen.
 
-<span class="rubric">In fine vero primæ, et secundæ <!-- pdf 1909 = p. cxlviii --><span class="pagenum" id="pg-cxlviii">[cxlviii]</span> ex præcedentibus Orationibus dicitur:</span> Per Dominum nostrum, etc. <span class="rubric">Quæ quidem conclusiones longiores adhibentur semper, quando unica dicitur Oratio; nisi statim sequatur Missa de Requiem, vel Absolutio ad tumulum; tunc enim<!-- partly illegible in scan --> dicitur conclusio brevis.</span>
+<span class="rubric">In fine vero primæ, et secundæ <!-- pdf 1909 = p. cxlviii --><a id="pg-cxlviii"></a> ex præcedentibus Orationibus dicitur:</span> Per Dominum nostrum, etc. <span class="rubric">Quæ quidem conclusiones longiores adhibentur semper, quando unica dicitur Oratio; nisi statim sequatur Missa de Requiem, vel Absolutio ad tumulum; tunc enim<!-- partly illegible in scan --> dicitur conclusio brevis.</span>
 
 <a id="oratio-in-die-depositionis"></a>
 <p class="center"><span class="rubric">In die depositionis Defuncti,</span></p>
@@ -714,7 +714,7 @@ Regnabit Dominus in sæcula, Deus tuus Sion, \* in generationem et generationem.
 <span class="rubric">Cum Officium, ejusve pars pro uno dicitur, hi solum duo ℣℣. post Orationem cum suis ℟℟. dicuntur singulari numero: ut et statim ante Orationem.</span> ℟. Erue, Domine, animam ejus, <span class="rubric">et sequens</span> ℣. Requiescat in pace. <span class="rubric">Reliqua omnia in Vesperis, Matutino et Laudibus, dicuntur ut jacent, sive pro uno, sive pro pluribus recitentur. Hi autem duo ultimi ℣℣. post Orationem omittuntur, si statim sequatur Missa de</span> Requiem, <span class="rubric">vel Absolutio ad tumulum.</span>
 
 <!-- pdf 1910 = p. cxlix -->
-<span class="pagenum" id="pg-cxlix">[cxlix]</span>
+<a id="pg-cxlix"></a>
 
 <a id="officium-defunctorum-matutinum"></a>
 ## AD MATUTINUM
@@ -781,7 +781,7 @@ Miserere mei, Domine, quoniam infirmus sum: \* sana me, Domine, quoniam conturba
 Et anima mea turbata est valde: \* sed tu Domine, usquequo?
 
 <!-- pdf 1911 = p. cl -->
-<span class="pagenum" id="pg-cl">[cl]</span>
+<a id="pg-cl"></a>
 
 Convértere, Domine, et eripe animam meam: \* salvum me fac propter misericordiam tuam.
 
@@ -844,7 +844,7 @@ Confitebor Domino secundum justitiam ejus: \* et psallam nomini Domini altissimi
 
 ℣. A porta inferi. ℟. Erue, Domine, animas eorum. Pater noster, <span class="rubric">totum secreto.</span>
 
-<span class="rubric">Lectiones leguntur sine Absolutione, <!-- pdf 1912 = p. cli --><span class="pagenum" id="pg-cli">[cli]</span> Benedictionibus, et Titulo.</span>
+<span class="rubric">Lectiones leguntur sine Absolutione, <!-- pdf 1912 = p. cli --><a id="pg-cli"></a> Benedictionibus, et Titulo.</span>
 
 <a id="officium-defunctorum-lectio-i"></a>
 <p class="center"><span class="rubric">Lectio i.</span> <span class="rubric">Job. 7. 16.</span></p>
@@ -880,7 +880,7 @@ Confitebor Domino secundum justitiam ejus: \* et psallam nomini Domini altissimi
 <p class="center"><span class="rubric">Pro Feria tertia et sexta.</span></p>
 
 <!-- pdf 1913 = p. clii -->
-<span class="pagenum" id="pg-clii">[clii]</span>
+<a id="pg-clii"></a>
 
 <span class="rubric">Antiph.</span> In loco pascuæ ibi me collocavit.
 
@@ -957,7 +957,7 @@ Custodi animam meam, et erue me: \* non erubescam, quoniam speravi in te.
 Innocentes et recti adhæserunt mihi: \* quia sustinui te.
 
 <!-- pdf 1914 = p. cliii -->
-<span class="pagenum" id="pg-cliii">[cliii]</span>
+<a id="pg-cliii"></a>
 
 Libera Deus Israel, \* ex omnibus tribulationibus suis.
 
@@ -1021,7 +1021,7 @@ Expecta Dominum, viriliter age: \* et confortetur cor tuum, et sustine Dominum.
 ℣. De profundis clamavi ad te, Domine, Domine exaudi vocem meam. Nec.
 
 <!-- pdf 1915 = p. cliv -->
-<span class="pagenum" id="pg-cliv">[cliv]</span>
+<a id="pg-cliv"></a>
 
 <p class="center"><span class="rubric">Lectio v.</span> <span class="rubric">Job. 14. 1.</span></p>
 
@@ -1076,7 +1076,7 @@ Annuntiavi justitiam tuam in ecclesia magna, \* ecce labia mea non prohibebo: Do
 Justitiam tuam non abscondi in corde meo: \* veritatem tuam et salutare tuum dixi.
 
 <!-- pdf 1916 = p. clv -->
-<span class="pagenum" id="pg-clv">[clv]</span>
+<a id="pg-clv"></a>
 
 Non abscondi misericordiam tuam, et veritatem tuam, \* a concilio multo.
 
@@ -1140,7 +1140,7 @@ Benedictus Dominus Deus Israel a sæculo, et usque in sæculum: \* fiat, fiat.
 <span class="rubric">Antiph.</span> Sitivit anima mea ad Deum vivum: quando veniam, et apparebo ante faciem Domini?
 
 <!-- pdf 1917 = p. clvi -->
-<span class="pagenum" id="pg-clvi">[clvi]</span>
+<a id="pg-clvi"></a>
 
 <a id="defunctorum-psalmus-41"></a>
 <p class="center"><span class="rubric">Psalmus 41.</span></p>
@@ -1196,7 +1196,7 @@ Pater noster, <span class="rubric">totum secreto.</span>
 <span class="lettrine">P</span>ELLI meæ, consumptis carnibus adhæsit os meum, et derelicta sunt tantummodo labia circa dentes meos. Miserémini mei, miserémini mei, saltem vos amici mei, quia manus Domini tétigit me. Quare persequímini me sicut Deus, et carnibus meis saturamini? Quis mihi tribuat, ut scribantur sermones mei?
 
 <!-- pdf 1918 = p. clvii -->
-<span class="pagenum" id="pg-clvii">[clvii]</span>
+<a id="pg-clvii"></a>
 
 Quis mihi det, ut exarentur in libro stylo ferreo, et plumbi lamina, vel celte sculpantur in silice? Scio enim, quod Redemptor meus vivit, et in novissimo die de terra surrecturus sum: et rursum circúmdabor pelle mea, et in carne mea videbo Deum meum. Quem visurus sum ego ipse, et oculi mei conspecturi sunt, et non alius: reposita est hæc spes mea in sinu meo.
 
@@ -1240,7 +1240,7 @@ Ecce enim in iniquitatibus conceptus sum: \* et in peccatis concepit me mater me
 
 Ecce enim veritatem dilexisti: \* incerta et occulta sapientiæ tuæ manifestasti mihi.
 
-Asperges me hyssopo, et mundabor: <!-- pdf 1919 = p. clviii --><span class="pagenum" id="pg-clviii">[clviii]</span> \* lavabis me, et super nivem dealbabor.
+Asperges me hyssopo, et mundabor: <!-- pdf 1919 = p. clviii --><a id="pg-clviii"></a> \* lavabis me, et super nivem dealbabor.
 
 Auditui meo dabis gaudium et lætitiam: \* et exultabunt ossa humiliata.
 
@@ -1313,7 +1313,7 @@ Induti sunt arietes ovium, et valles abundabunt frumento: \* clamabunt, etenim h
 Sitivit in te anima mea, \* quam multipliciter tibi caro mea.
 
 <!-- pdf 1920 = p. clix -->
-<span class="pagenum" id="pg-clix">[clix]</span>
+<a id="pg-clix"></a>
 
 In terra deserta, et ínvia, et inaquosa: \* sic in sancto apparui tibi, ut viderem virtutem tuam et gloriam tuam.
 
@@ -1382,7 +1382,7 @@ Domine si sic vivitur, et in talibus vita spiritus mei, corripies me, et vivific
 Tu autem eruisti animam meam, ut non periret, \* projecisti post tergum tuum omnia peccata mea.
 
 <!-- pdf 1921 = p. clx -->
-<span class="pagenum" id="pg-clx">[clx]</span>
+<a id="pg-clx"></a>
 
 Quia non infernus confitebitur tibi, neque mors laudabit te: \* non expectabunt qui descendunt in lacum, veritatem tuam.
 
@@ -1462,7 +1462,7 @@ Laudate eum in sono tubæ: \* laudate eum in psalterio et cithara.
 Laudate eum in tympano et choro: \* laudate eum in chordis et organo.
 
 <!-- pdf 1922 = p. clxi -->
-<span class="pagenum" id="pg-clxi">[clxi]</span>
+<a id="pg-clxi"></a>
 
 Laudate eum in cymbalis benesonantibus: laudate eum in cymbalis jubilationis: \* omnis spiritus laudet Dominum.
 
@@ -1521,7 +1521,7 @@ Ego sum resurrectio et vita: qui credit in me, etiam si mortuus fuerit vivet: et
 
 <span class="rubric">Psalmi</span> [Ad Dominum cum tribularer. 109.](01-psalterium.md#psalmus-119) [Levavi oculos meos. 109.](01-psalterium.md#psalmus-120) [Lætatus sum in his. 110.](01-psalterium.md#psalmus-121) [Ad te levavi oculos.](01-psalterium.md#psalmus-122) [Nisi quia Dominus. 110.](01-psalterium.md#psalmus-123)
 
-<span class="rubric">Deinde dicitur flexis genibus</span> Pater noster, <span class="rubric">secreto.</span> ℣. Et ne <!-- pdf 1923 = p. clxii --><span class="pagenum" id="pg-clxii">[clxii]</span> nos inducas in tentationem. ℟. Sed libera nos a malo. ℣. A porta inferi. ℟. Erue, Domine, animas eorum. ℣. Requiescant in pace. ℟. Amen. ℣. Domine, exaudi orationem meam. ℟. Et clamor meus ad te veniat. ℣. Dominus vobiscum. ℟.<!-- sic: ℣. printed --> Et cum spiritu tuo.
+<span class="rubric">Deinde dicitur flexis genibus</span> Pater noster, <span class="rubric">secreto.</span> ℣. Et ne <!-- pdf 1923 = p. clxii --><a id="pg-clxii"></a> nos inducas in tentationem. ℟. Sed libera nos a malo. ℣. A porta inferi. ℟. Erue, Domine, animas eorum. ℣. Requiescant in pace. ℟. Amen. ℣. Domine, exaudi orationem meam. ℟. Et clamor meus ad te veniat. ℣. Dominus vobiscum. ℟.<!-- sic: ℣. printed --> Et cum spiritu tuo.
 
 Oremus. <span class="rubric">Oratio.</span>
 
@@ -1558,7 +1558,7 @@ Oremus. <span class="rubric">Oratio.</span>
 <span class="rubric">Antiph.</span> Ne reminiscaris.
 
 <!-- pdf 1924 = p. clxiii -->
-<span class="pagenum" id="pg-clxiii">[clxiii]</span>
+<a id="pg-clxiii"></a>
 
 <span class="rubric">Psalmi.</span> [Domine, ne in furore 5.](01-psalterium.md#psalmus-6) [Beati, quorum. 43.](01-psalterium.md#psalmus-31) [Domine, ne in furore tuo. 48.](01-psalterium.md#psalmus-37) [Miserere mei. 49.](01-psalterium.md#psalmus-50) [Domine exaudi orationem. 90.](01-psalterium.md#psalmus-101)<!-- sic: Ps. 101 is on p. 94 --> [De profundis. 112.](01-psalterium.md#psalmus-129) [Domine, exaudi. 94.](01-psalterium.md#psalmus-142)<!-- sic: Ps. 142 is on p. 90 -->
 
@@ -1636,7 +1636,7 @@ Sancta Lucia, ora. \
 Sancta Agnes, ora. \
 Sancta Cæcilia, ora. \
 Sancta Catharina, ora. \
-Sancta Anastasía, ora. <!-- pdf 1925 = p. clxiv --><span class="pagenum" id="pg-clxiv">[clxiv]</span> \
+Sancta Anastasía, ora. <!-- pdf 1925 = p. clxiv --><a id="pg-clxiv"></a> \
 Omnes sanctæ Virgines et Viduæ orate. \
 Omnes Sancti et Sanctæ Dei, Intercedite pro nobis. \
 Propitius esto, Parce nobis, Domine. \
@@ -1691,7 +1691,7 @@ Christe, audi nos. Christe, exaudi nos. Kyrie, eleison Christe, eleison, Kyrie, 
 <span class="lettrine">D</span>EUS, in adjutorium meum intende: \* Domine ad adjuvandum me festina.
 
 <!-- pdf 1926 = p. clxv -->
-<span class="pagenum" id="pg-clxv">[clxv]</span>
+<a id="pg-clxv"></a>
 
 Confundantur, et revereantur, \* qui quærunt animam meam.
 
@@ -1726,7 +1726,7 @@ Oremus. <span class="rubric">Oratio.</span>
 <span class="lettrine">U</span>RE igne sancti Spiritus renes nostros, et cor nostrum, Domine: ut tibi casto corpore serviamus, et mundo corde placeamus.
 
 <!-- pdf 1927 = p. clxvi -->
-<span class="pagenum" id="pg-clxvi">[clxvi]</span>
+<a id="pg-clxvi"></a>
 
 <span class="lettrine">F</span>IDELIUM Deus omnium Conditor et Redemptor, animabus famulorum famularumque tuarum remissionem cunctorum tribue peccatorum; ut indulgentiam, quam semper optaverunt, piis supplicationibus consequantur.
 
@@ -1784,7 +1784,7 @@ Ab omni malo, libera. \
 A potestate diaboli, libera. \
 Per nativitatem tuam, libera. \
 Per crucem et passionem tuam, libera. \
-Per mortem et sepulturam tuam, libera. <!-- pdf 1928 = p. clxvii --><span class="pagenum" id="pg-clxvii">[clxvii]</span> \
+Per mortem et sepulturam tuam, libera. <!-- pdf 1928 = p. clxvii --><a id="pg-clxvii"></a> \
 Per gloriosam resurrectionem tuam, libera. \
 Per admirabilem ascensionem tuam, libera. \
 Per gratiam Spiritus sancti Paracliti, libera. \
@@ -1807,7 +1807,7 @@ Kyrie, eleison.
 <span class="lettrine">D</span>EUS misericors, Deus clemens, Deus, qui secundum multitudinem miserationum tuarum peccata pœnitentium deles; et præteritorum criminum culpas venia remissionis evacuas: respice propitius super hunc famulum tuum N. et remissionem omnium peccatorum suorum tota cordis confessione poscentem deprecatus exaudi. Renova in eo, piissime Pater, quidquid terrena fragilitate corruptum, vel quidquid diabolica fraude violatum est, et unitati corporis Ecclesiæ membrum redemptionis annecte. Miserere, Domine, gemituum, miserere lacrymarum ejus: et non habentem fiduciam, nisi in tua misericordia, ad tuæ sacramentum reconciliationis admitte. Per Christum Dominum nostrum. \
 ℟. Amen.
 
-<span class="lettrine">C</span>OMMENDO te omnipotenti Deo, charissime frater, et ei, cujus es creatura, committo: ut cum humanitatis debitum, morte interveniente, persolveris, ad Auctorem tuum, qui te de limo terræ formaverat, revertaris. Egredienti itaque animæ tuæ de corpore splendidus Angelorum cœtus occurrat: judex Apostolorum tibi senatus adveniat: candidatorum tibi Martyrum triumphator exercitus obviet: liliata rutilantium te Confessorum turma circumdet: jubilantium te Virginum chorus excipiat, et beatæ quietis in sinu Patriarcharum te complexus astringat: mitis atque festivus Christi Jesu tibi aspectus appareat, qui te inter assistentes sibi jugiter interesse decernat. Ignores omne, quod horret in tenebris, quod stridet in flammis, quod cruciat in tormentis. Cedat tibi teterrimus Satanas cum satellitibus suis: in adventu tuo te comitantibus Angelis, contremiscat, atque in æternæ noctis <!-- pdf 1929 = p. clxviii --><span class="pagenum" id="pg-clxviii">[clxviii]</span> chaos immane diffugiat. Exurgat Deus, et dissipentur inimici ejus: et fugiant qui oderunt eum, a facie ejus. Sicut deficit fumus, deficiant: sicut fluit cera a facie ignis, sic pereant peccatores a facie Dei: et justi epulentur, et exultent in conspectu Dei. Confundantur igitur, et erubescant omnes tartareæ legiones, et ministri Satanæ iter tuum impedire non audeant. Liberet te a cruciatu Christus, qui pro te crucifixus est. Liberet te ab æterna morte Christus, qui pro te mori dignatus est. Constituat te Christus Filius Dei vivi intra paradisi sui semper amœna virentia, et inter oves suas te verus ille Pastor agnoscat. Ille ab omnibus peccatis tuis te absolvat: atque ad dexteram suam in electorum suorum te sorte constituat. Redemptorem tuum facie ad faciem videas, et præsens semper assistens, manifestissimam beatis oculis aspicias veritatem. Constitutus igitur inter agmina Beatorum, contemplationis divinis dulcedine potiaris in sæcula sæculorum. ℟. Amen.
+<span class="lettrine">C</span>OMMENDO te omnipotenti Deo, charissime frater, et ei, cujus es creatura, committo: ut cum humanitatis debitum, morte interveniente, persolveris, ad Auctorem tuum, qui te de limo terræ formaverat, revertaris. Egredienti itaque animæ tuæ de corpore splendidus Angelorum cœtus occurrat: judex Apostolorum tibi senatus adveniat: candidatorum tibi Martyrum triumphator exercitus obviet: liliata rutilantium te Confessorum turma circumdet: jubilantium te Virginum chorus excipiat, et beatæ quietis in sinu Patriarcharum te complexus astringat: mitis atque festivus Christi Jesu tibi aspectus appareat, qui te inter assistentes sibi jugiter interesse decernat. Ignores omne, quod horret in tenebris, quod stridet in flammis, quod cruciat in tormentis. Cedat tibi teterrimus Satanas cum satellitibus suis: in adventu tuo te comitantibus Angelis, contremiscat, atque in æternæ noctis <!-- pdf 1929 = p. clxviii --><a id="pg-clxviii"></a> chaos immane diffugiat. Exurgat Deus, et dissipentur inimici ejus: et fugiant qui oderunt eum, a facie ejus. Sicut deficit fumus, deficiant: sicut fluit cera a facie ignis, sic pereant peccatores a facie Dei: et justi epulentur, et exultent in conspectu Dei. Confundantur igitur, et erubescant omnes tartareæ legiones, et ministri Satanæ iter tuum impedire non audeant. Liberet te a cruciatu Christus, qui pro te crucifixus est. Liberet te ab æterna morte Christus, qui pro te mori dignatus est. Constituat te Christus Filius Dei vivi intra paradisi sui semper amœna virentia, et inter oves suas te verus ille Pastor agnoscat. Ille ab omnibus peccatis tuis te absolvat: atque ad dexteram suam in electorum suorum te sorte constituat. Redemptorem tuum facie ad faciem videas, et præsens semper assistens, manifestissimam beatis oculis aspicias veritatem. Constitutus igitur inter agmina Beatorum, contemplationis divinis dulcedine potiaris in sæcula sæculorum. ℟. Amen.
 
 <p class="center"><span class="rubric">Oratio.</span></p>
 
@@ -1845,7 +1845,7 @@ Et sicut beatissimam Theclam, virginem et martyrem tuam, de tribus atrocissimis 
 
 <p class="center"><span class="rubric">Oratio.</span></p>
 
-<span class="lettrine">C</span>OMMENDAMUS tibi, Domine, animam famuli tui N. precamurque te, Domine Jesu Christe Salvator mundi, ut propter quam ad terram misericorditer descendisti, Patriarcharum tuorum <!-- pdf 1930 = p. clxix --><span class="pagenum" id="pg-clxix">[clxix]</span> sinibus insinuare non renuas. Agnosce, Domine, creaturam tuam, non a diis alienis creatam, sed a te solo Deo vivo et vero: quia non est alius Deus præter te, et non est secundum opera tua. Lætifica, Domine, animam ejus in conspectu tuo, et ne memineris iniquitatum ejus antiquarum, et ebrietatum quas suscitavit furor, sive fervor mali desiderii. Licet enim peccaverit, tamen Patrem, et Filium, et Spiritum sanctum non negavit, sed credidit; et zelum Dei in se habuit, et Deum, qui fecit omnia, fideliter adoravit.
+<span class="lettrine">C</span>OMMENDAMUS tibi, Domine, animam famuli tui N. precamurque te, Domine Jesu Christe Salvator mundi, ut propter quam ad terram misericorditer descendisti, Patriarcharum tuorum <!-- pdf 1930 = p. clxix --><a id="pg-clxix"></a> sinibus insinuare non renuas. Agnosce, Domine, creaturam tuam, non a diis alienis creatam, sed a te solo Deo vivo et vero: quia non est alius Deus præter te, et non est secundum opera tua. Lætifica, Domine, animam ejus in conspectu tuo, et ne memineris iniquitatum ejus antiquarum, et ebrietatum quas suscitavit furor, sive fervor mali desiderii. Licet enim peccaverit, tamen Patrem, et Filium, et Spiritum sanctum non negavit, sed credidit; et zelum Dei in se habuit, et Deum, qui fecit omnia, fideliter adoravit.
 
 <p class="center"><span class="rubric">Oratio.</span></p>
 
@@ -1865,7 +1865,7 @@ Oremus. <span class="rubric">Oratio.</span>
 <a id="benedictio-mensae"></a>
 # BENEDICTIO MENSÆ.
 
-<span class="rubric">Ante prandium Sacerdos benedicturus mensam, incipit</span> Benedicite. <span class="rubric">et alii repetunt,</span> Benedicite. <span class="rubric">Deinde dicit</span> ℣. Oculi <!-- pdf 1931 = p. clxx --><span class="pagenum" id="pg-clxx">[clxx]</span> omnium, <span class="rubric">et alii prosequuntur.</span> In te sperant, Domine, et tu das escam illorum in tempore opportuno. Aperis tu manum tuam, et imples omne animal benedictione. Gloria Patri. Sicut erat. Kyrie, eleison. Christe, eleison. Kyrie, eleison. Pater noster, <span class="rubric">secreto.</span> ℣. Et ne nos inducas in tentationem. ℟. Sed libera nos a malo.
+<span class="rubric">Ante prandium Sacerdos benedicturus mensam, incipit</span> Benedicite. <span class="rubric">et alii repetunt,</span> Benedicite. <span class="rubric">Deinde dicit</span> ℣. Oculi <!-- pdf 1931 = p. clxx --><a id="pg-clxx"></a> omnium, <span class="rubric">et alii prosequuntur.</span> In te sperant, Domine, et tu das escam illorum in tempore opportuno. Aperis tu manum tuam, et imples omne animal benedictione. Gloria Patri. Sicut erat. Kyrie, eleison. Christe, eleison. Kyrie, eleison. Pater noster, <span class="rubric">secreto.</span> ℣. Et ne nos inducas in tentationem. ℟. Sed libera nos a malo.
 
 <span class="rubric">Postea Sacerdos dicit</span> Oremus.
 
@@ -1897,7 +1897,7 @@ Oremus. <span class="rubric">Oratio.</span>
 <span class="rubric">In fine cœnæ dicitur</span> ℣. Memoriam fecit mirabilium suorum misericors et miserator Dominus: escam dedit timentibus se. Gloria Patri. Sicut erat.
 
 <!-- pdf 1932 = p. clxxi -->
-<span class="pagenum" id="pg-clxxi">[clxxi]</span>
+<a id="pg-clxxi"></a>
 
 <p class="center"><span class="rubric">Sacerdos dicit:</span></p>
 
@@ -1943,7 +1943,7 @@ Oremus. <span class="rubric">Oratio.</span>
 
 <span class="rubric">In fine repetitur</span> ℣. Vespere autem, <span class="rubric">ut supra cum</span> Gloria Patri. Sicut erat. <span class="rubric">Psalmus</span> [Laudate Dominum, omnes gentes. 109.](01-psalterium.md#psalmus-116) <span class="rubric">cum</span> Gloria Patri. Kyrie, eleison. Christe, eleison. Kyrie, eleison, [<span class="rubric">et alia ut supra in prima Benedictione.</span>](#benedictio-mensae)
 
-<span class="rubric">In die Paschæ, et deinceps usque ad cœnam sequentis <!-- pdf 1933 = p. clxxii --><span class="pagenum" id="pg-clxxii">[clxxii]</span> Sabbati, ad benedicendam mensam, dicitur</span> ℣. Hæc dies, quam fecit Dominus, alleluja. ℟. Exultemus, et lætemur in ea, alleluja. Gloria Patri.
+<span class="rubric">In die Paschæ, et deinceps usque ad cœnam sequentis <!-- pdf 1933 = p. clxxii --><a id="pg-clxxii"></a> Sabbati, ad benedicendam mensam, dicitur</span> ℣. Hæc dies, quam fecit Dominus, alleluja. ℟. Exultemus, et lætemur in ea, alleluja. Gloria Patri.
 
 <span class="rubric">In fine repetitur.</span> Hæc dies, quam, <span class="rubric">cum</span> Gloria Patri. <span class="rubric">Psalmus</span> [Confitemini. 21.](01-psalterium.md#psalmus-117) <span class="rubric">vel</span> [Laudate Dominum, omnes gentes. 109.](01-psalterium.md#psalmus-116)
 
@@ -1972,7 +1972,7 @@ Oremus. <span class="rubric">Oratio.</span>
 
 <span class="lettrine">D</span>EUS, qui filios Israel per maris medium sicco vestigio ire fecisti, quique tribus Magis iter ad te stella duce pandisti: tribue nobis, quæsumus, iter prosperum, tempusque tranquillum; ut Angelo tuo sancto comite, ad eum, quo pergimus, locum, ac demum ad æternæ salutis portum pervenire feliciter valeamus.
 
-<span class="lettrine">D</span>EUS, qui Abraham puerum tuum de Ur Chaldæorum eductum, per omnes suæ peregrinationis <!-- pdf 1934 = p. clxxiii --><span class="pagenum" id="pg-clxxiii">[clxxiii]</span> vias illæsum custodisti: quæsumus, ut nos famulos tuos custodire digneris: esto nobis, Domine, in procinctu suffragium, in via solatium, in æstu umbraculum, in pluvia et frigore tegumentum, in lassitudine vehiculum, in adversitate præsidium, in lubrico baculus, in naufragio portus: ut te duce, quo tendimus, prospere perveniamus, et demum incolumes ad propria redeamus.
+<span class="lettrine">D</span>EUS, qui Abraham puerum tuum de Ur Chaldæorum eductum, per omnes suæ peregrinationis <!-- pdf 1934 = p. clxxiii --><a id="pg-clxxiii"></a> vias illæsum custodisti: quæsumus, ut nos famulos tuos custodire digneris: esto nobis, Domine, in procinctu suffragium, in via solatium, in æstu umbraculum, in pluvia et frigore tegumentum, in lassitudine vehiculum, in adversitate præsidium, in lubrico baculus, in naufragio portus: ut te duce, quo tendimus, prospere perveniamus, et demum incolumes ad propria redeamus.
 
 <span class="lettrine">A</span>DESTO, quæsumus Domine, supplicationibus nostris; et viam famulorum tuorum in salutis tuæ prosperitate dispone; ut inter omnes viæ et vitæ hujus varietates tuo semper protegamur auxilio.
 
@@ -2033,7 +2033,7 @@ Sancti Joannes, et Paule, orate. \
 Sancti Cosma, et Damiane, orate. \
 Sancti Gervasi, et Protasi, orate. \
 Sancte Berarde, ora. \
-Sancte Petre, ora. <!-- pdf 1935 = p. clxxiv --><span class="pagenum" id="pg-clxxiv">[clxxiv]</span> \
+Sancte Petre, ora. <!-- pdf 1935 = p. clxxiv --><a id="pg-clxxiv"></a> \
 Sancte Accursi, ora. \
 Sancte Adjute, ora. \
 Sancte Otho, ora. \
@@ -2116,7 +2116,7 @@ Propitius esto, Parce, nobis, Domine. \
 Propitius esto, Exaudi nos, Domine. \
 
 <!-- pdf 1936 = p. clxxv -->
-<span class="pagenum" id="pg-clxxv">[clxxv]</span>
+<a id="pg-clxxv"></a>
 
 <span class="rubric">Reliqua ut in</span> [<span class="rubric">Litaniis univers. Eccl. appositis in fine Psalmor. Pœnitentialium.</span> clxiii.](#litaniae-sanctorum)
 
@@ -2176,7 +2176,7 @@ Jesu, corona Sanctorum omnium, miserere nobis. \
 Propitius esto, parce nobis, Jesu. \
 Propitius esto, exaudi nos, Jesu. \
 Ab omni malo, libera nos Jesu. \
-Ab omni peccato, libera nos, Jesu. <!-- pdf 1937 = p. clxxvi --><span class="pagenum" id="pg-clxxvi">[clxxvi]</span> \
+Ab omni peccato, libera nos, Jesu. <!-- pdf 1937 = p. clxxvi --><a id="pg-clxxvi"></a> \
 Ab ira tua, libera nos, Jesu. \
 Ab insidiis diaboli, libera nos, Jesu. \
 A spiritu fornicationis, libera nos, Jesu. \
@@ -2209,7 +2209,7 @@ Jesu, exaudi nos.
 ℟. Amen.
 
 <!-- pdf 1938 = p. clxxvii -->
-<span class="pagenum" id="pg-clxxvii">[clxxvii]</span>
+<a id="pg-clxxvii"></a>
 
 <a id="in-transitu-s-patris-francisci"></a>
 # IN TRANSITU S. PATRIS NOSTRI FRANCISCI.
@@ -2252,7 +2252,7 @@ Gloria Patri. Sicut erat.
 <span class="rubric">Post hæc Superior, vel Sacerdos pluviali indutus, benedicit populo cum Reliquia sancti Patris nostri Francisci, et interim pulsantur organa et campanæ.</span>
 
 <!-- pdf 1939 = p. clxxviii -->
-<span class="pagenum" id="pg-clxxviii">[clxxviii]</span>
+<a id="pg-clxxviii"></a>
 
 <a id="antiphona-contra-luem"></a>
 # PIISSIMA ANTIPHONA ET ORATIO CONTRA LUEM CONTAGIOSAM
@@ -2300,7 +2300,7 @@ A cunctis pestem pellere.
 ℟. Amen.
 
 <!-- pdf 1940 = p. clxxix -->
-<span class="pagenum" id="pg-clxxix">[clxxix]</span>
+<a id="pg-clxxix"></a>
 
 <a id="formula-benedictionis-tertiariis"></a>
 # FORMULA
@@ -2347,7 +2347,7 @@ Confiteor etc. Misereatur etc. Indulgentiam etc.
 
 Dominus Noster Jesus Christus, qui Beato Petro Apostolo dedit potestatem ligandi atque solvendi, Ille vos absolvat ab omni vinculo delictorum, ut habeatis vitam æternam, et vivatis in sæcula sæculorum. Amen.
 
-Per sacratissimam Passionem et Mortem Domini Nostri Jesu Christi; precibus et meritis Beatissimæ semper Virginis Mariæ, Beatorum Apostolorum Petri et Pauli, Beati <!-- pdf 1941 = p. clxxx --><span class="pagenum" id="pg-clxxx">[clxxx]</span> Patris Nostri N. et omnium Sanctorum, auctoritate a Summis Pontificibus mihi concessa, plenariam Indulgentiam omnium peccatorum vestrorum vobis impertior. In nomine Patris, ✠ et Filii, et Spiritus Sancti. Amen.
+Per sacratissimam Passionem et Mortem Domini Nostri Jesu Christi; precibus et meritis Beatissimæ semper Virginis Mariæ, Beatorum Apostolorum Petri et Pauli, Beati <!-- pdf 1941 = p. clxxx --><a id="pg-clxxx"></a> Patris Nostri N. et omnium Sanctorum, auctoritate a Summis Pontificibus mihi concessa, plenariam Indulgentiam omnium peccatorum vestrorum vobis impertior. In nomine Patris, ✠ et Filii, et Spiritus Sancti. Amen.
 
 <span class="rubric">Si hæc Indulgentia immediate post Sacramentalem absolutionem impertiatur, reliquis omissis, Sacerdos absolute incipiat a verbis:</span> Dominus Noster Jesus Christus etc., <span class="rubric">et ita prosequatur usque ad finem, plurali tantum numero in singularem immutato.</span>
 
