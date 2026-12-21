@@ -16,8 +16,11 @@ Structure (from running heads; book page = G-107 at start of main body — G108 
 - Supplements: G1954-55 B. Ægidii M. a S. Josepho (i-ii); G1956-59 B. Joannis Forest (1-4); G1960-66 Dom. i Oct. SS. Rosarii (ii-vii).
 
 Markup:
-- Page marker line: `<span class="pagenum" id="pg-ID">[ID]</span>` where ID: front matter `f-VI`; main body `123`; commune appendix `c-xii`; supplements `s1-i`, `s2-1`, `s3-ii`.
-  A word broken across pages is completed before the marker.
+- Page marker line: `<span class="pagenum" id="pg-ID">[ID]</span>` where ID is the printed page as printed:
+  front matter `f-XXXVI` (upper-case roman; unnumbered leaves get names such as `f-half-title`, `f-flyleaf`);
+  main body `123`; Commune and appendix `xii` (lower-case roman, no prefix);
+  supplements `suppl-i`, `suppl-ii` (B. Ægidius), `suppl-b-1`..`suppl-b-4` (B. Joannes Forest), `suppl-c-i`..`suppl-c-vii` (SS. Rosarium).
+  A word broken across pages is completed before the marker (tools/assemble.py also does this when joining pages).
 - Rubric: `<span class="rubric">...</span>` (inline even for whole paragraphs).
 - Lettrine (large/decorated initial): `<span class="lettrine">A</span>nnus`.
 - Headings: markdown #, with explicit anchors `<a id="..."></a>` on the line before when a target.
@@ -25,7 +28,7 @@ Markup:
 - Verse lines (hymns): end lines with backslash hard break; stanzas separated by blank line.
 - Italic print -> *...*. Keep æ œ, accents, spelling as printed. Ignore colour, running heads.
 - Cross-refs: `[orig text](#target-id)`; record unresolved/forward ones in work/refs.tsv (G, page, target-desc, id). Resolve later; ids must point to referenced text itself.
-- Images: record in work/images.tsv (G, description, filename); extract at 600dpi later.
+- Images: record in work/images.tsv. Extract the embedded image at its native resolution (pdfimages); never upsample.
 - Printer errors: transcribe as printed.
 - Whole rubric sections (Rubricæ generales / peculiares etc.): wrap in `<div class="rubric">` (blank line after) ... `</div>` across pages.
 - Forward-ref ids: `p<page>-<slug>` (target page in id). Before writing page N, grep `#p<N>-` across pages and place `<a id>` anchors at the referred item.
@@ -37,3 +40,9 @@ Markup:
 - Rubricæ peculiares paragraphs are numbered continuously; each gets `<a id="rp-N"></a>`; "num. N" links to #rp-N.
 - Section headings "Ad Tit. X. ... Num. n." are `####` with id `rp-ad-tit-<roman>[-num-n]` and link to the rg paragraph.
 - Page order: some leaves are scanned out of printed order (see page-order.txt). Assemble by printed page number, not pdf number.
+
+Assembly (tools/assemble.py): pages in printed order -> text/NN-*.md; paragraphs and verses broken by a page
+are rejoined with the page marker inline; links to ids in another section file become `file.md#id`.
+Checks: `python3 tools/linkcheck.py work/pages` must report 0 missing, 0 dups.
+Unresolvable references (texts not printed in this volume) are left as plain text, or linked to the nearest
+real related text, with an HTML comment saying so. Editorial additions are in `<span class="editorial">[ed.: ...]</span>`.

@@ -1,0 +1,10 @@
+/* Optional stylesheet for rendering text/*.md as HTML (e.g. pandoc -c breviarium.css). */
+.rubric    { color: #b00000; font-style: italic; }
+.lettrine  { font-size: 1.8em; font-weight: bold; line-height: 1; }
+.pagenum   { color: #888; font-size: .75em; font-family: sans-serif; }
+.center    { text-align: center; }
+.right     { text-align: right; }
+.editorial { color: #666; font-size: .85em; font-family: sans-serif; }
+.manuscript{ font-family: cursive; border-left: 3px solid #ccc; padding-left: 1em; }
+.nav       { font-family: sans-serif; font-size: .85em; }
+div.rubric { color: #b00000; }
