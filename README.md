@@ -17,15 +17,17 @@ This is a transcription of the *Breviarium Romano-Seraphicum* (Rome, 1883) from 
 
 ## Markup
 
-The text is CommonMark/GFM with a small set of inline HTML. All of it is semantic and can be styled with [text/breviarium.css](text/breviarium.css).
+The text in `text/` is [Pandoc Markdown](https://pandoc.org/MANUAL.html#pandocs-markdown), with no HTML except comments. Rubrics, lettrines and centred lines use Pandoc's bracketed spans and fenced divs, and anchors use its attribute syntax. Render with Pandoc to see everything properly, e.g. `pandoc -s -c breviarium.css 02-proprium-de-tempore.md -o out.html`; the stylesheet is [text/breviarium.css](text/breviarium.css). GitHub's viewer does not understand this syntax and shows the `{.rubric}` and `{#id}` markers literally.
 
-- **Rubrics** are marked as `<span class="rubric">…</span>`, including when a rubric is a whole paragraph. A centred rubric line is `<p class="center"><span class="rubric">…</span></p>`. Colour is not recorded. GitHub's own viewer drops the class, so rubrics show there as plain text. Render with the stylesheet (e.g. `pandoc -c breviarium.css`) to see them distinguished.
-- **Lettrines** (large or decorated initials) are marked as `<span class="lettrine">D</span>EUS, qui…`. There are 6,215 of them.
+- **Rubrics** are `[…]{.rubric}`, including when a rubric is a whole paragraph. A rubric that runs over a page break is a single span. Colour is not recorded.
+- **Lettrines** (large or decorated initials) are `[D]{.lettrine}EUS, qui…`. There are 6,221 of them.
+- **Centred lines** (titles, centred rubric headings) are fenced divs, `::: center` … `:::`; right-aligned lines are `::: right`. Line breaks within them are a backslash at the end of the line.
+- **Anchors** (link targets) are empty spans, `[]{#id}`, at the start of the item they mark. A heading carries its id as `{#id}` at the end.
 - **Page numbers** of the printed book are not shown in `text/`: the text runs on continuously.
-  - Every page start has an invisible anchor, `<a id="pg-123"></a>`, so a printed page can be found by searching or linking. Ids: `pg-f-XXXVI` in the front matter, `pg-123` in the main body, `pg-xii` in the Commune and appendix, and `pg-suppl-…` in the supplements.
+  - Every page start has an invisible anchor, `[]{#pg-123}`, so a printed page can be found by searching or linking. Ids: `pg-f-XXXVI` in the front matter, `pg-123` in the main body, `pg-xii` in the Commune and appendix, and `pg-suppl-…` in the supplements.
   - A paragraph, verse or hyphenated word that runs over a page is rejoined, with the anchor at the break.
   - Each break also carries an HTML comment giving the PDF page (`<!-- pdf 1307 = p. 1202 -->`).
-  - The page files in `work/pages/` keep visible markers (`<span class="pagenum" id="pg-123">[123]</span>`) for proofreading against the scan.
+  - The page files in `work/pages/` are working files in an HTML-span notation, with visible page markers for proofreading against the scan. `tools/assemble.py` converts them to Pandoc Markdown (via `tools/to_pandoc.py`).
 - **Psalms, canticles and hymns**: each verse line ends with a hard break (` \`) and stanzas are separated by blank lines. The asterisk at the mediant is `\*` and the flex is `†`.
 - **Versicles and responses** are written ℣. and ℟. A responsory is `℟. … \* …` followed by `℣. …`.
 - **Italic** print is `*…*`. Spelling, accents and æ/œ are kept exactly as printed.
@@ -37,7 +39,7 @@ Every printed cross-reference is a link to the text it actually refers to, not j
 - This covers bare page numbers such as `Te Deum laudamus. 15.`, forms such as `ut supra`, `ut in Psalterio`, `vide …`, `num. 7`, and references to rubrics by title and paragraph.
 - When a reference names a page, the link goes to the item on that page (the hymn, responsory, oration, lesson, rubric paragraph, etc.).
 - A reference that crosses section files points to `file.md#id`.
-- All 8,548 links resolve, and no id is used twice (checked by `tools/linkcheck.py` on the page files, and again on the assembled files).
+- All 8,757 links resolve, and no id is used twice (checked by `tools/linkcheck.py` on the page files, and again on the assembled files).
 
 A few references point to texts that are not printed in this volume. Each case is noted in an HTML comment:
 - **Octave of S. Elisabeth.** The calendar says its office is "in fine Proprii Sanctorum", but it is not printed there. The links go to the only related rubric, on p. 1643.
