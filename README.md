@@ -51,7 +51,7 @@ The rest of the book was checked automatically for other non-text graphics, and 
 
 ## Defects of the source scan and of this copy
 
-- **Missing leaf.** One leaf, pp. 420–421 (*De Pretiosissimo Sanguine*, I. Nocturn), is missing from the scan. Its place is marked in the text. See `work/gaps.txt`.
+- **Missing leaf.** One leaf, pp. 420–421 (*De Pretiosissimo Sanguine*, Feria vi. post Dom. iv. Quadragesimæ: the end of the first Nocturn and the start of the second), is missing from the scan. Its text is **supplied editorially**, between `BEGIN SUPPLIED TEXT` and `END SUPPLIED TEXT` comments in `work/pages/0526.md`. The supplied text follows the July office of the Precious Blood in this same book (pp. 1278–1279), which agrees with every surviving part of the Lenten office. The psalms are taken from the Psalterium of this book. The same Matins, with the psalms in full, is printed in the *Breviarium Romanum, Pars æstiva* (1898) and in a Franciscan *Officia* of 1851. Where p. 420 ends and p. 421 begins is not known. See `work/gaps.txt`.
 - **Pages out of order.** The scan has pp. 151–152 after pp. 153–154. The assembled text follows the printed order. See `work/page-order.txt`.
 - **Manuscript note.** One marginal manuscript correction, on p. 1580, is recorded in a comment.
 

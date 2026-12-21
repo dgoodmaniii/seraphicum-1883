@@ -1,3 +1,4 @@
 Source-scan defects
 - brev_01.pdf: pp. 420-421 (one leaf, De Pretiosissimo Sanguine, I Noct.) wanting; pdf 526 = p. 419, pdf 527 = p. 422.
   From pdf 527 onward: book page = pdf - 105.
+  Text of pp. 420-421 supplied editorially in 0526.md (BEGIN/END SUPPLIED TEXT comments) from the July office (pp. 1278-1279) and the Psalterium; checked against Breviarium Romanum, Pars aestiva (1898, archive.org breviariumro031898cath) and Officia ... prov. S. Paschalis (1851, archive.org bub_gb_Z0wKUFKCeGMC), which have the same Matins for the July feast. No other copy of the Lenten-Friday office was found.

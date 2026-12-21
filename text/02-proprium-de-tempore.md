@@ -13431,10 +13431,99 @@ Non timebo millia populi circumdantis me: \* exurge, Domine, salvum me fac, Deus
 
 Quoniam tu percussisti omnes adversantes mihi sine causa: \* dentes peccatorum contrivisti.
 
-<!-- GAP: pp. 420-421 (one leaf) are missing from the source scan; brev_01.pdf passes directly from p. 419 (pdf 526) to p. 422 (pdf 527). -->
+<!-- GAP: pp. 420-421 (one leaf) are missing from the source scan; brev_01.pdf passes directly from p. 419 (pdf 526) to p. 422 (pdf 527). Their text is supplied below, marked by BEGIN/END SUPPLIED TEXT comments. -->
 <span class="pagenum" id="pg-420">[420]</span> <span class="pagenum" id="pg-421">[421]</span>
 
-<p class="note">[Pages 420–421 are wanting in the source scan. The text from the end of Psalm 3 to the middle of Psalm 29 is therefore not transcribed here.]</p>
+<!-- BEGIN SUPPLIED TEXT (pp. 420-421). This leaf is wanting in the source scan. The text below is NOT read from this copy: it is supplied editorially, in the order of the July office of the Precious Blood in this same book (pp. 1278-1279), which agrees with every surviving part of this Lenten office; the same Matins, with the psalms in full, is printed in the Breviarium Romanum, Pars aestiva (Ratisbon etc., 1898, archive.org breviariumro031898cath) and in the Officia pro fratribus minoribus ... provinciae S. Paschalis (1851, archive.org bub_gb_Z0wKUFKCeGMC). Wording: end of Ps. 3 and Pss. 15, 22, 29 from the Psalterium of this book (pp. 5, 10, 28-29, 42); antiphon Factus in agonia repeated as on p. 419; antiphons Judas, Pilatus, Videns autem, the versicle, Lectiones i-iii and Responsoria i-iii from pp. 1278-1279. Where p. 420 ends and p. 421 begins, and the exact typography (lettrines, capitals, punctuation), are not known. -->
+
+Domini est salus, \* et super populum tuum benedictio tua.
+
+<span class="rubric">Antiph.</span> Factus in agonia; prolixius orabat, et factus est sudor ejus sicut guttæ sanguinis decurrentis in terram.
+
+<span class="rubric">Antiph.</span> Judas, qui eum tradidit, pœnitentia ductus, retulit triginta argenteos, dicens: Peccavi, tradens Sanguinem justum.
+
+<p class="center"><span class="rubric">Psalmus 15.</span></p>
+
+<span class="lettrine">C</span>ONSERVA me, Domine, quoniam speravi in te, \* Dixi Domino: Deus meus es tu, quoniam bonorum meorum non eges.
+
+Sanctis, qui sunt in terra ejus, \* mirificavit omnes voluntates meas in eis.
+
+Multiplicatæ sunt infirmitates eorum: \* postea acceleraverunt.
+
+Non congregabo conventicula eorum de sanguinibus: \* nec memor ero nominum eorum per labia mea.
+
+Dominus pars hæreditatis meæ, et calicis mei: \* tu es, qui restitues hæreditatem meam mihi.
+
+Funes ceciderunt mihi in præclaris: \* etenim hæreditas mea præclara est mihi.
+
+Benedicam Dominum, qui tribuit mihi intellectum: \* insuper et usque ad noctem increpuerunt me renes mei.
+
+Providebam Dominum in conspectu meo semper: \* quoniam a dextris est mihi, ne commovear.
+
+Propter hoc lætatum est cor meum, et exultavit lingua mea; \* insuper et caro mea requiescet in spe.
+
+Quoniam non derelinques animam meam in inferno: \* nec dabis Sanctum tuum videre corruptionem.
+
+Notas mihi fecisti vias vitæ, adimplebis me lætitia cum vultu tuo: \* delectationes in dextera tua usque in finem.
+
+<span class="rubric">Antiph.</span> Judas, qui eum tradidit, pœnitentia ductus, retulit triginta argenteos, dicens: Peccavi, tradens Sanguinem justum.
+
+℣. Redemisti nos, Domine. \
+℟. In Sanguine tuo.
+
+<p class="center">De Epistola beati Pauli Apostoli ad Hebræos.</p>
+
+<p class="center"><span class="rubric">Lectio i. Cap. 9.</span></p>
+
+<span class="lettrine">C</span>HRISTUS assistens Pontifex futurorum bonorum, per amplius et perfectius tabernaculum non manufactum, id est, non hujus creationis, neque per sanguinem hircorum aut vitulorum, sed per proprium Sanguinem introivit semel in Sancta, æterna redemptione inventa. Si enim sanguis hircorum et taurorum, et cinis vitulæ aspersus inquinatos sanctificat ad emundationem carnis: quanto magis Sanguis Christi, qui per Spiritum sanctum semetipsum obtulit immaculatum Deo, emundabit conscientiam nostram ab operibus mortuis, ad serviendum Deo viventi? Et ideo novi testamenti mediator est, ut, morte intercedente, in redemptionem earum prævaricationum, quæ erant sub priori testamento repromissionem accipiant, qui vocati sunt æternæ hæreditatis.
+
+<a id="de-pretiosissimo-sanguine-r1"></a>℟. Jesus, ut sanctificaret per suum Sanguinem populum, extra portam passus est. \* Exeamus igitur ad eum extra castra, improperium ejus portantes. ℣. Nondum enim usque ad sanguinem restitistis adversus peccatum repugnantes. Exeamus.
+
+<p class="center"><span class="rubric">Lectio ii.</span></p>
+
+<span class="lettrine">U</span>BI enim testamentum est, mors necesse est intercedat testatoris. Testamentum enim in mortuis confirmatum est: alioquin nondum valet, dum vivit qui testatus est. Unde nec primum quidem sine sanguine dedicatum est. Lecto enim omni mandato legis a Moyse universo populo; accipiens sanguinem vitulorum et hircorum cum aqua, et lana coccinea, et hyssopo, ipsum quoque librum, et omnem populum aspersit, dicens: Hic sanguis testamenti, quod mandavit ad vos Deus. Etiam tabernaculum et omnia vasa ministerii sanguine similiter aspersit. Et omnia pene in sanguine secundum legem mundantur, et sine sanguinis effusione non fit remissio.
+
+<a id="de-pretiosissimo-sanguine-r2"></a>℟. Moyses sumptum sanguinem respersit in populum: \* Et ait: Hic est sanguis fœderis, quod pepigit Dominus vobiscum. ℣. Fide celebravit Pascha et sanguinis effusionem, ne qui vastabat primitiva tangeret eos. Et.
+
+<p class="center"><span class="rubric">Lectio iii. Cap. 10.</span></p>
+
+<span class="lettrine">H</span>ABENTES itaque, fratres, fiduciam in introitu sanctorum in Sanguine Christi, quam initiavit nobis viam novam, et viventem per velamen, id est, carnem suam et Sacerdotem magnum super domum Dei, accedamus cum vero corde in plenitudine fidei, aspersi corda a conscientia mala, et abluti corpus aqua munda, teneamus spei nostræ confessionem indeclinabilem (fidelis enim est, qui repromisit): et consideremus invicem in provocationem charitatis et bonorum operum.
+
+<a id="de-pretiosissimo-sanguine-r3"></a>℟. Vos, qui aliquando eratis longe, facti estis prope in Sanguine Christi: \* Ipse enim est pax nostra, qui fecit utraque unum. ℣. Complacuit per eum reconciliare omnia in ipsum, pacificans per Sanguinem crucis ejus, sive quæ in terris, sive quæ in cœlis sunt. Ipse. Gloria Patri. Ipse.
+
+<p class="center"><span class="rubric">In secundo Nocturno.</span></p>
+
+<span class="rubric">Antiph.</span> Pilatus volens populo satisfacere, tradidit illis Jesum flagellis cæsum.
+
+<p class="center"><span class="rubric">Psalmus 22.</span></p>
+
+<span class="lettrine">D</span>OMINUS regit me, et nihil mihi deerit: \* in loco pascuæ ibi me collocavit.
+
+Super aquam refectionis educavit me: \* animam meam convertit.
+
+Deduxit me super semitas justitiæ, \* propter nomen suum.
+
+Nam et si ambulavero in medio umbræ mortis, non timebo mala: \* quoniam tu mecum es.
+
+Virga tua, et baculus tuus: \* ipsa me consolata sunt.
+
+Parasti in conspectu meo mensam, \* adversus eos, qui tribulant me.
+
+Impinguasti in oleo caput meum: \* et calix meus inebrians quam præclarus est!
+
+Et misericordia tua subsequetur me, \* omnibus diebus vitæ meæ.
+
+Et ut inhabitem in domo Domini, \* in longitudinem dierum.
+
+<span class="rubric">Antiph.</span> Pilatus volens populo satisfacere, tradidit illis Jesum flagellis cæsum.
+
+<span class="rubric">Antiph.</span> Videns autem, quia nihil proficeret, accepta aqua, lavit manus coram populo, dicens: Innocens ego sum a sanguine justi hujus.
+
+<p class="center"><span class="rubric">Psalmus 29.</span></p>
+
+<span class="lettrine">E</span>XALTABO te, Domine, quoniam suscepisti me: \* nec delectasti inimicos meos super me.
+
+<!-- END SUPPLIED TEXT. p. 422 (next page) is read from the scan; it continues Ps. 29. -->
 
 <!-- pdf 0527 = p. 422 -->
 <span class="pagenum" id="pg-422">[422]</span>
