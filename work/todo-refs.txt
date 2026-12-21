@@ -146,3 +146,6 @@ commune-unius-martyris-ad-tertiam / -ad-sextam / -ad-nonam | short responsories 
 commune-unius-martyris-ii-vesperae | ii. Vesp. Comm. unius Mart. p. xxiv (cited p. 1361); note -ad-sextam/-ad-nonam also cited as xxiv on p. 1361 (vs xxxi for Tertia on p. 1360)
 festa-bmv-per-annum-ad-magnificat-i | Antiph. Beatam (Magnificat, i Vesp. Festa BMV) (cited p. 1368)
 festa-bmv-per-annum-oratio | Oratio Concede, Festa BMV p. cxxvi (cited p. 1368)
+hymnus-quem-terra-pontus | Hymnus Quem terra, pontus, sidera (Festa BMV, Commune p. cxxvi) (cited p. 1395)
+festa-bmv-per-annum-ii-nocturno | Antiph. et Psalmi ii Nocturni, Festa BMV p. cxxix (cited p. 1396)
+commune-confessoris-non-pontificis-oratio-adesto | Oratio Adesto, Domine, supplicationibus, Comm. Conf. non Pont. p. lxxviii (cited p. 1425 for B. Timotheus a Monticulo)
