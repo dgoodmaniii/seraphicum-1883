@@ -508,7 +508,10 @@ local function make_heading(group)
     end
     if not done then
       inl = conv(lettrines(inl))
-      table.insert(linesTex, '\\brvline{' .. ln.cls .. '}{' .. to_latex(inl) .. '}')
+      -- a line of another class inside the heading (a source or lesson
+      -- line under a day heading) has its own size, not the heading's
+      local cmd = (ln.cls == main) and '\\brvline{' or '\\brvsubline{'
+      table.insert(linesTex, cmd .. ln.cls .. '}{' .. to_latex(inl) .. '}')
     end
   end
   local keys = {}

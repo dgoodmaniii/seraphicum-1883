@@ -184,6 +184,11 @@
 % per-line styles inside a heading
 \NewDocumentCommand \brvline { m +m }
   { \use:c { brv@line@#1 } {#2} }
+% a line of another class inside a heading (e.g. "De Isaia Propheta",
+% "Lectio i." under a day heading): text size and small capitals, as the
+% same line has when it stands as a heading of its own
+\NewDocumentCommand \brvsubline { m +m }
+  { { \normalfont \normalsize \scshape \use:c { brv@line@#1 } {#2} } }
 \cs_new_protected:Npn \__brv_linestyle:nn #1 #2
   { \cs_set_protected:cpn { brv@line@#1 } ##1 { { #2 ##1 } } }
 \clist_map_inline:nn
