@@ -28636,7 +28636,7 @@ Misit rex incredulus ministros detestabiles, et amputari jussit caput Joannis Ba
 
 [[Vesperæ]{.hour-inrub} a [Capitulo]{.capitulum-inrub} de sequenti, cum com. præc. etc.]{.rubric} [[ut infra.]{.rubric}](#p1435-b-isabellae)
 
-[Apud Tertiarios vero a [Capitulo]{.capitulum-inrub} fit de]{.rubric} [[Oct. S. Ludovici,]{.rubric}](#p1421-s-ludovici-regis) [cum com. præc. etc.]{.rubric}
+[Apud Tertiarios vero a [Capitulo]{.capitulum-inrub} fit de]{.rubric} [[Oct. S. Ludovici,]{.rubric}](#octava-s-ludovici)<!-- formerly linked to the feast (p. 1421); the octave day is supplied at the end of the Proprium Sanctorum --> [cum com. præc. etc.]{.rubric}
 
 ::: heading
 [FESTA SEPTEMBRIS.]{.month}
@@ -39180,7 +39180,166 @@ Amen.
 
 [[Vesperæ]{.hour-inrub} de]{.rubric} [[sequenti]{.rubric}](#p835-omnium-ss-trium-ordinum) [cum commemoratione præcedentis et Feriæ in Adventu.]{.rubric}
 
-<!-- BEGIN SUPPLIED TEXT: Octava S. Elisabeth (26 Nov.). The calendar (p. XXXV-XXXVI) says that among the Nuns of the Third Order the feast of S. Elisabeth has an Octave, and the octave day is "duplex minus, ut in fine Proprii Sanctorum"; but nothing is printed here in this volume. It is supplied editorially from the earlier Breviarium Romano-Seraphicum (Romæ: ex Typographia Tiberina, 1858), appendix "Octavæ Sanctorum qui celebrantur a Tertio Ordine S. P. N. Francisci tamquam Patroni", pp. cxxvii-cxxix, read from the page images of the Google Books scan in the repository dgoodmaniii/seraphicum (pdf pages 1404-1406). Accents are omitted, as everywhere in this book; otherwise the wording, spelling, abbreviations and punctuation are those of the 1858 print. Its page references (lxvii, lxxviii: its Commune nec Virginum nec Martyrum) are replaced by links to the same responsories in this book. The heading of the eighth lesson is illegible in the scan and is supplied. In the 1858 book the feast of S. Elisabeth itself is marked "Omnia ut in corp. Breviarii hac ipsa die, sed de S. Pontiano nihil", as in this book's calendar. -->
+<!-- BEGIN SUPPLIED TEXT: Octavæ Sanctorum qui celebrantur a Tertio Ordine; S. Ludovici Regis (25 Aug.-1 Sept.). The calendar (25 Aug. and 1 Sept.) says that the Third Order outside the cloister keeps S. Louis with an Octave, but this volume prints neither the lessons proper to the Third Order nor the octave day. They are supplied editorially from the earlier Breviarium Romano-Seraphicum (Romæ: ex Typographia Tiberina, 1858), appendix "Octavæ Sanctorum qui celebrantur a Tertio Ordine S. P. N. Francisci tamquam Patroni", pp. cxxiv-cxxvii, read from the page images of the Google Books scan in the repository dgoodmaniii/seraphicum (pdf pages 1401-1404). Accents are omitted, as everywhere in this book; otherwise the wording, spelling, abbreviations and punctuation are those of the 1858 print. Its page references (l, lii: its Commune Confessoris non Pontificis; 11: its Te Deum) are replaced by links to the same texts in this book. Two numbers printed in red are lost in the scan of the introduction (marked below). The Octave of S. Elisabeth from the same appendix follows. -->
+
+::: heading
+[OCTAVÆ SANCTORUM QUI CELEBRANTUR A TERTIO ORDINE S. P. N. FRANCISCI TAMQUAM PATRONI.]{#octavae-tertii-ordinis .part}
+:::
+
+[C]{.lettrine}[um]{.smallcaps} Tertius Ordo in tres status, Religiosorum videlicet, Monialium, et Personarum, quæ tria Vota substantialia Religionis non emittunt, sub regulari tamen Superiorum nostrorum directione et Regula ejusdem Ordinis extra Claustra pie degunt, sit divisus, prout annotatum manet in Rubricis approbatis Anno 1696, adductis ibidem Brevibus, ac Decretis Apostolicis, quibus hujusmodi divisio, et directio Regularis præscriptæ reperiuntur: diversos ex diversis Statibus Patronos colit hic ordo ex Indulto Apostolico. Etenim ex Statu tertio sanctum Ludovicum Francorum Regem, et ex secundo sanctam Elisabeth Hungariæ, celebrat cum Oct. et ritu dupl. 1.<!-- numeral printed in red and lost in the scan; "1." supplied from the headings below --> Classis, de quibus in peculiarib. Rubr. Breviarii hujus ad Num. 1. Tit. vii. et ad Num. …<!-- numeral printed in red and lost in the scan --> Tit. 1. Quamobrem expediens visum fuit eorumdem Sanctorum Octavas hic sejunctim apponere.
+
+::: heading
+[DIE XXV. AUGUSTI.]{#s-ludovici-regis-tertius-ordo .date}
+
+[In Festo S. Ludovici Regis Francorum Confessoris III. Ordinis.]{.feast}
+
+[Duplex 1. Classis cum Octava.]{.rank}
+:::
+
+[Omnia dicuntur ut in]{.rubric} [[corpore hujus Breviarii]{.rubric}](#festum-ludovicus-25-aug) [die xxv. vel xxvi. Augusti, præter [Lect.]{.lesson-inrub} ii. et [iii. Noct.]{.nocturn-inrub} quarum loco, sequentes sunt recitandæ.]{.rubric}
+
+::: heading
+[In ii. Nocturno.]{.nocturn}
+
+[Lectio iv.]{.lesson}
+:::
+
+[L]{.lettrine}[udovicus]{.smallcaps} Nonus Galliæ rex, patrem habuit Ludovicum Octavum, castitatis laude et zelo Fidei catholicæ celeberrimum: tanta erga Sedem apostolicam reverentia, ut ad Summi Pontificis nutum, Albigensibus hæreticis bellum indixerit. Quibus prælio victis, paulo post vita functus, sanctum Ludovicum filium duodecim annos natum, regni hæredem reliquit sub tutela matris Blanchæ Reginæ, cui simul regni totius regimen detulit. Ea filia erat Alphonsi Castellæ Regis, insigni pietate et fortitudine prædita: id in primis curans, ut rex filius suus totam regni securitatem devotione in Deum, et virtutibus heroicis stabiliret. Quod ut assequeretur, ei præceptorem doctum et pium delegit: et vicissim, quasi alter Salomon ingeniosus, ac bonam animam sortitus filius, a piæ matris consiliis ne latum quidem unguem discessit. Eum ad virtutem capessendam, multum etiam promoverunt Patres Dominicani, et Franciscani: cum quibus familiarissime agebat. Duo siquidem illi Ordines divinitus tunc missi ad collapsum mundum spiritualiter erigendum, novo pene sanctitatis flore in Gallia vigebant; et tam bono doctrinæ suæ, ac virtutum odore eum replebant, ut omnium oculos, et animos in se converterent. Ipse mox Tertio Ordini beati Francisci adscriptus, illustria dedit abstinentiæ, humilitatis, religionis aliarumque virtutum exempla.
+
+℟. [Honestum fecit. lxxiv.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-r4)
+
+::: heading
+[Lectio v.]{.lesson}
+:::
+
+[A]{.lettrine}[t]{.smallcaps} nihil ejus animam ad peccati fugam ita extimulavit, quam hæc sæpius repetita matris verba, digna prorsus, quæ omnium Christianorum cordibus imprimantur: Mallem te, fili, hisce maternis oculis extinctum videre, quam aliquo mortifero peccato implicatum, et gratia Dei privatum. Ea quippe tam profunde corde insculpsit, ut pro certo habeatur, nunquam, ullius mortalis peccati maculam contraxisse. Natus annos undeviginti, matris regentis ac principum consilio (continentiæ alioqui studiosissimus) uxorem duxit Margaritam filiam Comitis Provinciæ. Ex ea quinque suscepit filios, quos non solum verbis, sed longe magis exemplo instruebat, Deum præ omnibus timere, mundi hujus vanitatem pro nihilo ducere, peccatum mortale ardentius, quam mortem, fugere. Eos, adultæ ætati jam propinquos, quotidie Missam, necnon matutinas et diurnas horas canonicas, ac præterea concionem (quæ quotidie habebatur) secum audire jubebat: hortabatur, ne feria sexta, qua Salvator mundi extrema quæque pro nobis passus est, deliciis indulgerent, immo ne serta de rosis, aut alias coronas ea die gestarent, ob memoriam spineæ coronæ, vetabat.
+
+℟. [Amavit eum. lxxv.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-r5)
+
+::: heading
+[Lectio vi.]{.lesson}
+:::
+
+[S]{.lettrine}[ingulari]{.smallcaps} devotione passionis Christi instrumenta, spineam coronam, et insignem crucis partem, et alias Sanctorum reliquias honorabat, quas ab Imperatore Constantinopolitano potissimum impetratas, et magnis impensis in Galliam advectas, ut Parisiis susciperet, cum solemni supplicatione Cleri et populi ad Ecclesiam beatæ Mariæ, nudis pedibus, propriis humeris portavit: tantum thesauri religiosius asservandi gratia sanctum Sacellum in suo palatio construxit, in quo etiamnum summa devotione colitur. Eadem Dominicæ Passionis insignia, feria sexta majoris Hebdomadæ, nudis genibus provolutus, sparsis capillis, tanto lacrymarum imbre perfusus adorabat, ut omnium astantium animos ad sui admirationem et imitationem pertraheret. Summa fide ac pietate Christum in venerabili Sacramento præsentem colebat: In quo genere accidit, ut Sacerdote Parisiis in sacra Capella Missam celebrante, Christus ipse sese, pulcherrimi pueri specie, visibilem ac conspicuum omnibus præberet: ad quod miraculum cum omnes concurrerent, ac plurimi regem invitarent, ire recusavit, dicens: Id spectaculi a Deo pro infidelibus exhiberi, sibi certissimam esse fidem realis præsentiæ Christi in Eucharistiæ Sacramento. Quamdiu in templo erat, nec loqui, nec de regni ipsius negotiis quemquam audire volebat: nisi forte ita urgerent, ut nullo modo differri possent: et tunc ea verbis paucissimis expediebat, ne inchoatæ orationis, et lacrymarum assiduitas interrumperetur.
+
+℟. [Iste homo perfecit. lxxv.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-r6)
+
+::: heading
+[In iii. Nocturno.]{.nocturn}
+
+[Lectio sancti Evangelii secundum Marcum.]{.source} <!-- sic: the passage is Matthew 6. 28, as in the octave day below -->
+
+[Lectio vii.]{.lesson} [Cap. 6. 28.]{.citation}
+:::
+
+<!-- the verse number is faint in the scan -->
+
+[I]{.lettrine}[n]{.smallcaps} illo tempore: Dixit Jesus discipulis suis: Considerate lilia agri, quomodo crescunt; non laborant, neque nent. Dico autem vobis, quoniam nec Salomon in omni gloria sua coopertus est sicut unum ex istis. Et reliqua.
+
+::: heading
+[Homilia sancti Hilarii Episcopi.]{.source}
+
+[Comment. 5. in Matth. Cap. 5.]{.citation}
+:::
+
+[L]{.lettrine}[ilia]{.smallcaps} non laborant, neque nent: et Salomon coopertus eorum gloria non fuit, Propheta magnus, et merito dilectæ sapientiæ Deo carus; sed lilia nascuntur potius, quam operiuntur. Coopertio autem velamentum est corporis, non corpus ipsum. Quod si ad sensum humanæ intelligentiæ res refertur, colorem lilii velamenti candor potuit æmulari; sed lilia non laborantia, neque nentia significari intelligenda sunt, ut Angelorum cœlestium claritates: quibus extra humanæ scientiæ eruditionem, suique operis mercedem, a Deo gloriæ candor indultus est: ne quid ex proprio labore aut arte existimarent habuisse. Et cum in resurrectione similes homines Angelis erunt, sperare nos cœlestis gloriæ voluit operimentum, exemplo angelicæ claritatis.
+
+℟. [Iste est, qui ante Deum. lxxvii.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-r7)
+
+::: heading
+[Lectio viii.]{.lesson}
+:::
+
+[E]{.lettrine}[st]{.smallcaps} autem in natura istius germinis, ut aptissime cœlestibus Angelorum substantiis comparetur. Hoc enim efflorescens, cum a stirpe detentæ humi radicis evellitur, naturæ suæ virtutem, licet aruisse putetur, occultat; et redeunte tempore, rursus lilii sui honore vestitur. Ex se igitur efflorescit, ac redditur; et quod est, nec radici potest debere, nec terræ; cum ille, qui se subeat, succus ex se sit. Atque ita, annuæ licet hujus viriditatis exemplo, virtutem cœlestis substantiæ æmulatur: cum ex eo tantum, quod intra se acceptum habet, alatur in florem. Ideo ergo lilia non laborant, neque nent: quia virtutes Angelorum ex ea, quam adeptæ sunt, originis suæ sorte ut sint, semper accipiunt.
+
+℟. [Sint lumbi. lxxvii.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-r8)
+
+::: heading
+[Lectio ix.]{.lesson}
+:::
+
+[S]{.lettrine}[i]{.smallcaps} enim fœnum agri, quod hodie est, cras in clibanum mittitur, Deus sic vestit, fidei nostræ inviolabilem confidentiam exemplorum auctoritate confirmat: ut tanto majoris periculi res sit ambigere, quanto impensiore cura omnem occasionem infidelitatis abstulerit. Fœnum non idcirco nascitur, ut detur igni; neque ideo vestiendi ejus peculiaris cura Deo est, ut crematur: sed sub fœni nomine nuncupatas esse a Deo gentes, crebro invenimus. Germen autem istud est, quod virtutis suæ flore illapso, ad calorem solis arescit. Igitur requies nulla gentibus, neque mortis, ut volunt, compendio quies dabitur: sed corporalis et ipsis æternitas destinabitur, ut ignis æterni in ipsis sit æterna materies, et in universis sempiternis exerceatur ultio sempiterna.
+
+[Te Deum. 15.](01-psalterium.md#te-deum)
+
+::: heading
+[DIE XXVI. AUGUSTI.]{#secunda-die-infra-octavam-s-ludovici .date}
+
+[Secunda Die infra Oct. S. Ludovici.]{.feast}
+:::
+
+[Fit de]{.rubric} [[S. Bartholomæo Apost.]{.rubric}](#festum-bartholomaeus) [si de eo actum non fuit Die xxiv., sine comm. Oct. S. Ludovici Regis. Alias hodie fiat de]{.rubric} [[S. Hyacintho,]{.rubric}](#festum-hyacinthus) [ut in Breviario.]{.rubric}
+
+::: heading
+[DIE I. SEPTEMBRIS.]{#octava-s-ludovici .date}
+
+[Octava S. Ludovici Regis Francor.]{.feast}
+
+[Duplex minus.]{.rank}
+:::
+
+[Omnia ut in]{.rubric} [[Festo,]{.rubric}](#s-ludovici-regis-tertius-ordo) [præt. seq. [Lect.]{.lesson-inrub} I. [Noct.]{.nocturn-inrub} de Script. occurr.]{.rubric}
+
+::: heading
+[]{#octava-s-ludovici-ii-nocturno}[In ii. Nocturno.]{.nocturn}
+
+[Lectio iv.]{.lesson}
+:::
+
+[A]{.lettrine}[d]{.smallcaps} filium autem monita salutaria dirigens, sic est affatus: Bellum contra Christianos sine urgenti causa, et consilii tui judicio, ne inferas: suscipere coactus, Ecclesias et insontes conserva. Si tibi in aliquem bellum sit, aut si inter se subditi dissentiant, reconciliare, et componere omnia stude. Cui gladium et stateram justitiæ committas, æque attende diligenter. Optimos regni judices elegisse non sufficiat: sed iis solerter invigila, et quomodo se gerant, inquire. Sanctæ Romanæ Ecclesiæ, et Summo Pontifici, tuo Patri spirituali devotissimus semper et obedientissimus esto. Ordinatæ sint, et moderatæ impensæ domus tuæ. Admoneo te, fili mi, et adjurando præcipio, ut, si me priorem evocaverit Deus ex hac vita, pro salute animæ meæ in toto Galliæ regno Missas celebrari, et orationes Deo offerri cures. Denique exopto tibi, et a Deo conferri precor, quidquid bonum patrem filio expetere par est.
+
+℟. [Honestum fecit. lxxiv.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-r4)
+
+::: heading
+[Lectio v.]{.lesson}
+:::
+
+[M]{.lettrine}[orti]{.smallcaps} proximus, sanctissimæ Eucharistiæ Sacramento muniri voluit: in qua se tam certo credere verum Christi Corpus contineri professus est, ac si eum oculis in ea forma, qua cœlum conscendit, intueretur. Demum sacro unctus Oleo, et cœlitibus in auxilium advocatis, ac specialiter sancto Jacobo, sancto Dionysio, et sancta Genovefa, supra cineres recumbens, expansis manibus supra pectus in modum crucis, oculis in cœlum erectis, ore proferens: Introibo in domum tuam, Domine, adorabo ad templum sanctum tuum, et confitebor nomini tuo: ac animam suam Deo commendans, hora nona (qua videlicet Christus Dei Filius pro mundi salute expiravit) vigesima quinta Augusti anno Domini millesimo ducentesimo septuagesimo feliciter obdormivit. Eumdem porro servum suum in terris perpetua, memoria et gloria, in cœlis æterna corona donatum, Deus etiam miraculis honoravit.
+
+℟. [Amavit. lxxv.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-r5)
+
+::: heading
+[Lectio vi.]{.lesson}
+:::
+
+[H]{.lettrine}[oc]{.smallcaps} insignis miraculi loco ducendum, quod infideles, audita ejus morte, insolescentes, frustra ante victoriam triumphum cecinerint: Dei enim providentia Carolus Siciliæ Rex, defuncti regis frater, præclaro exercitu comitatus, paulo post Tunas appulit, et impetum Barbarorum sic repressit, ut pacem expetere coacti, his tantum conditionibus eam impetrarint, ut captivos omnes christianos libertate donarent, ut Religiosis Dominicanis et Franciscanis liberam per totum regnum Evangelii prædicandi, et credentes baptizandi potestatem facerent: ac Rex Tunensis Regi Siciliæ quadraginta aureorum millia quotannis solveret. Ita vere affirmari potest, defunctum Regem de Mauris triumphasse, et exercitui nostro victoriam suis precibus impetrasse. Ejus sanctum Corpus primum in Siciliam delatum, deinde in monasterio sancti Dionysii juxta Parisios honorifice conditum est. Miraculis denique coruscantem Bonifacius Octavus in numero Sanctorum retulit.
+
+℟. [Iste homo. lxxv.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-r6)
+
+::: heading
+[]{#octava-s-ludovici-iii-nocturno}[In iii. Nocturno.]{.nocturn}
+
+[Lectio sancti Evangelii secundum Matthæum.]{.source}
+
+[Lectio vii.]{.lesson} [Cap. 6. 28.]{.citation}
+:::
+
+[I]{.lettrine}[n]{.smallcaps} illo tempore: Dixit Jesus discipulis suis: Considerate lilia agri, quomodo crescunt; non laborant, neque nent. Dico autem vobis, quoniam nec Salomon in omni gloria sua coopertus est sicut unum ex istis. Et reliqua.
+
+::: heading
+[Homilia sancti Augustini Episcopi.]{.source}
+
+[Lib. 2. de Serm. Domini in monte in fin. Cap. 25. et 26.]{.citation}
+:::
+
+[H]{.lettrine}[oc]{.smallcaps} est ergo, primum quærere cibum, et deinde regnum Dei: idest hoc priore loco ponere, illud posteriore. Si autem ideo quæramus cibum, ut habeamus regnum Dei, et justitiam ejus, et hæc omnia apponentur nobis. Quærentibus enim primum regnum Dei, et justitiam ejus, id est, hæc præponentibus ceteris rebus, ut propter hæc cetera quæramus, non debet subesse sollicitudo, ne illa desint, quæ huic vitæ propter regnum Dei sunt necessaria. Dixit enim superius: Scit Pater vester, quod horum omnium indigetis. Et ideo cum dixisset: Quærite primum regnum Dei, et justitiam ejus; non dixit: deinde ista quærite, quamvis sint necessaria; sed ait: Hæc omnia apponentur vobis, idest, consequentur, si illa quæratis, sine ullo vestro impedimento, ne cum ista quæritis, illico avertamini, aut ne duos fines constituatis, ut et regnum Dei propter se appetatis, et ista necessaria, sed hæc potius propter illud.
+
+℟. [Iste est, qui ante Deum. lxxvii.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-r7)
+
+::: heading
+[Lectio viii.]{.lesson}
+:::
+
+[I]{.lettrine}[ta]{.smallcaps} vobis non deerunt, quia duobus dominis servire non potestis. Duobus autem dominis servire conatur, qui et regnum Dei pro magno bono appetit, et hæc omnia temporalia. Non poterit autem simplicem habere oculum, et uni Domino servire, nisi quæcumque sunt cetera, si sunt, necessaria, propter hoc unum assumat, id est, propter regnum Dei. Sicut autem omnes militantes accipiunt annonam et stipendium, sic omnes evangelizantes accipiunt victum et tegumentum; sed non propter salutem reipublicæ militant, sed propter illa, quæ accipiunt: sic et non omnes propter salutem Ecclesiæ ministrant Deo, sed propter hæc temporalia, quæ tanquam annonam et stipendia consequuntur, aut propter hæc, et propter illa.
+
+℟. [Sint lumbi. lxxvii.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-r8)
+
+[Nona [Lect.]{.lesson-inrub}]{.rubric} [[S. Ægidii,]{.rubric}](#s-aegidii-lectio-ix) [ut in Brev. et comm. ejusdem [in Laudibus]{.hour-inrub}, ac SS. XII. Fratr. Martyr.]{.rubric}
+
+[[In ii. Vesp.]{.hour-inrub} fit comm.]{.rubric} [[S. Stephani Hungariæ Regis.]{.rubric}](#festum-stephanus-hungariae) [Festum vero]{.rubric} [[B. Isabellæ Virg.]{.rubric}](#p1435-b-isabellae) [reponitur in die sexta Septembris tamquam in sede propria.]{.rubric}
+<!-- END SUPPLIED TEXT: S. Ludovici Regis. -->
+
+<!-- BEGIN SUPPLIED TEXT: Octava S. Elisabeth (26 Nov.). The calendar (p. XXXV-XXXVI) says that among the Nuns of the Third Order the feast of S. Elisabeth has an Octave, and the octave day is "duplex minus, ut in fine Proprii Sanctorum"; but nothing is printed here in this volume. It is supplied editorially from the earlier Breviarium Romano-Seraphicum (Romæ: ex Typographia Tiberina, 1858), appendix "Octavæ Sanctorum qui celebrantur a Tertio Ordine S. P. N. Francisci tamquam Patroni", pp. cxxvii-cxxix, read from the page images of the Google Books scan in the repository dgoodmaniii/seraphicum (pdf pages 1404-1406). Accents are omitted, as everywhere in this book; otherwise the wording, spelling, abbreviations and punctuation are those of the 1858 print. Its page references (lxvii, lxxviii: its Commune nec Virginum nec Martyrum) are replaced by links to the same responsories in this book. The heading of the eighth lesson is illegible in the scan and is supplied. The introduction common to both Octaves stands above, before S. Louis. In the 1858 book the feast of S. Elisabeth itself is marked "Omnia ut in corp. Breviarii hac ipsa die, sed de S. Pontiano nihil", as in this book's calendar. -->
 
 ::: heading
 [DIE XXVI. NOVEMBRIS.]{#octava-s-elisabeth .date}

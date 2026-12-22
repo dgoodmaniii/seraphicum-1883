@@ -997,7 +997,7 @@ Feria VI. post Octavam Corporis Christi. Sacratissimi Cordis D. N. Jesu Christi,
 | ii | d | x | 23 | Dom. post Oct. Assumpt. Purissimi Cordis B. M. V. duplex majus. [1414](03-proprium-sanctorum.md#p1414-purissimi-cordis-bmv). |
 | i | e | ix | 24 | S. Philippi Benitii Conf. duplex minus cum comm. Vigiliæ. [1418](03-proprium-sanctorum.md#p1418-s-philippi-benitii). |
 | | | | | S. Bartholomæi Apost., dup. ii. Classis (Romæ, ubi celebratur die 25, hodie fit de S. Hyacintho Conf. cum comm. Vigiliæ). [1419](03-proprium-sanctorum.md#p1419-s-bartholomaei). |
-| \* | f | viii | 25 | S. Ludovici Regis Franciæ Conf. III. Ord., duplex ii. Classis. [1421](03-proprium-sanctorum.md#p1421-s-ludovici-regis). (Romæ et alibi celebratur die 26.) In III. Ord. extra claustra duplex i. Classis cum Octava. |
+| \* | f | viii | 25 | S. Ludovici Regis Franciæ Conf. III. Ord., duplex ii. Classis. [1421](03-proprium-sanctorum.md#p1421-s-ludovici-regis). (Romæ et alibi celebratur die 26.) In III. Ord. extra claustra duplex i. Classis [cum Octava](03-proprium-sanctorum.md#s-ludovici-regis-tertius-ordo)<!-- not printed in this volume; supplied editorially, from the Breviarium Romano-Seraphicum of 1858, at the end of the Proprium Sanctorum (see the comment there) -->. |
 | xxix | g | vii | 26 | S. Hyacinthi Conf., dup. min. cum comm. S. Zephyrini Papæ et Mart. [1423](03-proprium-sanctorum.md#p1423-s-hyacinthi). |
 | xxviii | A | vi | 27 | S. Josephi Calasanctii Conf., duplex minus. [1424](03-proprium-sanctorum.md#p1424-s-josephi-calasanctii). |
 | xxvii | b | v | 28 | S. Augustini Episc., Conf. et Eccl. Doct., dup. min. cum comm. S. Hermetis Mart. [1427](03-proprium-sanctorum.md#p1427-s-augustini). |
@@ -1011,7 +1011,7 @@ Feria VI. post Octavam Corporis Christi. Sacratissimi Cordis D. N. Jesu Christi,
 
 | Cyclus Epactar. | Litt. Dom. | | Dies mens. | |
 |---|---|---|---|---|
-| xxiii | f | Kal. | 1 | B. Isabellæ Virginis II. Ord., duplex minus cum comm. S. Ægidii Abbatis et SS. XII. Fratrum Martyrum. (In III. Ordine extra Claustra Octava S. Ludovici Regis, duplex minus cum comm. S. Ægidii Abbatis, et SS. XII. Fratrum Martyrum et de B. Isabella Virg. fit die 6 hujus). Pag. [1435](03-proprium-sanctorum.md#p1435-b-isabellae). |
+| xxiii | f | Kal. | 1 | B. Isabellæ Virginis II. Ord., duplex minus cum comm. S. Ægidii Abbatis et SS. XII. Fratrum Martyrum. (In III. Ordine extra Claustra [Octava S. Ludovici Regis](03-proprium-sanctorum.md#octava-s-ludovici)<!-- not printed in this volume; supplied editorially, from the Breviarium Romano-Seraphicum of 1858, at the end of the Proprium Sanctorum (see the comment there) -->, duplex minus cum comm. S. Ægidii Abbatis, et SS. XII. Fratrum Martyrum et de B. Isabella Virg. fit die 6 hujus). Pag. [1435](03-proprium-sanctorum.md#p1435-b-isabellae). |
 | xxii | g | iv | 2 | S. Stephani Hungariæ Regis Confessoris, semiduplex. [1437](03-proprium-sanctorum.md#p1437-s-stephani-regis). |
 | xxi | A | iii | 3 | BB. Joannis de Perusio, et Petri de Saxoferrato Martyrum I. Ord., duplex minus. [1439](03-proprium-sanctorum.md#p1439-bb-joannis-et-petri). |
 | xx | b | Prid. | 4 | S. Rosæ Viterbiensis Virg. III. Ord., duplex ii. Classis. [1440](03-proprium-sanctorum.md#p1440-s-rosae-viterbiensis). |

@@ -88,6 +88,13 @@ The rest of the book was checked automatically for other non-text graphics, and 
 
 ## Defects of the source scan and of this copy
 
+- **Octave of S. Louis, King.** The calendar (25 August, 1 September) says that the Third Order outside the cloister keeps S. Louis with an Octave, but this edition prints neither the Third Order's lessons nor the octave day. Both are **supplied editorially** at the end of the Proprium Sanctorum (`work/pages/1761.md`, between `BEGIN SUPPLIED TEXT` and `END SUPPLIED TEXT` comments), from the same 1858 appendix described below, pp. cxxiv–cxxvii. That section consists of:
+  - the appendix's short introduction;
+  - the proper lessons of the second and third Nocturns for the feast;
+  - the rubric for 26 August;
+  - the octave day of 1 September.
+
+  The calendar links and the rubric on p. 1435 now go there. The 1858 print names St Mark for the feast's Gospel (Matt. 6. 28); this is marked *sic*. Two numbers printed in red are lost in the scan of the introduction.
 - **Octave of S. Elisabeth.** The calendar (19 and 26 November) says that among the Nuns of the Third Order the feast has an Octave, whose octave day is "ut in fine Proprii Sanctorum". The office is not printed there in this edition. It is **supplied editorially** at the end of the Proprium Sanctorum (end of `work/pages/1761.md`, between `BEGIN SUPPLIED TEXT` and `END SUPPLIED TEXT` comments), and the calendar links now go to it. The source is the earlier *Breviarium Romano-Seraphicum* (Rome: Typographia Tiberina, 1858), appendix pp. cxxvii–cxxix, read from the page images of the scan in the companion repository `seraphicum`. It gives the lessons of the second and third Nocturns (St Bonaventure's sermon on St Elisabeth; St Augustine on *Simile est regnum cælorum thesauro*). Its responsory references are linked to the same responsories in this book. Its closing rubrics about St Peter of Alexandria and Bl. Leonard of Port Maurice belong to the 1858 calendar; comments note how this book differs.
 - **Officium B. Mariæ in Sabbato.** Rubricæ generales viii and xxv send the reader to this office "circa finem Breviarii", but it is not printed in this edition. It is **supplied editorially** after the Festa B. M. V. per annum (end of `work/pages/1896.md`, between `BEGIN SUPPLIED TEXT` and `END SUPPLIED TEXT` comments). The source is the *Breviarium Romanum* (Pustet, 1898), read from its page images:
   - *Pars hiemalis*, pp. 158\*–161\*: the office per annum, the variants from Christmas to the Purification, and the third lessons for January to March;
