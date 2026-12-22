@@ -11,8 +11,8 @@
 %%
 %% The page imitates the original: a small format set in two columns,
 %% a running title with the page number at the outer corner, centred
-%% headings, two-line initials followed by small capitals, and red
-%% rubrics.  References (page numbers and the text of a cross-reference,
+%% headings, two-line red initials followed by small capitals, and red
+%% rubrics; headings are black.  References (page numbers and the text of a cross-reference,
 %% e.g. "Venite, 3") are printed in black even inside a red rubric.
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% page
@@ -50,10 +50,10 @@
 \usepackage{xcolor}
 \definecolor{rubrum}{RGB}{185,28,22}
 
-% A rubric (an instruction) and the label words inside the text
-% ("Antiph.", "Psalm.", "Lectio"): red.
+% A rubric (an instruction): red.  The label words inside the text
+% ("Antiph.", "Psalm.", "Lectio") and all headings are black.
 \NewDocumentCommand\rubrica{m}{{\color{rubrum}#1}}
-\NewDocumentCommand\lab{m}{{\color{rubrum}#1}}
+\NewDocumentCommand\lab{m}{#1}
 % A label inside a rubric: already red; no further marking.
 \NewDocumentCommand\labinrub{m}{#1}
 % Versicle and response signs, and the editorial signs of the cross:
@@ -76,7 +76,16 @@
 \setcounter{DefaultLines}{2}
 \setlength\DefaultNindent{0pt}
 \setlength\DefaultSlope{0pt}
-\renewcommand\LettrineFontHook{\color{black}}
+\renewcommand\LettrineFontHook{\color{rubrum}}
+% Initials are slightly oversized so that their tops line up with the
+% ascenders of the first line (EB Garamond: cap height .650 em,
+% ascenders .705 em), not merely with its capitals.  Unscaled, an
+% initial is one \baselineskip plus a cap height tall; the oversize is
+% the ascender excess over that height, computed for the body size.
+\AtBeginDocument{%
+  \edef\DefaultLoversize{\fpeval{round((.705-.650)*\fpeval{\csname f@size\endcsname}
+     /(\fpeval{\baselineskip/1pt}+.650*\csname f@size\endcsname),3)}}%
+  \typeout{Lettrine oversize: \DefaultLoversize}}
 \renewcommand\LettrineTextFont{\scshape}
 \setlength\DefaultFindent{.5pt}
 % A large initial that does not begin a paragraph.
@@ -190,26 +199,26 @@
   { \gothfamily \fontsize{15pt}{17pt}\selectfont } { 1 }
 \__brv_heading:nnnnnn { season } { 0 } { 4mm plus 2mm minus 1mm } { 2mm plus 1mm }
   { \gothfamily \fontsize{13pt}{15pt}\selectfont } { 1 }
-% Other headings: red
+% Other headings
 \__brv_heading:nnnnnn { date }   { 1 } { 3mm plus 1mm minus 1mm } { .5mm }
-  { \color{rubrum} \small } { 2 }
+  { \small } { 2 }
 \__brv_heading:nnnnnn { day }    { 1 } { 3mm plus 1mm minus 1mm } { 1mm }
-  { \color{rubrum} \large } { 2 }
+  { \large } { 2 }
 \__brv_heading:nnnnnn { feast }  { 2 } { 2mm plus 1mm minus .5mm } { 1mm }
-  { \color{rubrum} } { 3 }
+  { } { 3 }
 \__brv_heading:nnnnnn { hour }   { 3 } { 2mm plus 1mm minus .5mm } { .5mm }
-  { \color{rubrum} \itshape } { 4 }
+  { \itshape } { 4 }
 \__brv_heading:nnnnnn { nocturn } { 4 } { 1.5mm plus .5mm } { .5mm }
-  { \color{rubrum} \itshape } { 5 }
+  { \itshape } { 5 }
 \clist_map_inline:nn
   { lesson, capitulum, hymn, oration, antiphon, invitatory, psalm,
     canticle, absolution, blessing, responsory, versicle, preces, generic,
     source, citation, rank, variant, plain }
   {
     \__brv_heading:nnnnnn {#1} { 5 } { 1mm plus .5mm } { .3mm }
-      { \color{rubrum} \itshape } { 6 }
+      { \itshape } { 6 }
     \__brv_heading:nnnnnn {#1-ref} { 5 } { 1mm plus .5mm } { .3mm }
-      { \color{rubrum} \itshape } { 6 }
+      { \itshape } { 6 }
   }
 % part headings begin a new page
 \DeclareInstance{heading}{brv-part}{display}
