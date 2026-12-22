@@ -1367,9 +1367,9 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rg-de-translatione-festorum-3}3. Si aliquod Festum Duplex infra Oct. occurrens alio majori Festo Duplici impediatur, transferatur in primam diem similiter non impeditam, et in eo fiat commem. de Octava.
 
-[]{#rg-de-translatione-festorum-4}4. Si in aliis Dominicis per annum a
+[]{#rg-de-translatione-festorum-4}4. Si in aliis Dominicis per annum a <!-- pdf 0052 = p. XLV -->[]{#pg-f-XLV} supradictis occurrat Festum Duplex, non transfertur; ut dictum est in [Rubr. de Commemorationibus](#rg-de-commemorationibus).
 
-[^f-XLIV-1]: Cf. [nota ad calcem hujus Tituli](#rg-de-translatione-festorum-nota). <!-- pdf 0052 = p. XLV -->[]{#pg-f-XLV} supradictis occurrat Festum Duplex, non transfertur; ut dictum est in [Rubr. de Commemorationibus](#rg-de-commemorationibus).
+[^f-XLIV-1]: Cf. [nota ad calcem hujus Tituli](#rg-de-translatione-festorum-nota).
 
 []{#rg-de-translatione-festorum-5}5. Festum Semiduplex occurrens diebus supradictis, et infra Octav. Corporis Christi, et aliis Dominicis per annum, transfertur in primam diem simili Offic. non impeditam: occurrens vero in Dominicis infra illas Octavas, in quibus fit de Festis occurrentib. (ut dictum est in [Rubrica de Octavis](#rg-de-octavis)) transfertur in sequentem diem, cum commem. Octavæ, quæ si fuerit alio Festo Duplici vel Semiduplici impedita, prædictum Festum Semid. veniens in Dominica transfertur post Octav., ita ut Festum Semidupl. infr. Oct. non transferatur, nisi in proxime sequentem diem.
 
@@ -1913,9 +1913,9 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rp-41}41. [Q]{.lettrine}uod hic in Rubr. gen. præscribitur de nona [Lect.]{.lesson-inrub} Vigiliæ, locum pariter habet in Officio de die infra Octavam, ac de die Octava Corporis Christi.
 
-[]{#rp-42}42. Si ea die, qua occurrit, vel anti-
+[]{#rp-42}42. Si ea die, qua occurrit, vel anticipatur <!-- pdf 0071 = p. LXIV -->[]{#pg-f-LXIV} Vigilia, Officium agitur, quod cum ea commune Evangelium habeat; de Vigilia, etsi diversam habeat Homiliam, sola commemoratio fit: quod ipsum dictum sit de alia qualibet Feria Homiliam habente. Legetur autem in Officio illo Homilia, quæ Officio ipsi, non quæ Vigiliæ, vel Feriæ assignata est: præterquam in Officio Expectationis Partus B. M. V., de quo extat [specialis Rubrica ad diem 18 Decembris](03-proprium-sanctorum.md#p886-expectatio-partus).
 
-[^f-LXIII-1]: Vide [notam in Rubr. Gen. post tit. X.](#rg-de-translatione-festorum-nota) <!-- pdf 0071 = p. LXIV -->[]{#pg-f-LXIV} cipatur Vigilia, Officium agitur, quod cum ea commune Evangelium habeat; de Vigilia, etsi diversam habeat Homiliam, sola commemoratio fit: quod ipsum dictum sit de alia qualibet Feria Homiliam habente. Legetur autem in Officio illo Homilia, quæ Officio ipsi, non quæ Vigiliæ, vel Feriæ assignata est: præterquam in Officio Expectationis Partus B. M. V., de quo extat [specialis Rubrica ad diem 18 Decembris](03-proprium-sanctorum.md#p886-expectatio-partus).
+[^f-LXIII-1]: Vide [notam in Rubr. Gen. post tit. X.](#rg-de-translatione-festorum-nota)
 
 ::: heading
 <!-- numeral not visible in scan (red ink); context indicates Num. 2 -->[Ad [Num.](#rg-de-vigiliis-2)]{#rp-ad-tit-vi-num-2 .title}
@@ -2051,11 +2051,10 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rp-87}87. VII. Recitationis Officii major antiquitas: nisi constet, hanc majorem antiquitatem non fuisse legitimam. In dubio autem de majori, minorive antiquitate; præferatur illius Officium, qui prius ex hac vita migravit.
 
-[]{#rp-88}88. Ex qualitatibus enumeratis sub-
+[]{#rp-88}88. Ex qualitatibus enumeratis subsequens <!-- pdf 0076 = p. LXIX -->[]{#pg-f-LXIX} quælibet nullo prorsus modo attenditur, nisi præcedentes æquales omnino sint in Officiis occurrentibus, vel respective, nulli eorum competant. Alioquin Officium illud, in quo aliqua ex antecedentibus qualitatibus major est, seu reperitur, anteferri omnino debet: quantumcumque qualitas subsequens, vel subsequentes etiam simul omnes præcellant in altero, aliisve, in quibus præcedens illa minor est, vel deest. Sic e. g. insignis dignitas nullo modo attenditur, nisi æqualis sit ritus. Sic pariter solemnitatis, de qua [num. 81](#rp-81), et seq. dictum est, nulla penitus ratio habetur, nisi tum æqualis, sit ritus, tam æqualis, vel nulla insignis dignitas. Nam si alter e Sanctis, quorum Festa simul occurrunt, vel altiori gaudeat ritu, vel insignem habeat dignitatem, alter vero vel sit ritus inferioris, vel, etsi æqualis sit ritus, tamen insignem dignitatem non habeat, aut habeat minorem: ille præferendus erit isti, quamvis hujus Festum solemnitate maxima in ea Ecclesia celebretur, sitque etiam Festum ipsius Ecclesiæ maxime proprium, etc. Eodemque modo de aliis supradictis qualitatibus dicendum est.
 
 [^f-LXVIII-1]: Festum S. Joachim nunc ad ritum dup. 2 classis elevatum præfertur festo S. Ludovici Ep. C.
-
-[^f-LXVIII-2]: Vide [notam in Rubr. Gen. post tit. X.](#rg-de-translatione-festorum-nota) <!-- pdf 0076 = p. LXIX -->[]{#pg-f-LXIX} sequens quælibet nullo prorsus modo attenditur, nisi præcedentes æquales omnino sint in Officiis occurrentibus, vel respective, nulli eorum competant. Alioquin Officium illud, in quo aliqua ex antecedentibus qualitatibus major est, seu reperitur, anteferri omnino debet: quantumcumque qualitas subsequens, vel subsequentes etiam simul omnes præcellant in altero, aliisve, in quibus præcedens illa minor est, vel deest. Sic e. g. insignis dignitas nullo modo attenditur, nisi æqualis sit ritus. Sic pariter solemnitatis, de qua [num. 81](#rp-81), et seq. dictum est, nulla penitus ratio habetur, nisi tum æqualis, sit ritus, tam æqualis, vel nulla insignis dignitas. Nam si alter e Sanctis, quorum Festa simul occurrunt, vel altiori gaudeat ritu, vel insignem habeat dignitatem, alter vero vel sit ritus inferioris, vel, etsi æqualis sit ritus, tamen insignem dignitatem non habeat, aut habeat minorem: ille præferendus erit isti, quamvis hujus Festum solemnitate maxima in ea Ecclesia celebretur, sitque etiam Festum ipsius Ecclesiæ maxime proprium, etc. Eodemque modo de aliis supradictis qualitatibus dicendum est.
+[^f-LXVIII-2]: Vide [notam in Rubr. Gen. post tit. X.](#rg-de-translatione-festorum-nota)
 
 []{#rp-89}89. Quod autem hic, et alibi in Rubr. gen. dicitur de transferendis seu reponendis impeditis Festis; intelligendum est intra annum communem, qui in 31 Decembris desinit. Nam quæ Festa propter impedimentum sive accidentarium, sive perpetuum intra annum communem celebrari nequeunt, in sequentem annum transferri non possunt, tametsi in ipso Mense Decembri, ejusque fine occurrant, ac sint ritus duplicis etiam majoris: sed de illis sola in diebus propriis fieri commemoratio debet, ut [num. 59.](#rp-59)
 
@@ -2075,9 +2074,9 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rp-95}95. Transfertur autem in dies paulo ante dictas, tamquam in dies proprias et fixas; pari cum privilegio, ac partim quoque majori, quam quo gaudet dies sua 25 Martii; quo nempe provideatur, quoad fieri rationabiliter potest, ut vel eadem die sua commemorationem [in Vesp.]{.hour-inrub} habeat; vel e sede suo omnino pulsum, minus saltem, quoad ejus fieri potest, oberret, minusque procul a die tanti peracti Mysterii abducatur.
 
-[]{#rp-96}96. Itaque in memoratis casibus arcenda sunt e subrogatis diebus prædictis; et in dies alios protrahenda Festa,
+[]{#rp-96}96. Itaque in memoratis casibus arcenda sunt e subrogatis diebus prædictis; et in dies alios protrahenda Festa, <!-- pdf 0077 = p. LXX -->[]{#pg-f-LXX} non modo translata etsi duplicia primæ Classis, majorisque dignitatis, atque occurrentia inferioris, vel æqualis ritus, ac dignitatis; sed et occurrentia, in primo casu quæcumque, ut de translatis paulo ante dictum est, in reliquis casibus etsi dignitate majora. At si in iisdem reliquis casibus occurrat in subrogatis diebus Festum aliquod ritus duplicis primæ Classis, uti etiam si in tertio ex iisdem casibus occurrat Dominica privilegiata; transferetur ulterius Annnntiationis Officium in diem proximi sequentem, simili Dominica, vel Festo primæ Classis occurrente non impeditam.
 
-[^f-LXIX-1]: Cf. [Decr. Rmi P. Min. Gen. ad calcem Rubricarum.](#decretum-ministri-generalis) <!-- pdf 0077 = p. LXX -->[]{#pg-f-LXX} non modo translata etsi duplicia primæ Classis, majorisque dignitatis, atque occurrentia inferioris, vel æqualis ritus, ac dignitatis; sed et occurrentia, in primo casu quæcumque, ut de translatis paulo ante dictum est, in reliquis casibus etsi dignitate majora. At si in iisdem reliquis casibus occurrat in subrogatis diebus Festum aliquod ritus duplicis primæ Classis, uti etiam si in tertio ex iisdem casibus occurrat Dominica privilegiata; transferetur ulterius Annnntiationis Officium in diem proximi sequentem, simili Dominica, vel Festo primæ Classis occurrente non impeditam.
+[^f-LXIX-1]: Cf. [Decr. Rmi P. Min. Gen. ad calcem Rubricarum.](#decretum-ministri-generalis)
 
 []{#rp-97}97. Ubi vero Annuntiatio ritu duplici primæ Classis celebratur; illic die sua 25 Mart. in primo quidem, et secundo ex iisdem casibus cedit Officiis dierum omnium, qui in utroque casu supra expressi sunt: in tertio autem soli Dominicæ Passionis, et occurrenti Festo paris ritus, sed dignitatis majoris. In subrogatis vero diebus in quolibet ex iisdem casibus nulli penitus ex Festis etiam occurrentibus cedit, sed solum, in tertio casu, Dominicæ Passionis. Quid autem ubi cum Octava, utpote Titularis propriæ Ecclesiæ, vel principalis Patrona Provinciæ, seu Congregationis, colitur, circa eamdem Octavam agendum sit in iisdem casibus habetur partim in Rubr. gener. ([hoc Titulo num. 1 sub fin.](#rg-de-translatione-festorum-1), ac [Tit. VII. num. 1 sub med.](#rg-de-octavis-1)), partim hic supra ([num. 75 post med.](#rp-75), ac [num. 48, sub fin.](#rp-48) et seq.).
 

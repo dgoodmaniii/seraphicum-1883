@@ -117,7 +117,7 @@
 % broken across columns or pages.
 \NewDocumentEnvironment{versus}{}
   {\par\addvspace{.5\baselineskip}}{\par\addvspace{.5\baselineskip}}
-\NewDocumentCommand\versline{}{\hangindent=1em\hangafter=1\relax}
+\NewDocumentCommand\versline{}{\ifvmode\noindent\fi\hangindent=1em\hangafter=1\relax}
 \NewDocumentEnvironment{brvcenter}{}{\par\begin{center}\setlength\parskip{0pt}}{\end{center}}
 \NewDocumentEnvironment{brvright}{}{\par\begin{flushright}}{\end{flushright}}
 % a short centred rule; no page or column break on either side of it, so
@@ -134,16 +134,30 @@
 \setlength\multicolsep{2pt plus 1pt}
 \NewDocumentCommand\brvcolumnson{}{\begin{multicols}{2}}
 \NewDocumentCommand\brvcolumnsoff{}{\end{multicols}}
-\NewDocumentCommand\brvmainmatter{}{\mainmatter}
+% In the front matter a paragraph is indented 1em, except the first
+% after a heading (and paragraphs that begin with an initial)
+\NewDocumentCommand\brvfrontmatter{}{\frontmatter\setlength\parindent{1em}}
+\NewDocumentCommand\brvmainmatter{}{\mainmatter\setlength\parindent{0pt}}
 
 % Lists (Pandoc's compact lists)
 \providecommand\tightlist{\setlength\itemsep{0pt}\setlength\parskip{0pt}}
 % An entry of the indices: a paragraph with a hanging indent, no bullet.
-\NewDocumentCommand\indexitem{}{\hangindent=1em\hangafter=1\relax}
+\NewDocumentCommand\indexitem{}{\ifvmode\noindent\fi\hangindent=1em\hangafter=1\relax}
+% Items bracketed together in the print, with a large brace and the words
+% that apply to all of them (#1 the items, #2 the words, lines split by \\)
+\NewDocumentCommand\brvbrace{mm}{%
+  \par\noindent
+  \begin{tabular}[c]{@{}l@{}}#1\end{tabular}\,%
+  $\left.\vphantom{\begin{tabular}[c]{@{}l@{}}#1\end{tabular}}\right\}$\,%
+  \begin{tabular}[c]{@{}l@{}}#2\end{tabular}\par}
 
 % Tables (calendar and tables of the front matter): full width, small.
 \usepackage{longtable,booktabs,array,calc,graphicx}
 \NewDocumentEnvironment{brvtable}{}{\par\footnotesize\setlength\tabcolsep{2pt}}{\par}
+% The heading of a table of the front matter is part of the table (a
+% longtable \caption*): 7pt, italic, centred over the full width.
+\setlength\LTcapwidth{\linewidth}
+\NewDocumentCommand\brvtablecaption{m}{{\fontsize{7pt}{8.4pt}\selectfont\itshape #1}}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% running heads
 \NewMarkClass{brv}
@@ -201,8 +215,17 @@
 % a line of another class inside a heading (e.g. "De Isaia Propheta",
 % "Lectio i." under a day heading): text size and small capitals, as the
 % same line has when it stands as a heading of its own
+% (a subtitle of the front matter is set in a box of the full width, so
+% that its own lines, if it runs over, have its own line spacing)
 \NewDocumentCommand \brvsubline { m +m }
-  { { \normalfont \normalsize \scshape \use:c { brv@line@#1 } {#2} } }
+  {
+    \str_if_in:nnTF {#1} { subtitle }
+      {
+        \parbox [t] { \linewidth }
+          { \normalfont \normalsize \scshape \centering \use:c { brv@line@#1 } { #2 \par } }
+      }
+      { { \normalfont \normalsize \scshape \use:c { brv@line@#1 } {#2} } }
+  }
 \cs_new_protected:Npn \__brv_linestyle:nn #1 #2
   { \cs_set_protected:cpn { brv@line@#1 } ##1 { { #2 ##1 } } }
 \clist_map_inline:nn
@@ -221,6 +244,18 @@
 \__brv_linestyle:nn { source }   { \normalfont \scshape }
 \__brv_linestyle:nn { citation } { \normalfont \scshape }
 \__brv_linestyle:nn { variant }  { \normalfont \scshape }
+% the front matter's subtitles: Roman small capitals, at text size or larger
+\clist_map_inline:nn { parthuge, fmpart, fmspan, fmspanbreak, subtitle }
+  { \__brv_linestyle:nn {#1} { } }
+\__brv_linestyle:nn { subtitlelarge } { \fontsize{10.2pt}{12pt}\selectfont }
+% a subtitle line close under a larger line: the space between the two
+% baselines is #1 (not the larger line's \baselineskip)
+\NewDocumentCommand \brvsubbreak { m }
+  {
+    \dim_compare:nNnTF { \baselineskip } > { #1 }
+      { \\* [ \dim_eval:n { #1 - \baselineskip } ] }
+      { \\* }
+  }
 
 % all headings are centred, with the "headformat" below
 \DeclareInstance{headformat}{brv-centred}{hang}{ heading-indent = 0pt }
@@ -275,6 +310,15 @@
     \__brv_heading:nnnnnn {#1-ref} { 5 } { 1mm plus .5mm } { .3mm }
       { \scshape } { 6 }
   }
+% front matter: large headings across both columns (fmspan; fmspanbreak
+% begins a page), part-sized headings that begin a page (fmpart), and
+% headings in Roman small capitals (subtitle, subtitlelarge)
+\__brv_heading:nnnnnn { fmspan } { 0 } { 4mm plus 2mm minus 1mm } { 2mm plus 1mm }
+  { \gothfamily \fontsize{13.3pt}{15.1pt}\selectfont } { 1 }
+\__brv_heading:nnnnnn { subtitle } { 1 } { 2mm plus 1mm minus .5mm } { 1mm }
+  { \scshape } { 2 }
+\__brv_heading:nnnnnn { subtitlelarge } { 1 } { 2mm plus 1mm minus .5mm } { 1mm }
+  { \scshape \fontsize{10.2pt}{12pt}\selectfont } { 2 }
 % psalm and canticle headings: Gothic; the citation of a canticle
 % beneath it, small, red and italic
 \clist_map_inline:nn { psalm, psalm-ref, canticle, canticle-ref }
@@ -306,6 +350,30 @@
     , mark-cmd            = \InsertMark{brv}{#1}
     , headformat-instance = brv-centred
   }
+% headings that begin a page: the Psalter's title (its first word very
+% large), part-sized headings and large headings of the front matter
+\cs_new_protected:Npn \__brv_pageheading:nnnn #1 #2 #3 #4
+  {
+    \__brv_counter:n {#1}
+    \cs_gset:cpn { toclevel@brv#1 } {#4}
+    \DeclareInstance{heading}{brv-#1}{display}
+      {
+        , name                = brv#1
+        , level               = #2
+        , start-code          = \clearpage
+        , after-penalty-vspace = 4mm
+        , after-vspace        = 6mm plus 2mm
+        , heading-decls       = \normalfont \centering #3
+        , mark-cmd            = \InsertMark{brv}{##1}
+        , headformat-instance = brv-centred
+      }
+  }
+\__brv_pageheading:nnnn { parthuge } { -1 }
+  { \gothfamily \fontsize{30pt}{34pt}\selectfont } { 0 }
+\__brv_pageheading:nnnn { fmpart } { 0 }
+  { \gothfamily \fontsize{16.9pt}{20.4pt}\selectfont } { 1 }
+\__brv_pageheading:nnnn { fmspanbreak } { 0 }
+  { \gothfamily \fontsize{13.3pt}{15.1pt}\selectfont } { 1 }
 \ExplSyntaxOff
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% links

@@ -18,17 +18,25 @@ local function set(t) local s = {} for _, v in ipairs(t) do s[v] = true end retu
 
 -- heading classes and their levels (LaTeX template levels -1 .. 5)
 local LEVEL = { part = -1, title = 0, month = 0, season = 0, date = 1, day = 1,
-                feast = 2, hour = 3, nocturn = 4 }
+                feast = 2, hour = 3, nocturn = 4,
+                -- front matter: the Psalter's title (larger than a part);
+                -- part-sized headings that begin a page; large headings
+                -- across both columns, without or with a page break
+                parthuge = -1, fmpart = 0, fmspan = 0, fmspanbreak = 0 }
 local ITEMS = { 'lesson', 'capitulum', 'hymn', 'oration', 'antiphon',
                 'invitatory', 'psalm', 'canticle', 'absolution', 'blessing',
                 'responsory', 'versicle', 'preces' }
 for _, c in ipairs(ITEMS) do LEVEL[c] = 5; LEVEL[c .. '-ref'] = 5 end
 -- lines that belong to a neighbouring heading rather than being one
-local ATTACH_PREV = set { 'rank', 'citation' }
+-- (subtitle, subtitlelarge: lines in Roman small capitals under a
+-- heading of the front matter, or standing as a heading of their own)
+local ATTACH_PREV = set { 'rank', 'citation', 'subtitle', 'subtitlelarge' }
 local ATTACH_NEXT = set { 'source', 'variant' }
 -- headings that run across both columns (the others stand in a column)
-local SPANNING = set { 'part', 'month', 'season' }
-local BOOKMARK = set { 'part', 'title', 'month', 'season', 'date', 'day', 'feast', 'hour' }
+local SPANNING = set { 'part', 'month', 'season', 'parthuge', 'fmpart', 'fmspan', 'fmspanbreak',
+                       'subtitlelarge' }
+local BOOKMARK = set { 'part', 'title', 'month', 'season', 'date', 'day', 'feast', 'hour',
+                       'parthuge', 'fmpart', 'fmspan', 'fmspanbreak', 'subtitle', 'subtitlelarge' }
 local RUNNING = set { 'day', 'feast' }
 local HEADCLASS = {}
 for k in pairs(LEVEL) do HEADCLASS[k] = true end
@@ -453,6 +461,7 @@ local FRONT = {
   { '^Ritus Renovationis', 'Ritus Renovationis Votorum' },
   { '^Decretum Rmi', 'Decretum Ministri Generalis' },
   { '^Index Rubricarum', 'Index Rubricarum' },
+  { '^Index$', 'Index Rubricarum' },
   { '^Duæ Tabellæ', 'Duæ Tabellæ ex Rubricis Excerptæ' },
   { '^Observanda', 'Observanda in Divino Officio' },
   { '^Laudes, et Orationes', 'Orationes ante Officium' },
@@ -462,7 +471,9 @@ local FRONT = {
 local front_section = nil
 local function front_running(main, txt)
   if main == 'month' then return txt end
-  if main ~= 'title' then return nil end
+  if main ~= 'title' and main ~= 'fmpart' and main ~= 'fmspan' and main ~= 'fmspanbreak' then
+    return nil
+  end
   for _, f in ipairs(FRONT) do
     if txt:find(f[1]) then front_section = f[2]; return f[2] end
   end
@@ -526,7 +537,7 @@ end
 local function make_heading(group)
   -- group = { cls = main class, lines = { {cls=, para=} ... } }
   local main = group.cls
-  local ids, linesTex, plainMain = {}, {}, {}
+  local ids, linesTex, plainMain, seps = {}, {}, {}, {}
   for _, ln in ipairs(group.lines) do
     for _, id in ipairs(line_ids(ln.para)) do table.insert(ids, id) end
     local inl = strip_terminal_period(unwrap_heading_spans(ln.para.content))
@@ -551,6 +562,11 @@ local function make_heading(group)
         done = true
       end
     end
+    -- "Oremus. Oratio.": "Oremus" at the left, "Oratio" at the right in red
+    if not done and ln.cls == 'oration' and stringify(inl):match('^Oremus%.? Oratio%.?$') then
+      table.insert(linesTex, '\\brvline{oration}{Oremus.\\hfill\\rubrica{Oratio.}}')
+      done = true
+    end
     -- "Ad Laudes, et per Horas": "et per Horas" a red line beneath the hour
     if not done and ln.cls == 'hour' and stringify(inl):match('et per Horas%.?$') then
       local pre = stringify(inl):match('^(.-),?%s*et per Horas%.?$')
@@ -569,6 +585,9 @@ local function make_heading(group)
       local cmd = (ln.cls == main) and '\\brvline{' or '\\brvsubline{'
       table.insert(linesTex, cmd .. ln.cls .. '}{' .. to_latex(inl) .. '}')
     end
+    seps[#linesTex] = (ln.cls == 'subtitle' and main ~= 'subtitle') and '\\brvsubbreak{10pt}\n'
+                      or (ln.cls == 'subtitlelarge' and main ~= 'subtitlelarge') and '\\brvsubbreak{12.5pt}\n'
+                      or '\\\\*\n'
   end
   local keys = {}
   local ptxt = texescape(table.concat(plainMain, ' '):gsub('%s+', ' '))
@@ -590,8 +609,11 @@ local function make_heading(group)
   for _, id in ipairs(ids) do pre = pre .. '\\anchor{' .. id .. '}' end
   if pre == '' and BOOKMARK[main] then pre = '\\phantomsection' end
   stats.headings[main] = (stats.headings[main] or 0) + 1
+  -- no break inside a heading
+  local body = linesTex[1] or ''
+  for k = 2, #linesTex do body = body .. (seps[k] or '\\\\*\n') .. linesTex[k] end
   return pre .. '\\brvhead{' .. main .. '}{' .. table.concat(keys, ',') .. '}{%\n'
-      .. table.concat(linesTex, '\\\\*\n') .. '}'   -- no break inside a heading
+      .. body .. '}'
 end
 
 -- Split the lines of a heading block into headings.
@@ -929,7 +951,9 @@ local function process_block(b, ctx, dest)
     table.insert(dest, rawb('\\end{brvtable}'))
     return
   end
-  if t ~= 'Div' or has(b, 'center') or has(b, 'right') then
+  -- (a rule stays in the column state it finds: full width after a table
+  -- or a heading across the columns)
+  if (t ~= 'Div' and t ~= 'HorizontalRule') or (t == 'Div' and (has(b, 'center') or has(b, 'right'))) then
     if ctx.span then colsOff() else colsOn() end
   end
   if t == 'Div' and (has(b, 'center') or has(b, 'right')) then
@@ -1160,7 +1184,7 @@ local function merge_tables(blocks)
 end
 
 -- No rule under a part heading ("Proprium de Tempore"), nor before the
--- heading of the Rubricæ generales.
+-- heading of the Rubricæ generales or any heading that begins a page.
 local function heading_has(b, pred)
   if not (b and b.t == 'Div' and has(b, 'heading')) then return false end
   local found = false
@@ -1179,8 +1203,11 @@ local function drop_rules(blocks)
         while blocks[k] and blocks[k].t == 'RawBlock' and blocks[k].format == 'html' do k = k + d end
         return blocks[k]
       end
-      drop = heading_has(near(i - 1, -1), function(sp) return has(sp, 'part') end)
-          or heading_has(near(i + 1, 1), function(sp) return sp.identifier == 'rubricae-generales' end)
+      drop = heading_has(near(i - 1, -1), function(sp)
+               return has(sp, 'part') or has(sp, 'parthuge') or has(sp, 'fmpart') end)
+          or heading_has(near(i + 1, 1), function(sp)
+               return sp.identifier == 'rubricae-generales' or has(sp, 'parthuge')
+                      or has(sp, 'fmpart') or has(sp, 'fmspanbreak') end)
           or heading_has(near(i - 1, -1), function(sp) return sp.identifier == 'kalendarium' end)
     end
     if not drop then res:insert(b) end

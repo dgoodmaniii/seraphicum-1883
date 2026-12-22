@@ -119,6 +119,133 @@ def later_years(s):
     return '\n'.join(out)
 
 
+# The front matter's layout in the LaTeX edition (the Markdown keeps the
+# print's markup): heading classes for the large headings across both
+# columns (fmspan, fmspanbreak), the part-sized headings (fmpart) and
+# the lines in Roman small capitals beneath them (subtitle,
+# subtitlelarge); the captions of the tables (Pandoc "Table:" captions,
+# part of the table); the bracket of p. XCIII.
+FRONT_MD = [
+    # the bull of Gregory IX: "Servus Servorum Dei" under its heading
+    ('::: heading\n[GREGORIUS EPISCOPUS]{.title}\n:::\n\nSERVUS SERVORUM DEI.\n',
+     '::: heading\n[GREGORIUS EPISCOPUS]{.title}\n\n[SERVUS SERVORUM DEI.]{.subtitle}\n:::\n'),
+    ('[SUMMA BULLARUM SUMMORUM PONTIFICUM PRO EDITIONE BREVIARII ROMANI.]{.title}',
+     '[SUMMA BULLARUM SUMMORUM PONTIFICUM]{.title}\n\n[pro Editione Breviarii Romani.]{.subtitle}'),
+    ('[PRIMUM, QUO DECLARATUR, QUÆNAM OFFICIA LICEAT RECITARE.]{.title}',
+     '[PRIMUM, QUO DECLARATUR, QUÆNAM OFFICIA LICEAT RECITARE.]{.subtitle}'),
+    ('[SECUNDUM, QUO MODUS PRÆSCRIBITUR EVULGANDI NOVAS OFFICIORUM CONCESSIONES.]{.title}',
+     '[SECUNDUM, QUO MODUS PRÆSCRIBITUR EVULGANDI NOVAS OFFICIORUM CONCESSIONES.]{.subtitle}'),
+    ('[PRIMUM QUO DECLARATUR STANDUM ESSE KALENDARIO GENERALI ORDINIS.]{#decretum-ab-expositis .title}\n:::\n\nORDINIS MINORUM S. FRANCISCI.\n',
+     '[PRIMUM QUO DECLARATUR STANDUM ESSE KALENDARIO GENERALI ORDINIS.]{#decretum-ab-expositis .subtitle}\n\n[ORDINIS MINORUM S. FRANCISCI.]{.subtitle}\n:::\n'),
+    ('[SECUNDUM DE TRANSLATIONE FESTORUM PARTICULARIUM]{#decretum-de-translatione .title}\n:::\n\nORDINIS MINORUM S. FRANCISCI\n',
+     '[SECUNDUM DE TRANSLATIONE FESTORUM PARTICULARIUM]{#decretum-de-translatione .subtitle}\n\n[ORDINIS MINORUM S. FRANCISCI]{.subtitle}\n:::\n'),
+    # De Anno: a page of its own, part-sized; its chapters as large as
+    # "Quatuor Tempora"
+    ('[DE ANNO ET EJUS PARTIBUS.]{#de-anno-et-ejus-partibus .title}',
+     '[DE ANNO ET EJUS PARTIBUS.]{#de-anno-et-ejus-partibus .fmpart}'),
+    ('{#de-anni-correctione .source}', '{#de-anni-correctione .day}'),
+    ('{#de-cyclo-decennovennali .source}', '{#de-cyclo-decennovennali .day}'),
+    ('{#de-epactis-et-noviluniis .source}', '{#de-epactis-et-noviluniis .day}'),
+    ('\n«Modus alter cognoscendi Aureum numerum cujuslibet anni Domini.»\n',
+     '\n::: heading\n[«Modus alter cognoscendi Aureum numerum cujuslibet anni Domini.»]{.day}\n:::\n'),
+    ('\n« Modus cognoscendi Epactam cujuscumque Anni Domini. »\n',
+     '\n::: heading\n[« Modus cognoscendi Epactam cujuscumque Anni Domini. »]{.day}\n:::\n'),
+    ('\n« Modus inveniendi litteram Dominicalem cujuslibet anni Domini. »\n',
+     '\n::: heading\n[« Modus inveniendi litteram Dominicalem cujuslibet anni Domini. »]{.day}\n:::\n'),
+    ('\n« MODUS ALTER INVENIENDI INDICTIONEM CUJUSCUMQUE ANNI DOMINI. »\n',
+     '\n::: heading\n[« MODUS ALTER INVENIENDI INDICTIONEM CUJUSCUMQUE ANNI DOMINI. »]{.day}\n:::\n'),
+    ('\n[]{#pg-f-XXI}NOVA REFORMATA\n',
+     '\n::: heading\n[]{#pg-f-XXI}[NOVA REFORMATA]{.title}\n:::\n'),
+    # the rubrics: part-sized, each beginning a page
+    ('[RUBRICÆ GENERALES BREVIARII ROMANI]{#rubricae-generales .title}',
+     '[RUBRICÆ GENERALES BREVIARII ROMANI]{#rubricae-generales .fmpart}'),
+    ('[RUBRICÆ PECULIARES BREVIARII ROMANO-SERAPHICI IN TITULOS RUBRICARUM GENERALIUM DISTRIBUTÆ]{#rubricae-peculiares .title}',
+     '[RUBRICÆ PECULIARES]{#rubricae-peculiares .fmpart}\n\n'
+     '[BREVIARII ROMANO-SERAPHICI IN TITULOS RUBRICARUM GENERALIUM DISTRIBUTÆ]{.subtitle}'),
+    # the decree of the Minister General
+    ('[DECRETUM RMI P. MINISTRI GENERALIS]{#decretum-ministri-generalis .title}\n:::\n\n* * *\n\n',
+     '[DECRETUM RMI P. MINISTRI GENERALIS]{#decretum-ministri-generalis .fmspanbreak}\n:::\n\n'),
+    ('[FR. BERNARDINUS A PORTU ROMATINO]{.title}\n\n[STRICTIORIS OBSERVANTIÆ]{.title}\n\n'
+     '[JAM S. THEOLOGIÆ LECTOR, VENETÆ PROVINCIÆ EX-MINISTER]{.title}\n\n[EX-PROCURATOR REFORMATORUM]{.title}\n\n'
+     '[S. R. C. CONSULTOR]{.feast}\n\n[TOTIUS ORDINIS MINORUM MINISTER GENERALIS]{.title}\n\n'
+     '[ET HUMILIS IN DOMINO SERVUS]{.title}\n\n[DECRETUM.]{.title}',
+     '[FR. BERNARDINUS A PORTU ROMATINO]{.subtitlelarge}\n\n[STRICTIORIS OBSERVANTIÆ]{.subtitle}\n\n'
+     '[JAM S. THEOLOGIÆ LECTOR, VENETÆ PROVINCIÆ EX-MINISTER]{.subtitle}\n\n[EX-PROCURATOR REFORMATORUM]{.subtitle}\n\n'
+     '[S. R. C. CONSULTOR]{.subtitle}\n\n[TOTIUS ORDINIS MINORUM MINISTER GENERALIS]{.subtitle}\n\n'
+     '[ET HUMILIS IN DOMINO SERVUS]{.subtitle}\n\n[DECRETUM.]{.subtitlelarge}'),
+    ('[INDEX RUBRICARUM TUM GENERALIUM TUM PECULIARIUM]{#index-rubricarum .title}\n\n'
+     '[PRIMUS NUMERUS GENERALES INDICAT, ALTER PECULIARES.]{.title}',
+     '[INDEX]{#index-rubricarum .fmspan}\n\n[RUBRICARUM TUM GENERALIUM TUM PECULIARIUM]{.subtitlelarge}\n\n'
+     '[PRIMUS NUMERUS GENERALES INDICAT, ALTER PECULIARES.]{.subtitle}'),
+    ('[DUÆ TABELLÆ EX SUPERIORIBUS RUBRICIS EXCERPTÆ]{#duae-tabellae .title}',
+     '[DUÆ TABELLÆ]{#duae-tabellae .fmspan}\n\n[EX SUPERIORIBUS RUBRICIS EXCERPTÆ]{.subtitlelarge}'),
+    ('[SI OCCURRAT EODEM DIE]{#tabula-occurrentiae .title}', '[SI OCCURRAT EODEM DIE]{#tabula-occurrentiae .fmspanbreak}'),
+    ('[QUANDO CONCURRIT]{#tabula-concurrentiae .title}', '[QUANDO CONCURRIT]{#tabula-concurrentiae .fmspan}'),
+    ('[OBSERVANDA IN PERSOLVENDO DIVINO OFFICIO, ET IN INITIO AC FINE CUJUSLIBET HORÆ, SEU RECITATIONIS IPSIUS.]{#observanda .title}',
+     '[OBSERVANDA]{#observanda .fmspan}\n\n'
+     '[IN PERSOLVENDO DIVINO OFFICIO, ET IN INITIO AC FINE CUJUSLIBET HORÆ, SEU RECITATIONIS IPSIUS.]{.subtitle}'),
+    # the decree of the Lateran Council quoted: an ordinary paragraph
+    ('\n> Hæc igitur, et similia', '\nHæc igitur, et similia'),
+    ('[ABSOLUTIONES ET BENEDICTIONES DICENDÆ ANTE LECT. IN OFFICIO NOVEM ET TRIUM LECT.]{#absolutiones-benedictiones .title}',
+     '[ABSOLUTIONES ET BENEDICTIONES]{#absolutiones-benedictiones .fmspan}\n\n'
+     '[DICENDÆ ANTE LECT. IN OFFICIO NOVEM ET TRIUM LECT.]{.subtitle}'),
+    # the headings of the nocturns there: black throughout
+    ('[In primo Nocturno]{.nocturn}, [et pro secunda et quinta Feria.]{.rubric}',
+     '[In primo Nocturno, et pro secunda et quinta Feria.]{.nocturn}'),
+    ('[In secundo Nocturno]{.nocturn}, [et pro tertia et sexta Feria.]{.rubric}',
+     '[In secundo Nocturno, et pro tertia et sexta Feria.]{.nocturn}'),
+    ('[In tertio Nocturno]{.nocturn}, [et pro Feria quarta et Sabbato.]{.rubric}',
+     '[In tertio Nocturno, et pro Feria quarta et Sabbato.]{.nocturn}'),
+]
+TABLE_CAPTIONS = [
+    'Tabella Epactarum respondentium Aureis numeris ante Kalendarii correctionem.',
+    '« Tabella Epactarum respondentium Aureis numeris ab anno 1700 inclusive usque ad annum 1900 exclusive. »',
+    '« Tabella litterarum Dominicalium ab anno 1700 inclusive usque ad annum 1800 inclusive. »',
+    '« Tabella altera litterarum Dominical. ab anno 1800 inclusive usque ad annum 1900 exclusive. »',
+    'Tabella Indictionis ab anno correctionis 1582.',
+]
+BRACE_ITEM = re.compile(r'^- (Desponsationis, .*?) \} (B\. Mariæ Virg\.) <!--.*?-->$', re.M)
+
+
+def front_layout(s):
+    for old, new in FRONT_MD:
+        assert s.count(old) == 1, old[:80]
+        s = s.replace(old, new)
+    for cap in TABLE_CAPTIONS:
+        old = '\n' + cap + '\n\n|'
+        assert s.count(old) == 1, cap
+        a = s.index(old)
+        end = s.index('\n\n', a + len(old))
+        s = s[:a] + '\n|' + s[a + len(old):end] + '\n\nTable: ' + cap + s[end:]
+    m = BRACE_ITEM.search(s)
+    assert m, 'bracketed feasts of p. XCIII'
+    items = '\\\\'.join(x.strip() for x in m.group(1).split(','))
+    s = (s[:m.start()] + '\n```{=latex}\n\\brvbrace{' + items + '}{B. Mariæ\\\\Virg.}\n```\n\n'
+         + s[m.end():])
+    return s
+
+
+PSALTERIUM_TITLE = ('[PSALTERIUM DISPOSITUM PER HEBDOMADAM CUM ORDINARIO OFFICII DE TEMPORE]{#psalterium-initium .part}',
+                    '[PSALTERIUM]{#psalterium-initium .parthuge}\n\n'
+                    '[DISPOSITUM PER HEBDOMADAM CUM ORDINARIO OFFICII DE TEMPORE]{.subtitlelarge}')
+
+
+def front_tex(t):
+    """LaTeX of the front matter: table captions (unnumbered, 7pt italic);
+    a paragraph that begins with an initial is not indented."""
+    t = re.sub(r'\\caption\{(.*?)\}\\tabularnewline',
+               lambda m: '\\caption*{\\brvtablecaption{' + m.group(1) + '}}\\tabularnewline', t)
+    t = re.sub(r'(?m)(?<=\n\n)((?:\\anchor\{[^}]*\}|\\phantomsection)*\\lettrine\{)', r'\\noindent\1', t)
+    # the columns begun after a heading across them cancel LaTeX's
+    # unindented first paragraph: restore it
+    b = t.split('\n\n')
+    for i in range(1, len(b) - 1):
+        if (b[i].strip() == '\\brvcolumnson' and '\\brvhead{' in b[i - 1]
+                and not b[i + 1].startswith(('\\noindent', '\\brv', '\\begin', '\\separator'))):
+            b[i + 1] = '\\noindent ' + b[i + 1]
+    return '\n\n'.join(b)
+
+
 def read_all():
     parts = []
     for f in FILES:
@@ -129,7 +256,10 @@ def read_all():
             b = s.index('<!-- pdf 0012')
             s = s[:a] + s[b:]
             s = later_years(s)
+            s = front_layout(s)
         if f == '01-psalterium.md':
+            assert s.count(PSALTERIUM_TITLE[0]) == 1
+            s = s.replace(*PSALTERIUM_TITLE)
             s = psalm_118_parts(s)
             s = ('```{=latex}\n\\brvmainmatter\n%brv-psalterium-begin\n```\n\n' + s
                  + '\n\n```{=latex}\n%brv-psalterium-end\n```\n')
@@ -225,6 +355,9 @@ def main():
             capture_output=True, text=True, env=env, check=True)
         if body.stderr:
             sys.stderr.write(body.stderr)
+    out = body.stdout
+    k = out.index('\\brvmainmatter')
+    out = front_tex(out[:k]) + out[k:]
     head = (
         '% Breviarium Romano-Seraphicum (Romae, 1883), LaTeX edition.\n'
         '% Generated by tools/to_latex.py from the Pandoc Markdown in text/;\n'
@@ -234,10 +367,10 @@ def main():
         '\\documentclass[twoside]{book}\n'
         '\\input{breviarium-preamble}\n'
         '\\begin{document}\n'
-        '\\frontmatter\n')
+        '\\brvfrontmatter\n')
     tail = '\n\\end{document}\n'
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
-    open(OUT, 'w', encoding='utf-8').write(head + body.stdout + tail)
+    open(OUT, 'w', encoding='utf-8').write(head + out + tail)
     print('links %(links)d, page numbers replaced %(pageref)d' % stats,
           '| %d link targets' % len(targets))
 

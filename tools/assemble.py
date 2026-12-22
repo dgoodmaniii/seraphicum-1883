@@ -41,6 +41,7 @@ SECTIONS = [
 ORDER_FIX = {258: 260.5, 259: 260.6, 260: 257.1, 261: 257.2}
 
 END_SENT = re.compile(r'[.!?:]\s*$|[.!?:]["»”’)\]]\s*$')
+FOOTDEF = re.compile(r"^\[\^[^\]]+\]:")
 
 
 def page_files():
@@ -104,9 +105,14 @@ def join_pages(order):
         head, body = split_page(text)
         comment = next((h for h in head if h.startswith('<!--')), '')
         span = next((h for h in head if h.startswith('<span class="pagenum"')), '')
-        # last non-blank line already emitted
+        # last non-blank line already emitted; footnote definitions at the
+        # foot of the page are passed over (a paragraph running over the page
+        # continues the text above them), and put back after the join
         j = len(out) - 1
-        while j >= 0 and not out[j].strip():
+        notes = []
+        while j >= 0 and (not out[j].strip() or FOOTDEF.match(out[j])):
+            if out[j].strip():
+                notes.insert(0, (out[j], owner[j]))
             j -= 1
         RUB = '<span class="rubric">'
         force = False
@@ -128,6 +134,10 @@ def join_pages(order):
             prev = out[j]
             del out[j + 1:]
             del owner[j + 1:]
+            if notes:
+                # the footnotes go after the paragraph that continues here
+                k = next((i for i, l in enumerate(body) if i > 0 and not l.strip()), len(body))
+                body = body[:k] + [''] + [n for n, _ in notes] + body[k:]
             verse = prev.rstrip().endswith('\\')
             marker = comment + span
             if verse:
