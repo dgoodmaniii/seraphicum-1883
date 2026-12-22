@@ -1565,6 +1565,693 @@ In sempiterna sæcula. Amen.
 
 <!-- END SUPPLIED TEXT -->
 
+<!-- BEGIN SUPPLIED TEXT: In Apparitione B. Mariae V. Immaculatae (11 Februarii). The feast was granted by Leo XIII in 1890-1891, some years after this volume, and extended to the whole Church by Pius X in 1907; it is not in this volume. The office is supplied editorially from a source earlier than 1911: the Breviarium Romanum, Pars hiemalis (Turonibus: A. Mame, 1898), "Officia pro aliquibus locis", pp. 330*-338* (Internet Archive, breviariumro011898cath, scan leaves 966-974), read from the page images, not from any text layer. Harmonised to the spelling of this volume: no accents; coelum, coelitum, coeruleus, charitas, exultare, Israel. The page references of the 1898 book (Festa B. M. V., Ave maris stella, the psalms of Matins and Lauds, Te Deum) point here to the same texts in this volume. -->
+
+::: heading
+[DIE XI FEBRUARII.]{#apparitio-bmv-immaculatae .date}
+
+[IN APPARITIONE B. MARIÆ V. IMMACULATÆ.]{.feast}
+
+[Duplex majus.]{.rank}
+:::
+
+* * *
+
+::: center
+[Omnia ut in]{.rubric} [[Festis B. M. V.]{.rubric}](04-commune-sanctorum.md#festa-bmv-per-annum) [præter sequentia.]{.rubric}
+:::
+
+::: heading
+[]{#apparitio-bmv-i-vesperae}[In I. Vesperis.]{.hour}
+:::
+
+[[Ant.]{.antiphon-inrub} de]{.rubric} [[[Laudibus]{.hour-inrub}.]{.rubric}](#apparitio-bmv-laudes) [[Psalmi]{.psalm-inrub} ut in]{.rubric} [[Festis B. M. V.]{.rubric}](04-commune-sanctorum.md#festa-bmv-per-annum-i-vesperae)
+
+::: heading
+[]{#apparitio-bmv-capitulum}[Capitulum.]{.capitulum} [Cant. 2.]{.citation}
+:::
+
+[S]{.lettrine}[urge]{.smallcaps}, amica mea, speciosa mea, et veni: columba mea, in foraminibus petræ, in caverna maceriæ, ostende mihi faciem tuam, sonet vox tua in auribus meis.
+
+[Hymnus.]{.hymn-ref} [Ave maris stella. cxxv.](04-commune-sanctorum.md#hymnus-ave-maris-stella)
+
+[]{#apparitio-bmv-ad-magnificat-i}[Ad Magnif. Ant.]{.antiphon} Ista est columba mea, perfecta mea, immaculata mea.
+
+[[Oratio]{.oration-inrub} ut in]{.rubric} [[[Laudibus]{.hour-inrub}.]{.rubric}](#apparitio-bmv-oratio)
+
+::: heading
+[]{#apparitio-bmv-matutinum}[Ad Matutinum.]{.hour}
+:::
+
+[Invitatorium.]{.invitatory} Immaculatam Virginis Conceptionem celebremus, \* Christum ejus Filium adoremus Dominum. [[Psalmus]{.psalm-inrub} 94.]{.rubric} [Venite, exultemus. 1.](01-psalterium.md#psalmus-94)
+
+::: heading
+[]{#hymnus-te-dicimus-praeconio}[Hymnus.]{.hymn}
+:::
+
+[T]{.lettrine}[e]{.smallcaps} dicimus præconio, \
+Intacta Mater Numinis, \
+Nostris benigna laudibus \
+Tuam repende gratiam.
+
+Sontes Adami posteri \
+Infecta proles gignimur; \
+Labis paternæ nescia \
+Tu sola, Virgo, crederis.
+
+Caput draconis invidi \
+Tu conteris vestigio, \
+Et sola gloriam refers \
+Intaminatæ originis.
+
+O gentis humanæ decus \
+Quæ tollis Hevæ opprobrium, \
+Tu nos tuere supplices, \
+Tu nos labantes erige.
+
+Serpentis antiqui potens \
+Astus retunde et impetus, \
+Ut cœlitum perennibus \
+Per te fruamur gaudiis.
+
+Jesu, tibi sit gloria, \
+Qui natus es de Virgine, \
+Cum Patre et almo Spiritu, \
+In sempiterna sæcula. Amen.
+
+::: heading
+[]{#apparitio-bmv-i-nocturno}[In primo Nocturno.]{.nocturn}
+:::
+
+[Ant.]{.antiphon} Ave gratia plena, \* Dominus tecum.
+
+[[Psalmi]{.psalm-inrub} trium Nocturnorum ut in]{.rubric} [[Festis B. M. V. per annum.]{.rubric}](04-commune-sanctorum.md#festa-bmv-per-annum-matutinum) [cxxvi.]{.rubric}
+
+[Ant.]{.antiphon} Benedicta tu inter mulieres, \* et benedictus fructus ventris tui.
+
+[Ant.]{.antiphon} Ne timeas Maria: \* invenisti gratiam apud Dominum.
+
+℣. Deus omnipotens præcinxit me virtute. \
+℟. Et posuit immaculatam viam meam.
+
+::: heading
+[De Parabolis Salomonis.]{.citation}
+
+[Lectio i.]{.lesson} [Cap. 8. b et 9.]{.citation}
+:::
+
+[E]{.lettrine}[go]{.smallcaps} sapientia habito in consilio, et eruditis intersum cogitationibus. Timor Domini odit malum: arrogantiam, et superbiam, et viam pravam, et os bilingue detestor. Meum est consilium et æquitas, mea est prudentia, mea est fortitudo. Per me reges regnant, et legum conditores justa decernunt. Per me principes imperant, et potentes decernunt justitiam. Ego diligentes me diligo: et qui mane vigilant ad me, invenient me.
+
+[]{#apparitio-bmv-r1}℟. Sapientia quæ attingit a fine usque ad finem fortiter, et disponit omnia suaviter, ædificavit sibi domum. \* Ecce tabernaculum Dei cum hominibus. \
+℣. Vidi sanctam civitatem, Jerusalem novam, paratam sicut sponsam, ornatam viro suo. Ecce.
+
+::: heading
+[Lectio ii.]{.lesson}
+:::
+
+[M]{.lettrine}[ecum]{.smallcaps} sunt divitiæ et gloria, opes superbæ et justitia. Melior est enim fructus meus auro et lapide pretioso, et genimina mea argento electo. In viis justitiæ ambulo, in medio semitarum judicii, ut ditem diligentes me, et thesauros eorum repleam. Dominus possedit me in initio viarum suarum, antequam quidquam faceret a principio. Ab æterno ordinata sum, et ex antiquis antequam terra fieret. Nondum erant abyssi, et ego jam concepta eram: necdum fontes aquarum eruperant; necdum montes gravi mole constiterant: ante colles ego parturiebar.
+
+[]{#apparitio-bmv-r2}℟. Quasi arcus refulgens inter nebulas, et quasi flos rosarum in diebus vernis, et quasi lilia in transitu aquæ, \* Sic fulget Virgo immaculata. \
+℣. Arcum meum ponam in nubibus, et erit signum fœderis mei vobiscum. Sic.
+
+::: heading
+[Lectio iii.]{.lesson}
+:::
+
+[B]{.lettrine}[eatus]{.smallcaps} homo qui audit me, et qui vigilat ad fores meas quotidie, et observat ad postes ostii mei. Qui me invenerit, inveniet vitam, et hauriet salutem a Domino: qui autem in me peccaverit, lædet animam suam. Omnes, qui me oderunt, diligunt mortem. Sapientia ædificavit sibi domum, excidit columnas septem. Immolavit victimas suas, miscuit vinum, et proposuit mensam suam. Misit ancillas suas, ut vocarent ad arcem, et ad mœnia civitatis: Si quis est parvulus, veniat ad me. Et insipientibus locuta est: Venite, comedite panem meum, et bibite vinum quod miscui vobis.
+
+[]{#apparitio-bmv-r3}℟. Surge, amica mea, speciosa mea, et veni, columba mea. \* Ostende mihi faciem tuam, sonet vox tua in auribus meis. \
+℣. Vox turturis audita est in terra nostra. Ostende. Gloria Patri. Ostende.
+
+::: heading
+[]{#apparitio-bmv-ii-nocturno}[In secundo Nocturno.]{.nocturn}
+:::
+
+[Ant.]{.antiphon} Fecit mihi magna qui potens est, \* et sanctum nomen ejus.
+
+[Ant.]{.antiphon} Sanctificavit tabernaculum suum Altissimus: \* Deus in medio ejus non commovebitur.
+
+[Ant.]{.antiphon} Dominus possedit te in initio viarum suarum: \* et in charitate perpetua dilexit te.
+
+℣. Adjuvabit eam Deus vultu suo. \
+℟. Deus in medio ejus non commovebitur.
+
+::: heading
+[Lectio iv.]{.lesson}
+:::
+
+[A]{.lettrine}[nno]{.smallcaps} quarto a dogmatica definitione de immaculato beatæ Virginis Conceptu, ad Gavi fluminis oram prope oppidum Lourdes diœcesis Tarbiensis in Gallia, ipsa Virgo in rupis sinu super specum Massabielle puellæ cuidam, vernacula lingua Bernadette nuncupatæ, pauperrimæ quidem, sed ingenuæ ac piæ, pluries se conspiciendam obtulit. Immaculata Virgo juvenili ac benigno videbatur adspectu, nivea veste niveoque pallio contecta, ac zona cœrulea succincta: nudos pedes aurea rosa ornabat. Primo apparitionis die, qui fuit undecimus Februarii anno millesimo octingentesimo quinquagesimo octavo, puellam signum crucis rite pieque faciendum edocuit, atque ad sacri rosarii recitationem, exemplo suo, coronam, quæ prius ex brachio demissa pendebat, manu advolvens, excitavit: quod in cæteris etiam apparitionibus præstitit. Altera autem apparitionis die, puella in simplicitate cordis sui, diabolicam fraudem timens, lustralem aquam in Virginem effudit: sed beata Virgo, leniter arridens, benigniorem illi vultum ostendit. Cum vero tertio apparuisset, puellam ad specum per quindecim dies invitavit. Exinde eam sæpius est allocuta, ac pro peccatoribus orare, terram deosculari, pœnitentiamque agere est hortata: deinde imperavit ut sacerdotibus ediceret, ædificandum ibi esse sacellum, solemnisque supplicationis more illo accedendum. Mandavit insuper ut e fonte, qui sub arena adhuc latebat, sed mox erat erupturus, aquam biberet eaque se abstergeret. Denique die festo Annuntiationis, percontanti enixe puellæ illius nomen, cujus adspectu toties dignata fuerat, Virgo, admotis pectori manibus elatisque in cœlum oculis, respondit: Immaculata Conceptio ego sum.
+
+[]{#apparitio-bmv-r4}℟. Quæ est ista, quæ progreditur quasi aurora consurgens, \* Pulchra ut luna, electa ut sol? \
+℣. Ipsa est columba mea, perfecta mea, immaculata mea. Pulchra.
+
+::: heading
+[Lectio v.]{.lesson}
+:::
+
+[P]{.lettrine}[ercrebrescente]{.smallcaps} fama beneficiorum, quæ in sacro specu recepisse fideles dicebantur, augebatur in dies hominum concursus, quos loci religio ad specum advocabat. Itaque prodigiorum fama puellæque candore motus Tarbiensis episcopus, quarto ab enarratis anno, post juridicam factorum inquisitionem, supernaturales esse apparitionis notas sua sententia probavit, cultumque Virginis Immaculatæ in eodem specu permisit. Mox ædificatum sacellum: ex illa die pene innumeræ fidelium turbæ, voti ac supplicationis causa, ex Gallia, Belgio, Italia, Hispania cæterisque Europæ provinciis necnon ex longinquis Americæ regionibus quovis anno illuc adveniunt, nomenque Immaculatæ de Lourdes ubique terrarum inclarescit. Fontis aqua in cunctas orbis partes delata, ægris sanitatem restituit. Orbis vero catholicus tantorum memor benefactorum, ædes sacras mirabili opere ibi exstruxit. Vexilla innumera, acceptorum beneficiorum veluti monumenta, illuc a civitatibus ac gentibus missa, ædem Virginis miro ornatu decorant. In hac sua veluti sede Immaculata Virgo jugiter colitur; interdiu quidem precibus, religioso cantu solemnibusque aliis cæremoniis; noctu vero sacris illis supplicationibus, quibus infinitæ propemodum peregrinantium turbæ cereis facibusque accensis procedunt et laudes beatæ Virginis concinunt.
+
+[]{#apparitio-bmv-r5}℟. Erit in novissimis diebus mons præparatus Virgini Mariæ in vertice montium, et elevabitur super cœlos, et ibunt populi multi et dicent: \* Venite et ascendamus ad montem. \
+℣. Sicut lætantium omnium habitatio est in te. Venite.
+
+::: heading
+[Lectio vi.]{.lesson}
+:::
+
+[P]{.lettrine}[eregrinationes]{.smallcaps} hujusmodi fidem frigescente sæculo excitasse, animum ad christianam legem profitendam addidisse, cultumque Virginis Immaculatæ mirum in modum auxisse, omnibus compertum est. In qua mirabili fidei professione christianus populus sacerdotes veluti duces habet, qui illuc suas plebes adducunt. Ipsi etiam sacrorum antistites sanctum locum frequenter adeunt, peregrinationibus præsunt, solemnioribusque festis intersunt. Nec adeo rarum est ipsos Romanæ Ecclesiæ purpuratos Patres humili peregrinorum more accedentes conspicere. Ipsi quoque Romani Pontifices, pro sua erga Immaculatam de Lourdes pietate, sacram ædem donis nobilissimis cumularunt. Pius nonus sacris indulgentiis, archiconfraternitatis privilegio ac minoris Basilicæ titulo ipsam insignivit; ac Deiparæ imaginem ibidem cultam, solemni ritu per Legatum suum apostolicum in Gallia diademate distinctam voluit. Leo vero decimus tertius innumera etiam contulit beneficia, indulgentias ad modum Jubilæi vigesimo quinto Apparitionis anno vertente concessit, peregrinationes sua auctoritate verboque provexit, ac solemnem ecclesiæ sub titulo Rosarii dedicationem suo nomine peragi curavit. Quorum beneficiorum amplitudinem cumulavit, cum, plurium episcoporum rogatu, solemne festum sub titulo Apparitionis beatæ Mariæ Virginis Immaculatæ, proprio Officio et propria Missa celebrandum benigne concessit.
+
+[]{#apparitio-bmv-r6}℟. Prævenisti eam Domine in benedictionibus dulcedinis, posuisti in capite ejus \* Coronam de lapide pretioso. \
+℣. Magna est gloria ejus in salutari tuo, gloriam et magnum decorem impones super eam. Coronam. Gloria Patri. Coronam.
+
+::: heading
+[]{#apparitio-bmv-iii-nocturno}[In tertio Nocturno.]{.nocturn}
+:::
+
+[Ant.]{.antiphon} Manus Domini confortavit te, \* et ideo eris benedicta in æternum.
+
+[Ant.]{.antiphon} Noli metuere: \* non enim pro te, sed pro omnibus hæc lex constituta est.
+
+[Ant.]{.antiphon} Benedixit te Dominus in virtute sua, \* quia per te ad nihilum redegit inimicos nostros.
+
+℣. Diffusa est gratia in labiis tuis. \
+℟. Propterea benedixit te Deus in æternum.
+
+::: heading
+[Lectio sancti Evangelii secundum Lucam.]{.source}
+
+[Lectio vii.]{.lesson} [Cap. 1.]{.citation}
+:::
+
+[I]{.lettrine}[n]{.smallcaps} illo tempore: Missus est Angelus Gabriel a Deo in civitatem Galilææ, cui nomen Nazareth, ad Virginem desponsatam viro, cui nomen erat Joseph, de domo David, et nomen Virginis Maria. Et reliqua.
+
+::: heading
+[Homilia sancti Bernardi Abbatis.]{.source}
+:::
+
+[Ex Homil. 2. super Missus.]{.rubric}
+
+[L]{.lettrine}[ætare]{.smallcaps}, pater Adam, sed magis tu, o Heva mater, exulta, qui sicut omnium parentes, ita omnium fuistis peremptores; et quod infelicius est, prius peremptores quam parentes. Ambo, inquam, consolamini super filia, et tali filia; sed illa amplius de qua malum ortum est prius, cujus opprobrium in omnes pertransivit mulieres. Instat namque tempus, quo jam tollatur opprobrium, nec habeat vir quid causetur adversus feminam; qui utique, dum se imprudenter excusare conaretur, crudeliter illam accusare non cunctatus est, dicens: Mulier quam dedisti mihi, dedit mihi de ligno, et comedi. Propterea curre, Heva, ad Mariam, curre mater ad filiam; filia pro matre respondeat: ipsa matris opprobrium auferat: ipsa patri pro matre satisfaciat: quia ecce si vir cecidit per feminam, jam non erigitur nisi per feminam.
+
+[]{#apparitio-bmv-r7}℟. Tu ergo invoca Dominum, loquere regi pro nobis, \* Et libera nos de morte. \
+℣. Omnes sitientes, venite ad aquas, et haurietis salutem a Domino. Et libera nos.
+
+::: heading
+[Lectio viii.]{.lesson}
+:::
+
+[Q]{.lettrine}[uid]{.smallcaps} dicebas o Adam? Mulier, quam dedisti mihi, dedit mihi de ligno, et comedi. Verba malitiæ sunt hæc quibus magis augeas quam deleas culpam. Verumtamen Sapientia vicit malitiam, cum occasionem veniæ, quam a te Deus interrogando elicere tentavit, sed non potuit, in thesauro indeficientis suæ pietatis invenit. Redditur nempe femina pro femina, prudens pro fatua, humilis pro superba, quæ pro ligno mortis gustum tibi porrigat vitæ, et pro venenoso cibo illo amaritudinis, dulcedinem pariat fructus æterni. Muta ergo iniquæ excusationis verbum in vocem gratiarum actionis, et dic: Domine, mulier quam dedisti mihi, dedit mihi de ligno vitæ, et comedi; et dulce factum est super mel ori meo, quia in ipso vivificasti me. Ecce enim ad hoc missus est Angelus ad Virginem. O feminam singulariter venerandam, super omnes feminas admirabilem, parentum reparatricem, posterorum vivificatricem.
+
+[]{#apparitio-bmv-r8}℟. Plantavit Dominus Deus paradisum voluptatis, produxitque lignum vitæ in medio ejus. \* Et fluvius egrediebatur de loco voluptatis. \
+℣. Emissiones tuæ paradisus, Virgo Maria. Et. Gloria Patri. Et.
+
+::: heading
+[Lectio ix.]{.lesson}
+:::
+
+[Q]{.lettrine}[uam]{.smallcaps} tibi aliam prædixisse Deus videtur, quando ad serpentem ait: Inimicitias ponam inter te et mulierem? Et si adhuc dubitas quod de Maria dixerit, audi quod sequitur: Ipsa conteret caput tuum. Cui hæc servata victoria est, nisi Mariæ? Ipsa procul dubio caput contrivit venenatum, quæ omnimodam suggestionem tam de carnis illecebra, quam de mentis superbia deduxit ad nihilum. Quam vero aliam Salomon requirebat, cum dicebat: Mulierem fortem quis inveniet? Noverat quippe vir sapiens hujus sexus infirmitatem, fragile corpus, lubricam mentem. Quia tamen et Deum legerat promisisse, et ita credebat congruere, ut qui vicerat per feminam vinceretur per ipsam, vehementer admirans aiebat: Mulierem fortem quis inveniet? Quod est dicere: Si ita de manu feminæ pendet et nostra omnium salus, et innocentiæ restitutio, et de hoste victoria: fortis omnino necesse est ut provideatur, quæ ad tantum opus possit esse idonea.
+
+[Te Deum laudamus. 15.](01-psalterium.md#te-deum)
+
+::: heading
+[]{#apparitio-bmv-laudes}[Ad Laudes]{.hour}
+
+[et per Horas.]{.hour}
+:::
+
+[Ant.]{.antiphon} 1. Candor est lucis æternæ, \* et speculum sine macula.
+
+[Psalmus]{.psalm-ref} [Dominus regnavit, cum reliquis. 15.](01-psalterium.md#psalterium-dominica-laudes)
+
+2\. Mulier amicta sole, et luna sub pedibus ejus, \* et in capite ejus corona stellarum duodecim.
+
+3\. Tu gloria Jerusalem, tu lætitia Israel, \* tu honorificentia populi nostri.
+
+4\. Benedicta es tu, Virgo Maria, a Domino Deo excelso, \* præ omnibus mulieribus super terram.
+
+5\. Hodie nomen tuum ita magnificavit Dominus, \* ut non recedat laus tua de ore hominum.
+
+::: heading
+[Capitulum.]{.capitulum} [Cant. 2.]{.citation}
+:::
+
+[S]{.lettrine}[urge]{.smallcaps}, amica mea, speciosa mea, et veni: columba mea, in foraminibus petræ, in caverna maceriæ, ostende mihi faciem tuam, sonet vox tua in auribus meis.
+
+::: heading
+[]{#hymnus-aurora-soli-praevia}[Hymnus.]{.hymn}
+:::
+
+[A]{.lettrine}[urora]{.smallcaps} soli prævia \
+Felix salutis nuntia, \
+In noctis umbra plebs tua \
+Te, Virgo, supplex invocat.
+
+Torrens nefastis fluctibus \
+Cunctos trahens voragine, \
+Leni residit æquore \
+Cum transit Arca fœderis.
+
+Dum torret arescens humus, \
+Tu rore sola spargeris; \
+Tellure circum rorida, \
+Intacta sola permanes.
+
+Fatale virus evomens, \
+Attollit anguis verticem; \
+At tu draconis turgidum \
+Invicta conteris caput.
+
+Mater benigna, respice \
+Fletus precesque supplicum, \
+Et dimicantes tartari \
+Victrix tuere ab hostibus.
+
+Jesu, tibi sit gloria, \
+Qui natus es de Virgine, \
+Cum Patre et almo Spiritu, \
+In sempiterna sæcula. Amen.
+
+℣. Diffusa est gratia in labiis tuis. \
+℟. Propterea benedixit te Deus in æternum.
+
+[]{#apparitio-bmv-ad-benedictus}[Ad Bened. Ant.]{.antiphon} Præclara salutis aurora, ex te, Virgo Maria, exivit sol justitiæ, qui visitavit nos oriens ex alto.
+
+::: heading
+[]{#apparitio-bmv-oratio}[Oratio.]{.oration}
+:::
+
+[D]{.lettrine}[eus]{.smallcaps}, qui per Immaculatam Virginis Conceptionem dignum Filio tuo habitaculum præparasti: supplices a te quæsumus; ut Virginis Apparitionem celebrantes, salutem mentis et corporis consequamur. Per eumdem Dominum.
+
+::: heading
+[]{#apparitio-bmv-tertia}[Ad Tertiam.]{.hour}
+:::
+
+[Capit.]{.capitulum} Surge amica mea, [ut in]{.rubric} [[[Laudibus]{.hour-inrub}.]{.rubric}](#apparitio-bmv-laudes)
+
+℟. br. Quæ est ista quæ ascendit de deserto, \* Deliciis affluens? Quæ est ista. \
+℣. Innixa super dilectum suum. Deliciis. Gloria Patri. Quæ est.
+
+℣. Viderunt eam filiæ Sion. \
+℟. Et beatissimam prædicaverunt.
+
+::: heading
+[]{#apparitio-bmv-sexta}[Ad Sextam.]{.hour}
+
+[Capitulum.]{.capitulum} [Prov. 8.]{.citation}
+:::
+
+[M]{.lettrine}[ecum]{.smallcaps} sunt divitiæ et gloria, opes superbæ et justitia: melior est enim fructus meus auro et lapide pretioso.
+
+℟. br. Ego Mater \* Pulchræ dilectionis. Ego Mater. \
+℣. Et timoris et agnitionis et sanctæ spei. Pulchræ dilectionis. Gloria Patri. Ego Mater.
+
+℣. In me omnis gratia viæ et veritatis. \
+℟. In me omnis spes vitæ et virtutis.
+
+::: heading
+[]{#apparitio-bmv-nona}[Ad Nonam.]{.hour}
+
+[Capitulum.]{.capitulum} [Eccli. 24.]{.citation}
+:::
+
+[I]{.lettrine}[n]{.smallcaps} me gratia omnis viæ et veritatis, in me omnis spes vitæ et virtutis. Transite ad me omnes qui concupiscitis me, et a generationibus meis implemini.
+
+℟. br. Qui me invenerit, \* Inveniet vitam. Qui me. \
+℣. Et hauriet salutem a Domino. Inveniet vitam. Gloria Patri. Qui.
+
+℣. Transite ad me omnes qui concupiscitis me. \
+℟. Et a generationibus meis implemini.
+
+::: heading
+[]{#apparitio-bmv-ii-vesperae}[In II. Vesperis.]{.hour}
+:::
+
+[Omnia ut in]{.rubric} [[primis,]{.rubric}](#apparitio-bmv-i-vesperae) [præter sequentia.]{.rubric}
+
+::: heading
+[]{#hymnus-omnis-expertem-maculae}[Hymnus.]{.hymn}
+:::
+
+[O]{.lettrine}[mnis]{.smallcaps} expertem maculæ Mariam \
+Edocet summus fidei magister; \
+Virginis gaudens celebrat fidelis \
+Terra triumphum.
+
+Ipsa se præbens humili puellæ \
+Virgo spectandam, recreat paventem, \
+Seque conceptam sine labe sancto \
+Prædicat ore.
+
+O specus felix, decorate divæ \
+Matris adspectu! veneranda rupes, \
+Unde vitales scatuere pleno \
+Gurgite lymphæ.
+
+Huc catervatim pia turba nostris, \
+Huc ab externis peregrina terris \
+Affluit supplex, et opem potentis \
+Virginis orat.
+
+Excipit Mater lacrymas precantum, \
+Donat optatam miseris salutem; \
+Compos hinc voti patrias ad oras \
+Turba revertit.
+
+Supplicum, Virgo, miserata casus, \
+Semper o nostros refove labores, \
+Impetrans mœstis bona sempiternæ \
+Gaudia vitæ.
+
+Sit decus Patri, genitæque Proli, \
+Et tibi compar utriusque virtus \
+Spiritus semper, Deus unus omni \
+Temporis ævo. Amen.
+
+℣. Dignare me laudare te, Virgo sacrata. \
+℟. Da mihi virtutem contra hostes tuos.
+
+[]{#apparitio-bmv-ad-magnificat-ii}[Ad Magnif. Ant.]{.antiphon} Hodie gloriosa cœli Regina in terris apparuit; hodie populo suo verba salutis et pignora pacis attulit; hodie Angelorum et fidelium chori Immaculatam Conceptionem celebrantes gaudio exultant, alleluja.
+
+<!-- END SUPPLIED TEXT -->
+
+<!-- BEGIN SUPPLIED TEXT: Editorial cross-references. The offices of the Maternity of the B. V. M. (Dominica II. Octobris; extended to the whole Church by Pius XI in 1931 for 11 October, with a new office) and of the Most Pure Heart of the B. V. M. (Dominica post Octavam Assumptionis; the forerunner of the feast of the Immaculate Heart extended to the whole Church by Pius XII in 1944 for 22 August, with a new office) are already printed in this volume, in the Proprium Sanctorum, in the form they had before 1911. They are not repeated here. -->
+
+::: center
+[]{#maternitas-bmv-appendix}[In Festo Maternitatis B. M. V.]{.rubric} [[Dominica II. Octobris. 1538.]{.rubric}](03-proprium-sanctorum.md#p1538-maternitas-bmv)
+
+[]{#purissimi-cordis-bmv-appendix}[In Festo Purissimi Cordis B. M. V.]{.rubric} [[Dominica post Octavam Assumptionis. 1414.]{.rubric}](03-proprium-sanctorum.md#p1414-purissimi-cordis-bmv)
+:::
+
+<!-- END SUPPLIED TEXT -->
+
+<!-- BEGIN SUPPLIED TEXT: In Festo B. Mariae Virginis Reginae (31 Maii). The feast was instituted by Pius XII in the Encyclical "Ad caeli Reginam" of 11 October 1954, seventy-one years after this volume, so no office earlier than 1911 exists. No scanned breviary with this office could be reached: the 1961 Breviarium Romanum on the Internet Archive is a restricted lending copy. The office is therefore supplied from the Latin text of the Divinum Officium project (github.com/DivinumOfficium/divinum-officium, web/www/horas/Latin/Sancti/05-31.txt, with what it takes from Commune/C11.txt, the Commune B. M. V.), a transcription of the breviary of 1955-1962; it has not been checked against a printed page. Harmonised to the spelling of this volume: no accents; coelum, Genitrix, haereditas. Its Vespers and Lauds antiphons, hymns and psalms are those of the Festa B. M. V. of this volume and are given as references to it; its Matins psalms are referred to the Psalterium of this volume. The proper Vespers chapter is not given in the source and is taken, as the source does, from Lauds. "Alleluja" in parentheses is said in Paschaltide. -->
+
+::: heading
+[DIE XXXI MAII.]{#bmv-reginae .date}
+
+[IN FESTO B. MARIÆ VIRGINIS REGINÆ.]{.feast}
+
+[Duplex II. classis.]{.rank}
+:::
+
+* * *
+
+[Omnia de Communi]{.rubric} [[Festorum B. M. V.]{.rubric}](04-commune-sanctorum.md#festa-bmv-per-annum) [præter sequentia. Alleluja in parenthesi additur tempore Paschali.]{.rubric}
+
+::: heading
+[]{#bmv-reginae-i-vesperae}[In I. Vesperis.]{.hour}
+:::
+
+[[Antiphonæ]{.antiphon-inrub}, [Psalmi]{.psalm-inrub} et [Hymnus]{.hymn-inrub} ut in]{.rubric} [[Festis B. M. V.]{.rubric}](04-commune-sanctorum.md#festa-bmv-per-annum-i-vesperae) [[Capitulum]{.capitulum-inrub} ut in]{.rubric} [[[Laudibus]{.hour-inrub}.]{.rubric}](#bmv-reginae-capitulum)
+
+℣. Salve, Regina misericordiæ. (Alleluja.) \
+℟. Ex qua natus est Christus, Rex noster. (Alleluja.)
+
+[]{#bmv-reginae-ad-magnificat-i}[Ad Magnif. Ant.]{.antiphon} Beata quæ credidisti, \* quæ dicta sunt tibi a Domino: cum Christo regnas in æternum. (Alleluja.)
+
+::: heading
+[]{#bmv-reginae-oratio}[Oratio.]{.oration}
+:::
+
+[C]{.lettrine}[oncede]{.smallcaps} nobis, quæsumus, Domine: ut, qui solemnitatem beatæ Mariæ Virginis Reginæ nostræ celebramus; ejus muniti præsidio, pacem in præsenti et gloriam in futuro consequi mereamur. Per Dominum.
+
+::: heading
+[]{#bmv-reginae-matutinum}[Ad Matutinum.]{.hour}
+:::
+
+[Invitatorium.]{.invitatory} Christum Regem, qui suam coronavit Matrem, \* Venite, adoremus. (Alleluja.) [[Psalmus]{.psalm-inrub} 94.]{.rubric} [Venite, exultemus. 1.](01-psalterium.md#psalmus-94)
+
+::: heading
+[]{#hymnus-rerum-supremo-in-vertice}[Hymnus.]{.hymn}
+:::
+
+[R]{.lettrine}[erum]{.smallcaps} supremo in vertice \
+Regina, Virgo, sisteris, \
+Exuberanter omnium \
+Ditata pulchritudine.
+
+Princeps opus formosior \
+Verbo creanti prænites, \
+Prædestinata Filium, \
+Qui protulit te, gignere.
+
+Ut Christus alta ab arbore \
+Rex purpuratus sanguine, \
+Sic passionis particeps, \
+Tu Mater es viventium.
+
+Tantis decora laudibus, \
+Ad nos ovantes respice, \
+Tibique sume gratulans \
+Quod fundimus præconium.
+
+Jesu, tibi sit gloria, \
+Qui natus es de Virgine, \
+Cum Patre et almo Spiritu \
+In sempiterna sæcula. Amen.
+
+::: heading
+[]{#bmv-reginae-i-nocturno}[In primo Nocturno.]{.nocturn}
+:::
+
+[Ant.]{.antiphon} Benedicta tu \* in mulieribus, et benedictus fructus ventris tui. (Alleluja.)
+
+[[Psalmus]{.psalm-inrub} 8.]{.rubric} [Domine, Dominus noster. 6.](01-psalterium.md#psalmus-8)
+
+[Ant.]{.antiphon} Sicut myrrha \* electa, odorem dedisti suavitatis, sancta Dei Genitrix. (Alleluja.)
+
+[[Psalmus]{.psalm-inrub} 18.]{.rubric} [Cœli enarrant. 13.](01-psalterium.md#psalmus-18)
+
+[Ant.]{.antiphon} Ante torum \* hujus Virginis frequentate nobis dulcia cantica dramatis. (Alleluja.)
+
+[[Psalmus]{.psalm-inrub} 23.]{.rubric} [Domini est terra. 27.](01-psalterium.md#psalmus-23)
+
+℣. Salve, Regina misericordiæ. (Alleluja.) \
+℟. Ex qua natus est Christus, Rex noster. (Alleluja.)
+
+::: heading
+[De libro Ecclesiastici.]{.citation}
+
+[Lectio i.]{.lesson} [Cap. 24, 5-11.]{.citation}
+:::
+
+[E]{.lettrine}[go]{.smallcaps} ex ore Altissimi prodivi, primogenita ante omnem creaturam: ego feci in cœlis ut oriretur lumen indeficiens, et sicut nebula texi omnem terram: ego in altissimis habitavi et thronus meus in columna nubis. Gyrum cœli circuivi sola, et profundum abyssi penetravi, in fluctibus maris ambulavi, et in omni terra steti: et in omni populo, et in omni gente primatum habui: et omnium excellentium et humilium corda virtute calcavi: et in his omnibus requiem quæsivi, et in hæreditate Domini morabor.
+
+[]{#bmv-reginae-r1}℟. Beata es, Maria, quæ credidisti Domino: perfecta sunt in te quæ dicta sunt tibi: \* Ecce exaltata es super choros Angelorum ad cœlestia regna. \
+℣. Ave Maria, gratia plena, Dominus tecum. Ecce.
+
+::: heading
+[Lectio ii.]{.lesson} [Cap. 24, 14-16.]{.citation}
+:::
+
+[A]{.lettrine}[b]{.smallcaps} initio, et ante sæcula creata sum, et usque ad futurum sæculum non desinam, et in habitatione sancta coram ipso ministravi. Et sic in Sion firmata sum, et in civitate sanctificata similiter requievi, et in Jerusalem potestas mea. Et radicavi in populo honorificato, et in parte Dei mei hæreditas illius, et in plenitudine sanctorum detentio mea.
+
+[]{#bmv-reginae-r2}℟. Regalem dignitatem Virginis Mariæ recolamus, \* Quia cum Christo regnat in æternum. (Alleluja.) \
+℣. Gloriam Reginæ nostræ celebremus. Quia.
+
+::: heading
+[Lectio iii.]{.lesson} [Cap. 24, 24-30.]{.citation}
+:::
+
+[E]{.lettrine}[go]{.smallcaps} mater pulchræ dilectionis, et timoris, et agnitionis, et sanctæ spei. In me gratia omnis viæ et veritatis: in me omnis spes vitæ et virtutis. Transite ad me, omnes qui concupiscitis me, et a generationibus meis implemini; spiritus enim meus super mel dulcis, et hæreditas mea super mel et favum. Memoria mea in generationes sæculorum. Qui edunt me, adhuc esurient, et qui bibunt me, adhuc sitient. Qui audit me non confundetur, et qui operantur in me non peccabunt: qui elucidant me, vitam æternam habebunt.
+
+[]{#bmv-reginae-r3}℟. Elegit eam Deus, et præelegit eam; \* Coronam gloriæ posuit super caput ejus. (Alleluja.) \
+℣. Et in tabernaculo suo habitare fecit eam. Coronam. Gloria Patri. Coronam.
+
+::: heading
+[]{#bmv-reginae-ii-nocturno}[In secundo Nocturno.]{.nocturn}
+:::
+
+[Ant.]{.antiphon} Specie tua \* et pulchritudine tua intende, prospere procede, et regna. (Alleluja.)
+
+[[Psalmus]{.psalm-inrub} 44.]{.rubric} [Eructavit cor meum. 56.](01-psalterium.md#psalmus-44)
+
+[Ant.]{.antiphon} Adjuvabit eam \* Deus vultu suo: Deus in medio ejus, non commovebitur. (Alleluja.)
+
+[[Psalmus]{.psalm-inrub} 45.]{.rubric} [Deus noster refugium. 56.](01-psalterium.md#psalmus-45)
+
+[Ant.]{.antiphon} Sicut lætantium \* omnium nostrum habitatio est in te, sancta Dei Genitrix. (Alleluja.)
+
+[[Psalmus]{.psalm-inrub} 86.]{.rubric} [Fundamenta ejus. 85.](01-psalterium.md#psalmus-86)
+
+℣. Stabat juxta crucem Jesu Mater ejus. (Alleluja.) \
+℟. In passione socia, totius mundi Regina. (Alleluja.)
+
+::: center
+[Sermo sancti Petri Canisii Presbyteri.]{.rubric}
+:::
+
+[De Maria Deipara Virgine incomparabili, lib. 15, c. 13.]{.rubric} <!-- sic in the source; the work has five books -->
+
+::: heading
+[Lectio iv.]{.lesson}
+:::
+
+[C]{.lettrine}[ur]{.smallcaps} beatissimam Virginem Mariam Reginæ nomine, Damascenum, Athanasium aliosque secuti, non compellemus, cujus et pater David rex inclitus, et filius Rex regum Dominusque dominantium sine fine imperans, laudem in Scripturis præstantissimam tenent? Regina est insuper, si cum illis conferatur, quibus, veluti regibus, cœleste regnum cum Christo, Rege summo, contigit, utpote illius cohæredibus, et in eodem veluti throno, ut Scriptura loquitur, cum illo collocatis. Regina est etiam nulli electorum secunda, sed simul Angelis et hominibus tanto prælata dignius, quo nihil illa sublimius ac sanctius esse potest, quæ sola cum Deo Patre Filium habet communem, et quæ supra se Deum et Christum tantum, infra se vero reliqua videt omnia.
+
+[]{#bmv-reginae-r4}℟. Suscipe verbum, Virgo Maria, quod tibi a Domino transmissum est: \* Ecce concipies et paries Deum pariter et hominem. (Alleluja.) \
+℣. Et Regina vocaberis super omnes gentes. Ecce.
+
+::: heading
+[Lectio v.]{.lesson}
+:::
+
+[M]{.lettrine}[agnus]{.smallcaps} Athanasius perspicue dixit: Mariam non modo Deiparam, sed etiam Reginam et Dominam proprie vereque censeri, quandoquidem Christus ex ipsa matre Virgine natus, Deus et Dominus idemque Rex maneat. De hac igitur Regina dictum illud Psalmographi interpretatur: Adstitit Regina a dextris tuis in vestitu deaurato. Non ergo solum cœli, sed et cœlorum Regina recte dicitur Maria, utpote mater Regis Angelorum, Regisque cœlorum et amica et sponsa. A te vero, augustissima Regina, eademque fidissima Mater Maria, quam sine fructu pie nullus implorat, et cui mortales omnes beneficiorum memoria sempiterna devincti sunt, etiam atque etiam reverenter oro et obsecro, ut hoc qualecumque observantiæ erga te meæ testimonium ratum et gratum habere velis, utque oblati muneris exiguitatem studiosa offerentis voluntate metiri ac tuo præpotenti Filio comprobare digneris.
+
+[]{#bmv-reginae-r5}℟. Ecce positus est hic in ruinam et resurrectionem multorum, \* Et tuam ipsius animam pertransibit gladius. (Alleluja.) \
+℣. Ave, Christi Mater, passionis socia, totius mundi Regina. Et tuam.
+
+::: center
+[Ex Litteris Encyclicis Pii Papæ duodecimi.]{.rubric}
+:::
+
+[Encyclica «Ad cœli Reginam», diei 11 Octobris 1954.]{.rubric}
+
+::: heading
+[Lectio vi.]{.lesson}
+:::
+
+[E]{.lettrine} Christianæ vetustatis monumentis, e liturgicis precibus, ex indito christiano populo religionis sensu, ex operibus arte confectis, undique collegimus voces quæ asserunt Deiparam Virginem regali dignitate præstare; rationes etiam, quas sancta theologia ex divinæ fidei thesauro deducendo astruit, eandem veritatem prorsus confirmare arguimus. Tot ex allatis testimoniis quasi latissime resonans concentus efficitur, qui extollit regii honoris præcelsum fastigium Dei hominumque Matris, cui cuncta creata subsunt, quæ est: «exaltata super choros Angelorum ad cœlestia regna». Cum vero, maturo ponderatoque consilio, persuasum Nobis habeamus magna oritura esse Ecclesiæ emolumenta, si quasi in suo candelabro rutilantior lucerna posita, illa solide probata veritas manifestior omnibus refulgeat, Apostolica Nostra Potestate decernimus et instituimus festum Mariæ Reginæ, quod toto terrarum orbe quotannis die trigesimo primo mensis maji est celebrandum.
+
+[]{#bmv-reginae-r6}℟. Signum magnum apparuit in cœlo: \* Mulier amicta sole, et luna sub pedibus ejus, et in capite ejus corona stellarum duodecim. (Alleluja.) \
+℣. Cujus Filius regnat in æternum. Mulier. Gloria Patri. Mulier.
+
+::: heading
+[]{#bmv-reginae-iii-nocturno}[In tertio Nocturno.]{.nocturn}
+:::
+
+[Ant.]{.antiphon} Gaude, Maria Virgo: \* cunctas hæreses sola interemisti in universo mundo. (Alleluja.)
+
+[[Psalmus]{.psalm-inrub} 95.]{.rubric} [Cantate Domino. 88.](01-psalterium.md#psalmus-95)
+
+[Ant.]{.antiphon} Dignare me \* laudare te, Virgo sacrata: da mihi virtutem contra hostes tuos. (Alleluja.)
+
+[[Psalmus]{.psalm-inrub} 96.]{.rubric} [Dominus regnavit, exultet. 89.](01-psalterium.md#psalmus-96)
+
+[Ant.]{.antiphon} Post partum, \* Virgo, inviolata permansisti: Dei Genitrix, intercede pro nobis. (Alleluja.)
+
+[[Psalmus]{.psalm-inrub} 97.]{.rubric} [Cantate Domino, quia. 92.](01-psalterium.md#psalmus-97)
+
+℣. Beatam me dicent omnes generationes. (Alleluja.) \
+℟. Quia fecit mihi magna qui potens est. (Alleluja.)
+
+::: heading
+[Lectio sancti Evangelii secundum Lucam.]{.source}
+
+[Lectio vii.]{.lesson} [Cap. 1, 26-33.]{.citation}
+:::
+
+[I]{.lettrine}[n]{.smallcaps} illo tempore: Missus est Angelus Gabriel a Deo in civitatem Galilææ, cui nomen Nazareth, ad Virginem desponsatam viro, cui nomen erat Joseph de domo David, et nomen Virginis Maria. Et reliqua.
+
+::: heading
+[Homilia sancti Bonaventuræ Episcopi.]{.source}
+:::
+
+[Sermo de regia dignitate Beatæ Mariæ Virginis.]{.rubric}
+
+[B]{.lettrine}[eata]{.smallcaps} Maria Virgo, summi Regis mater est per generosam conceptionem, secundum quod dicitur in verbo sibi dicto ab Angelo: Ecce inquit, concipies et paries filium; et postea: Dabit ei Dominus sedem David patris ejus, et regnabit in domo Jacob in æternum, et regni ejus non erit finis. Ac si aperte dicat: Concipies et paries filium Regem, in regali solio æternaliter residentem, ac per hoc tamquam Mater Regis regnabis, et ut Regina in regali solio residebis. Si enim decet filium honorem matri dare, decet ut ei communicet thronum regalem; unde Virgo Maria, quia concepit eum, qui habet in femore scriptum: Rex regum et Dominus dominantium, statim ex quo concepit Filium Dei, Regina fuit, non solum terræ, sed etiam cœli, quod designatum est in Apocalypsi ubi dicitur: Signum magnum apparuit in cœlo: mulier amicta sole, et luna sub pedibus ejus, et in capite ejus corona stellarum duodecim.
+
+[]{#bmv-reginae-r7}℟. Ecce Virgo concipiet et pariet Filium, \* Et vocabitur nomen ejus Admirabilis, Deus, Fortis. (Alleluja.) \
+℣. Super solium David et super regnum ejus sedebit in æternum. Et vocabitur.
+
+::: heading
+[Lectio viii.]{.lesson}
+:::
+
+[M]{.lettrine}[aria]{.smallcaps} Regina est præclarissima quantum ad gloriam, quod bene designat Propheta in psalmo qui specialiter est de Christo et Virgine Maria, ubi primo dicitur de Christo: Sedes tua, Deus, in sæculum sæculi, et paulo post de Virgine: Adstitit regina a dextris tuis, hoc est in potioribus bonis, quod quidem dictum est quantum ad gloriam mentis. Sequitur: In vestitu deaurato, in quo exprimitur vestitus gloriosæ immortalitatis, quem decuit habere Virginem in sua Assumptione. Absit enim ut vestimentum illud quo opertus est Christus, quod etiam fuit perfecte sanctificatum in terra per Verbum incarnatum, fiat cibus vermium. Sicut decuit Christum dare gratiam Matri suæ plenissimam in sua Conceptione, sic decuit tribuere plenissimam gloriam in ipsius Matris Assumptione. Et ideo tenendum est quod Virgo, gloriosa in anima et corpore, sedeat juxta Filium.
+
+[]{#bmv-reginae-r8}℟. Exaltata es, sancta Dei Genitrix, \* Super choros Angelorum ad cœlestia regna. (Alleluja.) \
+℣. Intercede pro nobis ad Dominum Jesum Christum. Super. Gloria Patri. Super.
+
+::: heading
+[Lectio ix.]{.lesson}
+:::
+
+[M]{.lettrine}[aria]{.smallcaps} Regina est et dispensatrix gratiæ, quod designatum fuit in libro Esther, ubi dicitur: Parvus fons qui crevit in fluvium, et in lucem et solem conversus est. Virgo Maria sub figura Esther comparatur diffusioni fontis et luminis, propter diffusionem gratiæ quantum ad duplicem usum, actionis licet et contemplationis. Gratia enim Dei, quæ est medicativa generis humani, per ipsam ad nos descendit quasi per aquæductum, quia ad ipsam Virginem pertinet dispensatio gratiæ non per modum principii, sed per modum meriti. Merito igitur Virgo Maria est excellentissima Regina in comparationem ad plebem, cum impetrat veniam, superat pugnam, et distribuit gratiam, et consequenter perducit ad gloriam.
+
+[Te Deum laudamus. 15.](01-psalterium.md#te-deum)
+
+::: heading
+[]{#bmv-reginae-laudes}[Ad Laudes]{.hour}
+
+[et per Horas.]{.hour}
+:::
+
+[[Antiphonæ]{.antiphon-inrub} et [Hymnus]{.hymn-inrub} ut in]{.rubric} [[Festis B. M. V.]{.rubric}](04-commune-sanctorum.md#festa-bmv-per-annum-laudes) [[Psalmi]{.psalm-inrub} de]{.rubric} [[Dominica.]{.rubric}](01-psalterium.md#psalterium-dominica-laudes)
+
+::: heading
+[]{#bmv-reginae-capitulum}[Capitulum.]{.capitulum} [Eccli. 24, 5. 7.]{.citation}
+:::
+
+[E]{.lettrine}[go]{.smallcaps} ex ore Altissimi prodivi, primogenita ante omnem creaturam; ego in altissimis habitavi, et thronus meus in columna nubis.
+
+[Hymnus.]{.hymn-ref} [O gloriosa virginum.](04-commune-sanctorum.md#hymnus-o-gloriosa-virginum)
+
+℣. Maria Virgo cœlos ascendit. (Alleluja.) \
+℟. Cum Christo regnat in æternum. (Alleluja.)
+
+[]{#bmv-reginae-ad-benedictus}[Ad Bened. Ant.]{.antiphon} Regina mundi dignissima, \* Maria, Virgo perpetua, intercede pro nostra pace et salute, quæ genuisti Christum Dominum, Salvatorem omnium. (Alleluja.)
+
+[[Oratio]{.oration-inrub} ut]{.rubric} [[supra.]{.rubric}](#bmv-reginae-oratio)
+
+::: heading
+[]{#bmv-reginae-prima}[Ad Primam.]{.hour}
+:::
+
+[Lectio brevis.]{.lesson} [Eccli. 24, 30-31.]{.rubric} Qui audit me, non confundetur, et qui operantur in me, non peccabunt: qui elucidant me, vitam æternam habebunt.
+
+::: heading
+[]{#bmv-reginae-tertia}[Ad Tertiam.]{.hour}
+:::
+
+[[Capitulum]{.capitulum-inrub} ut in]{.rubric} [[[Laudibus]{.hour-inrub}.]{.rubric}](#bmv-reginae-capitulum)
+
+℟. br. Salve, \* Regina misericordiæ. Salve. \
+℣. Ex qua natus est Christus, Rex noster. Regina misericordiæ. Gloria Patri. Salve.
+
+℣. Stabat juxta crucem Jesu Mater ejus. (Alleluja.) \
+℟. In passione socia, totius mundi Regina. (Alleluja.)
+
+::: heading
+[]{#bmv-reginae-sexta}[Ad Sextam.]{.hour}
+
+[Capitulum.]{.capitulum} [Eccli. 24, 9-11.]{.citation}
+:::
+
+[I]{.lettrine}[n]{.smallcaps} omni terra steti et in omni populo, et in omni gente primatum habui, et omnium excellentium et humilium corda virtute calcavi.
+
+℟. br. Stabat juxta crucem Jesu \* Mater ejus. Stabat. \
+℣. In passione socia, totius mundi Regina. Mater ejus. Gloria Patri. Stabat.
+
+℣. Beatam me dicent omnes generationes. (Alleluja.) \
+℟. Quia fecit mihi magna qui potens est. (Alleluja.)
+
+::: heading
+[]{#bmv-reginae-nona}[Ad Nonam.]{.hour}
+
+[Capitulum.]{.capitulum} [Eccli. 24, 30-31.]{.citation}
+:::
+
+[Q]{.lettrine}[ui]{.smallcaps} audit me, non confundetur, et qui operantur in me, non peccabunt: qui elucidant me, vitam æternam habebunt.
+
+℟. br. Beatam me dicent \* Omnes generationes. Beatam. \
+℣. Quia fecit mihi magna qui potens est. Omnes generationes. Gloria Patri. Beatam.
+
+℣. Maria Virgo cœlos ascendit. (Alleluja.) \
+℟. Cum Christo regnat in æternum. (Alleluja.)
+
+::: heading
+[]{#bmv-reginae-ii-vesperae}[In II. Vesperis.]{.hour}
+:::
+
+[Omnia ut in]{.rubric} [[I. [Vesperis]{.hour-inrub},]{.rubric}](#bmv-reginae-i-vesperae) [præter sequentia.]{.rubric}
+
+℣. Maria Virgo cœlos ascendit. (Alleluja.) \
+℟. Cum Christo regnat in æternum. (Alleluja.)
+
+[]{#bmv-reginae-ad-magnificat-ii}[Ad Magnif. Ant.]{.antiphon} Beata Mater \* et intacta Virgo Maria, gloriosa Regina mundi, intercede pro nobis ad Dominum. (Alleluja.)
+
+<!-- END SUPPLIED TEXT -->
+
 <!-- pdf 1967-1972: blank leaves (1967 shows only offset from the facing page), marbled endpapers and back cover (not transcribed) -->
 
 [← 06-indices.md](06-indices.md) | [Contents](README.md)
