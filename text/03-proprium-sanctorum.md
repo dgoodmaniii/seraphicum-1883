@@ -22,7 +22,7 @@
 [Duplex ii. classis.]{.rank}
 :::
 
-[]{#omnium-ss-trium-ordinum-i-vesperae}[Ad Vesperas Antiph. et Capit.]{.rubric} [[de Laudibus.]{.rubric}](#omnium-ss-trium-ordinum-laudes) [Psalm.]{.rubric} [Dixit Dominus. [cum reliquis ut in i. Vesperis Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
+[]{#omnium-ss-trium-ordinum-i-vesperae}[Ad Vesperas Antiph. et Capit.]{.rubric} [[de Laudibus.]{.rubric}](#omnium-ss-trium-ordinum-laudes) [Psalm.]{.psalm-ref} [Dixit Dominus. [cum reliquis ut in i. Vesperis Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
 
 ::: heading
 []{#hymnus-placare-christe-servulis}[Hymnus.]{.hymn}
@@ -79,19 +79,19 @@ Triumphantium Martyrum victor exercitus, sanctorum Confessorum sacer conventus, 
 
 [Deinde fit com. Feriæ tantum in Adventu.]{.rubric}
 
-[]{#omnium-ss-trium-ordinum-matutinum}[Ad Matutinum, Invitat.]{.rubric} Regem regum Dominum venite, adoremus, \* Quia ipse est corona Sanctorum omnium. [Ps.]{.rubric} [Venite. 1.](01-psalterium.md#psalmus-94)
+[]{#omnium-ss-trium-ordinum-matutinum}[Ad Matutinum]{.hour}, [Invitat.]{.invitatory} Regem regum Dominum venite, adoremus, \* Quia ipse est corona Sanctorum omnium. [Ps.]{.psalm-ref} [Venite. 1.](01-psalterium.md#psalmus-94)
 
-[Hymnus.]{.rubric} [Placare, Christe, [ut supra.]{.rubric}](#hymnus-placare-christe-servulis)
+[Hymnus.]{.hymn-ref} [Placare, Christe, [ut supra.]{.rubric}](#hymnus-placare-christe-servulis)
 
 ::: heading
 [In primo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Novit Dominus viam justorum, qui in lege ejus meditantur die ac nocte. [Ps.]{.rubric} [Beatus vir 4.](01-psalterium.md#psalmus-1)
+[Antiph.]{.antiphon} Novit Dominus viam justorum, qui in lege ejus meditantur die ac nocte. [Ps.]{.psalm-ref} [Beatus vir 4.](01-psalterium.md#psalmus-1)
 
-[Antiph.]{.rubric} Mirificavit Dominus sanctos suos, et exaudivit eos clamantes ad se. [Ps.]{.rubric} [Cum invocarem. 125.](01-psalterium.md#psalmus-4)
+[Antiph.]{.antiphon} Mirificavit Dominus sanctos suos, et exaudivit eos clamantes ad se. [Ps.]{.psalm-ref} [Cum invocarem. 125.](01-psalterium.md#psalmus-4)
 
-[Antiph.]{.rubric} Admirabile est nomen tuum, Domine, quia gloria et honore coronasti sanctos tuos, et constituisti eos super opera manuum tuarum. [Ps.]{.rubric} [Domine Dominus noster. 6.](01-psalterium.md#psalmus-8)
+[Antiph.]{.antiphon} Admirabile est nomen tuum, Domine, quia gloria et honore coronasti sanctos tuos, et constituisti eos super opera manuum tuarum. [Ps.]{.psalm-ref} [Domine Dominus noster. 6.](01-psalterium.md#psalmus-8)
 
 ℣. Lætamini in Domino, et exultate justi. ℟. Et gloriamini omnes recti corde.
 
@@ -127,11 +127,11 @@ Triumphantium Martyrum victor exercitus, sanctorum Confessorum sacer conventus, 
 [In secundo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Domine, qui operati sunt justitiam, habitabunt in tabernaculo tuo, et requiescent in monte sancto tuo. [Ps.]{.rubric} [Domine, quis habitabit. 9.](01-psalterium.md#psalmus-14)
+[Antiph.]{.antiphon} Domine, qui operati sunt justitiam, habitabunt in tabernaculo tuo, et requiescent in monte sancto tuo. [Ps.]{.psalm-ref} [Domine, quis habitabit. 9.](01-psalterium.md#psalmus-14)
 
-[Antiph.]{.rubric} Hæc est generatio quærentium Dominum quærentium faciem Dei Jacob. [Ps.]{.rubric} [Domini est terra. 27.](01-psalterium.md#psalmus-23)
+[Antiph.]{.antiphon} Hæc est generatio quærentium Dominum quærentium faciem Dei Jacob. [Ps.]{.psalm-ref} [Domini est terra. 27.](01-psalterium.md#psalmus-23)
 
-[Antiph.]{.rubric} Lætamini in Domino, et exultate justi, et gloriamini omnes recti corde<!-- sic: stop omitted --> [Ps.]{.rubric} [Beati, quorum. 43.](01-psalterium.md#psalmus-31)
+[Antiph.]{.antiphon} Lætamini in Domino, et exultate justi, et gloriamini omnes recti corde<!-- sic: stop omitted --> [Ps.]{.psalm-ref} [Beati, quorum. 43.](01-psalterium.md#psalmus-31)
 
 ℣. Exultent justi in conspectu Dei. ℟. Et delectentur in lætitia.
 
@@ -167,11 +167,11 @@ Triumphantium Martyrum victor exercitus, sanctorum Confessorum sacer conventus, 
 [In tertio Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Timete Dominum omnes sancti ejus: quoniam nihil deest timentibus eum: ecce oculi Domini super justos, et aures ejus ad preces eorum. [Ps.]{.rubric} [Benedicam Dominum. 44.](01-psalterium.md#psalmus-33)
+[Antiph.]{.antiphon} Timete Dominum omnes sancti ejus: quoniam nihil deest timentibus eum: ecce oculi Domini super justos, et aures ejus ad preces eorum. [Ps.]{.psalm-ref} [Benedicam Dominum. 44.](01-psalterium.md#psalmus-33)
 
-[Antiph.]{.rubric} Domine, spes Sanctorum, et turris fortitudinis eorum, dedisti hæreditatem timentibus nomen tuum, et habitabunt in tabernaculo tuo in sæcula. [Ps.]{.rubric} [Exaudi Deus deprecationem. 65.](01-psalterium.md#psalmus-60)
+[Antiph.]{.antiphon} Domine, spes Sanctorum, et turris fortitudinis eorum, dedisti hæreditatem timentibus nomen tuum, et habitabunt in tabernaculo tuo in sæcula. [Ps.]{.psalm-ref} [Exaudi Deus deprecationem. 65.](01-psalterium.md#psalmus-60)
 
-[Antiph.]{.rubric} Qui diligitis Dominum, lætamini in Domino, et confitemini memoriæ sanctitatis ejus. [Ps.]{.rubric} [Dominus regnavit. 89.](01-psalterium.md#psalmus-96)
+[Antiph.]{.antiphon} Qui diligitis Dominum, lætamini in Domino, et confitemini memoriæ sanctitatis ejus. [Ps.]{.psalm-ref} [Dominus regnavit. 89.](01-psalterium.md#psalmus-96)
 
 ℣. Justi autem in perpetuum vivent. ℟. Et apud Dominum est merces eorum.
 
@@ -235,7 +235,7 @@ Triumphantium Martyrum victor exercitus, sanctorum Confessorum sacer conventus, 
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Vidi turbam magnam, \* quam dinumerare nemo poterat, ex omnibus gentibus, stantes ante thronum. [Psalm.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Vidi turbam magnam, \* quam dinumerare nemo poterat, ex omnibus gentibus, stantes ante thronum. [Psalm.]{.psalm-ref} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 2. Et seniores \* stabant in circuitu throni, et ceciderunt in facies suas, et adoraverunt Deum.
 3. Redemisti nos, \* Domine Deus, in sanguine tuo ex omni tribu, et lingua, et populo, et natione, et fecisti nos Deo nostro regnum.
 4. Benedicite Dominum, \* omnes electi ejus, agite dies lætitiæ,<!-- comma only partly visible in scan --> et confitemini illi.
@@ -309,7 +309,7 @@ Te candidatus \* Martyrum exercitus: Te gloriosus Pontificum chorus: Te beatus C
 
 Et seniores.
 
-[Capitulum.]{.rubric} [Ecce ego Joannes,](#omnium-ss-trium-ordinum-capitulum) ℟. [br.]{.rubric} [Lætamini. ℣. Exultent. l.](04-commune-sanctorum.md#commune-plurimorum-martyrum-ad-tertiam)
+[Capitulum.]{.capitulum-ref} [Ecce ego Joannes,](#omnium-ss-trium-ordinum-capitulum) ℟. [br.]{.responsory-ref} [Lætamini. ℣. Exultent. l.](04-commune-sanctorum.md#commune-plurimorum-martyrum-ad-tertiam)
 
 ::: heading
 [Ad Sextam]{.hour}, [Antiph.]{.antiphon}
@@ -323,7 +323,7 @@ Redemisti nos.
 
 [E]{.lettrine}[t]{.smallcaps} audivi numerum signatorum, centum quadraginta quatuor millia signati ex omni tribu filiorum Israel.
 
-℟. [br.]{.rubric} [Exultent. ℣. Justi. li.](04-commune-sanctorum.md#commune-plurimorum-martyrum-ad-sextam)
+℟. [br.]{.responsory-ref} [Exultent. ℣. Justi. li.](04-commune-sanctorum.md#commune-plurimorum-martyrum-ad-sextam)
 
 ::: heading
 [Ad Nonam]{.hour}, [Antiph.]{.antiphon}
@@ -337,11 +337,11 @@ Hymnus omnibus sanctis ejus.
 
 [H]{.lettrine}[i]{.smallcaps} sunt, qui venerunt de tribulatione magna, et laverunt stolas suas, et dealbaverunt eas in sanguine Agni.
 
-℟. [br.]{.rubric} [Justi autem. ℣. Exultabunt. li.](04-commune-sanctorum.md#commune-plurimorum-martyrum-ad-nonam)
+℟. [br.]{.responsory-ref} [Justi autem. ℣. Exultabunt. li.](04-commune-sanctorum.md#commune-plurimorum-martyrum-ad-nonam)
 
 [Vesperæ]{.rubric} [[de S. Andrea Apost.]{.rubric}](#p841-s-andreae) [cum com. Omnium SS. nisi transferatur, et Feriæ in Adventu.]{.rubric}
 
-[]{#omnium-ss-trium-ordinum-ii-vesperae}[Si vero alterum eorum transferatur, tunc in ii. Vesperis OO. SS. Antiph. et Capit.]{.rubric} [[de Laudibus,]{.rubric}](#omnium-ss-trium-ordinum-laudes) [Psalmi]{.rubric} [[de Dominica.]{.rubric} 105.](01-psalterium.md#psalterium-vesperae) [et loco ultimi, Psalm.]{.rubric} [Credidi. 108.](01-psalterium.md#psalmus-115) [Hymnus et ℣.]{.rubric} [[ut in i. Vesperis.]{.rubric}](#hymnus-placare-christe-servulis)
+[]{#omnium-ss-trium-ordinum-ii-vesperae}[Si vero alterum eorum transferatur, tunc in ii. Vesperis OO. SS. Antiph. et Capit.]{.rubric} [[de Laudibus,]{.rubric}](#omnium-ss-trium-ordinum-laudes) [Psalmi]{.psalm-ref} [[de Dominica.]{.rubric} 105.](01-psalterium.md#psalterium-vesperae) [et loco ultimi, Psalm.]{.rubric} [Credidi. 108.](01-psalterium.md#psalmus-115) [Hymnus et ℣.]{.rubric} [[ut in i. Vesperis.]{.rubric}](#hymnus-placare-christe-servulis)
 
 ::: heading
 [Ad Magnificat, Antiph.]{.antiphon}
@@ -349,7 +349,7 @@ Hymnus omnibus sanctis ejus.
 
 []{#omnium-ss-trium-ordinum-ad-magnificat-ii}O quam gloriosum est regnum, in quo cum Christo gaudent omnes Sancti, amicti stolis albis sequuntur Agnum quocumque ierit.
 
-[Oratio.]{.rubric} [Omnipotens, [ut supra.]{.rubric}](#omnium-ss-trium-ordinum-oratio)
+[Oratio.]{.oration-ref} [Omnipotens, [ut supra.]{.rubric}](#omnium-ss-trium-ordinum-oratio)
 
 ::: heading
 []{#s-andreae}[DIE XXX. NOVEMBRIS.]{#p841-s-andreae .date}
@@ -359,9 +359,9 @@ Hymnus omnibus sanctis ejus.
 [Duplex ii. classis.]{.rank}
 :::
 
-[]{#s-andreae-i-vesperae}[Ad Vesperas, Antiph. et Capit.]{.rubric} [[de Laud.]{.rubric}](#s-andreae-laudes) [Psalm.]{.rubric} [Dixit Dominus, [cum reliquis ut in i. Vesperis Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
+[]{#s-andreae-i-vesperae}[Ad Vesperas, Antiph. et Capit.]{.rubric} [[de Laud.]{.rubric}](#s-andreae-laudes) [Psalm.]{.psalm-ref} [Dixit Dominus, [cum reliquis ut in i. Vesperis Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
 
-[Hymnus.]{.rubric} [Exultet, [et ℣. de Communi.]{.rubric} iii.](04-commune-sanctorum.md#hymnus-exultet-orbis-gaudiis)
+[Hymnus.]{.hymn-ref} [Exultet, [et ℣. de Communi.]{.rubric} iii.](04-commune-sanctorum.md#hymnus-exultet-orbis-gaudiis)
 
 ::: heading
 [Ad Magnificat, Antiph.]{.antiphon}
@@ -383,11 +383,11 @@ Unus ex duobus, qui secuti sunt Dominum, erat Andreas, frater Simonis Petri, all
 [In primo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Vidit Dominus Petrum et Andream, et vocavit eos. [Psalmi et ℣℣.]{.rubric} [[de Communi Apost.]{.rubric} iv.](04-commune-sanctorum.md#commune-apostolorum)
+[Antiph.]{.antiphon} Vidit Dominus Petrum et Andream, et vocavit eos. [Psalmi et ℣℣.]{.rubric} [[de Communi Apost.]{.rubric} iv.](04-commune-sanctorum.md#commune-apostolorum)
 
-[Antiph.]{.rubric} Venite post me, dicit Dominus, faciam vos fieri piscatores hominum.
+[Antiph.]{.antiphon} Venite post me, dicit Dominus, faciam vos fieri piscatores hominum.
 
-[Antiph.]{.rubric} Relictis retibus suis, secuti sunt Dominum Redemptorem.
+[Antiph.]{.antiphon} Relictis retibus suis, secuti sunt Dominum Redemptorem.
 
 ::: heading
 [De Epist. beati Pauli Apostoli ad Romanos.]{.source}
@@ -419,11 +419,11 @@ Unus ex duobus, qui secuti sunt Dominum, erat Andreas, frater Simonis Petri, all
 [In secundo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Dignum sibi Dominus computavit martyrem quem vocavit Apostolum, dum esset in mari, alleluja.
+[Antiph.]{.antiphon} Dignum sibi Dominus computavit martyrem quem vocavit Apostolum, dum esset in mari, alleluja.
 
-[Antiph.]{.rubric} Dilexit Andream Dominus in odorem suavitatis.
+[Antiph.]{.antiphon} Dilexit Andream Dominus in odorem suavitatis.
 
-[Antiph.]{.rubric} Biduo vivens pendebat in cruce beatus Andreas pro Christi nomine, et docebat populum.
+[Antiph.]{.antiphon} Biduo vivens pendebat in cruce beatus Andreas pro Christi nomine, et docebat populum.
 
 ::: heading
 [Lectio iv.]{.lesson}
@@ -453,11 +453,11 @@ Unus ex duobus, qui secuti sunt Dominum, erat Andreas, frater Simonis Petri, all
 [In tertio Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Non me permittas, Domine, famulum tuum a te separari: tempus est ut commendetur terræ corpus meum, et me ad te venire jubeas.
+[Antiph.]{.antiphon} Non me permittas, Domine, famulum tuum a te separari: tempus est ut commendetur terræ corpus meum, et me ad te venire jubeas.
 
-[Antiph.]{.rubric} Andreas vero rogabat populum, ut non impediret passionem ipsius.
+[Antiph.]{.antiphon} Andreas vero rogabat populum, ut non impediret passionem ipsius.
 
-[Antiph.]{.rubric} Accipe me ab hominibus, et redde me Magistro meo, ut per te me recipiat, qui per te me redemit, alleluja.
+[Antiph.]{.antiphon} Accipe me ab hominibus, et redde me Magistro meo, ut per te me recipiat, qui per te me redemit, alleluja.
 
 ::: heading
 [Lectio sancti Evang. secundum Matthæum.]{.source}
@@ -499,7 +499,7 @@ Unus ex duobus, qui secuti sunt Dominum, erat Andreas, frater Simonis Petri, all
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Salve crux pretiosa,<!-- sic: asterisk omitted --> suscipe discipulum ejus, qui pependit in te Magister meus Christus. [Psalm.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Salve crux pretiosa,<!-- sic: asterisk omitted --> suscipe discipulum ejus, qui pependit in te Magister meus Christus. [Psalm.]{.psalm-ref} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 2. Beatus Andreas orabat,<!-- sic: asterisk omitted --> dicens: Domine Rex æternæ gloriæ, suscipe me pendentem in patibulo.
 3. Andreas, Christi famulus,<!-- sic: asterisk omitted --> dignus Dei Apostolus, germanus Petri, et in passione socius.
 4. Maximilla Christo amabilis,<!-- sic: asterisk omitted --> tulit corpus Apostoli, optimo loco cum aromatibus sepelivit.
@@ -511,7 +511,7 @@ Unus ex duobus, qui secuti sunt Dominum, erat Andreas, frater Simonis Petri, all
 
 [F]{.lettrine}[ratres]{.smallcaps}, Corde enim creditur ad justitiam: ore autem confessio fit ad salutem. Dicit enim Scriptura: Omnis, qui credit in illum, non confundetur.
 
-[Hymnus.]{.rubric} [Exultet, [et ℣. de Comm.]{.rubric} xii.](04-commune-sanctorum.md#hymnus-exultet-orbis-gaudiis)
+[Hymnus.]{.hymn-ref} [Exultet, [et ℣. de Comm.]{.rubric} xii.](04-commune-sanctorum.md#hymnus-exultet-orbis-gaudiis)
 
 ::: heading
 [Ad Benedictus, Antiph.]{.antiphon}
@@ -533,7 +533,7 @@ Concede nobis hominem justum, redde nobis hominem sanctum, ne interficias homine
 
 Beatus Andreas.
 
-[Capit.]{.rubric} [Fratres, Corde, [ut supra.]{.rubric}](#s-andreae-capitulum) ℟. [br.]{.rubric} [In omnem. ℣. Constitues. xii.](04-commune-sanctorum.md#commune-apostolorum-ad-tertiam)
+[Capit.]{.capitulum-ref} [Fratres, Corde, [ut supra.]{.rubric}](#s-andreae-capitulum) ℟. [br.]{.responsory-ref} [In omnem. ℣. Constitues. xii.](04-commune-sanctorum.md#commune-apostolorum-ad-tertiam)
 
 ::: heading
 [Ad Sextam]{.hour}, [Antiph.]{.antiphon}
@@ -547,7 +547,7 @@ Andreas Christi famulus.
 
 [N]{.lettrine}[on]{.smallcaps} enim est distinctio Judæi et Græci: nam idem Dominus omnium, dives in omnes qui invocant illum. Omnis enim, quicumque invocaverit nomen Domini, salvus erit.
 
-℟. [br.]{.rubric} [Constitues. ℣. Nimis. xii.](04-commune-sanctorum.md#commune-apostolorum-ad-sextam)
+℟. [br.]{.responsory-ref} [Constitues. ℣. Nimis. xii.](04-commune-sanctorum.md#commune-apostolorum-ad-sextam)
 
 ::: heading
 [Ad Nonam]{.hour}, [Antiph.]{.antiphon}
@@ -561,11 +561,11 @@ Qui persequebantur justum.
 
 [I]{.lettrine}[saias]{.smallcaps} enim dicit: Domine, quis credidit auditui nostro? Ergo fides ex auditu, auditus autem per verbum Christi. Sed dico: Numquid non audierunt? Et quidem in omnem terram <!-- pdf 0951 = p. 846 -->[]{#pg-846} exivit sonus eorum, et in fines orbis terræ verba eorum.
 
-℟,<!-- sic: comma for stop --> [br.]{.rubric} [Nimis. ℣. Annuntiaverunt. xii.](04-commune-sanctorum.md#commune-apostolorum-ad-nonam)
+℟,<!-- sic: comma for stop --> [br.]{.responsory-ref} [Nimis. ℣. Annuntiaverunt. xii.](04-commune-sanctorum.md#commune-apostolorum-ad-nonam)
 
-[]{#s-andreae-ii-vesperae}[Ad Vesperas, Antiph. et Capit.]{.rubric} [[de Laudibus.]{.rubric}](#s-andreae-laudes) [Psalmi]{.rubric} [[ut in ii. Vesperis de Communi Ap.]{.rubric} xiii.](04-commune-sanctorum.md#commune-apostolorum-ii-vesperae)
+[]{#s-andreae-ii-vesperae}[Ad Vesperas, Antiph. et Capit.]{.rubric} [[de Laudibus.]{.rubric}](#s-andreae-laudes) [Psalmi]{.psalm-ref} [[ut in ii. Vesperis de Communi Ap.]{.rubric} xiii.](04-commune-sanctorum.md#commune-apostolorum-ii-vesperae)
 
-[Hymnus]{.rubric} [[de Communi.]{.rubric} xii.](04-commune-sanctorum.md#hymnus-exultet-orbis-gaudiis)
+[Hymnus]{.hymn-ref} [[de Communi.]{.rubric} xii.](04-commune-sanctorum.md#hymnus-exultet-orbis-gaudiis)
 
 ℣. Annuntiaverunt opera Dei. ℟. Et facta ejus intellexerunt.
 
@@ -575,7 +575,7 @@ Qui persequebantur justum.
 
 Cum pervenisset beatus Andreas ad locum, ubi crux parata erat, exclamavit et dixit: O bona crux, diu desiderata, et jam concupiscenti animo præparata: securus et gaudens venio ad te, ita et tu exultans suscipias me discipulum ejus, qui pependit in te.
 
-[Oratio.]{.rubric} [Majestatem, [ut supra.]{.rubric}](#s-andreae-oratio)
+[Oratio.]{.oration-ref} [Majestatem, [ut supra.]{.rubric}](#s-andreae-oratio)
 
 [Et fit com. Feriæ in Adventu.]{.rubric}
 
@@ -655,7 +655,7 @@ Cum pervenisset beatus Andreas ad locum, ubi crux parata erat, exclamavit et dix
 
 []{#s-francisci-xaverii-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui Indiarum gentes beati Francisci prædicatione et miraculis Ecclesiæ tuæ aggregare voluisti: concede propitius; ut, cujus gloriosa merita veneramur, virtutum quoque imitemur exempla. Per Dominum.
 
-[Pro com. S. Bibianæ, Antiph.]{.rubric} [Veni, sponsa.](04-commune-sanctorum.md#commune-virginum) [℣.]{.rubric} Diffusa. [Oratio.]{.rubric} [Deus, omnium. 846.](#s-bibianae-oratio)
+[Pro com. S. Bibianæ, Antiph.]{.rubric} [Veni, sponsa.](04-commune-sanctorum.md#commune-virginum) [℣.]{.versicle} Diffusa. [Oratio.]{.oration-ref} [Deus, omnium. 846.](#s-bibianae-oratio)
 
 [Postea fit com. Feriæ.]{.rubric}
 
@@ -739,7 +739,7 @@ Cum pervenisset beatus Andreas ad locum, ubi crux parata erat, exclamavit et dix
 
 [In Hymno.]{.rubric} [Meruit supremos.](04-commune-sanctorum.md#hymnus-iste-confessor)
 
-[Ad Magnificat, Antiph.]{.rubric} [O Doctor... beate Petre Chrysologe.](04-commune-sanctorum.md#commune-doctorum-ad-magnificat)
+[Ad Magnificat, Antiph.]{.antiphon-ref} [O Doctor... beate Petre Chrysologe.](04-commune-sanctorum.md#commune-doctorum-ad-magnificat)
 
 ::: heading
 [Oratio.]{.oration}
@@ -747,7 +747,7 @@ Cum pervenisset beatus Andreas ad locum, ubi crux parata erat, exclamavit et dix
 
 []{#s-petri-chrysologi-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui beatum Petrum Chrysologum Doctorem egregium, divinitus præmonstratum ad regendam et instruendam Ecclesiam tuam eligi voluisti: præsta, quæsumus; ut quem Doctorem vitæ habuimus in terris, intercessorem habere mereamur in cœlis. Per Dominum.
 
-[Pro com. S. Francisci Xaverii, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio.]{.rubric} [Deus, qui Indiarum. 847.](#s-francisci-xaverii-oratio)
+[Pro com. S. Francisci Xaverii, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio.]{.oration-ref} [Deus, qui Indiarum. 847.](#s-francisci-xaverii-oratio)
 
 [Deinde fit com. Feriæ.]{.rubric}
 
@@ -791,7 +791,7 @@ Cum pervenisset beatus Andreas ad locum, ubi crux parata erat, exclamavit et dix
 
 [In Laudibus fit com. Feriæ.]{.rubric}
 
-[Postea sanctæ Barbaræ, Virg. Mart. Antiph.]{.rubric} [Simile.](04-commune-sanctorum.md#commune-virginum) ℣. Diffusa. [Oratio.]{.rubric} [Deus, qui inter. 849.](#s-barbarae-oratio)
+[Postea sanctæ Barbaræ, Virg. Mart. Antiph.]{.rubric} [Simile.](04-commune-sanctorum.md#commune-virginum) ℣. Diffusa. [Oratio.]{.oration-ref} [Deus, qui inter. 849.](#s-barbarae-oratio)
 
 [Vesperæ a Capitulo]{.rubric} [[de sequenti,]{.rubric}](#p851-b-humilis-a-bisiniano) [com. præcedentis etc., ut infra.]{.rubric}
 
@@ -813,11 +813,11 @@ Cum pervenisset beatus Andreas ad locum, ubi crux parata erat, exclamavit et dix
 
 []{#b-humilis-a-bisiniano-oratio}[D]{.lettrine}[omine]{.smallcaps} Jesu Christe, qui mitis es et humilis corde, fac nos Beatum Humilem Confessorem eximium humilitatis et mansuetudinis tuæ exemplar ita imitari, ut vitæ superbiam abnegantes, tibi perpetuo famulemur. Qui vivis et regnas.
 
-[Pro com. S. Petri Chrysol. Antiph.]{.rubric} [O Doctor.](04-commune-sanctorum.md#commune-doctorum-ad-magnificat) ℣. Justum. [Oratio.]{.rubric} [Deus qui beatum Petrum. 849.](#s-petri-chrysologi-oratio)
+[Pro com. S. Petri Chrysol. Antiph.]{.rubric} [O Doctor.](04-commune-sanctorum.md#commune-doctorum-ad-magnificat) ℣. Justum. [Oratio.]{.oration-ref} [Deus qui beatum Petrum. 849.](#s-petri-chrysologi-oratio)
 
 [Deinde fit comm. Feriæ.]{.rubric}
 
-[]{#s-sabbae}[Postea S. Sabbæ, Antiph.]{.rubric} [Euge serve bone.](04-commune-sanctorum.md#commune-abbatum) ℣. Justum. [Oratio.]{.rubric} [Intercessio. lxxviii.](04-commune-sanctorum.md#commune-abbatum-oratio)
+[]{#s-sabbae}[Postea S. Sabbæ, Antiph.]{.rubric} [Euge serve bone.](04-commune-sanctorum.md#commune-abbatum) ℣. Justum. [Oratio.]{.oration-ref} [Intercessio. lxxviii.](04-commune-sanctorum.md#commune-abbatum-oratio)
 
 [In i. Nocturno Lectiones de Scriptura occurrente.]{.rubric}
 
@@ -849,7 +849,7 @@ Cum pervenisset beatus Andreas ad locum, ubi crux parata erat, exclamavit et dix
 
 [In iii. Noct. Lect. de Homilia Ven. Bedæ in Evang.]{.rubric} [Nolite timere pusillus grex [de eodem Comm. secundo loco.]{.rubric} lxxxi.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-iii-nocturno-ii)
 
-[In Laud. fit comm. Feriæ, deinde S. Sabbæ, Antiph.]{.rubric} [Similabo.](04-commune-sanctorum.md#commune-abbatum) ℣. Amavit. [Oratio.]{.rubric} [Intercessio.](04-commune-sanctorum.md#commune-abbatum-oratio)
+[In Laud. fit comm. Feriæ, deinde S. Sabbæ, Antiph.]{.rubric} [Similabo.](04-commune-sanctorum.md#commune-abbatum) ℣. Amavit. [Oratio.]{.oration-ref} [Intercessio.](04-commune-sanctorum.md#commune-abbatum-oratio)
 
 [Vesperæ a Capitulo]{.rubric} [[de sequenti,]{.rubric}](#p853-s-nicolai) [comm. præcedentis et Feriæ.]{.rubric}
 
@@ -869,7 +869,7 @@ Cum pervenisset beatus Andreas ad locum, ubi crux parata erat, exclamavit et dix
 
 []{#s-nicolai-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui beatum Nicolaum Pontificem innumeris decorasti miraculis: tribue, quæsumus; ut, ejus meritis et precibus, a gehennæ incendiis liberemur. Per Dominum.
 
-[Pro comm. B. Humilis Antiph.]{.rubric} [Hic vir,](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum, [Oratio.]{.rubric} [Domine Jesu. 851.](#b-humilis-a-bisiniano-oratio)
+[Pro comm. B. Humilis Antiph.]{.rubric} [Hic vir,](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum, [Oratio.]{.oration-ref} [Domine Jesu. 851.](#b-humilis-a-bisiniano-oratio)
 
 [Deinde fit com. Feriæ.]{.rubric}
 
@@ -919,7 +919,7 @@ Cum pervenisset beatus Andreas ad locum, ubi crux parata erat, exclamavit et dix
 
 [In Hymno,]{.rubric} [Meruit supremos.](04-commune-sanctorum.md#hymnus-iste-confessor)
 
-[Ad Magnificat, Antiph.]{.rubric} [O Doctor.](04-commune-sanctorum.md#commune-doctorum-ad-magnificat)
+[Ad Magnificat, Antiph.]{.antiphon-ref} [O Doctor.](04-commune-sanctorum.md#commune-doctorum-ad-magnificat)
 
 ::: heading
 [Oratio.]{.oration}
@@ -927,7 +927,7 @@ Cum pervenisset beatus Andreas ad locum, ubi crux parata erat, exclamavit et dix
 
 []{#s-ambrosii-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui populo tuo æternæ salutis beatum Ambrosium ministrum tribuisti: præsta, quæsumus; ut, quem Doctorem vitæ habuimus in terris, intercessorem habere mereamur in cœlis. Per Dominum.
 
-[Pro com. S. Nicolai, Antiph.]{.rubric} [Amavit.](04-commune-sanctorum.md#commune-confessoris-pontificis) ℣. Justum. [Oratio.]{.rubric} [Deus, qui beatum Nicolaum. 853.](#s-nicolai-oratio)
+[Pro com. S. Nicolai, Antiph.]{.rubric} [Amavit.](04-commune-sanctorum.md#commune-confessoris-pontificis) ℣. Justum. [Oratio.]{.oration-ref} [Deus, qui beatum Nicolaum. 853.](#s-nicolai-oratio)
 
 [Postea de Feria.]{.rubric}
 
@@ -991,9 +991,9 @@ Cum pervenisset beatus Andreas ad locum, ubi crux parata erat, exclamavit et dix
 
 Beatam me dicent omnes generationes quia fecit mihi magna qui potens est. Alleluja.
 
-[Oratio]{.rubric} [[ut ad Laudes.]{.rubric}](#immaculata-conceptio-oratio) [Et fit com. Feriæ tantum. Finis Hymnorum]{.rubric} Jesu, tibi sit gloria, [per Octavam.]{.rubric}
+[Oratio]{.oration-ref} [[ut ad Laudes.]{.rubric}](#immaculata-conceptio-oratio) [Et fit com. Feriæ tantum. Finis Hymnorum]{.rubric} Jesu, tibi sit gloria, [per Octavam.]{.rubric}
 
-[]{#immaculata-conceptio-matutinum}[Ad Matutinum, Invitatorium.]{.rubric} Immaculatam Conceptionem Virginis Mariæ celebremus: \* Christum ejus Filium adoremus Dominum. [Psalm.]{.rubric} [Venite, exultemus. 1.](01-psalterium.md#psalmus-94)
+[]{#immaculata-conceptio-matutinum}[Ad Matutinum]{.hour}, [Invitatorium.]{.invitatory} Immaculatam Conceptionem Virginis Mariæ celebremus: \* Christum ejus Filium adoremus Dominum. [Psalm.]{.psalm-ref} [Venite, exultemus. 1.](01-psalterium.md#psalmus-94)
 
 ::: heading
 []{#hymnus-praeclara-custos-virginum}[Hymnus]{.hymn} <!-- sic: stop omitted -->
@@ -1028,11 +1028,11 @@ In sempiterna sæcula. Amen.
 [In primo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Admirabile est nomen tuum, Domine, in universa terra, quia in Virgine Maria dignum tibi habitaculum præparasti. [Psalmi]{.rubric} [[ut in Festis B. M. V. per annum.]{.rubric} cxxvi.](04-commune-sanctorum.md#festa-bmv-per-annum-matutinum)
+[Antiph.]{.antiphon} Admirabile est nomen tuum, Domine, in universa terra, quia in Virgine Maria dignum tibi habitaculum præparasti. [Psalmi]{.psalm-ref} [[ut in Festis B. M. V. per annum.]{.rubric} cxxvi.](04-commune-sanctorum.md#festa-bmv-per-annum-matutinum)
 
-[Antiph.]{.rubric} In sole posuit Deus tabernaculum suum.
+[Antiph.]{.antiphon} In sole posuit Deus tabernaculum suum.
 
-[Antiph.]{.rubric} In Conceptione sua accepit Maria benedictionem a Domino et misericordiam a Deo salutari suo.
+[Antiph.]{.antiphon} In Conceptione sua accepit Maria benedictionem a Domino et misericordiam a Deo salutari suo.
 
 ℣. Deus omnipotens præcinxit me virtute. ℟. Et posuit immaculatam viam meam.
 
@@ -1068,11 +1068,11 @@ In sempiterna sæcula. Amen.
 [In secundo Nocturno]{.nocturn} <!-- sic: stop omitted -->
 :::
 
-[Antiph.]{.rubric} Diffusa est gratia in Conceptione ejus, et Speciosa apparuit inter filias hominum.
+[Antiph.]{.antiphon} Diffusa est gratia in Conceptione ejus, et Speciosa apparuit inter filias hominum.
 
-[Antiph.]{.rubric} Adjuvit eam Deus mane diluculo; sanctificavit tabernaculum suum Altissimus.
+[Antiph.]{.antiphon} Adjuvit eam Deus mane diluculo; sanctificavit tabernaculum suum Altissimus.
 
-[Antiph.]{.rubric} Gloriosa dicta sunt de te, Civitas Dei; fundavit te Dominus in montibus sanctis.
+[Antiph.]{.antiphon} Gloriosa dicta sunt de te, Civitas Dei; fundavit te Dominus in montibus sanctis.
 
 <!-- pdf 0963 = p. 858 -->
 []{#pg-858}℣. In hoc cognovi quoniam voluisti me. ℟. Quoniam non gaudebit inimicus meus super me.
@@ -1111,11 +1111,11 @@ In sempiterna sæcula. Amen.
 [In tertio Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Sanctimonia et magnificentia in Conceptione ejus; annuntiate in omnibus populis gloriam ejus.
+[Antiph.]{.antiphon} Sanctimonia et magnificentia in Conceptione ejus; annuntiate in omnibus populis gloriam ejus.
 
-[Antiph.]{.rubric} Lætamini omnes in Domino: et confitemini memoriæ sanctitatis ejus.
+[Antiph.]{.antiphon} Lætamini omnes in Domino: et confitemini memoriæ sanctitatis ejus.
 
-[Antiph.]{.rubric} Notum fecit Dominus opus suum: in conspectu gentium revelavit gloriam Genitricis suæ.
+[Antiph.]{.antiphon} Notum fecit Dominus opus suum: in conspectu gentium revelavit gloriam Genitricis suæ.
 
 ℣. Exaltabo te, Domine, quoniam suscepisti me. ℟. Nec delectasti inimicos meos super me.
 
@@ -1159,7 +1159,7 @@ In sempiterna sæcula. Amen.
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Tota pulchra es, Maria,<!-- sic: asterisk omitted --> et macula originalis non est in te. [Psalm.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Tota pulchra es, Maria,<!-- sic: asterisk omitted --> et macula originalis non est in te. [Psalm.]{.psalm-ref} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 2. Vestimentum tuum candidum<!-- sic: asterisk omitted --> quasi nix, et facies tua sicut sol.
 3. Tu gloria Jerusalem,<!-- sic: asterisk omitted --> tu lætitia Israel, tu honorificentia populi nostri.
 4. Benedicta es tu, Virgo Maria,<!-- sic: asterisk omitted --> a Domino Deo excelso præ omnibus mulieribus super terram.
@@ -1171,7 +1171,7 @@ In sempiterna sæcula. Amen.
 
 [D]{.lettrine}[ominus]{.smallcaps} possedit me in initio viarum suarum, antequam quidquam faceret a principio. Ab æterno ordinata sum, et ex antiquis antequam terra fieret. Nondum erant abyssi et ego jam concepta eram.
 
-[Hymn.]{.rubric} [O gloriosa virginum, [ut in Festis B. M. V.]{.rubric} cxxxiv.](04-commune-sanctorum.md#hymnus-o-gloriosa-virginum)
+[Hymn.]{.hymn-ref} [O gloriosa virginum, [ut in Festis B. M. V.]{.rubric} cxxxiv.](04-commune-sanctorum.md#hymnus-o-gloriosa-virginum)
 
 ℣. Immaculata Conceptio est hodie sanctæ Mariæ Virginis. ℟. Quæ serpentis caput virgineo pede contrivit.
 
@@ -1199,7 +1199,7 @@ Vestimentum tuum.
 [Capitulum]{.capitulum} [[ut ad Laudes](#immaculata-conceptio-capitulum)]{.rubric} <!-- sic: stop omitted -->
 :::
 
-℟. [br.]{.rubric} Deus omnipotens \* Præcinxit me virtute. Deus omnipotens. ℣. Et posuit immaculatam viam meam. Præcinxit. Gloria Patri. Deus. ℣. In hoc cognovi, quoniam voluisti me. ℟. Quoniam non gaudebit inimicus meus super me.
+℟. [br.]{.responsory} Deus omnipotens \* Præcinxit me virtute. Deus omnipotens. ℣. Et posuit immaculatam viam meam. Præcinxit. Gloria Patri. Deus. ℣. In hoc cognovi, quoniam voluisti me. ℟. Quoniam non gaudebit inimicus meus super me.
 
 ::: heading
 [Ad Sextam]{.hour}, [Antiph.]{.antiphon}
@@ -1213,7 +1213,7 @@ Tu gloria Jerusalem.
 
 [P]{.lettrine}[orta]{.smallcaps} hæc clausa erit, non aperietur, et vir non intrabit per eam, quoniam Dominus Deus Israel ingressus est per eam: eritque clausa Principi. Princeps ipse sedebit in ea.
 
-℟. [br.]{.rubric} In hoc cognovi, \* Quoniam voluisti me. In. ℣. Quoniam non gaudebit inimicus meus super me. Quoniam. Gloria <!-- pdf 0967 = p. 862 -->[]{#pg-862} Patri. In. ℣. Exaltabo te, Domine, quoniam suscepisti me. ℟. Nec delectasti inimicos meos super me.
+℟. [br.]{.responsory} In hoc cognovi, \* Quoniam voluisti me. In. ℣. Quoniam non gaudebit inimicus meus super me. Quoniam. Gloria <!-- pdf 0967 = p. 862 -->[]{#pg-862} Patri. In. ℣. Exaltabo te, Domine, quoniam suscepisti me. ℟. Nec delectasti inimicos meos super me.
 
 ::: heading
 [Ad Nonam]{.hour}, [Antiph.]{.antiphon}
@@ -1227,7 +1227,7 @@ Trahe nos.
 
 [S]{.lettrine}[ignum]{.smallcaps} magnum apparuit in cœlo: Mulier amicta sole, et luna sub pedibus ejus, et in capite ejus corona stellarum duodecim.
 
-℟. [br.]{.rubric} Exaltabo te, Domine, \* Quoniam suscepisti me. Exaltabo. ℣. Nec delectasti inimicos meos super me. Quoniam. Gloria Patri. Exaltabo. ℣. Immaculata Conceptio tua, Dei Genitrix virgo. ℟. Gaudium annuntiavit universo mundo.
+℟. [br.]{.responsory} Exaltabo te, Domine, \* Quoniam suscepisti me. Exaltabo. ℣. Nec delectasti inimicos meos super me. Quoniam. Gloria Patri. Exaltabo. ℣. Immaculata Conceptio tua, Dei Genitrix virgo. ℟. Gaudium annuntiavit universo mundo.
 
 []{#immaculata-conceptio-ii-vesperae}[In ii. Vesp. omnia]{.rubric} [[ut in primis.]{.rubric}](#immaculata-conceptio-i-vesperae)
 
@@ -1249,7 +1249,7 @@ Hodie egressa est virga de radice Jesse: hodie sine ulla peccati labe concepta e
 
 [Omnia]{.rubric} [[de Communi Virginum.]{.rubric} lxxxvi.](04-commune-sanctorum.md#commune-virginum) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} [Veni sponsa.](04-commune-sanctorum.md#commune-virginum) ℣. Specie tua etc.
+[Antiph.]{.antiphon-ref} [Veni sponsa.](04-commune-sanctorum.md#commune-virginum) ℣. Specie tua etc.
 
 ::: heading
 [Oratio.]{.oration}
@@ -1315,7 +1315,7 @@ Sanctificavit Dominus tabernaculum suum: quia hæc est domus Dei, in qua invocab
 [Oratio]{.oration-ref} [[ut ad Laudes.]{.ref}](#translatio-domus-lauretanae-oratio)
 :::
 
-[Pro comm. B. Joannæ, Antiph.]{.rubric} [Veni,](04-commune-sanctorum.md#commune-virginum) ℣. Diffusa. [Oratio.]{.rubric} [Deus, simplicitatis.](#b-joannae-de-signa-oratio)
+[Pro comm. B. Joannæ, Antiph.]{.rubric} [Veni,](04-commune-sanctorum.md#commune-virginum) ℣. Diffusa. [Oratio.]{.oration-ref} [Deus, simplicitatis.](#b-joannae-de-signa-oratio)
 
 []{#s-melchiadis}[Deinde com. Feriæ, ac S. Melchiadis Papæ et Mart. Antiph.]{.rubric} [Iste sanctus.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Gloria et.
 
@@ -1325,19 +1325,19 @@ Sanctificavit Dominus tabernaculum suum: quia hæc est domus Dei, in qua invocab
 
 []{#s-melchiadis-oratio}[I]{.lettrine}[nfirmitatem]{.smallcaps} nostram respice, omnipotens Deus: et quia pondus propriæ actionis gravat, beati Melchiadis, Martyris tui atque Pontificis, intercessio gloriosa nos protegat. Per Dominum.
 
-[]{#translatio-domus-lauretanae-matutinum}[Ad Matutinum, Invitat.]{.rubric} Salvatorem mundi in domo Virginis de Spiritu sancto conceptum. \* Venite adoremus. [Psalm.]{.rubric} [Venite. 1.](01-psalterium.md#psalmus-94)
+[]{#translatio-domus-lauretanae-matutinum}[Ad Matutinum]{.hour}, [Invitat.]{.invitatory} Salvatorem mundi in domo Virginis de Spiritu sancto conceptum. \* Venite adoremus. [Psalm.]{.psalm-ref} [Venite. 1.](01-psalterium.md#psalmus-94)
 
-[Hymnus.]{.rubric} [Cœlestis Urbs Jerusalem, [ut in Comm. Dedicat. Ecclesiæ.]{.rubric} civ.](04-commune-sanctorum.md#hymnus-caelestis-urbs-jerusalem)
+[Hymnus.]{.hymn-ref} [Cœlestis Urbs Jerusalem, [ut in Comm. Dedicat. Ecclesiæ.]{.rubric} civ.](04-commune-sanctorum.md#hymnus-caelestis-urbs-jerusalem)
 
 ::: heading
 [In primo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Elevata est magnificentia tua super cœlos. [Psalmi]{.rubric} [[ut in Festis B. M. V. per annum.]{.rubric} cxxvi.](04-commune-sanctorum.md#festa-bmv-per-annum-matutinum)
+[Antiph.]{.antiphon} Elevata est magnificentia tua super cœlos. [Psalmi]{.psalm-ref} [[ut in Festis B. M. V. per annum.]{.rubric} cxxvi.](04-commune-sanctorum.md#festa-bmv-per-annum-matutinum)
 
-[Antiph.]{.rubric} In sole posuit tabernaculum suum, et ipse tamquam sponsus procedens de thalamo suo.
+[Antiph.]{.antiphon} In sole posuit tabernaculum suum, et ipse tamquam sponsus procedens de thalamo suo.
 
-[Antiph.]{.rubric} Quis ascendet in montem Domini, aut quis stabit in loco sancto ejus? Innocens manibus, et mundo corde.
+[Antiph.]{.antiphon} Quis ascendet in montem Domini, aut quis stabit in loco sancto ejus? Innocens manibus, et mundo corde.
 
 ℣. Hic domus Dei est, et porta cœli. ℟. Et vocabitur aula Dei.
 
@@ -1374,11 +1374,11 @@ Sanctificavit Dominus tabernaculum suum: quia hæc est domus Dei, in qua invocab
 [In secundo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Diffusa est gratia in labiis tuis, propterea benedixit te Deus in æternum et in sæculum sæculi.
+[Antiph.]{.antiphon} Diffusa est gratia in labiis tuis, propterea benedixit te Deus in æternum et in sæculum sæculi.
 
-[Antiph.]{.rubric} Sanctificavit tabernaculum suum Altissimus.
+[Antiph.]{.antiphon} Sanctificavit tabernaculum suum Altissimus.
 
-[Antiph.]{.rubric} Homo natus est in ea, et ipse fundavit eam Altissimus.
+[Antiph.]{.antiphon} Homo natus est in ea, et ipse fundavit eam Altissimus.
 
 ℣. Domine, dilexi decorem domus tuæ. ℟. Et locum habitationis gloriæ tuæ.
 
@@ -1414,11 +1414,11 @@ Sanctificavit Dominus tabernaculum suum: quia hæc est domus Dei, in qua invocab
 [In tertio Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Tollite hostias, et introite in atria ejus: adorate Dominum in aula sancta ejus.
+[Antiph.]{.antiphon} Tollite hostias, et introite in atria ejus: adorate Dominum in aula sancta ejus.
 
-[Antiph.]{.rubric} Viderunt omnes populi gloriam ejus.
+[Antiph.]{.antiphon} Viderunt omnes populi gloriam ejus.
 
-[Antiph.]{.rubric} Cantate Domino canticum novum, quia mirabilia fecit Dominus, alleluja.
+[Antiph.]{.antiphon} Cantate Domino canticum novum, quia mirabilia fecit Dominus, alleluja.
 
 ℣<!-- sic: stop omitted --> Domum tuam, Domine, decet sanctitudo. ℟. In longitudinem dierum.
 
@@ -1441,7 +1441,7 @@ Sanctificavit Dominus tabernaculum suum: quia hæc est domus Dei, in qua invocab
 <!-- pdf 0973 = p. 868 -->
 []{#pg-868}[]{#translatio-domus-lauretanae-r7}℟. Diffusa est gratia in labiis tuis. \* Propterea benedixit te Deus in æternum. ℣. Myrrha, et gutta, et casia a vestimentis tuis, a domibus eburneis, ex quibus delectaverunt te filiæ regum in honore tuo. Propterea.
 
-[Benedictio.]{.rubric} Cujus festum colimus ipsa Virgo virginum.
+[Benedictio.]{.blessing} Cujus festum colimus ipsa Virgo virginum.
 
 ::: heading
 [Lectio viii.]{.lesson}
@@ -1469,7 +1469,7 @@ Sanctificavit Dominus tabernaculum suum: quia hæc est domus Dei, in qua invocab
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Domum tuam, \* Domine, decet sanctitudo in longitudinem dierum. [Psalm.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Domum tuam, \* Domine, decet sanctitudo in longitudinem dierum. [Psalm.]{.psalm-ref} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 2. Domus mea \* domus orationis vocabitur: in ea omnis, qui petit, accipit: et qui quærit, ínvenit, et pulsanti aperietur.
 3. Propter domum Domini \* Dei nostri quæsivi bona tibi.
 4. Domine Deus,<!-- sic: asterisk omitted --> exaltasti super terram habitationem meam.
@@ -1481,7 +1481,7 @@ Sanctificavit Dominus tabernaculum suum: quia hæc est domus Dei, in qua invocab
 
 [I]{.lettrine}[n]{.smallcaps} omnibus requiem quæsivi, et in hæreditate Domini morabor. Tunc præcepit, et dixit mihi Creator omnium: et qui creavit me, requievit in tabernaculo meo.
 
-[Hymnus.]{.rubric} [Alto ex Olympi. cxii.](04-commune-sanctorum.md#hymnus-alto-ex-olympi-vertice)
+[Hymnus.]{.hymn-ref} [Alto ex Olympi. cxii.](04-commune-sanctorum.md#hymnus-alto-ex-olympi-vertice)
 
 ℣. Introibimus in tabernaculum ejus. ℟. Adorabimus in loco, ubi steterunt pedes ejus.
 
@@ -1497,7 +1497,7 @@ Ecce tabernaculum Dei cum hominibus, et habitabit cum eis, et ipsi populus ejus 
 
 []{#translatio-domus-lauretanae-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui beatæ Mariæ Virginis Domum per incarnati Verbi mysterium misericorditer consecrasti, eamque in sinu Ecclesiæ tuæ mirabiliter collocasti: concede; ut segregati a tabernaculis peccatorum digni efficiamur habitatores Domus sanctæ tuæ. Per eumdem Dominum.
 
-[Et fit com. Feriæ, ac S. Melchiadis, Papæ, et Mart. Antiph.]{.rubric} [Qui odit.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Justus. [Oratio]{.rubric} [[ut supra.]{.rubric} 864.](#s-melchiadis-oratio)
+[Et fit com. Feriæ, ac S. Melchiadis, Papæ, et Mart. Antiph.]{.rubric} [Qui odit.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Justus. [Oratio]{.oration-ref} [[ut supra.]{.rubric} 864.](#s-melchiadis-oratio)
 
 [Ad Primam in ℟. br. dicitur]{.rubric} ℣. Qui natus es de Maria Virgine.
 
@@ -1507,9 +1507,9 @@ Ecce tabernaculum Dei cum hominibus, et habitabit cum eis, et ipsi populus ejus 
 
 Domus mea.
 
-[Capit.]{.rubric} [In omnibus requiem, [ut supra.]{.rubric}](#translatio-domus-lauretanae-capitulum)
+[Capit.]{.capitulum-ref} [In omnibus requiem, [ut supra.]{.rubric}](#translatio-domus-lauretanae-capitulum)
 
-℟. [br.]{.rubric} Hic domus Dei est, \* Et porta cœli. Hic. ℣. Et vocabitur aula Dei. Et. Gloria Patri. Hic. ℣. Domine, dilexi decorem domus tuæ. ℟. Et locum habitationis gloriæ tuæ.
+℟. [br.]{.responsory} Hic domus Dei est, \* Et porta cœli. Hic. ℣. Et vocabitur aula Dei. Et. Gloria Patri. Hic. ℣. Domine, dilexi decorem domus tuæ. ℟. Et locum habitationis gloriæ tuæ.
 
 ::: heading
 [Ad Sextam]{.hour}, [Antiph.]{.antiphon}
@@ -1523,7 +1523,7 @@ Propter domum Domini.
 
 [E]{.lettrine}[t]{.smallcaps} sic in Sion firmata sum, et in civitate sanctificata similiter requievi, et in Jerusalem potestas mea. Et radicavi in populo honorificato, et in parte Dei mei hæreditas illius, et in plenitudine sanctorum detentio mea.
 
-℟. [br.]{.rubric} Domine, \* Dilexi decorem domus tuæ. Domine. ℣. Et locum habitationis gloriæ tuæ. Dilexi. Gloria Patri. Domine. ℣. Domum tuam, Domine, decet sanctitudo. ℟. In longitudinem dierum.
+℟. [br.]{.responsory} Domine, \* Dilexi decorem domus tuæ. Domine. ℣. Et locum habitationis gloriæ tuæ. Dilexi. Gloria Patri. Domine. ℣. Domum tuam, Domine, decet sanctitudo. ℟. In longitudinem dierum.
 
 ::: heading
 [Ad Nonam]{.hour}, [Antiph.]{.antiphon}
@@ -1537,7 +1537,7 @@ Domum majestatis meæ.
 
 [I]{.lettrine}[n]{.smallcaps} plateis, sicut cinnamomum et balsamum aromatizans odorem dedi: quasi myrrha electa dedi suavitatem odoris.
 
-℟. [br.]{.rubric} Domum tuam, Domine, \* Decet sanctitudo. Domum. ℣. In longitudinem dierum. Decet. Gloria Patri. Domum. ℣. Hic domus Dei est, et porta cœli. ℟. Et vocabitur aula Dei.
+℟. [br.]{.responsory} Domum tuam, Domine, \* Decet sanctitudo. Domum. ℣. In longitudinem dierum. Decet. Gloria Patri. Domum. ℣. Hic domus Dei est, et porta cœli. ℟. Et vocabitur aula Dei.
 
 []{#translatio-domus-lauretanae-ii-vesperae}[In ii. Vesperis, omnia]{.rubric} [[ut in primis,]{.rubric}](#translatio-domus-lauretanae-i-vesperae) [præter Antiph.]{.rubric}
 
@@ -1559,7 +1559,7 @@ O quam metuendus est locus iste! Vere non est hic aliud, nisi domus Dei, et port
 
 [Omnia]{.rubric} [[de Communi Confessoris Pontificis.]{.rubric} liv.](04-commune-sanctorum.md#commune-confessoris-pontificis) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} [Sacerdos.](04-commune-sanctorum.md#commune-confessoris-pontificis) ℣. Amavit.
+[Antiph.]{.antiphon-ref} [Sacerdos.](04-commune-sanctorum.md#commune-confessoris-pontificis) ℣. Amavit.
 
 ::: heading
 [Oratio.]{.oration}
@@ -1611,7 +1611,7 @@ O quam metuendus est locus iste! Vere non est hic aliud, nisi domus Dei, et port
 [Duplex majus.]{.rank}
 :::
 
-[]{#inventio-corporis-s-francisci-vesperae}[Ad utrasque Vesperas, Antiph.]{.rubric} [Si complantati, [cum reliquis de Laudibus,]{.rubric}](#inventio-corporis-s-francisci-laudes) [Psalm.]{.rubric} [Dixit Dominus, [cum reliquis ut in i. Vesperis Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
+[]{#inventio-corporis-s-francisci-vesperae}[Ad utrasque Vesperas, Antiph.]{.rubric} [Si complantati, [cum reliquis de Laudibus,]{.rubric}](#inventio-corporis-s-francisci-laudes) [Psalm.]{.psalm-ref} [Dixit Dominus, [cum reliquis ut in i. Vesperis Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
 
 ::: heading
 []{#inventio-corporis-s-francisci-capitulum}[Capitulum.]{.capitulum} [Gal. 6.]{.citation}
@@ -1662,11 +1662,11 @@ Glorificavit illum in conspectu regum, et jussit illi coram populo suo, et osten
 
 []{#inventio-corporis-s-francisci-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui pretiosum beati Patris Francisci Confessoris tui Corpus e tenebris in lucem proferre fecisti; da nobis, quæsumus, ut ejus intercessione e nocte peccatorum educti, gressus nostros in viam pacis et justitiæ dirigamus. Per Dominum.
 
-[Pro com. S. Damasi, Antiph.]{.rubric} [Dum esset.](04-commune-sanctorum.md#commune-confessoris-pontificis) ℣. Justum. [Oratio]{.rubric} [[ut supra.]{.rubric}](#s-damasi-oratio)
+[Pro com. S. Damasi, Antiph.]{.rubric} [Dum esset.](04-commune-sanctorum.md#commune-confessoris-pontificis) ℣. Justum. [Oratio]{.oration-ref} [[ut supra.]{.rubric}](#s-damasi-oratio)
 
 [Deinde fit com. Oct. Immac. Concept. B. M. V. postea Feriæ currentis.]{.rubric}
 
-[]{#inventio-corporis-s-francisci-matutinum}[Ad Matutinum, Invitatorium]{.rubric} Christum regem exaltantem humilem \* Venite, adoremus. [Ps.]{.rubric} [Venite. 1.](01-psalterium.md#psalmus-94)
+[]{#inventio-corporis-s-francisci-matutinum}[Ad Matutinum]{.hour}, [Invitatorium]{.invitatory} Christum regem exaltantem humilem \* Venite, adoremus. [Ps.]{.psalm-ref} [Venite. 1.](01-psalterium.md#psalmus-94)
 
 ::: heading
 []{#hymnus-salve-repertum-maximo}[Hymnus.]{.hymn}
@@ -1691,11 +1691,11 @@ Sequamur ut vestigia. Amen.
 [In primo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Orietur in tenebris lux tua, et tenebræ tuæ erunt sicut meridies. [Psalmi]{.rubric} [[de Communi Conf. non Pont.]{.rubric} lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [præter ultimum.]{.rubric}
+[Antiph.]{.antiphon} Orietur in tenebris lux tua, et tenebræ tuæ erunt sicut meridies. [Psalmi]{.psalm-ref} [[de Communi Conf. non Pont.]{.rubric} lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [præter ultimum.]{.rubric}
 
-[Antiph.]{.rubric} Germinabit sicut lilium, et erumpet radix ejus ut Libani, et erit quasi oliva gloria ejus.
+[Antiph.]{.antiphon} Germinabit sicut lilium, et erumpet radix ejus ut Libani, et erit quasi oliva gloria ejus.
 
-[Antiph.]{.rubric} Quasi sol oriens mundo in altissimis Dei, et lucerna splendens super candelabrum sanctum.
+[Antiph.]{.antiphon} Quasi sol oriens mundo in altissimis Dei, et lucerna splendens super candelabrum sanctum.
 
 ℣. Posuit me sibi quasi in signum. ℟. Circúmdedit me lanceis suis.
 
@@ -1729,11 +1729,11 @@ Sequamur ut vestigia. Amen.
 [In secundo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} In viis tuis splendebit lumen; qui enim humiliatus fuerit, erit in gloria.
+[Antiph.]{.antiphon} In viis tuis splendebit lumen; qui enim humiliatus fuerit, erit in gloria.
 
-[Antiph.]{.rubric} Sicut abundant passiones Christi in nobis, ita et per Christum abundat consolatio nostra.
+[Antiph.]{.antiphon} Sicut abundant passiones Christi in nobis, ita et per Christum abundat consolatio nostra.
 
-[Antiph.]{.rubric} Fons parvus crevit in fluvium maximum: lux et sol ortus est, humiles exaltati sunt.
+[Antiph.]{.antiphon} Fons parvus crevit in fluvium maximum: lux et sol ortus est, humiles exaltati sunt.
 
 ℣. Sagittæ tuæ infixæ sunt mihi. ℟. Et confirmasti supet<!-- sic: for super --> me manum tuam.
 
@@ -1765,11 +1765,11 @@ Sequamur ut vestigia. Amen.
 [In tertio Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Circa illum corona fratrum, quasi plantatio cedri in monte Libano, sic circa illum steterunt quasi rami palmæ omnes filii ejus in gloria sua.
+[Antiph.]{.antiphon} Circa illum corona fratrum, quasi plantatio cedri in monte Libano, sic circa illum steterunt quasi rami palmæ omnes filii ejus in gloria sua.
 
-[Antiph.]{.rubric} Curavit gentem suam et liberavit eam a perditione: ingressum domus et atrii amplificavit.
+[Antiph.]{.antiphon} Curavit gentem suam et liberavit eam a perditione: ingressum domus et atrii amplificavit.
 
-[Antiph.]{.rubric} Inflammatum est cor meum, et renes mei commutati sunt; ut jumentum factus sum apud te, et ego semper tecum.
+[Antiph.]{.antiphon} Inflammatum est cor meum, et renes mei commutati sunt; ut jumentum factus sum apud te, et ego semper tecum.
 
 ::: heading
 []{#inventio-corporis-s-francisci-psalmus-72}[Psalmus 72.]{.psalm}
@@ -1831,7 +1831,7 @@ Mihi autem adhærere Deo bonum est: \* ponere in Domino Deo spem meam.
 
 Ut annuntiem omnes prædicationes tuas, \* in portis filiæ Sion.
 
-[Antiph.]{.rubric} Inflammatum est cor meum, et renes mei commutati sunt: ut jumentum factus sum apud te, et ego semper tecum.
+[Antiph.]{.antiphon} Inflammatum est cor meum, et renes mei commutati sunt: ut jumentum factus sum apud te, et ego semper tecum.
 
 ℣. Manus meæ stillaverunt myrrham. ℟. Et digiti mei pleni myrrha probatissima.
 
@@ -1875,13 +1875,13 @@ Ut annuntiem omnes prædicationes tuas, \* in portis filiæ Sion.
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Si complantati \* facti sumus similitudini mortis ejus, simul et resurrectionis erimus, quia vetus homo noster crucifixus est. [Psalm.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Si complantati \* facti sumus similitudini mortis ejus, simul et resurrectionis erimus, quia vetus homo noster crucifixus est. [Psalm.]{.psalm-ref} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 2. In omni opere \* dedit confessionem Sancto; de omni corde suo laudavit Dominum, et dilexit Deum qui fecit illum.
 3. Secundum multitudinem \* dolorum meorum in corde meo, consolationes tuæ lætificaverunt animam meam.
 4. Quasi oliva \* pullulans, et cypressus in altitudinem se extollens, in accipiendo ipsum stolam gloriæ, et vestiri eum in consummationem virtutis.
 5. Convertisti \* planctum meum in gaudium mihi: conscidisti saccum meum, et circumdedisti me lætitia.
 
-[Capit.]{.rubric} [Fratres, Mihi autem, [ut supra.]{.rubric} 870.](#inventio-corporis-s-francisci-capitulum)
+[Capit.]{.capitulum-ref} [Fratres, Mihi autem, [ut supra.]{.rubric} 870.](#inventio-corporis-s-francisci-capitulum)
 
 ::: heading
 []{#hymnus-francisce-magnis-sumptibus}[Hymnus.]{.hymn}
@@ -1922,7 +1922,7 @@ Amen.
 
 Vita nostra abscondita est cum Christo in Deo; cum Christus apparuerit vita nostra, tunc et nos apparebimus cum ipso in gloria.
 
-[Oratio.]{.rubric} [Deus, qui pretiosum [ut ad Vesperas.]{.rubric}](#inventio-corporis-s-francisci-oratio)
+[Oratio.]{.oration-ref} [Deus, qui pretiosum [ut ad Vesperas.]{.rubric}](#inventio-corporis-s-francisci-oratio)
 
 [Deinde fit com. Oct. et Feriæ currentis.]{.rubric}
 
@@ -1932,9 +1932,9 @@ Vita nostra abscondita est cum Christo in Deo; cum Christus apparuerit vita nost
 
 In omni opere.
 
-[Capit.]{.rubric} [Fratres: Mihi autem, [ut supra.]{.rubric}](#inventio-corporis-s-francisci-capitulum)
+[Capit.]{.capitulum-ref} [Fratres: Mihi autem, [ut supra.]{.rubric}](#inventio-corporis-s-francisci-capitulum)
 
-℟. [br.]{.rubric} Posuit me sibi \* Quasi in signum. Posuit. ℣. Circumdedit me lanceis suis. Quasi. Gloria Patri. Posuit. ℣. Sagittæ tuæ infixæ sunt mihi. ℟. Et confirmasti super me manum tuam.
+℟. [br.]{.responsory} Posuit me sibi \* Quasi in signum. Posuit. ℣. Circumdedit me lanceis suis. Quasi. Gloria Patri. Posuit. ℣. Sagittæ tuæ infixæ sunt mihi. ℟. Et confirmasti super me manum tuam.
 
 ::: heading
 [Ad Sextam]{.hour}, [Antiph.]{.antiphon}
@@ -1948,7 +1948,7 @@ Secundum multitudinem.
 
 [E]{.lettrine}[t]{.smallcaps} quicumque hanc regulam secuti fuerint, pax super illos, et misericordia, et super Israel Dei.
 
-℟. [br.]{.rubric} Sagittæ tuæ \* Infixæ sunt mihi. Sagittæ. ℣. Et confirmasti super me manum tuam. Infixæ. Gloria Patri. Sagittæ. ℣. Manus meæ stillaverunt myrrham. ℟. Et digiti mei pleni myrrha probatissima.
+℟. [br.]{.responsory} Sagittæ tuæ \* Infixæ sunt mihi. Sagittæ. ℣. Et confirmasti super me manum tuam. Infixæ. Gloria Patri. Sagittæ. ℣. Manus meæ stillaverunt myrrham. ℟. Et digiti mei pleni myrrha probatissima.
 
 ::: heading
 [Ad Nonam]{.hour}, [Antiph.]{.antiphon}
@@ -1962,7 +1962,7 @@ Convertisti.
 
 [D]{.lettrine}[e]{.smallcaps} cetero nemo mihi molestus sit: ego enim stigmata Domini Jesu in corpore meo porto. Gratia Domini nostri Jesu Christi cum spiritu vestro, fratres. Amen.
 
-℟. [br.]{.rubric} Manus meæ \* Stillaverunt myrrham. Manus. ℣. Et digiti mei pleni myrrha probatissima. Stillaverunt. Gloria Patri. Manus. ℣. Cor meum et caro mea. ℟. Exultaverunt in Deum vivum.
+℟. [br.]{.responsory} Manus meæ \* Stillaverunt myrrham. Manus. ℣. Et digiti mei pleni myrrha probatissima. Stillaverunt. Gloria Patri. Manus. ℣. Cor meum et caro mea. ℟. Exultaverunt in Deum vivum.
 
 []{#inventio-corporis-s-francisci-ii-vesperae}[In ii. Vesperis omnia]{.rubric} [[ut in primis.]{.rubric}](#inventio-corporis-s-francisci-vesperae)
 
@@ -1972,7 +1972,7 @@ Convertisti.
 
 Humilem spiritu suscipiet gloria, quia omnis, qui se exaltat, humiliabitur, et qui se humiliat, exaltabitur.
 
-[Oratio]{.rubric} [Deus, qui pretiosum, [ut supra.]{.rubric}](#inventio-corporis-s-francisci-oratio)
+[Oratio]{.oration-ref} [Deus, qui pretiosum, [ut supra.]{.rubric}](#inventio-corporis-s-francisci-oratio)
 
 [Deinde fit com.]{.rubric} [[sequentis,]{.rubric}](#p877-s-luciae) [Oct. Immac. Concept. ac Feriæ.]{.rubric}
 
@@ -2044,7 +2044,7 @@ In tua patientia possedisti animam tuam, Lucia sponsa Christi: odisti quæ in mu
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Orante sancta Lucia, \* apparuit ei beata Agatha, et consolabatur ancillam Christi. [Ps.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Orante sancta Lucia, \* apparuit ei beata Agatha, et consolabatur ancillam Christi. [Ps.]{.psalm-ref} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 2. Lucia virgo, \* quid a me petis, quod ipsa poteris præstare continuo matri tuæ?
 3. Per te, Lucia virgo, \* civitas Syracusana decorabitur a Domino Jesu Christo.
 4. Benedico te, Pater Domini mei Jesu Christi,<!-- sic: asterisk omitted --> quia per Filium tuum ignis extinctus est a latere meo.
@@ -2078,9 +2078,9 @@ Columna es immobilis, Lucia sponsa Christi, quia omnis plebs te expectat, ut acc
 
 Tanto pondere eam fixit Spiritus Sanctus, ut virgo Christi immobilis permaneret.
 
-[Oratio.]{.rubric} [Exaudi nos, [ut supra.]{.rubric}](#s-luciae-oratio)
+[Oratio.]{.oration-ref} [Exaudi nos, [ut supra.]{.rubric}](#s-luciae-oratio)
 
-[Et fit com.]{.rubric} [[sequentis,]{.rubric}](#p879-s-gregorii-thaumaturgi) [Antiph.]{.rubric} [Sacerdos.](04-commune-sanctorum.md#commune-confessoris-pontificis) ℣. Amavit. [Oratio]{.rubric} [[ut infra.]{.rubric}](#s-gregorii-thaumaturgi-oratio) [et Octavæ, ac Feriæ occurr. (Romæ. in ii. Vesperis fit a Capitulo de sequenti cum com. præc. ut supra).]{.rubric}
+[Et fit com.]{.rubric} [[sequentis,]{.rubric}](#p879-s-gregorii-thaumaturgi) [Antiph.]{.antiphon-ref} [Sacerdos.](04-commune-sanctorum.md#commune-confessoris-pontificis) ℣. Amavit. [Oratio]{.oration-ref} [[ut infra.]{.rubric}](#s-gregorii-thaumaturgi-oratio) [et Octavæ, ac Feriæ occurr. (Romæ. in ii. Vesperis fit a Capitulo de sequenti cum com. præc. ut supra).]{.rubric}
 
 ::: heading
 [DIE XIV. DECEMBRIS.]{#p879-s-gregorii-thaumaturgi .date}
@@ -2186,7 +2186,7 @@ Tanto pondere eam fixit Spiritus Sanctus, ut virgo Christi immobilis permaneret.
 
 [Omnia]{.rubric} [[ut in Festo]{.rubric}](#immaculata-conceptio) [præter sequentia.]{.rubric}
 
-[Et fit com. S. Gregorii, Antiph.]{.rubric} [Amavit.](04-commune-sanctorum.md#commune-confessoris-pontificis) ℣. Justum<!-- sic: stop omitted --> [Oratio.]{.rubric} [Da, quæsumus. 880.](#s-gregorii-thaumaturgi-oratio) [Postea Feriæ.]{.rubric}
+[Et fit com. S. Gregorii, Antiph.]{.rubric} [Amavit.](04-commune-sanctorum.md#commune-confessoris-pontificis) ℣. Justum<!-- sic: stop omitted --> [Oratio.]{.oration-ref} [Da, quæsumus. 880.](#s-gregorii-thaumaturgi-oratio) [Postea Feriæ.]{.rubric}
 
 [In i. Noct. Lect.]{.rubric} [[ut in Festo.]{.rubric}](#immaculata-conceptio-matutinum)
 
@@ -2272,7 +2272,7 @@ Tanto pondere eam fixit Spiritus Sanctus, ut virgo Christi immobilis permaneret.
 
 [Omnia]{.rubric} [[de Communi unius Martyris.]{.rubric} xxii.](04-commune-sanctorum.md#commune-unius-martyris) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} [Iste Sanctus.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Gloria et.
+[Antiph.]{.antiphon-ref} [Iste Sanctus.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Gloria et.
 
 ::: heading
 [Oratio.]{.oration}
@@ -2333,7 +2333,7 @@ Tanto pondere eam fixit Spiritus Sanctus, ut virgo Christi immobilis permaneret.
 
 []{#b-margaritae-columnae-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui beatam Margaritam Virginem tuo amore succensam in mundi contemptu mirabilem effecisti: ejus nobis intercessione concede; ut Crucem jugiter ferentes, tibi uni adhæreamus. Per Dominum nostrum.
 
-[Deinde fit com. S. Eusebii. Antiph.]{.rubric} [Qui vult venire.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Justus. [Oratio.]{.rubric} [Deus, qui [ut supra.]{.rubric} 883.](#s-eusebii-oratio)
+[Deinde fit com. S. Eusebii. Antiph.]{.rubric} [Qui vult venire.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Justus. [Oratio.]{.oration-ref} [Deus, qui [ut supra.]{.rubric} 883.](#s-eusebii-oratio)
 
 [Postea fit. com. Feriæ.]{.rubric}
 
@@ -2379,9 +2379,9 @@ Tanto pondere eam fixit Spiritus Sanctus, ut virgo Christi immobilis permaneret.
 [Duplex majus.]{.rank}
 :::
 
-[]{#expectatio-partus-i-vesperae}[In i. Vesperis Antiph. et Capitulum]{.rubric} [[de Laudibus.]{.rubric}](#expectatio-partus-laudes) [Psalmi]{.rubric} [[ut in Festis B. M. V. per annum.]{.rubric} cxxiv.](04-commune-sanctorum.md#festa-bmv-per-annum)
+[]{#expectatio-partus-i-vesperae}[In i. Vesperis Antiph. et Capitulum]{.rubric} [[de Laudibus.]{.rubric}](#expectatio-partus-laudes) [Psalmi]{.psalm-ref} [[ut in Festis B. M. V. per annum.]{.rubric} cxxiv.](04-commune-sanctorum.md#festa-bmv-per-annum)
 
-[Hymnus.]{.rubric} [Creator alme siderum. 133.](02-proprium-de-tempore.md#hymnus-creator-alme-siderum) [Et in fine omnium Hymnorum etiam Horarum dicitur:]{.rubric}
+[Hymnus.]{.hymn-ref} [Creator alme siderum. 133.](02-proprium-de-tempore.md#hymnus-creator-alme-siderum) [Et in fine omnium Hymnorum etiam Horarum dicitur:]{.rubric}
 
 Virtus, honor, laus, gloria\
 Deo Patri cum Filio,\
@@ -2402,21 +2402,21 @@ Spiritus sanctus in te descendet: Maria, ne timeas, habebis in utero Filium Dei,
 
 [Pro com. Feriæ Antiph.]{.rubric} [O. Sapientia 154.](02-proprium-de-tempore.md#antiphona-o-sapientia)
 
-[]{#expectatio-partus-matutinum}[Ad Matutinum, Invitatorium]{.rubric}<!-- sic: stop omitted --> Ave, Maria, gratia plena: \* Dominus tecum. [Ps.]{.rubric} [Venite, exultemus. 1.](01-psalterium.md#psalmus-94)
+[]{#expectatio-partus-matutinum}[Ad Matutinum]{.hour}, [Invitatorium]{.invitatory}<!-- sic: stop omitted --> Ave, Maria, gratia plena: \* Dominus tecum. [Ps.]{.psalm-ref} [Venite, exultemus. 1.](01-psalterium.md#psalmus-94)
 
-[Hymnus.]{.rubric} [Verbum supernum prodiens. 3.](01-psalterium.md#hymnus-verbum-supernum)
+[Hymnus.]{.hymn-ref} [Verbum supernum prodiens. 3.](01-psalterium.md#hymnus-verbum-supernum)
 
 ::: heading
 [In primo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Ecce Dominus noster cum virtute veniet, et illuminabit oculos servorum suorum, alleluja.
+[Antiph.]{.antiphon} Ecce Dominus noster cum virtute veniet, et illuminabit oculos servorum suorum, alleluja.
 
 [Psalmi in i. et ii. Nocturno]{.rubric} [[de Comm. Virginum.]{.rubric} lxxxvii.](04-commune-sanctorum.md#commune-virginum-i-nocturno)
 
-[Antiph.]{.rubric} Rorate cœli desuper et nubes pluant justum: aperiatur terra, et germinet Salvatorem.
+[Antiph.]{.antiphon} Rorate cœli desuper et nubes pluant justum: aperiatur terra, et germinet Salvatorem.
 
-[Antiph.]{.rubric} Ecce nomen Domini de longinquo: et claritas ejus replet orbem terrarum.
+[Antiph.]{.antiphon} Ecce nomen Domini de longinquo: et claritas ejus replet orbem terrarum.
 
 <!-- pdf 0992 = p. 887 -->
 []{#pg-887}℣. Ex Sion species decoris ejus. ℟. Deus noster manifeste veniet.
@@ -2451,11 +2451,11 @@ Spiritus sanctus in te descendet: Maria, ne timeas, habebis in utero Filium Dei,
 [In secundo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} De Sion exibit lex, et verbum Domini de Jerusalem.
+[Antiph.]{.antiphon} De Sion exibit lex, et verbum Domini de Jerusalem.
 
-[Antiph.]{.rubric} Ecce Deus noster, expectavimus eum, et salvabit nos, alleluja.
+[Antiph.]{.antiphon} Ecce Deus noster, expectavimus eum, et salvabit nos, alleluja.
 
-[Antiph.]{.rubric} Dominus veniet, occurrite illi, dicentes: Magnum principium, et regni ejus non erit finis: Deus, Fortis, Dominator, <!-- pdf 0993 = p. 888 -->[]{#pg-888} Princeps pacis, alleluja.
+[Antiph.]{.antiphon} Dominus veniet, occurrite illi, dicentes: Magnum principium, et regni ejus non erit finis: Deus, Fortis, Dominator, <!-- pdf 0993 = p. 888 -->[]{#pg-888} Princeps pacis, alleluja.
 
 ℣. Egredietur virga de radice Jesse. ℟. Et flos de radice ejus ascendet.
 
@@ -2491,11 +2491,11 @@ Spiritus sanctus in te descendet: Maria, ne timeas, habebis in utero Filium Dei,
 [In tertio Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Dominus dabit benignitatem, et terra nostra dabit fructum suum. [Ps.]{.rubric} [Benedixisti. 84.](01-psalterium.md#psalmus-84)
+[Antiph.]{.antiphon} Dominus dabit benignitatem, et terra nostra dabit fructum suum. [Ps.]{.psalm-ref} [Benedixisti. 84.](01-psalterium.md#psalmus-84)
 
-[Antiph.]{.rubric} Ecce veniet Deus, et homo de domo David sedere in throno, alleluja. [Ps.]{.rubric} [Fundamenta ejus. 85.](01-psalterium.md#psalmus-86)
+[Antiph.]{.antiphon} Ecce veniet Deus, et homo de domo David sedere in throno, alleluja. [Ps.]{.psalm-ref} [Fundamenta ejus. 85.](01-psalterium.md#psalmus-86)
 
-[Antiph.]{.rubric} Annuntiate populis, et dicite: Ecce Deus Salvator noster veniet. [Ps.]{.rubric} [Cantate Domino. 88.](01-psalterium.md#psalmus-95)
+[Antiph.]{.antiphon} Annuntiate populis, et dicite: Ecce Deus Salvator noster veniet. [Ps.]{.psalm-ref} [Cantate Domino. 88.](01-psalterium.md#psalmus-95)
 
 ℣. Egredietur Dominus de loco sancto suo. ℟. Veniet ut salvet populum suum.
 
@@ -2541,7 +2541,7 @@ Spiritus sanctus in te descendet: Maria, ne timeas, habebis in utero Filium Dei,
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Missus est Gabriel Angelus<!-- sic: asterisk omitted --> ad Mariam virginem desponsatam Joseph. [Psalm.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Missus est Gabriel Angelus<!-- sic: asterisk omitted --> ad Mariam virginem desponsatam Joseph. [Psalm.]{.psalm-ref} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 2. Ave Maria \* gratia plena: Dominus tecum: Benedicta tu in mulieribus, alleluja.
 3. Ne timeas, Maria, \* invenisti gratiam apud Dominum: ecce concipies et paries filium, alleluja.
 4. Dabit ei Dominus sedem David patris ejus,<!-- sic: asterisk omitted --> et regnabit in æternum.
@@ -2553,7 +2553,7 @@ Spiritus sanctus in te descendet: Maria, ne timeas, habebis in utero Filium Dei,
 
 [E]{.lettrine}[gredietur]{.smallcaps} virga de radice Jesse, et flos de radice ejus ascendet. Et requiescet super eum Spiritus Domini.
 
-[Hymnus.]{.rubric} [En clara vox. 19.](01-psalterium.md#hymnus-en-clara-vox)
+[Hymnus.]{.hymn-ref} [En clara vox. 19.](01-psalterium.md#hymnus-en-clara-vox)
 
 ℣. Spiritus sanctus superveniet in te. ℟. Et virtus Altissimi obumbrabit tibi.
 
@@ -2579,10 +2579,10 @@ Super solium David, et super regnum ejus sedebit in æternum.
 
 Ave Maria.
 
-[Capit.]{.rubric} [Egredietur virga de radice, [ut supra.]{.rubric}](#expectatio-partus-capitulum)
+[Capit.]{.capitulum-ref} [Egredietur virga de radice, [ut supra.]{.rubric}](#expectatio-partus-capitulum)
 
 <!-- pdf 0996 = p. 891 -->
-[]{#pg-891}℟. [br.]{.rubric} Tu exurgens, Domine, \* Misereberis Sion. Tu. ℣. Quia tempus miserendi ejus, quia venit tempus. Misereberis. Gloria Patri. Tu. ℣. Rorate cœli desuper, et nubes pluant justum. ℟. Aperiatur terra, et germinet Salvatorem.
+[]{#pg-891}℟. [br.]{.responsory} Tu exurgens, Domine, \* Misereberis Sion. Tu. ℣. Quia tempus miserendi ejus, quia venit tempus. Misereberis. Gloria Patri. Tu. ℣. Rorate cœli desuper, et nubes pluant justum. ℟. Aperiatur terra, et germinet Salvatorem.
 
 ::: heading
 [Ad Sextam]{.hour}, [Antiph.]{.antiphon}
@@ -2596,7 +2596,7 @@ Ne timeas Maria.
 
 [E]{.lettrine}[cce]{.smallcaps} virgo concipiet, et pariet filium, et vocabitur nomen ejus Emmanuel. Butyrum et mel comedet, ut sciat reprobare malum, et eligere bonum.
 
-℟. [br.]{.rubric} Rorate cœli desuper, \* Et nubes pluant justum. Rorate. ℣. Aperiatur terra, et germinet Salvatorem. Et nubes. Gloria Patri. Rorate. ℣. Emitte Agnum, Domine, Dominatorem terræ. ℟. De petra deserti ad montem filiæ Sion.
+℟. [br.]{.responsory} Rorate cœli desuper, \* Et nubes pluant justum. Rorate. ℣. Aperiatur terra, et germinet Salvatorem. Et nubes. Gloria Patri. Rorate. ℣. Emitte Agnum, Domine, Dominatorem terræ. ℟. De petra deserti ad montem filiæ Sion.
 
 ::: heading
 [Ad Nonam]{.hour}, [Antiph.]{.antiphon}
@@ -2610,9 +2610,9 @@ Ecce ancilla Domini.
 
 [R]{.lettrine}[orate]{.smallcaps} cœli desuper, et nubes pluant justum: aperiatur terra, et germinet Salvatorem: et justitia oriatur simul: Ego Dominus creavi eum.
 
-℟. [br.]{.rubric} Emitte Agnum, Domine, \* Dominatorem terræ. Emitte. ℣. De petra deserti ad montem filiæ Sion. Dominatorem. Gloria Patri. Emitte. ℣. Spiritus sanctus superveniet in te. ℟. Et virtus Altissimi obumbrabit tibi.
+℟. [br.]{.responsory} Emitte Agnum, Domine, \* Dominatorem terræ. Emitte. ℣. De petra deserti ad montem filiæ Sion. Dominatorem. Gloria Patri. Emitte. ℣. Spiritus sanctus superveniet in te. ℟. Et virtus Altissimi obumbrabit tibi.
 
-[]{#expectatio-partus-ii-vesperae}[In ii. Vesperis omnia]{.rubric} [[ut in i.]{.rubric}](#expectatio-partus-i-vesperae) [præter quintam Antiphonam, cujus loco dicitur Antiph.]{.rubric} De fructu ventris tui ponam super sedem tuam. [Ps.]{.rubric} [Memento Domine. 113.](01-psalterium.md#psalmus-131)
+[]{#expectatio-partus-ii-vesperae}[In ii. Vesperis omnia]{.rubric} [[ut in i.]{.rubric}](#expectatio-partus-i-vesperae) [præter quintam Antiphonam, cujus loco dicitur Antiph.]{.rubric} De fructu ventris tui ponam super sedem tuam. [Ps.]{.psalm-ref} [Memento Domine. 113.](01-psalterium.md#psalmus-131)
 
 ::: heading
 [Ad Magnificat, Antiph.]{.antiphon}
@@ -2636,7 +2636,7 @@ O Virgo virginum, quomodo fiet istud: quia nec primam similem visa es, nec haber
 
 [Omnia]{.rubric} [[de Comm. Conf. non Pont.]{.rubric} lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Amavit.
+[Antiph.]{.antiphon-ref} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Amavit.
 
 ::: heading
 [Oratio.]{.oration}
@@ -2698,7 +2698,7 @@ O Virgo virginum, quomodo fiet istud: quia nec primam similem visa es, nec haber
 
 []{#s-josaphat-oratio}[E]{.lettrine}[xcita]{.smallcaps}, quæsumus Domine, in Ecclesia tua Spiritum, quo repletus beatus Josaphat Martyr et Pontifex tuus animam suam pro ovibus posuit: ut, eo intercedente, nos quoque eodem spiritu moti ac roborati, animam nostram pro fratribus ponere non vereamur. Per Dominum.... in unitate eiusdem Spiritus.
 
-[Deinde fit comm. præc. Antiph.]{.rubric} [Hic vir,](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Iustum, [Oratio]{.rubric} [Augeatur, [ut supra,]{.rubric} 891.](#b-conradi-ab-ophida-oratio) [et Feriæ.]{.rubric} [O Radix. 154.](02-proprium-de-tempore.md#antiphona-o-radix-jesse)
+[Deinde fit comm. præc. Antiph.]{.rubric} [Hic vir,](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Iustum, [Oratio]{.oration-ref} [Augeatur, [ut supra,]{.rubric} 891.](#b-conradi-ab-ophida-oratio) [et Feriæ.]{.rubric} [O Radix. 154.](02-proprium-de-tempore.md#antiphona-o-radix-jesse)
 
 ::: heading
 [In primo Nocturno.]{.nocturn}
@@ -2780,7 +2780,7 @@ O Virgo virginum, quomodo fiet istud: quia nec primam similem visa es, nec haber
 
 [Ad Magnificat in utrisque Vesperis et ad Benedictus in Laudibus.]{.rubric}
 
-[Antiph.]{.rubric} Quia vidisti me, Thoma, credidisti: beati qui non viderunt, et crediderunt, alleluja.
+[Antiph.]{.antiphon} Quia vidisti me, Thoma, credidisti: beati qui non viderunt, et crediderunt, alleluja.
 
 ::: heading
 [Oratio.]{.oration}
@@ -2788,7 +2788,7 @@ O Virgo virginum, quomodo fiet istud: quia nec primam similem visa es, nec haber
 
 []{#s-thomae-apostoli-oratio}[D]{.lettrine}[a]{.smallcaps} nobis, quæsumus Domine, beati Apostoli tui Thomæ solemnitatibus gloriari: ut ejus semper et patrociniis sublevemur, et fidem congrua devotione sectemur. Per Dominum.
 
-[Deinde com. præc.]{.rubric} [Qui vult,](04-commune-sanctorum.md#commune-unius-martyris) ℣. Iustus, [Oratio]{.rubric} [Excita 893.](#s-josaphat-oratio) [et Feriæ.]{.rubric} [O clavis. 154.](02-proprium-de-tempore.md#antiphona-o-clavis-david) [nisi contingat Festum transferri in ii. Feriam quia tunc dicitur alia subsequens Antiph.]{.rubric} [O oriens. 155.](02-proprium-de-tempore.md#antiphona-o-oriens)
+[Deinde com. præc.]{.rubric} [Qui vult,](04-commune-sanctorum.md#commune-unius-martyris) ℣. Iustus, [Oratio]{.oration-ref} [Excita 893.](#s-josaphat-oratio) [et Feriæ.]{.rubric} [O clavis. 154.](02-proprium-de-tempore.md#antiphona-o-clavis-david) [nisi contingat Festum transferri in ii. Feriam quia tunc dicitur alia subsequens Antiph.]{.rubric} [O oriens. 155.](02-proprium-de-tempore.md#antiphona-o-oriens)
 
 [In i. Nocturno Lectiones]{.rubric} [Sic nos existimet, [de Comm. Apostolorum.]{.rubric} vi.](04-commune-sanctorum.md#commune-apostolorum-i-nocturno)
 
@@ -3002,7 +3002,7 @@ O Virgo virginum, quomodo fiet istud: quia nec primam similem visa es, nec haber
 
 [Æ]{.lettrine}[gidius]{.smallcaps} in Laurentiana civitate honesto genere natus, ac Bernardini nomine in sacro fonte insignitus, ab ineunte <!-- pdf 1006 = p. 901 -->[]{#pg-901} ætate adeo devotionis ardore excelluit ut omnium admirationem sibi conciliaverit. Adolescens evangelicæ perfectionis desiderio, inter Fratres Minores Sancti Francisci cooptatus Ægidii nomen assumpsit. Charitate in Deum flagrans cœlestium rerum meditationem in deliciis habuit, ideoque in solitaria specu, quam sibi prope cœnobium elegerat, orationibus ac jejuniis assidue vacabat. Vitæ austeritatem cum simplicitate et innocentia morum conjungens, dæmonum vexationes, quibus frequentissime angebatur, mira animi fortitudine superavit. Proximorum salutem tum exemplis, tum verbis operari non destitit. Supernorum charismatum et miraculorum fama clarus, ac meritis plenus animam Deo reddidit die decima Januarii anni quingentesimi octavi supra millesimum. Leo decimus tertius Summus Pontifex cultum Beato Ægidio ab immemorabili tempore præstitum, ex Sacrorum Rituum Congregationis consulto probavit et confirmavit.
 
-[In Laud. Ant.]{.rubric} [Euge,](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio]{.rubric} [[ut supra.]{.rubric}](#b-aegidii-a-laurentiana-oratio)
+[In Laud. Ant.]{.rubric} [Euge,](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio]{.oration-ref} [[ut supra.]{.rubric}](#b-aegidii-a-laurentiana-oratio)
 
 ::: heading
 <!-- sic: stop after XI omitted -->[DIE XI JANUARII.]{#p900-s-hygini .date}
@@ -3010,7 +3010,7 @@ O Virgo virginum, quomodo fiet istud: quia nec primam similem visa es, nec haber
 []{#festum-hyginius}[S. Hygini, Papæ et Martyris, cujus fit com. in i. Vesperis et Laudibus.]{.feast}
 :::
 
-[In Vesperis, Antiph.]{.rubric} [Iste Sanctus.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Gloria et.
+[In Vesperis]{.hour}, [Antiph.]{.antiphon-ref} [Iste Sanctus.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Gloria et.
 
 ::: heading
 [Oratio.]{.oration}
@@ -3018,7 +3018,7 @@ O Virgo virginum, quomodo fiet istud: quia nec primam similem visa es, nec haber
 
 []{#s-hygini-oratio}[I]{.lettrine}[nfirmitatem]{.smallcaps} nostram respice omnipotens Deus: et quia pondus propriæ actionis gravat, beati Hygini Martyris tui atque Pontificis, intercessio gloriosa nos protegat. Per Dominum.
 
-[In Laudibus, Antiph.]{.rubric} [Qui odit.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Justus.
+[In Laudibus]{.hour}, [Antiph.]{.antiphon-ref} [Qui odit.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Justus.
 
 ::: heading
 [DIE XIV. JANUARII.]{#p901-ss-nominis-jesu .date}
@@ -3030,7 +3030,7 @@ O Virgo virginum, quomodo fiet istud: quia nec primam similem visa es, nec haber
 []{#ss-nominis-jesu-i-vesperae}[Ad Vesperas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Omnis, qui invocaverit nomen Domini,<!-- sic: asterisk omitted --> salvus erit. [Ps.]{.rubric} [[de Dominica.]{.rubric} 105.](01-psalterium.md#psalterium-vesperae) [et loco ult. Ps.]{.rubric} [Credidi. 108.](01-psalterium.md#psalmus-115)
+1. Omnis, qui invocaverit nomen Domini,<!-- sic: asterisk omitted --> salvus erit. [Ps.]{.psalm-ref} [[de Dominica.]{.rubric} 105.](01-psalterium.md#psalterium-vesperae) [et loco ult. Ps.]{.rubric} [Credidi. 108.](01-psalterium.md#psalmus-115)
 2. Sanctum et terribile nomen ejus:<!-- sic: asterisk omitted --> initium sapientiæ timor Domini.
 3. Ego autem in Domino gaudebo:<!-- sic: asterisk omitted --> et exultabo in Deo Jesu meo.
 4. A solis ortu usque ad occasum,<!-- sic: asterisk omitted --> laudabile nomen Domini.
@@ -3078,16 +3078,16 @@ Amen.
 
 Fecit mihi magna qui potens <!-- pdf 1007 = p. 902 -->[]{#pg-902} est, et sanctum nomen ejus, alleluja.
 
-[Oratio]{.rubric} [[u<!-- "t" not visible in scan --> ad Laudes.]{.rubric}](#ss-nominis-jesu-oratio)
+[Oratio]{.oration-ref} [[u<!-- "t" not visible in scan --> ad Laudes.]{.rubric}](#ss-nominis-jesu-oratio)
 
-[Et fit. com. de die Oct. Epiphaniæ, Antiph.]{.rubric} [Tribus miraculis.](02-proprium-de-tempore.md#epiphania-ii-vesperae-antiphona-magnificat) ℣. Reges. [Oratio]{.rubric} [Deus, cujus Unigenitus.](02-proprium-de-tempore.md#oratio-deus-cujus-unigenitus-in-substantia)
+[Et fit. com. de die Oct. Epiphaniæ, Antiph.]{.rubric} [Tribus miraculis.](02-proprium-de-tempore.md#epiphania-ii-vesperae-antiphona-magnificat) ℣. Reges. [Oratio]{.oration-ref} [Deus, cujus Unigenitus.](02-proprium-de-tempore.md#oratio-deus-cujus-unigenitus-in-substantia)
 
 [Ad Completorium, et per Horas diei in fine Hymnorum dicitur:]{.rubric}
 
 Jesu, tibi sit gloria,\
 Qui natus es de Virgine.
 
-[]{#ss-nominis-jesu-matutinum}[Ad Matutinum, Invitatorium.]{.rubric} Admirabile nomen Jesu quod est super omne nomen:<!-- sic: asterisk omitted --> Venite adoremus. [Ps.]{.rubric} [Venite. 1.](01-psalterium.md#psalmus-94)
+[]{#ss-nominis-jesu-matutinum}[Ad Matutinum]{.hour}, [Invitatorium.]{.invitatory} Admirabile nomen Jesu quod est super omne nomen:<!-- sic: asterisk omitted --> Venite adoremus. [Ps.]{.psalm-ref} [Venite. 1.](01-psalterium.md#psalmus-94)
 
 ::: heading
 []{#hymnus-jesu-rex-admirabilis}[Hymnus.]{.hymn}
@@ -3122,11 +3122,11 @@ Et nunc, et in perpetuum. Amen.
 [In primo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Domine Dominus noster, quam admirabile est nomen tuum in universa terra. [Ps.]{.rubric} [Domine Dominus noster, [cum reliquis ut in Festis B. M. V.]{.rubric} cxxvi.](04-commune-sanctorum.md#festa-bmv-per-annum-matutinum) [Psalmus vero iste incipitur a secundo ℣.]{.rubric} Quoniam elevata est.
+[Antiph.]{.antiphon} Domine Dominus noster, quam admirabile est nomen tuum in universa terra. [Ps.]{.psalm-ref} [Domine Dominus noster, [cum reliquis ut in Festis B. M. V.]{.rubric} cxxvi.](04-commune-sanctorum.md#festa-bmv-per-annum-matutinum) [Psalmus vero iste incipitur a secundo ℣.]{.rubric} Quoniam elevata est.
 
-[Antiph.]{.rubric} In nomine Jesu omne genu flectatur, cœlestium, terrestrium, et infernorum.
+[Antiph.]{.antiphon} In nomine Jesu omne genu flectatur, cœlestium, terrestrium, et infernorum.
 
-[Antiph.]{.rubric} Confitemini Domino et invocate nomen ejus: mementote, quoniam excelsum est nomen ejus.
+[Antiph.]{.antiphon} Confitemini Domino et invocate nomen ejus: mementote, quoniam excelsum est nomen ejus.
 
 ℣. Propter nomen tuum, Domine, propitiaberis peccato meo. ℟. Multum est enim.
 
@@ -3160,11 +3160,11 @@ Et nunc, et in perpetuum. Amen.
 [In secundo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Memores erunt nominis tui, Domine, in omni generatione, et generationem.
+[Antiph.]{.antiphon} Memores erunt nominis tui, Domine, in omni generatione, et generationem.
 
-[Antiph.]{.rubric} Magnificate Dominum mecum, et exaltemus nomen ejus in idipsum.
+[Antiph.]{.antiphon} Magnificate Dominum mecum, et exaltemus nomen ejus in idipsum.
 
-[Antiph]{.rubric}<!-- sic: stop omitted --> Omnes gentes, quascumque fecisti, venient, et adorabunt coram te, Domine, et glorificabunt nomen tuum.
+[Antiph]{.antiphon}<!-- sic: stop omitted --> Omnes gentes, quascumque fecisti, venient, et adorabunt coram te, Domine, et glorificabunt nomen tuum.
 
 ℣. Propter gloriam nominis tui Domine, libera nos. ℟. Et propitius esto peccatis nostris propter nomen tuum.
 
@@ -3200,11 +3200,11 @@ Et nunc, et in perpetuum. Amen.
 [In tertio Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Cantate Domino, et benedicite nomini ejus: annuntiate de die in diem salutare ejus.
+[Antiph.]{.antiphon} Cantate Domino, et benedicite nomini ejus: annuntiate de die in diem salutare ejus.
 
-[Antiph.]{.rubric} Secundum nomen tuum, Deus, sic et laus tua in fines terræ: justitia plena est dextera tua.
+[Antiph.]{.antiphon} Secundum nomen tuum, Deus, sic et laus tua in fines terræ: justitia plena est dextera tua.
 
-[Antiph.]{.rubric} Cantate Deo, psalmum dicite nomini ejus: iter facite ei, qui ascendit super occasum, Dominus nomen illi.
+[Antiph.]{.antiphon} Cantate Deo, psalmum dicite nomini ejus: iter facite ei, qui ascendit super occasum, Dominus nomen illi.
 
 ℣. Afferte Domino gloriam et honorem. ℟. Afferte Domino gloriam nomini ejus.
 
@@ -3226,7 +3226,7 @@ Et nunc, et in perpetuum. Amen.
 
 []{#ss-nominis-jesu-r7}℟. Tribulationem, et dolorem inveni: \* Et nomen Domini invocavi. ℣. Turris fortissima nomen Domini, in ipso speravi et adjutus sum. Et.
 
-[Benedictio]{.rubric} Divinum auxilium.
+[Benedictio]{.blessing} Divinum auxilium.
 
 ::: heading
 [Lectio viii.]{.lesson}
@@ -3260,7 +3260,7 @@ Et nunc, et in perpetuum. Amen.
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Oleum effusum \* nomen tuum: ideo adolescentulæ dilexerunt te. [Ps.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Oleum effusum \* nomen tuum: ideo adolescentulæ dilexerunt te. [Ps.]{.psalm-ref} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 2. Scitote, \* quia Dominus ipse est Deus, cujus nomen in æternum.
 3. Sitivit anima mea \* ad nomen sanctum tuum, Domine.
 4. Benedictum nomen gloriæ tuæ,<!-- sic: asterisk omitted --> sanctum, et laudabile, et superexaltatum in sæcula.
@@ -3331,9 +3331,9 @@ Dedit se, ut liberaret populum et acquireret sibi nomen æternum, alleluja.
 
 Scitote.
 
-[Capit.]{.rubric} [Fratres: Christus, [ut supra.]{.rubric}](#ss-nominis-jesu-capitulum)
+[Capit.]{.capitulum-ref} [Fratres: Christus, [ut supra.]{.rubric}](#ss-nominis-jesu-capitulum)
 
-℟. [br.]{.rubric} Sit nomen Domini benedictum. \* Alleluja, alleluja. Sit nomen. ℣. Ex hoc nunc, et usque in sæculum. Alleluja, alleluja. Gloria Patri. Sit. ℣. Afferte Domino gloriam et honorem, alleluja. ℟. Afferte Domino gloriam nomini ejus, alleluja.
+℟. [br.]{.responsory} Sit nomen Domini benedictum. \* Alleluja, alleluja. Sit nomen. ℣. Ex hoc nunc, et usque in sæculum. Alleluja, alleluja. Gloria Patri. Sit. ℣. Afferte Domino gloriam et honorem, alleluja. ℟. Afferte Domino gloriam nomini ejus, alleluja.
 
 ::: heading
 [Ad Sextam]{.hour}, [Antiph.]{.antiphon}
@@ -3347,7 +3347,7 @@ Sitivit anima mea.
 
 [I]{.lettrine}[n]{.smallcaps} nomine Jesu omne genu flectatur, cœlestium, terrestrium, et infernorum: et omnis lingua confiteatur, quia Dominus Jesus Christus in gloria est Dei Patris.
 
-℟. [br.]{.rubric} Afferte Domino gloriam et honorem. Alleluja, alleluja. Afferte. ℣. Afferte Domino gloriam nomini ejus. Alleluja, alleluja. Gloria Patri. Afferte. ℣. Magnificate Dominum mecum, alleluja. ℟. Et exaltemus nomen ejus in idipsum, alleluja.<!-- sic: asterisk omitted in R. br. -->
+℟. [br.]{.responsory} Afferte Domino gloriam et honorem. Alleluja, alleluja. Afferte. ℣. Afferte Domino gloriam nomini ejus. Alleluja, alleluja. Gloria Patri. Afferte. ℣. Magnificate Dominum mecum, alleluja. ℟. Et exaltemus nomen ejus in idipsum, alleluja.<!-- sic: asterisk omitted in R. br. -->
 
 ::: heading
 [Ad Nonam]{.hour}, [Antiph.]{.antiphon}
@@ -3361,7 +3361,7 @@ Juvenes et virgines.
 
 [O]{.lettrine}[mne]{.smallcaps} quodcumque facitis in verbo, aut in opere, omnia in nomine Domini Jesu Christi facite, gratias agentes Deo, et Patri per ipsum.
 
-℟. [br.]{.rubric} Magnificate Dominum mecum. Alleluja, alleluja. Magnificate. ℣. Et exaltemus nomen ejus in idipsum. Alleluja, alleluja. Gloria Patri. Magnificate. <!-- pdf 1013 = p. 908 -->[]{#pg-908} ℣. Adjutorium nostrum in nomine Domini, alleluja. ℟. Qui fecit cœlum et terram, alleluja.
+℟. [br.]{.responsory} Magnificate Dominum mecum. Alleluja, alleluja. Magnificate. ℣. Et exaltemus nomen ejus in idipsum. Alleluja, alleluja. Gloria Patri. Magnificate. <!-- pdf 1013 = p. 908 -->[]{#pg-908} ℣. Adjutorium nostrum in nomine Domini, alleluja. ℟. Qui fecit cœlum et terram, alleluja.
 
 []{#ss-nominis-jesu-ii-vesperae}[In ii. Vesperis omnia]{.rubric} [[ut in i.]{.rubric}](#ss-nominis-jesu-i-vesperae)
 
@@ -3373,7 +3373,7 @@ Juvenes et virgines.
 
 Vocabis nomen ejus Jesum; ipse enim salvum faciet populum suum a peccatis eorum, alleluja.
 
-[Oratio.]{.rubric} [Deus, qui, [ut supra.]{.rubric}](#ss-nominis-jesu-oratio)
+[Oratio.]{.oration-ref} [Deus, qui, [ut supra.]{.rubric}](#ss-nominis-jesu-oratio)
 
 []{#festum-maurus}[Deinde fit com.]{.rubric} [[sequentis]{.rubric}](#p908-s-pauli-eremitae) [ac S. Mauri, Abbatis.]{.rubric}
 
@@ -3387,7 +3387,7 @@ Vocabis nomen ejus Jesum; ipse enim salvum faciet populum suum a peccatis eorum,
 
 [Omnia]{.rubric} [[de Communi Conf. non Pont.]{.rubric} lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Amavit.
+[Antiph.]{.antiphon-ref} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Amavit.
 
 ::: heading
 [Oratio.]{.oration}
@@ -3445,7 +3445,7 @@ Vocabis nomen ejus Jesum; ipse enim salvum faciet populum suum a peccatis eorum,
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-[In Laudibus pro com. S. Mauri Abbatis, Antiph.]{.rubric} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Amavit. [Oratio]{.rubric} [Intercessio. 908.](#s-mauri-oratio)
+[In Laudibus pro com. S. Mauri Abbatis, Antiph.]{.rubric} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Amavit. [Oratio]{.oration-ref} [Intercessio. 908.](#s-mauri-oratio)
 
 [Vesperæ de]{.rubric} [[sequenti,]{.rubric}](#p909-ss-berardi) [cum com. præc.]{.rubric}
 
@@ -3465,7 +3465,7 @@ Vocabis nomen ejus Jesum; ipse enim salvum faciet populum suum a peccatis eorum,
 
 []{#ss-berardi-oratio}[L]{.lettrine}[argire]{.smallcaps} nobis, quæsumus Domine, beatis Martyribus tuis Berardo, Petro, Accursio, Adjuto et Othone intercedentibus, cœlestia semper et Christum amare: quorum glorioso martyrio Ordinis Minorum initia consecrasti. Per eumdem Dominum.
 
-[Deinde fit com. S. Pauli primi Eremitæ, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio.]{.rubric} [Deus, qui nos. 908.](#s-pauli-eremitae-oratio)
+[Deinde fit com. S. Pauli primi Eremitæ, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio.]{.oration-ref} [Deus, qui nos. 908.](#s-pauli-eremitae-oratio)
 
 [In i. Nocturno Lectiones]{.rubric} [Fratres, Debitores. xliii.](04-commune-sanctorum.md#commune-plurimorum-martyrum-i-nocturno)
 
@@ -3634,7 +3634,7 @@ Tu es pastor ovium, princeps Apostolorum, tibi traditæ sunt claves regni cœlor
 
 []{#commemoratio-s-pauli-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui multitudinem gentium beati Pauli Apostoli prædicatione docuisti: da nobis, quæsumus; ut cujus commemorationem colimus, ejus apud te patrocinia sentiamus.<!-- sic: conclusion omitted -->
 
-[Postea S. Antonii Abbatis, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio.]{.rubric} [Intercessio, [ut supra.]{.rubric} 912.](#s-antonii-abbatis-oratio)
+[Postea S. Antonii Abbatis, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio.]{.oration-ref} [Intercessio, [ut supra.]{.rubric} 912.](#s-antonii-abbatis-oratio)
 
 []{#festum-prisca}[Postremo S. Priscæ Virg. et Mart. Antiph.]{.rubric} [Veni sponsa.](04-commune-sanctorum.md#commune-virginum) ℣. Specie tua.
 
@@ -3644,9 +3644,9 @@ Tu es pastor ovium, princeps Apostolorum, tibi traditæ sunt claves regni cœlor
 
 []{#s-priscae-oratio}[D]{.lettrine}[a]{.smallcaps}, quæsumus omnipotens Deus; ut qui beatæ Priscæ, Virginis et Martyris tuæ, natalitia colimus, et annua solemnitate <!-- pdf 1019 = p. 914 -->[]{#pg-914} lætemur, et tantæ fidei proficiamus exemplo. Per Dominum.
 
-[]{#cathedra-s-petri-romae-matutinum}[Ad Matutinum, Invitatorium.]{.rubric} Tu es pastor ovium, princeps Apostolorum: \* Tibi tradidit Deus claves regni cœlorum. [Ps.]{.rubric} [Venite. 1.](01-psalterium.md#psalmus-94)
+[]{#cathedra-s-petri-romae-matutinum}[Ad Matutinum]{.hour}, [Invitatorium.]{.invitatory} Tu es pastor ovium, princeps Apostolorum: \* Tibi tradidit Deus claves regni cœlorum. [Ps.]{.psalm-ref} [Venite. 1.](01-psalterium.md#psalmus-94)
 
-[Hymnus.]{.rubric} [Quodcumque, [ut supra.]{.rubric}](#hymnus-quodcumque-in-orbe)
+[Hymnus.]{.hymn-ref} [Quodcumque, [ut supra.]{.rubric}](#hymnus-quodcumque-in-orbe)
 
 [Antiph. Nocturnorum cum Psalmis et ℣℣.]{.rubric} [[de Comm. Conf. Pont.]{.rubric} lv.](04-commune-sanctorum.md#commune-confessoris-pontificis-matutinum)
 
@@ -3773,13 +3773,13 @@ Amen.
 
 Quodcumque ligaveris super terram, erit ligatum et in cœlis: et quodcumque solveris super terram, erit solutum et in cœlis, dicit Dominus Simoni Petro.
 
-[Oratio.]{.rubric} [Deus, qui beato. 913.](#cathedra-s-petri-romae-oratio)
+[Oratio.]{.oration-ref} [Deus, qui beato. 913.](#cathedra-s-petri-romae-oratio)
 
-[Deinde fit com. S. Pauli, Antiph.]{.rubric} [Sancte Paule.](#commemoratio-s-pauli) ℣. Tu es vas. [Oratio.]{.rubric} [Deus, qui. 913.](#commemoratio-s-pauli-oratio)
+[Deinde fit com. S. Pauli, Antiph.]{.rubric} [Sancte Paule.](#commemoratio-s-pauli) ℣. Tu es vas. [Oratio.]{.oration-ref} [Deus, qui. 913.](#commemoratio-s-pauli-oratio)
 
-[Postea S. Priscæ, Antiph.]{.rubric} [Simile.](04-commune-sanctorum.md#commune-virginum) ℣. Diffusa. [Oratio.]{.rubric} [Da, quæsumus, [ut supra.]{.rubric} 913.](#s-priscae-oratio)
+[Postea S. Priscæ, Antiph.]{.rubric} [Simile.](04-commune-sanctorum.md#commune-virginum) ℣. Diffusa. [Oratio.]{.oration-ref} [Da, quæsumus, [ut supra.]{.rubric} 913.](#s-priscae-oratio)
 
-[]{#cathedra-s-petri-romae-ii-vesperae}[In ii. Vesperis, Hymnus]{.rubric} [[ut in i.]{.rubric}](#hymnus-quodcumque-in-orbe) ℣. Elegit te Dominus sacerdotem sibi. ℟. Ad sacrificandum ei hostiam laudis.
+[]{#cathedra-s-petri-romae-ii-vesperae}[In ii. Vesperis]{.hour}, [Hymnus]{.hymn-ref} [[ut in i.]{.rubric}](#hymnus-quodcumque-in-orbe) ℣. Elegit te Dominus sacerdotem sibi. ℟. Ad sacrificandum ei hostiam laudis.
 
 ::: heading
 [Ad Magnificat, Antiph.]{.antiphon}
@@ -3787,7 +3787,7 @@ Quodcumque ligaveris super terram, erit ligatum et in cœlis: et quodcumque solv
 
 Dum esset summus Pontifex, terrena non metuit, sed ad cœlestia regna gloriosus migravit.
 
-[Oratio.]{.rubric} [Deus, qui beato Petro, [ut supra.]{.rubric}](#cathedra-s-petri-romae-oratio)
+[Oratio.]{.oration-ref} [Deus, qui beato Petro, [ut supra.]{.rubric}](#cathedra-s-petri-romae-oratio)
 
 [Deinde fit com. S. Pauli]{.rubric} [[ut supra in i. Vesperis.]{.rubric}](#commemoratio-s-pauli) [Postea]{.rubric} [[sequentis Festi,]{.rubric}](#p917-s-canuti) [etc. ut infra.]{.rubric}
 
@@ -3801,7 +3801,7 @@ Dum esset summus Pontifex, terrena non metuit, sed ad cœlestia regna gloriosus 
 
 [Omnia]{.rubric} [[de Communi unius Mart.]{.rubric} xxii.](04-commune-sanctorum.md#commune-unius-martyris) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} [Iste Sanctus.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Gloria et.
+[Antiph.]{.antiphon-ref} [Iste Sanctus.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Gloria et.
 
 ::: heading
 [Oratio.]{.oration}
@@ -3809,7 +3809,7 @@ Dum esset summus Pontifex, terrena non metuit, sed ad cœlestia regna gloriosus 
 
 []{#s-canuti-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui ad illustrandam Ecclesiam tuam beatum Canutum Regem martyrii palma, et gloriosis miraculis decorare dignatus es: concede propitius: ut sicut ipse Dominicæ passionis imitator fuit, ita nos per ejus vestigia gradientes, ad gaudia sempiterna pervenire mereamur. Per eumdem Dominum.
 
-[]{#festum-marius-et-soc}[Postea fit com. SS. MM. Marii, Marthæ, Audifacis, et Abachum]{.rubric}<!-- sic: stop omitted --> [Antiph.]{.rubric} [Istorum.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. Lætamini.
+[]{#festum-marius-et-soc}[Postea fit com. SS. MM. Marii, Marthæ, Audifacis, et Abachum]{.rubric}<!-- sic: stop omitted --> [Antiph.]{.antiphon-ref} [Istorum.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. Lætamini.
 
 ::: heading
 [Oratio.]{.oration}
@@ -3857,7 +3857,7 @@ Dum esset summus Pontifex, terrena non metuit, sed ad cœlestia regna gloriosus 
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-[In Laudibus pro com. SS. MM. Marii, etc. Antiph.]{.rubric} [Vestri capilli.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. Exultabunt. [Oratio.]{.rubric} [Exaudi, 917.](#ss-marii-marthae-oratio)
+[In Laudibus pro com. SS. MM. Marii, etc. Antiph.]{.rubric} [Vestri capilli.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. Exultabunt. [Oratio.]{.oration-ref} [Exaudi, 917.](#ss-marii-marthae-oratio)
 
 [Vesperæ de]{.rubric} [[sequenti,]{.rubric}](#p919-ss-fabiani-et-sebastiani) [com. præcedentis.]{.rubric}
 
@@ -3877,7 +3877,7 @@ Dum esset summus Pontifex, terrena non metuit, sed ad cœlestia regna gloriosus 
 
 []{#ss-fabiani-et-sebastiani-oratio}[I]{.lettrine}[nfirmitatem]{.smallcaps} nostram respice, omnipotens Deus: et quia pondus propriæ actionis gravat, beatorum Martyrum tuorum Fabiani et Sebastiani intercessio gloriosa nos protegat. Per Dominum.
 
-[Pro com. S. Canuti Martyris, Antiph.]{.rubric} [Qui vult.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Justus. [Oratio.]{.rubric} [Deus, qui ad illustrandam. 917.](#s-canuti-oratio)
+[Pro com. S. Canuti Martyris, Antiph.]{.rubric} [Qui vult.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Justus. [Oratio.]{.oration-ref} [Deus, qui ad illustrandam. 917.](#s-canuti-oratio)
 
 [In i. Nocturno Lectiones de Scriptura occurrente. In Quadrag.]{.rubric} [Fratres, Debitores. xliii.](04-commune-sanctorum.md#commune-plurimorum-martyrum-i-nocturno)
 
@@ -3929,7 +3929,7 @@ Dum esset summus Pontifex, terrena non metuit, sed ad cœlestia regna gloriosus 
 
 [Capitulum ut ad]{.rubric} [[Laudes.]{.rubric}](#s-agnetis-laudes)
 
-[Hymnus.]{.rubric} [Jesu, corona. xcv.](04-commune-sanctorum.md#hymnus-jesu-corona-virginum)
+[Hymnus.]{.hymn-ref} [Jesu, corona. xcv.](04-commune-sanctorum.md#hymnus-jesu-corona-virginum)
 
 ℣. Specie tua, et pulchritudine tua. \
 ℟. Intende, prospere procede, et regna.
@@ -3942,21 +3942,21 @@ Beata Agnes in medio flammarum expansis manibus orabat: Te deprecor, omnipotens,
 
 [Oratio ut ad]{.rubric} [[Laudes.]{.rubric}](#s-agnetis-oratio)
 
-[Deinde fit com. SS. Mart. Fabiani et Sebastiani Antiph.]{.rubric} [Gaudent.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. Exultabunt. [Oratio.]{.rubric} [Infirmitatem. 919.](#ss-fabiani-et-sebastiani-oratio)
+[Deinde fit com. SS. Mart. Fabiani et Sebastiani Antiph.]{.rubric} [Gaudent.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. Exultabunt. [Oratio.]{.oration-ref} [Infirmitatem. 919.](#ss-fabiani-et-sebastiani-oratio)
 
-[]{#s-agnetis-matutinum}[Ad Matutinum, Invitatorium.]{.rubric} Regem Virginum Dominum, \* Venite adoremus. [Ps.]{.rubric} [Venite. 1.](01-psalterium.md#psalmus-94)
+[]{#s-agnetis-matutinum}[Ad Matutinum]{.hour}, [Invitatorium.]{.invitatory} Regem Virginum Dominum, \* Venite adoremus. [Ps.]{.psalm-ref} [Venite. 1.](01-psalterium.md#psalmus-94)
 
-[Hymnus.]{.rubric} [Virginis proles. lxxxvi.](04-commune-sanctorum.md#hymnus-virginis-proles)
+[Hymnus.]{.hymn-ref} [Virginis proles. lxxxvi.](04-commune-sanctorum.md#hymnus-virginis-proles)
 
 ::: heading
 [In primo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Discede a me, pabulum mortis, quia jam ab alio amatore præventa sum. [Ps. in i. et ii. Noct de]{.rubric} [[Comm. unius Mart.]{.rubric} xxii.](04-commune-sanctorum.md#commune-unius-martyris-matutinum)
+[Antiph.]{.antiphon} Discede a me, pabulum mortis, quia jam ab alio amatore præventa sum. [Ps. in i. et ii. Noct de]{.rubric} [[Comm. unius Mart.]{.rubric} xxii.](04-commune-sanctorum.md#commune-unius-martyris-matutinum)
 
-[Antiph.]{.rubric} Dexteram meam, et collum meum cinxit lapidibus pretiosis, tradidit auribus meis inæstimabiles margaritas.
+[Antiph.]{.antiphon} Dexteram meam, et collum meum cinxit lapidibus pretiosis, tradidit auribus meis inæstimabiles margaritas.
 
-[Antiph.]{.rubric} Posuit signum in faciem meam, ut nullum præter eum amatorem admittam.
+[Antiph.]{.antiphon} Posuit signum in faciem meam, ut nullum præter eum amatorem admittam.
 
 ℣. Specie tua, et pulchritudine tua. \
 
@@ -3975,11 +3975,11 @@ Beata Agnes in medio flammarum expansis manibus orabat: Te deprecor, omnipotens,
 [In secundo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Induit me Dominus cyclade auro texta, et immensis monilibus ornavit me.
+[Antiph.]{.antiphon} Induit me Dominus cyclade auro texta, et immensis monilibus ornavit me.
 
-[Antiph.]{.rubric} Mel et lac ex ejus ore suscepi, et sanguis ejus ornavit genas meas.
+[Antiph.]{.antiphon} Mel et lac ex ejus ore suscepi, et sanguis ejus ornavit genas meas.
 
-[Antiph.]{.rubric} Ipsi soli servo fidem, ipsi me tota devotione committo.
+[Antiph.]{.antiphon} Ipsi soli servo fidem, ipsi me tota devotione committo.
 
 ℣. Adjuvabit eam Deus vultu suo. \
 ℟. Deus in medio ejus, non commovebitur.
@@ -4014,11 +4014,11 @@ Beata Agnes in medio flammarum expansis manibus orabat: Te deprecor, omnipotens,
 [In tertio Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Cujus pulchritudinem sol et luna mirantur, ipsi soli servo fidem. [Ps.]{.rubric} [Domine, quis habitabit. xxviii.](04-commune-sanctorum.md#commune-psalmus-14)
+[Antiph.]{.antiphon} Cujus pulchritudinem sol et luna mirantur, ipsi soli servo fidem. [Ps.]{.psalm-ref} [Domine, quis habitabit. xxviii.](04-commune-sanctorum.md#commune-psalmus-14)
 
-[Antiph.]{.rubric} Christus circumdedit me vernantibus atque coruscantibus gemmis pretiosis.[Ps.]{.rubric} [Eructavit cor meum. lxxxix.](04-commune-sanctorum.md#commune-psalmus-44)
+[Antiph.]{.antiphon} Christus circumdedit me vernantibus atque coruscantibus gemmis pretiosis.[Ps.]{.psalm-ref} [Eructavit cor meum. lxxxix.](04-commune-sanctorum.md#commune-psalmus-44)
 
-[Antiph.]{.rubric} Ipsi sum desponsata, cui Angeli serviunt, cujus pulchritudinem sol et luna mirantur. [Ps.]{.rubric} [Deus noster refugium. xc.](04-commune-sanctorum.md#commune-plur-psalmus-45)
+[Antiph.]{.antiphon} Ipsi sum desponsata, cui Angeli serviunt, cujus pulchritudinem sol et luna mirantur. [Ps.]{.psalm-ref} [Deus noster refugium. xc.](04-commune-sanctorum.md#commune-plur-psalmus-45)
 
 ℣. Elegit eam Deus, et præelegit eam. \
 ℟. In tabernaculo suo habitare facit eam.
@@ -4035,7 +4035,7 @@ Beata Agnes in medio flammarum expansis manibus orabat: Te deprecor, omnipotens,
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Ingressa Agnes \* turpitudinis locum, Angelum Domini præparatum invenit. [Psalm.]{.rubric} [Dominus regnavit, [cum reliq.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Ingressa Agnes \* turpitudinis locum, Angelum Domini præparatum invenit. [Psalm.]{.psalm-ref} [Dominus regnavit, [cum reliq.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 2. Mecum enim habeo \* custodem corporis mei, Angelum Domini.
 3. Annulo suo \* subarrhavit me Dominus meus Jesus Christus, et tamquam sponsam decoravit me corona.
 4. Benedico te, Pater Domini mei Jesu Christi, quia per Filium tuum ignis extinctus est a latere meo.<!-- sic: asterisk omitted -->
@@ -4047,7 +4047,7 @@ Beata Agnes in medio flammarum expansis manibus orabat: Te deprecor, omnipotens,
 
 [C]{.lettrine}[onfitebor]{.smallcaps} tibi, Domine Rex, et collaudabo te Deum Salvatorem meum. Confitebor nomini tuo: quoniam adjutor, et protector factus es mihi, et liberasti corpus meum a perditione.
 
-[Hymnus.]{.rubric} [Jesu, corona, [de Communi Virg.]{.rubric} xcv.](04-commune-sanctorum.md#hymnus-jesu-corona-virginum)
+[Hymnus.]{.hymn-ref} [Jesu, corona, [de Communi Virg.]{.rubric} xcv.](04-commune-sanctorum.md#hymnus-jesu-corona-virginum)
 
 ℣. Diffusa est gratia in labiis tuis. \
 ℟. Propterea benedixit te Deus in æternum.
@@ -4076,7 +4076,7 @@ Ecce quod concupivi, jam video: quod speravi, jam teneo: ipsi sum juncta in cœl
 
 Stans beata Agnes in medio flammæ, expansis manibus orabat ad Dominum: Omnipotens, adorande, colende, tremende, benedico te, et glorifico nomen tuum in æternum.
 
-[Oratio.]{.rubric} [Omnipotens sempiterne Deus, [ut supra.]{.rubric}](#s-agnetis-oratio)
+[Oratio.]{.oration-ref} [Omnipotens sempiterne Deus, [ut supra.]{.rubric}](#s-agnetis-oratio)
 
 [Deinde fit com.]{.rubric} [[sequentis.]{.rubric}](#p923-ss-vincentii-et-anastasii)
 
@@ -4094,7 +4094,7 @@ Stans beata Agnes in medio flammæ, expansis manibus orabat ad Dominum: Omnipote
 
 [Omnia]{.rubric} [[de Communi plur. Mart.]{.rubric} xli.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} [Istorum.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. Lætamini.
+[Antiph.]{.antiphon-ref} [Istorum.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. Lætamini.
 
 ::: heading
 [Oratio.]{.oration}
@@ -4158,11 +4158,11 @@ Gloriosæ virginis Mariæ Desponsationem dignissimam recolamus, quæ et genitric
 
 [Deinde fit com. S. Joseph, Sponsi ejusdem B. M. V. ante alias quascumque com. etiam Festi Duplicis, aut Dominicæ:]{.rubric}
 
-[Antiph.]{.rubric} Exurgens Ioseph a somno, fecit sicut præcepit ei Angelus Domini et accepit conjugem suam. ℣. Constituit eum dominum domus suæ. ℟. Et principem omnis possessionis suæ.
+[Antiph.]{.antiphon} Exurgens Ioseph a somno, fecit sicut præcepit ei Angelus Domini et accepit conjugem suam. ℣. Constituit eum dominum domus suæ. ℟. Et principem omnis possessionis suæ.
 
 [Oratio ut ad]{.rubric} [[Laudes.]{.rubric}](#desponsatio-bmv-s-joseph-oratio)
 
-[Postea fit com. SS. MM. Vincentii et Anastasii, Antiph.]{.rubric} [Gaudent.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. Exultabunt. [Oratio.]{.rubric} [Adesto. 923.](#ss-vincentii-et-anastasii-oratio)
+[Postea fit com. SS. MM. Vincentii et Anastasii, Antiph.]{.rubric} [Gaudent.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. Exultabunt. [Oratio.]{.oration-ref} [Adesto. 923.](#ss-vincentii-et-anastasii-oratio)
 
 []{#festum-emerentiana}[Postremo S. Emerentianæ Virg. et Mart. Antiph.]{.rubric} [Veni, sponsa.](04-commune-sanctorum.md#commune-virginum) ℣. Specie.
 
@@ -4174,7 +4174,7 @@ Gloriosæ virginis Mariæ Desponsationem dignissimam recolamus, quæ et genitric
 
 [Ad Complet. et per Horas diei in fine Hym., dicitur]{.rubric} Jesu, tibi sit gloria. Qui natus es de Virgine.
 
-[]{#desponsatio-bmv-matutinum}[Ad Matutinum, Invitatorium.]{.rubric} Desponsationem Virginis Mariæ celebremus: \* Christum ejus Filium adoremus Dominum. [Ps.]{.rubric} [Venite. 1.](01-psalterium.md#psalmus-94)
+[]{#desponsatio-bmv-matutinum}[Ad Matutinum]{.hour}, [Invitatorium.]{.invitatory} Desponsationem Virginis Mariæ celebremus: \* Christum ejus Filium adoremus Dominum. [Ps.]{.psalm-ref} [Venite. 1.](01-psalterium.md#psalmus-94)
 
 ::: heading
 [In primo Nocturno.]{.nocturn}
@@ -4280,13 +4280,13 @@ Gloriosæ virginis Mariæ Desponsationem dignissimam recolamus, quæ et genitric
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Desponsatio \* gloriosæ virginis Mariæ, ex semine Abrahæ, ortæ de tribu Juda, clara ex stirpe David. [Psalm.]{.rubric} [Dominus regnavit, [cum reliq.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Desponsatio \* gloriosæ virginis Mariæ, ex semine Abrahæ, ortæ de tribu Juda, clara ex stirpe David. [Psalm.]{.psalm-ref} [Dominus regnavit, [cum reliq.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 2. Desponsatio est hodie \* sanctæ Mariæ Virginis, cujus vita inclyta cunctas illustrat Ecclesias.
 3. Regali ex progenie \* Maria exorta refulget: cujus precibus nos adjuvari mente et spiritu devotissime poscimus.
 4. Corde et animo Christo canamus gloriam,<!-- sic: asterisk omitted --> in hac sacra solemnitate præcelsæ genitricis Dei Mariæ.
 5. Cum jucunditate \* Desponsationem beatæ Mariæ celebremus, ut ipsa pro nobis intercedat ad Dominum Jesum Christum.
 
-[Capitulum.]{.rubric} [Ab initio.](04-commune-sanctorum.md#festa-bmv-per-annum-capitulum) [Hymnus.]{.rubric} [O gloriosa. cxxxiv.](04-commune-sanctorum.md#hymnus-o-gloriosa-virginum)
+[Capitulum.]{.capitulum-ref} [Ab initio.](04-commune-sanctorum.md#festa-bmv-per-annum-capitulum) [Hymnus.]{.hymn-ref} [O gloriosa. cxxxiv.](04-commune-sanctorum.md#hymnus-o-gloriosa-virginum)
 
 ℣. Desponsatio est hodie sanctae Mariæ Virginis. \
 ℟. Cujus vita inclyta cunctas illustrat Ecclesias.
@@ -4311,7 +4311,7 @@ Desponsationem hodiernam perpetuæ virginis genitricis Dei Mariæ solemniter cel
 
 []{#desponsatio-bmv-s-joseph-oratio}[S]{.lettrine}[anctissimæ]{.smallcaps} genitricis tuæ Sponsi, quæsumus Domine, meritis adjuvemur: ut quod possibilitas nostra non obtinet, ejus nobis intercessione donetur.
 
-[Postea fit com. S. Emerentianæ, Virg. et Mart. Antiph.]{.rubric} [Simile est.](04-commune-sanctorum.md#commune-virginum) ℣. Diffusa. [Oratio]{.rubric} [Indulgentiam. 925.](#s-emerentianae-oratio)
+[Postea fit com. S. Emerentianæ, Virg. et Mart. Antiph.]{.rubric} [Simile est.](04-commune-sanctorum.md#commune-virginum) ℣. Diffusa. [Oratio]{.oration-ref} [Indulgentiam. 925.](#s-emerentianae-oratio)
 
 []{#desponsatio-bmv-ii-vesperae}[In ii. Vesperis omnia dicuntur ut in]{.rubric} [[i.]{.rubric}](#desponsatio-bmv-i-vesperae) [præter:]{.rubric}
 
@@ -4321,9 +4321,9 @@ Desponsationem hodiernam perpetuæ virginis genitricis Dei Mariæ solemniter cel
 
 Desponsatio tua, Dei Genitrix virgo, gaudium annuntiavit universo mundo: ex te enim ortus est sol justitiæ, Christus Deus noster: qui solvens maledictionem, dedit benedictionem, et confundens mortem, donavit nobis vitam sempiternam.
 
-[Oratio.]{.rubric} [Famulis tuis, [ut supra.]{.rubric}](#desponsatio-bmv-oratio)
+[Oratio.]{.oration-ref} [Famulis tuis, [ut supra.]{.rubric}](#desponsatio-bmv-oratio)
 
-[Et fit com. S. Joseph. Antiph.]{.rubric} Ecce fidelis servus et prudens, quem constituit Dominus super familiam suam. ℣. Gloria et divitiæ in domo ejus. ℟. Et justitia ejus manet in sæculum sæculi. [Oratio]{.rubric} [Sanctissimae Genitricis. [ut supra.]{.rubric}](#desponsatio-bmv-s-joseph-oratio)
+[Et fit com. S. Joseph. Antiph.]{.rubric} Ecce fidelis servus et prudens, quem constituit Dominus super familiam suam. ℣. Gloria et divitiæ in domo ejus. ℟. Et justitia ejus manet in sæculum sæculi. [Oratio]{.oration-ref} [Sanctissimae Genitricis. [ut supra.]{.rubric}](#desponsatio-bmv-s-joseph-oratio)
 
 [Postea fit com.]{.rubric} [[sequentis.]{.rubric}](#p928-s-timothei)
 
@@ -4335,7 +4335,7 @@ Desponsatio tua, Dei Genitrix virgo, gaudium annuntiavit universo mundo: ex te e
 [Duplex minus.]{.rank}
 :::
 
-[Omnia]{.rubric} [[de Communi unius Martyris.]{.rubric} xxii,](04-commune-sanctorum.md#commune-unius-martyris) [præter sequentia.]{.rubric} [Antiph.]{.rubric} [Iste Sanctus.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Gloria et.
+[Omnia]{.rubric} [[de Communi unius Martyris.]{.rubric} xxii,](04-commune-sanctorum.md#commune-unius-martyris) [præter sequentia.]{.rubric} [Antiph.]{.antiphon-ref} [Iste Sanctus.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Gloria et.
 
 ::: heading
 [Oratio.]{.oration}
@@ -4424,21 +4424,21 @@ Vade, Anania, et quære Saulum: ecce enim orat: quia vas electionis est mihi, ut
 
 []{#conversio-s-pauli-commemoratio-s-petri-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui beato Petro, Apostolo tuo, collatis clavibus regni cœlestis, ligandi atque solvendi pontificium tradidisti: concede, ut intercessionis ejus auxilio, a peccatorum nostrorum nexibus liberemur. Qui vivis.
 
-[Deinde fi<!-- "t" not visible in scan --> com. S. Timothei, Antiph.]{.rubric} [Qui vult.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Justus. [Oratio.]{.rubric} [Infirmitatem, [ut supra.]{.rubric} 928.](#s-timothei-oratio)
+[Deinde fi<!-- "t" not visible in scan --> com. S. Timothei, Antiph.]{.rubric} [Qui vult.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Justus. [Oratio.]{.oration-ref} [Infirmitatem, [ut supra.]{.rubric} 928.](#s-timothei-oratio)
 
-[]{#conversio-s-pauli-matutinum}[Ad Matutinum, Invitatorium.]{.rubric} Laudemus Deum nostrum,<!-- sic: asterisk omitted --> In conversione Doctoris gentium. [Ps.]{.rubric} [Venite, exultemus. 1.](01-psalterium.md#psalmus-94)
+[]{#conversio-s-pauli-matutinum}[Ad Matutinum]{.hour}, [Invitatorium.]{.invitatory} Laudemus Deum nostrum,<!-- sic: asterisk omitted --> In conversione Doctoris gentium. [Ps.]{.psalm-ref} [Venite, exultemus. 1.](01-psalterium.md#psalmus-94)
 
-[Hymnus.]{.rubric} [Egregie Doctor, [ut supra.]{.rubric}](#hymnus-egregie-doctor-paule)
+[Hymnus.]{.hymn-ref} [Egregie Doctor, [ut supra.]{.rubric}](#hymnus-egregie-doctor-paule)
 
 ::: heading
 [In primo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Qui operatus est Petro in apostolatum, operatus est et mihi inter gentes: et cognoverunt gratiam, quæ data est mihi a Christo Domino. [Psalmi]{.rubric} [[de Communi Apostolorum]{.rubric} iv.](04-commune-sanctorum.md#commune-apostolorum-matutinum)
+[Antiph.]{.antiphon} Qui operatus est Petro in apostolatum, operatus est et mihi inter gentes: et cognoverunt gratiam, quæ data est mihi a Christo Domino. [Psalmi]{.psalm-ref} [[de Communi Apostolorum]{.rubric} iv.](04-commune-sanctorum.md#commune-apostolorum-matutinum)
 
-[Antiph.]{.rubric} Scio cui credidi, et certus sum, quia potens est depositum meum servare in illum diem, justus judex.
+[Antiph.]{.antiphon} Scio cui credidi, et certus sum, quia potens est depositum meum servare in illum diem, justus judex.
 
-[Antiph.]{.rubric} Mihi vivere Christus est, et mori lucrum: gloriari me oportet in cruce Domini nostri Jesu Christi.
+[Antiph.]{.antiphon} Mihi vivere Christus est, et mori lucrum: gloriari me oportet in cruce Domini nostri Jesu Christi.
 
 ℣. In omnem terram exivit sonus eorum. \
 ℟. Et in fines orbis terræ verba eorum.
@@ -4473,11 +4473,11 @@ Vade, Anania, et quære Saulum: ecce enim orat: quia vas electionis est mihi, ut
 [In secundo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Tu es vas electionis, sancte Paule Apostole, prædicator veritatis in universo mundo.
+[Antiph.]{.antiphon} Tu es vas electionis, sancte Paule Apostole, prædicator veritatis in universo mundo.
 
-[Antiph.]{.rubric} Magnus sanctus Paulus, vas electionis, vere digne est glorificandus, qui et meruit thronum duodecimum possidere.
+[Antiph.]{.antiphon} Magnus sanctus Paulus, vas electionis, vere digne est glorificandus, qui et meruit thronum duodecimum possidere.
 
-[Antiph.]{.rubric} Bonum certamen certavi, cursum consummavi, fidem servavi.
+[Antiph.]{.antiphon} Bonum certamen certavi, cursum consummavi, fidem servavi.
 
 ℣. Constitues eos principes super omnem terram. \
 ℟. Memores erunt nominis tui, Domine.
@@ -4514,11 +4514,11 @@ Vade, Anania, et quære Saulum: ecce enim orat: quia vas electionis est mihi, ut
 [In tertio Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Saulus, qui et Paulus, magnus prædicator, a Deo confortatus convalescebat, et confundebat Judæos.
+[Antiph.]{.antiphon} Saulus, qui et Paulus, magnus prædicator, a Deo confortatus convalescebat, et confundebat Judæos.
 
-[Antiph.]{.rubric} Ne magnitudo revelationum extollat me, datus est mihi stimulus carnis meæ, angelus satanæ, qui me colaphizet, propter quod ter Dominum rogavi, ut auferretur a me, et dixit mihi Dominus: Sufficit tibi, Paule, gratia mea.
+[Antiph.]{.antiphon} Ne magnitudo revelationum extollat me, datus est mihi stimulus carnis meæ, angelus satanæ, qui me colaphizet, propter quod ter Dominum rogavi, ut auferretur a me, et dixit mihi Dominus: Sufficit tibi, Paule, gratia mea.
 
-[Antiph.]{.rubric} Reposita est mihi corona justitiæ, quam reddet mihi Dominus in illa die justus judex.
+[Antiph.]{.antiphon} Reposita est mihi corona justitiæ, quam reddet mihi Dominus in illa die justus judex.
 
 ℣. Nimis honorati sunt amici tui, Deus. \
 ℟. Nimis confortatus est principatus eorum.
@@ -4564,7 +4564,7 @@ Vade, Anania, et quære Saulum: ecce enim orat: quia vas electionis est mihi, ut
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Ego plantavi, \* Apollo rigavit, Deus autem incrementum dedit, alleluja. [Ps.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Ego plantavi, \* Apollo rigavit, Deus autem incrementum dedit, alleluja. [Ps.]{.psalm-ref} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 2. Libenter gloriabor \* in infirmitatibus meis, ut inhabitet in me virtus Christi.
 3. Gratia Dei \* in me vacua non fuit, sed gratia ejus semper in me manet.
 4. Damasci, præpositus gentis Aretæ regis \* voluit me comprehendere: a fratribus per murum demissus sum in sporta, et sic evasi manus ejus in nomine Domini.
@@ -4576,7 +4576,7 @@ Vade, Anania, et quære Saulum: ecce enim orat: quia vas electionis est mihi, ut
 
 [S]{.lettrine}[aulus]{.smallcaps} adhuc spirans minarum et cædis in discipulos Domini, accessit ad principem Sacerdotum, et petiit ab eo epistolas in Damascum ad synagogas: ut, si quos invenisset hujus viæ viros ac mulieres, vinctos perduceret in Jerusalem.
 
-[Hymnus.]{.rubric} [Exultet orbis. xii.](04-commune-sanctorum.md#hymnus-exultet-orbis-gaudiis)
+[Hymnus.]{.hymn-ref} [Exultet orbis. xii.](04-commune-sanctorum.md#hymnus-exultet-orbis-gaudiis)
 
 ℣. Tu es vas electionis sancte Paule Apostole. \
 ℟. Prædicator veritatis in universo mundo.
@@ -4593,7 +4593,7 @@ Vos qui secuti estis me, sedebitis super sedes, judicantes duodecim tribus Israe
 
 []{#conversio-s-pauli-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui universum mundum beati Pauli Apostoli <!-- pdf 1039 = p. 934 -->[]{#pg-934} prædicatione docuisti: da nobis quæsumus; ut qui ejus hodie Conversionem colimus, per ejus ad te exempla gradiamur. Per Dominum.
 
-[Et fit. com. S. Petri, Antiph.]{.rubric} Tu es pastor. ℣. Tu es Petrus. [Oratio.]{.rubric} [Deus, qui beato. 930.](#conversio-s-pauli-commemoratio-s-petri-oratio)
+[Et fit. com. S. Petri, Antiph.]{.rubric} Tu es pastor. ℣. Tu es Petrus. [Oratio.]{.oration-ref} [Deus, qui beato. 930.](#conversio-s-pauli-commemoratio-s-petri-oratio)
 
 ::: heading
 [Ad Tertiam]{.hour}, [Antiph.]{.antiphon}
@@ -4601,7 +4601,7 @@ Vos qui secuti estis me, sedebitis super sedes, judicantes duodecim tribus Israe
 
 Libenter gloriabor.
 
-[Capitulum.]{.rubric} [Saulus adhuc, [ut supra.]{.rubric} 933.](#conversio-s-pauli-capitulum) ℟. [br.]{.rubric} [In omnem. ℣. Constitues. xii.](04-commune-sanctorum.md#commune-apostolorum-ad-tertiam)
+[Capitulum.]{.capitulum-ref} [Saulus adhuc, [ut supra.]{.rubric} 933.](#conversio-s-pauli-capitulum) ℟. [br.]{.responsory-ref} [In omnem. ℣. Constitues. xii.](04-commune-sanctorum.md#commune-apostolorum-ad-tertiam)
 
 ::: heading
 [Ad Sextam]{.hour}, [Antiph.]{.antiphon}
@@ -4615,7 +4615,7 @@ Gratia Dei.
 
 [S]{.lettrine}[urrexit]{.smallcaps} autem Saulus de terra, apertisque oculis nihil videbat. Ad manus autem illum trahentes, introduxerunt Damascum. Et erat ibi tribus diebus non videns, et non manducavit, neque bibit.
 
-℟. [br.]{.rubric} [Constitues. ℣. Nimis. xii.](04-commune-sanctorum.md#commune-apostolorum-ad-sextam)
+℟. [br.]{.responsory-ref} [Constitues. ℣. Nimis. xii.](04-commune-sanctorum.md#commune-apostolorum-ad-sextam)
 
 ::: heading
 [Ad Nonam]{.hour}, [Antiph.]{.antiphon}
@@ -4629,11 +4629,11 @@ Ter virgis cæsus sum.
 
 [S]{.lettrine}[aulus]{.smallcaps} autem multo magis convalescebat, et confundebat Judæos, qui habitabant Damasci, affirmans quoniam hic est Christus.
 
-℟. [br.]{.rubric} [Nimis. ℣. Annuntiaverunt. xii.](04-commune-sanctorum.md#commune-apostolorum-ad-nonam)
+℟. [br.]{.responsory-ref} [Nimis. ℣. Annuntiaverunt. xii.](04-commune-sanctorum.md#commune-apostolorum-ad-nonam)
 
-[]{#conversio-s-pauli-ii-vesperae}[Ad Vesperas, Antiph. et Capitulum]{.rubric} [[de Laudibus,]{.rubric}](#conversio-s-pauli-laudes) [Psalmi]{.rubric} [[de Comm. Apost. in ii. Vesperis.]{.rubric}](04-commune-sanctorum.md#commune-apostolorum-ii-vesperae)
+[]{#conversio-s-pauli-ii-vesperae}[Ad Vesperas, Antiph. et Capitulum]{.rubric} [[de Laudibus,]{.rubric}](#conversio-s-pauli-laudes) [Psalmi]{.psalm-ref} [[de Comm. Apost. in ii. Vesperis.]{.rubric}](04-commune-sanctorum.md#commune-apostolorum-ii-vesperae)
 
-[Hymn.]{.rubric} [Egregie Doctor. 929.](#hymnus-egregie-doctor-paule)
+[Hymn.]{.hymn-ref} [Egregie Doctor. 929.](#hymnus-egregie-doctor-paule)
 
 ℣. Tu es vas electionis, sancte Paule Apostole. \
 ℟. Prædicator veritatis in universo mundo.
@@ -4644,7 +4644,7 @@ Ter virgis cæsus sum.
 
 Sancte Paule Apostole, prædicator veritatis et Doctor gentium, intercede pro nobis ad Deum, qui te elegit.
 
-[Oratio.]{.rubric} [Deus, qui universum, [ut supra.]{.rubric}](#conversio-s-pauli-oratio)
+[Oratio.]{.oration-ref} [Deus, qui universum, [ut supra.]{.rubric}](#conversio-s-pauli-oratio)
 
 [Deinde fit com. S. Petri.]{.rubric} [930.](#conversio-s-pauli-commemoratio-s-petri-oratio) [et S. Polycarpi,]{.rubric} [[ut infra.]{.rubric}](#s-polycarpi-oratio)
 
@@ -4656,7 +4656,7 @@ Sancte Paule Apostole, prædicator veritatis et Doctor gentium, intercede pro no
 [Duplex minus.]{.rank}
 :::
 
-[Omnia]{.rubric} [[de Communi unius Mart.]{.rubric} xxii.](04-commune-sanctorum.md#commune-unius-martyris) [præter sequentia.]{.rubric} [Ant.]{.rubric} [Iste Sanctus.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Gloria et.
+[Omnia]{.rubric} [[de Communi unius Mart.]{.rubric} xxii.](04-commune-sanctorum.md#commune-unius-martyris) [præter sequentia.]{.rubric} [Ant.]{.antiphon-ref} [Iste Sanctus.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Gloria et.
 
 ::: heading
 [Oratio.]{.oration}
@@ -4720,7 +4720,7 @@ Sancte Paule Apostole, prædicator veritatis et Doctor gentium, intercede pro no
 
 []{#s-joannis-chrysostomi-oratio}[E]{.lettrine}[cclesiam]{.smallcaps} tuam, quæsumus Domine, gratia cœlestis amplificet quam beati Joannis Chrysostomi, Confessoris tui atque Pontificis, illustrare voluisti gloriosis meritis et doctrinis. Per Dominum.
 
-[Deinde fit com. S. Polycarpi, Antiph.]{.rubric} [Qui vult.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Justus. [Oratio.]{.rubric} [Deus, qui nos. 934.](#s-polycarpi-oratio)
+[Deinde fit com. S. Polycarpi, Antiph.]{.rubric} [Qui vult.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Justus. [Oratio.]{.oration-ref} [Deus, qui nos. 934.](#s-polycarpi-oratio)
 
 [In i. Nocturno Lectiones de Scriptura occurrente. In Quadrag.]{.rubric} [Sapientiam, [de Comm. Doct.]{.rubric} lxv.](04-commune-sanctorum.md#commune-doctorum-i-nocturno)
 
@@ -4806,7 +4806,7 @@ Sancte Paule Apostole, prædicator veritatis et Doctor gentium, intercede pro no
 
 []{#b-matthaei-ab-agrigento-oratio}[D]{.lettrine}[a]{.smallcaps} quæsumus, omnipotens Deus, interveniente beato Matthæo Confessore tuo atque Pontifice, ut sicut ipse sanctissimi Nominis Filii tui Jesu amore flagravit, ita nos eodem accensi studeamus calcare terrena, et amare cœlestia. Qui tecum vivit et regnat.
 
-[Pro com. S. Joannis Chrysostomi, Antiph.]{.rubric} [O Doctor.](04-commune-sanctorum.md#commune-doctorum-ad-magnificat) ℣. Justum. [Oratio.]{.rubric} [Ecclesiam tuam, [ut supra.]{.rubric} 935.](#s-joannis-chrysostomi-oratio)
+[Pro com. S. Joannis Chrysostomi, Antiph.]{.rubric} [O Doctor.](04-commune-sanctorum.md#commune-doctorum-ad-magnificat) ℣. Justum. [Oratio.]{.oration-ref} [Ecclesiam tuam, [ut supra.]{.rubric} 935.](#s-joannis-chrysostomi-oratio)
 
 []{#festum-agnes-secundo}[Postea S. Agnetis secundo. Antiph.]{.rubric} Stans a dextris ejus Agnus nive candidior, Christus sibi sponsam, et martyrem consecravit. ℣. Specie tua et pulchritudine tua. ℟. Intende, prospere procede, et regna.
 
@@ -4858,7 +4858,7 @@ Sancte Paule Apostole, prædicator veritatis et Doctor gentium, intercede pro no
 
 [In Laudibus fit com. S. Agnetis secundo. Antiph.]{.rubric} Ecce quod concupivi, jam video: quod speravi, jam teneo; ipsi sum juncta in cœlis, quem in terris posita tota devotione dilexi. ℣. Diffusa est gratia in labiis tuis. ℟. Propterea benedixit te Deus in æternum.
 
-[Oratio.]{.rubric} [Deus qui nos annua, [ut supra.]{.rubric} 937.](#s-agnetis-secundo-oratio)
+[Oratio.]{.oration-ref} [Deus qui nos annua, [ut supra.]{.rubric} 937.](#s-agnetis-secundo-oratio)
 
 [Vesperæ a Capitulo de]{.rubric} [[sequenti,]{.rubric}](#p939-s-francisci-salesii) [cum com. præc.]{.rubric}
 
@@ -4882,7 +4882,7 @@ Sancte Paule Apostole, prædicator veritatis et Doctor gentium, intercede pro no
 
 []{#s-francisci-salesii-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui ad animarum salutem beatum Franciscum Confessorem tuum atque Pontificem, omnibus omnia factum esse voluisti; concede propitius; ut charitatis tuæ dulcedine perfusi, ejus dirigentibus monitis, ac suffragantibus meritis, æterna gaudia consequamur. Per Dominum.
 
-[Pro com. B. Matthæi, Antiph.]{.rubric} [Amavit.](04-commune-sanctorum.md#commune-confessoris-pontificis) ℣. Justum. [Oratio.]{.rubric} [Da quæsumus. 937.](#b-matthaei-ab-agrigento-oratio)
+[Pro com. B. Matthæi, Antiph.]{.rubric} [Amavit.](04-commune-sanctorum.md#commune-confessoris-pontificis) ℣. Justum. [Oratio.]{.oration-ref} [Da quæsumus. 937.](#b-matthaei-ab-agrigento-oratio)
 
 [Lect. i. Noct.]{.rubric} [Sapientiam [de Comm. Doct.]{.rubric} lxv.](04-commune-sanctorum.md#commune-doctorum-i-nocturno)
 
@@ -4934,7 +4934,7 @@ Sancte Paule Apostole, prædicator veritatis et Doctor gentium, intercede pro no
 
 []{#s-hyacinthae-de-mariscottis-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui beatam Hyacintham Virginem tuam jugis mortificationis et charitatis victimam effecisti: ejus nobis <!-- pdf 1046 = p. 941 -->[]{#pg-941} exemplo et intercessione concede; ut peccata nostra deflere, et te semper diligere valeamus. Per Dominum.
 
-[Et fit com. S. Francisci, Antiph.]{.rubric} [O Doctor](04-commune-sanctorum.md#commune-doctorum-ad-magnificat)<!-- sic: stop omitted --> ℣. Justum. [Oratio.]{.rubric} [Deus, qui, [ut supra.]{.rubric} 939.](#s-francisci-salesii-oratio)
+[Et fit com. S. Francisci, Antiph.]{.rubric} [O Doctor](04-commune-sanctorum.md#commune-doctorum-ad-magnificat)<!-- sic: stop omitted --> ℣. Justum. [Oratio.]{.oration-ref} [Deus, qui, [ut supra.]{.rubric} 939.](#s-francisci-salesii-oratio)
 
 [In i. Nocturno Lectiones,]{.rubric} [De virginibus. lxxxviii.](04-commune-sanctorum.md#commune-virginum-i-nocturno)
 
@@ -4978,7 +4978,7 @@ Sancte Paule Apostole, prædicator veritatis et Doctor gentium, intercede pro no
 
 [Omnia]{.rubric} [[de Communi nec Virg. nec Mart.]{.rubric} xcviii.](04-commune-sanctorum.md#commune-nec-virginum-nec-martyrum) [præter seq.]{.rubric}
 
-[Antiph.]{.rubric} [Simile est.](04-commune-sanctorum.md#commune-nec-virginum-nec-martyrum) ℣. Specie.
+[Antiph.]{.antiphon-ref} [Simile est.](04-commune-sanctorum.md#commune-nec-virginum-nec-martyrum) ℣. Specie.
 
 ::: heading
 [Oratio.]{.oration}
@@ -5036,7 +5036,7 @@ Sancte Paule Apostole, prædicator veritatis et Doctor gentium, intercede pro no
 
 []{#b-andreae-de-comitibus-oratio}[M]{.lettrine}[entes]{.smallcaps} et corpora nostra, clementissime Deus, beati Andreæ Confessoris tui suffragantibus meritis, ab omni malorum spirituum incursione defende: ne quos ad pœnam sibi comites quærunt, eos ad crimen suum faciant errore participes. Per Dominum.
 
-[Pro com. B. Ludovicæ, Antiph.]{.rubric} [Manum suam.](04-commune-sanctorum.md#commune-nec-virginum-nec-martyrum) ℣. Diffusa. [Oratio.]{.rubric} [Deus qui beatæ, [ut supra.]{.rubric} 942.](#b-ludovicae-albertoniae-oratio)
+[Pro com. B. Ludovicæ, Antiph.]{.rubric} [Manum suam.](04-commune-sanctorum.md#commune-nec-virginum-nec-martyrum) ℣. Diffusa. [Oratio.]{.oration-ref} [Deus qui beatæ, [ut supra.]{.rubric} 942.](#b-ludovicae-albertoniae-oratio)
 
 [In i. Nocturno Lectiones,]{.rubric} [Beatus vir. [de Comm. ii. loco.]{.rubric}](04-commune-sanctorum.md#commune-confessoris-non-pontificis-i-nocturno-ii)
 
@@ -5080,7 +5080,7 @@ Sancte Paule Apostole, prædicator veritatis et Doctor gentium, intercede pro no
 []{#purificatio-bmv-i-vesperae}[Ad Vesperas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. O admirabile commercium! Creator generis humani, animatum corpus sumens, de Virgine nasci dignatus est: et procedens homo sine semine, largitus est nobis suam Deitatem. [Psalmi]{.rubric} [[ut in Festis B. M. V. per annum.]{.rubric} cxxiv.](04-commune-sanctorum.md#festa-bmv-per-annum)
+1. O admirabile commercium! Creator generis humani, animatum corpus sumens, de Virgine nasci dignatus est: et procedens homo sine semine, largitus est nobis suam Deitatem. [Psalmi]{.psalm-ref} [[ut in Festis B. M. V. per annum.]{.rubric} cxxiv.](04-commune-sanctorum.md#festa-bmv-per-annum)
 2. Quando natus es ineffabiliter ex Virgine, tunc impletæ sunt Scripturæ: sicut pluvia in vellus descendisti, ut salvum faceres genus humanum: te laudamus, Deus noster.
 3. Rubum, quem viderat Moyses incombustum, conservatam agnovimus tuam laudabilem virginitatem: Dei Genitrix, intercede pro nobis.
 4. Germinavit radix Jesse, orta est stella ex Jacob: virgo peperit Salvatorem: te laudamus, Deus noster.
@@ -5088,7 +5088,7 @@ Sancte Paule Apostole, prædicator veritatis et Doctor gentium, intercede pro no
 
 [Capitulum u<!-- "t" not visible in scan --> ad]{.rubric} [[Laudes.]{.rubric}](#purificatio-bmv-capitulum)
 
-[Hymnus.]{.rubric} [Ave maris. cxxv.](04-commune-sanctorum.md#hymnus-ave-maris-stella)
+[Hymnus.]{.hymn-ref} [Ave maris. cxxv.](04-commune-sanctorum.md#hymnus-ave-maris-stella)
 
 ℣. Responsum accepit Simeon <!-- pdf 1051 = p. 946 -->[]{#pg-946} \
 a Spiritu sancto. ℟. Non visurum se mortem, nisi videret Christum Domini.
@@ -5101,14 +5101,14 @@ Senex puerum portabat, puer autem senem regebat: quem virgo peperit, et post par
 
 [Oratio ut ad]{.rubric} [[Laudes.]{.rubric}](#purificatio-bmv-oratio)
 
-[Com. B. Andreæ, Ant.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio.]{.rubric} [Mentes et corpora. 944.](#b-andreae-de-comitibus-oratio)
+[Com. B. Andreæ, Ant.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio.]{.oration-ref} [Mentes et corpora. 944.](#b-andreae-de-comitibus-oratio)
 
 [Ad Completorium et per Horas, in fine Hymnorum dicitur]{.rubric}
 
 Jesu, tibi sit gloria, \
 Qui natus es de Virgine.
 
-[]{#purificatio-bmv-matutinum}[Ad Matutinum, Invitatorium.]{.rubric} Ecce venit ad templum sanctum suum Dominator Dominus: \* Gaude et lætare, Sion, occurrens Deo tuo. [Ps.]{.rubric} [Venite. 1.](01-psalterium.md#psalmus-94)
+[]{#purificatio-bmv-matutinum}[Ad Matutinum]{.hour}, [Invitatorium.]{.invitatory} Ecce venit ad templum sanctum suum Dominator Dominus: \* Gaude et lætare, Sion, occurrens Deo tuo. [Ps.]{.psalm-ref} [Venite. 1.](01-psalterium.md#psalmus-94)
 
 [Hymnus, Ant., Psalmi et ℣℣. Nocturnorum dicuntur]{.rubric} [[ut in Festis B. M. V. per annum.]{.rubric} cxxvi.](04-commune-sanctorum.md#festa-bmv-per-annum-matutinum)
 
@@ -5192,7 +5192,7 @@ Qui natus es de Virgine.
 
 []{#purificatio-bmv-r7}℟. Suscipiens Jesum in ulnas suas Simeon, exclamavit et dixit: \* Tu es vere lumen ad illuminationem gentium, et gloriam plebis tuæ Israel. ℣. Cum inducerent puerum Jesum parentes ejus, et ipse accepit eum in ulnas suas et benedixit Deum, et dixit. Tu.
 
-[Benedictio.]{.rubric} Cujus festum colimus, ipsa Virgo virginum intercedat pro nobis ad Dominum.
+[Benedictio.]{.blessing} Cujus festum colimus, ipsa Virgo virginum intercedat pro nobis ad Dominum.
 
 ::: heading
 [Lectio viii.]{.lesson}
@@ -5216,7 +5216,7 @@ Qui natus es de Virgine.
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Simeon justus, \* et timoratus expectabat redemptionem Israel, et Spiritus sanctus erat in eo. [Ps.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Simeon justus, \* et timoratus expectabat redemptionem Israel, et Spiritus sanctus erat in eo. [Ps.]{.psalm-ref} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 2. Responsum accepit Simeon \* a Spiritu sancto, non visurum se mortem, nisi videret Dominum.
 3. Accipiens Simeon \* puerum in manibus, gratias agens, benedixit Dominum.
 4. Lumen ad revelationem gentium,<!-- sic: asterisk omitted --> et gloriam plebis tuæ Israel.
@@ -5228,7 +5228,7 @@ Qui natus es de Virgine.
 
 [E]{.lettrine}[cce]{.smallcaps} ego mitto Angelum meum, et præparabit viam ante faciem meam. Et statim veniet ad templum sanctum suum Dominator, quem vos quæritis: et Angelus testamenti quem vos vultis.
 
-[Hymnus.]{.rubric} [O gloriosa Virginum. cxxxiv.](04-commune-sanctorum.md#hymnus-o-gloriosa-virginum)
+[Hymnus.]{.hymn-ref} [O gloriosa Virginum. cxxxiv.](04-commune-sanctorum.md#hymnus-o-gloriosa-virginum)
 
 ℣. Diffusa est gratia in labiis tuis. \
 ℟. Propterea benedixit te Deus in æternum.
@@ -5253,7 +5253,7 @@ Cum inducerent puerum Jesum parentes ejus, accepit eum Simeon in ulnas suas et b
 
 Responsum accepit Simeon.
 
-[Capit.]{.rubric} [Ecce ego mitto, [ut supra.]{.rubric}](#purificatio-bmv-capitulum) ℟. [br.]{.rubric} [Specie. ℣. Adjuvabit. cxxxiv.](04-commune-sanctorum.md#festa-bmv-per-annum-ad-tertiam)
+[Capit.]{.capitulum-ref} [Ecce ego mitto, [ut supra.]{.rubric}](#purificatio-bmv-capitulum) ℟. [br.]{.responsory-ref} [Specie. ℣. Adjuvabit. cxxxiv.](04-commune-sanctorum.md#festa-bmv-per-annum-ad-tertiam)
 
 ::: heading
 [Ad Sextam]{.hour}, [Antiph.]{.antiphon}
@@ -5267,7 +5267,7 @@ Accipiens Simeon.
 
 [E]{.lettrine}[cce]{.smallcaps} veniet, dicit Dominus exercituum: et quis poterit cogitare diem adventus ejus, et quis stabit ad videndum eum? Ipse enim quasi ignis conflans, et quasi herba fullonum.
 
-℟. [br.]{.rubric} [Adjuvabit. ℣. Elegit. cxxxv.](04-commune-sanctorum.md#festa-bmv-per-annum-ad-sextam)
+℟. [br.]{.responsory-ref} [Adjuvabit. ℣. Elegit. cxxxv.](04-commune-sanctorum.md#festa-bmv-per-annum-ad-sextam)
 
 ::: heading
 [Ad Nonam]{.hour}, [Antiph.]{.antiphon}
@@ -5281,11 +5281,11 @@ Obtulerunt.
 
 [E]{.lettrine}[t]{.smallcaps} placebit Domino sacrificium Juda, et Jerusalem, sicut dies sæculi, et sicut anni antiqui, dicit Dominus omnipotens.
 
-℟. [br.]{.rubric} [Elegit. ℣. Diffusa. cxxxv.](04-commune-sanctorum.md#festa-bmv-per-annum-ad-nonam)
+℟. [br.]{.responsory-ref} [Elegit. ℣. Diffusa. cxxxv.](04-commune-sanctorum.md#festa-bmv-per-annum-ad-nonam)
 
-[]{#purificatio-bmv-ii-vesperae}[Ad Vesperas, Antiph. et Capitulum]{.rubric} [[de Laudibus.]{.rubric}](#purificatio-bmv-laudes) [Psalmi]{.rubric} [[ut in Festis B. M. V.]{.rubric} cxxiv.](04-commune-sanctorum.md#festa-bmv-per-annum)
+[]{#purificatio-bmv-ii-vesperae}[Ad Vesperas, Antiph. et Capitulum]{.rubric} [[de Laudibus.]{.rubric}](#purificatio-bmv-laudes) [Psalmi]{.psalm-ref} [[ut in Festis B. M. V.]{.rubric} cxxiv.](04-commune-sanctorum.md#festa-bmv-per-annum)
 
-[Hymnus.]{.rubric} [Ave maris. cxxv.](04-commune-sanctorum.md#hymnus-ave-maris-stella)
+[Hymnus.]{.hymn-ref} [Ave maris. cxxv.](04-commune-sanctorum.md#hymnus-ave-maris-stella)
 
 ℣. Responsum accepit Simeon a Spiritu sancto. \
 ℟. Non visurum se mortem, nisi videret Christum Domini.
@@ -5296,7 +5296,7 @@ Obtulerunt.
 
 Hodie beata Virgo Maria puerum Jesum præsentavit in templo, <!-- pdf 1055 = p. 950 -->[]{#pg-950} et Simeon repletus Spiritu sancto accepit eum in ulnas suas, et benedixit Deum in æternum.
 
-[Oratio.]{.rubric} [Omnipotens, [ut supra.]{.rubric}](#purificatio-bmv-oratio)
+[Oratio.]{.oration-ref} [Omnipotens, [ut supra.]{.rubric}](#purificatio-bmv-oratio)
 
 [Deinde fit com.]{.rubric} [[sequentis.]{.rubric}](#p950-b-odorici)
 
@@ -5310,7 +5310,7 @@ Hodie beata Virgo Maria puerum Jesum præsentavit in templo, <!-- pdf 1055 = p. 
 
 [Omnia]{.rubric} [[de Communi. Conf. non Pont.]{.rubric} lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Amavit.
+[Antiph.]{.antiphon-ref} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Amavit.
 
 ::: heading
 [Oratio.]{.oration}
@@ -5368,7 +5368,7 @@ Hodie beata Virgo Maria puerum Jesum præsentavit in templo, <!-- pdf 1055 = p. 
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-[In Laudibus fit com. S. Blasii, Antiph.]{.rubric} [Qui odit.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Justus. [Oratio]{.rubric} [Deus, qui nos. 950.](#s-blasii-oratio)
+[In Laudibus fit com. S. Blasii, Antiph.]{.rubric} [Qui odit.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Justus. [Oratio]{.oration-ref} [Deus, qui nos. 950.](#s-blasii-oratio)
 
 [Vesperæ de]{.rubric} [[sequenti,]{.rubric}](#p952-s-joseph-a-leonissa) [cum com. præc.]{.rubric}
 
@@ -5390,7 +5390,7 @@ Hodie beata Virgo Maria puerum Jesum præsentavit in templo, <!-- pdf 1055 = p. 
 
 []{#s-joseph-a-leonissa-oratio}[D]{.lettrine}[eus]{.smallcaps} fidelium remunerator servorum, qui beatum Josephum eximium in evangelica prædicatione operarium effecisti: ejus, quæsumus, intercessione concede; ut a grato tibi servitio numquam cessemus in terris, et plenam a te mercedem recipiamus in cœlis. Per Dominum.
 
-[Deinde fit com. B. Odorici, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio.]{.rubric} [Deus, qui ut multos, [ut supra.]{.rubric}](#b-odorici-oratio)
+[Deinde fit com. B. Odorici, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio.]{.oration-ref} [Deus, qui ut multos, [ut supra.]{.rubric}](#b-odorici-oratio)
 
 [In i. Nocturno Lectiones,]{.rubric} [Beatus vir. [de Comm. ii. loco.]{.rubric}](04-commune-sanctorum.md#commune-confessoris-non-pontificis-i-nocturno-ii)
 
@@ -5444,7 +5444,7 @@ Hodie beata Virgo Maria puerum Jesum præsentavit in templo, <!-- pdf 1055 = p. 
 
 [Deinde fit com. S. Josephi a Leonissa. Ant.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum.
 
-[Oratio.]{.rubric} [Deus fidelium, [ut supra.]{.rubric} 952.](#s-joseph-a-leonissa-oratio)
+[Oratio.]{.oration-ref} [Deus fidelium, [ut supra.]{.rubric} 952.](#s-joseph-a-leonissa-oratio)
 
 [In Quadrag. fit com. Feriæ.]{.rubric}
 
@@ -5532,11 +5532,11 @@ Christus passus est pro nobis, <!-- pdf 1061 = p. 956 -->[]{#pg-956} relinquens 
 [Duplex minus.]{.rank}
 :::
 
-[]{#s-agathae-i-vesperae}[¶ Si dici contigerit i. Vesperas integras, <!-- "t" not visible in scan -->unc dicuntur Antiph. de]{.rubric} [[Laud.]{.rubric}](#s-agathae-laudes) [Psalm.]{.rubric} [Dixit Dominus, [cum reliquis ut in i. Vesperis Apost.]{.rubric}](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
+[]{#s-agathae-i-vesperae}[¶ Si dici contigerit i. Vesperas integras, <!-- "t" not visible in scan -->unc dicuntur Antiph. de]{.rubric} [[Laud.]{.rubric}](#s-agathae-laudes) [Psalm.]{.psalm-ref} [Dixit Dominus, [cum reliquis ut in i. Vesperis Apost.]{.rubric}](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
 
 [Capitulum ut ad]{.rubric} [[Laudes.]{.rubric}](#s-agathae-capitulum)
 
-[Hymnus.]{.rubric} [Jesu, corona. xcv.](04-commune-sanctorum.md#hymnus-jesu-corona-virginum)
+[Hymnus.]{.hymn-ref} [Jesu, corona. xcv.](04-commune-sanctorum.md#hymnus-jesu-corona-virginum)
 
 ℣. Specie tua, et pulchritudine tua. \
 ℟. Intende, prospere procede, et regna.
@@ -5565,11 +5565,11 @@ Stans beata Agatha in medio carceris, expansis manibus orabat ad Dominum: Domine
 [In primo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Ingenua sum, et ex spectabili genere, ut omnis parentela mea testatur. [Ps. in i. et ii. Nocturno de]{.rubric} [[Comm. unius Mart.]{.rubric} xxiii.](04-commune-sanctorum.md#commune-unius-martyris-matutinum)
+[Antiph.]{.antiphon} Ingenua sum, et ex spectabili genere, ut omnis parentela mea testatur. [Ps. in i. et ii. Nocturno de]{.rubric} [[Comm. unius Mart.]{.rubric} xxiii.](04-commune-sanctorum.md#commune-unius-martyris-matutinum)
 
 [An<!-- "t" not visible in scan -->iph.]{.rubric} Summa ingenuitas ista est, in qua servitus Christi comprobatur.
 
-[Antiph.]{.rubric} Ancilla Christi sum: ideo me ostendo servilem habere personam.
+[Antiph.]{.antiphon} Ancilla Christi sum: ideo me ostendo servilem habere personam.
 
 ℣. Specie tua, et pulchrtudine<!-- sic: for pulchritudine --> tua. \
 ℟. Intende, prospere procede, et regna.
@@ -5586,14 +5586,14 @@ Stans beata Agatha in medio carceris, expansis manibus orabat ad Dominum: Domine
 [In secundo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Agatha sancta dixit:
+[Antiph.]{.antiphon} Agatha sancta dixit:
 
 <!-- pdf 1062 = p. 957 -->
 []{#pg-957}Si feras mihi promittis, audito Christi nomine, mansuescunt.
 
-[Antiph.]{.rubric} Si ignem adhibeas, rorem mihi salvificum de cœlo Angeli ministrabunt.
+[Antiph.]{.antiphon} Si ignem adhibeas, rorem mihi salvificum de cœlo Angeli ministrabunt.
 
-[Antiph.]{.rubric} Agatha lætissime et glorianter ibat ad carcerem, quasi ad epulas invitata: et agonem suum Domino precibus commendabat.
+[Antiph.]{.antiphon} Agatha lætissime et glorianter ibat ad carcerem, quasi ad epulas invitata: et agonem suum Domino precibus commendabat.
 
 ℣. Adjuvabit eam Deus vultu suo. \
 ℟. Deus in medio ejus, non commovebitur.
@@ -5626,11 +5626,11 @@ Stans beata Agatha in medio carceris, expansis manibus orabat ad Dominum: Domine
 [In tertio Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Nisi diligenter perfeceris corpus meum a carnificibus attrectari, non potest anima mea in paradisum Domini cum palma intrare martyrii. [Ps.]{.rubric} [In Domino confido. xxvii.](04-commune-sanctorum.md#commune-psalmus-10)
+[Antiph.]{.antiphon} Nisi diligenter perfeceris corpus meum a carnificibus attrectari, non potest anima mea in paradisum Domini cum palma intrare martyrii. [Ps.]{.psalm-ref} [In Domino confido. xxvii.](04-commune-sanctorum.md#commune-psalmus-10)
 
-[Antiph.]{.rubric} Vidisti, Domine, agonem meum, quomodo pugnavi in stadio: sed quia nolui obedire mandatis Principum, jussa sum in mamilla torqueri. [Ps.]{.rubric} [Domine, quis habitabit. xxviii.](04-commune-sanctorum.md#commune-psalmus-14)
+[Antiph.]{.antiphon} Vidisti, Domine, agonem meum, quomodo pugnavi in stadio: sed quia nolui obedire mandatis Principum, jussa sum in mamilla torqueri. [Ps.]{.psalm-ref} [Domine, quis habitabit. xxviii.](04-commune-sanctorum.md#commune-psalmus-14)
 
-[Antiph.]{.rubric} Propter fidem castitatis jussa sum suspendi in equuleo: adjuva me, Domine Deus meus, in tortura mamillarum mearum. [Ps.]{.rubric} [Conserva me, Domine. xlv.](04-commune-sanctorum.md#commune-plur-psalmus-15)
+[Antiph.]{.antiphon} Propter fidem castitatis jussa sum suspendi in equuleo: adjuva me, Domine Deus meus, in tortura mamillarum mearum. [Ps.]{.psalm-ref} [Conserva me, Domine. xlv.](04-commune-sanctorum.md#commune-plur-psalmus-15)
 
 ℣. Elegit eam Deus, et præelegit eam. \
 ℟. In tabernaculo suo habitare facit eam.
@@ -5657,7 +5657,7 @@ Stans beata Agatha in medio carceris, expansis manibus orabat ad Dominum: Domine
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Quis es tu, \* qui venisti ad me curare vulnera mea? Ego sum Apostolus Christi: nihil <!-- pdf 1064 = p. 959 -->[]{#pg-959} in me dubites, filia. [Ps.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Quis es tu, \* qui venisti ad me curare vulnera mea? Ego sum Apostolus Christi: nihil <!-- pdf 1064 = p. 959 -->[]{#pg-959} in me dubites, filia. [Ps.]{.psalm-ref} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 2. Medicinam carnalem \* corpori meo numquam exhibui, sed habeo Dominum Jesum Christum, qui solo sermone restaurat universa.
 3. Gratias tibi ago, \* Domine Jesu Christe, quia memor es mei, et misisti ad me Apostolum tuum curare vulnera mea.
 4. Benedico te, Pater Domini mei Jesu Christi, quia per Apostolum tuum mamillam meam meo pectori restituisti.<!-- sic: asterisk omitted -->
@@ -5669,7 +5669,7 @@ Stans beata Agatha in medio carceris, expansis manibus orabat ad Dominum: Domine
 
 [C]{.lettrine}[onfitebor]{.smallcaps} tibi, Domine Rex, et collaudabo te Deum salvatorem meum. Confitebor nomini tuo: quoniam adjutor et protector factus es mihi, et liberasti corpus meum a perditione.
 
-[Hymnus.]{.rubric} [Jesu, corona. xcv.](04-commune-sanctorum.md#hymnus-jesu-corona-virginum)
+[Hymnus.]{.hymn-ref} [Jesu, corona. xcv.](04-commune-sanctorum.md#hymnus-jesu-corona-virginum)
 
 ℣. Diffusa est gratia in labiis tuis. \
 ℟. Propterea benedixit te Deus in æternum.
@@ -5686,7 +5686,7 @@ Paganorum multitudo fugiens ad sepulchrum Virginis, tulerunt velum ejus contra i
 
 []{#s-agathae-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui inter cetera potentiæ tuæ miracula etiam in sexu fragili victoriam martyrii contulisti: concede propitius; ut qui beatæ Agathæ, Virginis et Martyris tuæ, natalitia colimus, per ejus ad te exempla gradiamur. Per Dominum.
 
-[Deinde fit com. S. Dorotheæ, Virg. et Mart. Antiph.]{.rubric} [Simile](04-commune-sanctorum.md#commune-virginum)<!-- sic: stop omitted --> ℣. Specie [Oratio.]{.rubric} [Indulgentiam.](#s-dorotheae-oratio)
+[Deinde fit com. S. Dorotheæ, Virg. et Mart. Antiph.]{.rubric} [Simile](04-commune-sanctorum.md#commune-virginum)<!-- sic: stop omitted --> ℣. Specie [Oratio.]{.oration-ref} [Indulgentiam.](#s-dorotheae-oratio)
 
 [Ad Horas, Ant. de Laud. Cap. et ℟℟. br.]{.rubric} [[de Comm. non Virg. pro Martyre tantum.]{.rubric} cii.](04-commune-sanctorum.md#commune-nec-virginum-nec-martyrum-horae)
 
@@ -5694,9 +5694,9 @@ Paganorum multitudo fugiens ad sepulchrum Virginis, tulerunt velum ejus contra i
 
 []{#s-agathae-ii-vesperae}[Si vero contigerit dici ii. Vesperas de hoc Festo, tunc Antiphonæ de]{.rubric} [[Laudibus,]{.rubric}](#s-agathae-laudes) [Psalmi de]{.rubric} [Dominica. 105.](01-psalterium.md#psalterium-vesperae) [et loco ultimi, Ps.]{.rubric} [Lauda, Jerusalem. 121.](01-psalterium.md#psalmus-147)
 
-[Capit.]{.rubric} [Confitebor, [ut supra.]{.rubric}](#s-agathae-capitulum)
+[Capit.]{.capitulum-ref} [Confitebor, [ut supra.]{.rubric}](#s-agathae-capitulum)
 
-[Hymnus.]{.rubric} [Jesu corona. xxliii.<!-- sic: for xcv. -->](04-commune-sanctorum.md#hymnus-jesu-corona-virginum)
+[Hymnus.]{.hymn-ref} [Jesu corona. xxliii.<!-- sic: for xcv. -->](04-commune-sanctorum.md#hymnus-jesu-corona-virginum)
 
 ℣. Diffusa est gratia in labiis tuis. \
 ℟. Propterea benedixit te Deus in æternum.
@@ -5707,7 +5707,7 @@ Paganorum multitudo fugiens ad sepulchrum Virginis, tulerunt velum ejus contra i
 
 Stans beata Agatha in medio carceris, expansis manibus, orabat ad Dominum: Domine Jesu Christe, Magister bone, gratias tibi ago, qui me fecisti vincere tormenta carnificum: jube me, Domine, ad tuam immarcescibilem gloriam feliciter pervenire.
 
-[Oratio]{.rubric} [Deus qui inter cetera, [ut supra.]{.rubric}](#s-agathae-oratio)
+[Oratio]{.oration-ref} [Deus qui inter cetera, [ut supra.]{.rubric}](#s-agathae-oratio)
 
 ::: heading
 [DIE VII. FEBRUARII.]{#p959-b-antonii-de-stronconio .date}
@@ -5726,7 +5726,7 @@ Stans beata Agatha in medio carceris, expansis manibus, orabat ad Dominum: Domin
 []{#b-antonii-de-stronconio-oratio}[F]{.lettrine}[amiliam]{.smallcaps} tuam, quæsumus Domine, beati Antonii Confessoris tui intercessione custodi: ut a cunctis adversitatibus, ipso intercedente, sit libera, et in bonis actibus tuo nomini sit devota. Per Dominum nostrum.
 
 <!-- pdf 1065 = p. 960 -->
-[]{#pg-960}[Deinde fit com. S. Agathæ. Antiph.]{.rubric} [Stans beata Agatha, [ut in i. Vesperis.]{.rubric}](#s-agathae-i-vesperae) ℣. Diffusa. [Oratio.]{.rubric} [Deus, qui inter cetera, [ut supra.]{.rubric}](#s-agathae-oratio)
+[]{#pg-960}[Deinde fit com. S. Agathæ. Antiph.]{.rubric} [Stans beata Agatha, [ut in i. Vesperis.]{.rubric}](#s-agathae-i-vesperae) ℣. Diffusa. [Oratio.]{.oration-ref} [Deus, qui inter cetera, [ut supra.]{.rubric}](#s-agathae-oratio)
 
 [In Quadrag. fit com. Feriæ:]{.rubric}<!-- sic: colon for stop -->
 
@@ -5772,7 +5772,7 @@ Stans beata Agatha in medio carceris, expansis manibus, orabat ad Dominum: Domin
 [Duplex minus.]{.rank}
 :::
 
-[Omnia]{.rubric} [[de Communi Conf. non Pont.]{.rubric} lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [præter sequentia.]{.rubric} [Antiph.]{.rubric} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Amavit.
+[Omnia]{.rubric} [[de Communi Conf. non Pont.]{.rubric} lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [præter sequentia.]{.rubric} [Antiph.]{.antiphon-ref} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Amavit.
 
 ::: heading
 [Oratio.]{.oration}
@@ -5824,7 +5824,7 @@ Stans beata Agatha in medio carceris, expansis manibus, orabat ad Dominum: Domin
 [Duplex minus.]{.rank}
 :::
 
-[Omnia]{.rubric} [[de Comm. Virg. et Mart.]{.rubric} lxxxvi.](04-commune-sanctorum.md#commune-virginum) [præter sequentia.]{.rubric} [Ant.]{.rubric} [Veni, sponsa.](04-commune-sanctorum.md#commune-virginum) ℣. Specie.
+[Omnia]{.rubric} [[de Comm. Virg. et Mart.]{.rubric} lxxxvi.](04-commune-sanctorum.md#commune-virginum) [præter sequentia.]{.rubric} [Ant.]{.antiphon-ref} [Veni, sponsa.](04-commune-sanctorum.md#commune-virginum) ℣. Specie.
 
 ::: heading
 [Oratio.]{.oration}
@@ -5834,7 +5834,7 @@ Stans beata Agatha in medio carceris, expansis manibus, orabat ad Dominum: Domin
 
 [Pro com. S. Joannis de Matha.]{.rubric}
 
-[Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio]{.rubric} [Deus, qui per sanctum [ut supra.]{.rubric} 961.](#s-joannis-de-matha-oratio)
+[Antiph.]{.antiphon-ref} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio]{.oration-ref} [Deus, qui per sanctum [ut supra.]{.rubric} 961.](#s-joannis-de-matha-oratio)
 
 [In Quadrag. fit com. Feriæ.]{.rubric}
 
@@ -5892,7 +5892,7 @@ Stans beata Agatha in medio carceris, expansis manibus, orabat ad Dominum: Domin
 
 []{#s-scholasticae-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui animam beatæ Virginis tuæ Scholasticæ, ad ostendendam innocentiæ viam, in columbæ specie cœlum penetrare fecisti: da nobis ejus meritis et precibus, ita innocenter vivere, ut ad æterna mereamur gaudia pervenire. Per Dominum.
 
-[Pro com. S. Apolloniæ, Ant.]{.rubric} [Simile.](04-commune-sanctorum.md#commune-virginum) ℣. Diffusa. [Oratio.]{.rubric} [Deus, qui inter cætera, [ut sup.]{.rubric} 962.](#s-apolloniae-oratio)
+[Pro com. S. Apolloniæ, Ant.]{.rubric} [Simile.](04-commune-sanctorum.md#commune-virginum) ℣. Diffusa. [Oratio.]{.oration-ref} [Deus, qui inter cætera, [ut sup.]{.rubric} 962.](#s-apolloniae-oratio)
 
 [In Quadrag. fit com. Feriæ.]{.rubric}
 
@@ -5950,7 +5950,7 @@ Stans beata Agatha in medio carceris, expansis manibus, orabat ad Dominum: Domin
 
 []{#b-joannae-valesiae-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui ad imitandum beatæ Virginis Filii tui Genitricis virtutes, novum per beatam Joannam sacrarum Virginum Cœtum institui voluisti: ejus meritis precibusque concede; ut per eadem gradiamur virtutum exempla. Per eumdem Dominum.
 
-[Et fit com. S. Scholasticæ, Antiph.]{.rubric} [Veni, sponsa Christi.](04-commune-sanctorum.md#commune-virginum) ℣. Diffusa. [Oratio.]{.rubric} [Deus qui animam, [ut supra.]{.rubric} 963.](#s-scholasticae-oratio)
+[Et fit com. S. Scholasticæ, Antiph.]{.rubric} [Veni, sponsa Christi.](04-commune-sanctorum.md#commune-virginum) ℣. Diffusa. [Oratio.]{.oration-ref} [Deus qui animam, [ut supra.]{.rubric} 963.](#s-scholasticae-oratio)
 
 [In Quadrag. fit com. Feriæ.]{.rubric}
 
@@ -5998,7 +5998,7 @@ Stans beata Agatha in medio carceris, expansis manibus, orabat ad Dominum: Domin
 
 [Omnia]{.rubric} [[de Communi Confessoris non Pont.]{.rubric} lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Amavit.
+[Antiph.]{.antiphon-ref} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Amavit.
 
 ::: heading
 [Oratio.]{.oration}
@@ -6060,7 +6060,7 @@ Stans beata Agatha in medio carceris, expansis manibus, orabat ad Dominum: Domin
 
 []{#b-viridianae-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui in famula tua Viridiana cum virginitatis flore mirabiles pœnitentiæ fructus conjunxisti: tribue nobis, quæsumus; ut ejus meritis et precibus, pœnitentiæ lacrymis abluti, mundi in conspectu tuo præsentari mereamur. Per Dominum<!-- sic: stop omitted -->
 
-[Pro com. S. Petri Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio.]{.rubric} [Deus, qui in tuæ, [ut supra.]{.rubric} 966.](#s-petri-nolasci-oratio)
+[Pro com. S. Petri Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio.]{.oration-ref} [Deus, qui in tuæ, [ut supra.]{.rubric} 966.](#s-petri-nolasci-oratio)
 
 [Postea in Quadrag. fit com. Feriæ.]{.rubric}
 
@@ -6118,7 +6118,7 @@ Stans beata Agatha in medio carceris, expansis manibus, orabat ad Dominum: Domin
 
 []{#s-andreae-corsini-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui in Ecclesia tua nova semper instauras exempla virtutum: da populo tuo beati Andreæ, Confessoris tui atque Pontificis, ita sequi vestigia, ut assequatur et præmia. Per Dominum.
 
-[Pro com. B. Viridianæ, Antiph.]{.rubric} [Veni sponsa.](04-commune-sanctorum.md#commune-virginum) ℣. Diffusa<!-- sic: stop omitted --> [Oratio.]{.rubric} [Deus qui in famula, [ut supra.]{.rubric} 967.](#b-viridianae-oratio)
+[Pro com. B. Viridianæ, Antiph.]{.rubric} [Veni sponsa.](04-commune-sanctorum.md#commune-virginum) ℣. Diffusa<!-- sic: stop omitted --> [Oratio.]{.oration-ref} [Deus qui in famula, [ut supra.]{.rubric} 967.](#b-viridianae-oratio)
 
 [In Quadrag. fit. com. Feriæ.]{.rubric}
 
@@ -6160,7 +6160,7 @@ Stans beata Agatha in medio carceris, expansis manibus, orabat ad Dominum: Domin
 
 [In iii. Nocturno Homilia in Evang.]{.rubric} [Homo peregre. lxi.](04-commune-sanctorum.md#commune-confessoris-pontificis-iii-nocturno)
 
-[In Quadrag. ix. Lectio de Homilia Feriæ, de qua etiam in Laudibus fit. com. et postea S. Valentini Presb. et Mart. Antiph.]{.rubric} [Qui odit.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Justus. [Oratio.]{.rubric} [Præsta. 969.](#s-valentini-oratio)
+[In Quadrag. ix. Lectio de Homilia Feriæ, de qua etiam in Laudibus fit. com. et postea S. Valentini Presb. et Mart. Antiph.]{.rubric} [Qui odit.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Justus. [Oratio.]{.oration-ref} [Præsta. 969.](#s-valentini-oratio)
 
 [Vesperæ a Capitulo de]{.rubric} [[sequenti,]{.rubric}](#p970-s-romualdi) [cum com. præc. etc.]{.rubric}
 
@@ -6182,7 +6182,7 @@ Stans beata Agatha in medio carceris, expansis manibus, orabat ad Dominum: Domin
 
 []{#s-romualdi-oratio}[I]{.lettrine}[ntercessio]{.smallcaps} nos, quæsumus Domine, beati Romualdi Abbatis commendet: ut quod nostris meritis non valemus, ejus patrocinio assequamur. Per Dominum nostrum.
 
-[Pro com. S. Andreæ, Antiph.]{.rubric} [Amavit<!-- sic: stop omitted -->](04-commune-sanctorum.md#commune-confessoris-pontificis) ℣. Justum. [Oratio]{.rubric}<!-- sic: stop omitted --> [Deus, qui, [ut supra.]{.rubric} 969.](#s-andreae-corsini-oratio)
+[Pro com. S. Andreæ, Antiph.]{.rubric} [Amavit<!-- sic: stop omitted -->](04-commune-sanctorum.md#commune-confessoris-pontificis) ℣. Justum. [Oratio]{.oration}<!-- sic: stop omitted --> [Deus, qui, [ut supra.]{.rubric} 969.](#s-andreae-corsini-oratio)
 
 [Deinde in Quadrag. fit com. Feriæ.]{.rubric}
 
@@ -6250,7 +6250,7 @@ Stans beata Agatha in medio carceris, expansis manibus, orabat ad Dominum: Domin
 
 [Deinde Translat. S. Antonii Patavini. Antiph.]{.rubric} []{#translatio-s-antonii-ad-benedictus}Gaude, felix Padua, quæ thesaurum possides: cujus clara visio dignum fore loculum in ara monstravit: tu signis irrigua, tot in tuo provides miseris Antonio, serva rei titulum, quæ sic te ditavit: sed tu nos ad ardua, Pater, his qui præsides, quorum es possessio, <!-- pdf 1077 = p. 972 -->[]{#pg-972} transfer quos hic vinculum mortis inclinavit. [℣. et Oratio]{.rubric} [[ut supra in Vesperis.]{.rubric}](#translatio-s-antonii-oratio)
 
-[Postremo SS. Faustini, et Jovitæ Mart. Antiph.]{.rubric} [Vestri capilli capitis.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. Exultabunt. [Oratio.]{.rubric} [Deus, qui nos annua. 970.](#ss-faustini-et-jovitae-oratio)
+[Postremo SS. Faustini, et Jovitæ Mart. Antiph.]{.rubric} [Vestri capilli capitis.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. Exultabunt. [Oratio.]{.oration-ref} [Deus, qui nos annua. 970.](#ss-faustini-et-jovitae-oratio)
 
 [Vesperæ a Capitulo de]{.rubric} [[sequenti,]{.rubric}](#p972-b-philippae-mareriae) [cum commemoratione præc. et Feriæ.]{.rubric}
 
@@ -6270,7 +6270,7 @@ Stans beata Agatha in medio carceris, expansis manibus, orabat ad Dominum: Domin
 
 []{#b-philippae-mareriae-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui beatam Philippam, Virginem tuam, miris coruscare facis miraculis: concede propitius: ut omnes, qui ejus devote implorant auxilium, petitionis suæ salutarem consequantur effectum. Per Dominum.
 
-[Deinde fit. com. S. Romualdi, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio]{.rubric} [Intercessio, [ut supra]{.rubric} 970.](#s-romualdi-oratio)
+[Deinde fit. com. S. Romualdi, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio]{.oration-ref} [Intercessio, [ut supra]{.rubric} 970.](#s-romualdi-oratio)
 
 [Et fit com. Feriæ in Quadrag]{.rubric}<!-- sic: stop omitted -->
 
@@ -6318,7 +6318,7 @@ Stans beata Agatha in medio carceris, expansis manibus, orabat ad Dominum: Domin
 
 [Omnia]{.rubric} [[de Communi Conf. Pont.]{.rubric} liv.](04-commune-sanctorum.md#commune-confessoris-pontificis) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} [O Doctor.](04-commune-sanctorum.md#commune-doctorum-ad-magnificat) ℣. Amavit.
+[Antiph.]{.antiphon-ref} [O Doctor.](04-commune-sanctorum.md#commune-doctorum-ad-magnificat) ℣. Amavit.
 
 ::: heading
 [Oratio.]{.oration}
@@ -6408,7 +6408,7 @@ Stans beata Agatha in medio carceris, expansis manibus, orabat ad Dominum: Domin
 
 [Omnia]{.rubric} [[de Communi unius Mart.]{.rubric} xxii.](04-commune-sanctorum.md#commune-unius-martyris) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} [Iste Sanctus.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Gloria et.
+[Antiph.]{.antiphon-ref} [Iste Sanctus.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Gloria et.
 
 ::: heading
 [Oratio.]{.oration}
@@ -6469,7 +6469,7 @@ Stans beata Agatha in medio carceris, expansis manibus, orabat ad Dominum: Domin
 
 [Te Deum laudamus: 15.](01-psalterium.md#te-deum)
 
-[In Quadrag. ix. Lectio Hom. Feriæ, de qua etiam in Laudibus fit com. ac S. Simeonis, Ant.]{.rubric} [Iste sanctus.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Gloria et. [Oratio.]{.rubric} [Infirmitatem. 975.](#s-simeonis-oratio)
+[In Quadrag. ix. Lectio Hom. Feriæ, de qua etiam in Laudibus fit com. ac S. Simeonis, Ant.]{.rubric} [Iste sanctus.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Gloria et. [Oratio.]{.oration-ref} [Infirmitatem. 975.](#s-simeonis-oratio)
 
 [Vesperæ de]{.rubric} [[sequenti]{.rubric}](#p976-s-conradi) [com. præc. et Feriæ in Quadrag.]{.rubric}
 
@@ -6489,7 +6489,7 @@ Stans beata Agatha in medio carceris, expansis manibus, orabat ad Dominum: Domin
 
 []{#s-conradi-oratio}[B]{.lettrine}[eati]{.smallcaps} Conradi pœnitentia placatus, da nobis, Domine; ut ejus imitatione carnem jugiter crucifigentes, nostrorum peccatorum maculas diluamus. Per Dominum.
 
-[Pro com. S. Marcelli, Papæ et Mart. Ant.]{.rubric} [Qui vult.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Justus. <!-- pdf 1082 = p. 977 -->[]{#pg-977} [Oratio.]{.rubric} [Preces populi tui, [ut supra.]{.rubric} 975.](#s-marcelli-oratio)
+[Pro com. S. Marcelli, Papæ et Mart. Ant.]{.rubric} [Qui vult.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Justus. <!-- pdf 1082 = p. 977 -->[]{#pg-977} [Oratio.]{.oration-ref} [Preces populi tui, [ut supra.]{.rubric} 975.](#s-marcelli-oratio)
 
 [In Quadragesima fit com. Feriæ.]{.rubric}
 
@@ -6567,7 +6567,7 @@ Stans beata Agatha in medio carceris, expansis manibus, orabat ad Dominum: Domin
 
 [Omnia]{.rubric} [[de Comm. Conf. non Pont.]{.rubric} lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [præter sequentia.]{.rubric}
 
-[Ant.]{.rubric} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Amavit.
+[Ant.]{.antiphon-ref} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Amavit.
 
 <!-- pdf 1084 = p. 979 -->
 
@@ -6631,7 +6631,7 @@ Stans beata Agatha in medio carceris, expansis manibus, orabat ad Dominum: Domin
 
 []{#s-angelae-mericiae-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui novum per beatam Angelam sacrarum Virginum Collegium in Ecclesia tua florescere voluisti: da nobis ejus intercessione angelicis moribus vivere; ut terrenis omnibus abdicatis, gaudiis perfrui mereamur æternis. Per Dominum.
 
-[Et fit com. S. Raymundi, Ant.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio.]{.rubric} [Deus, qui beatum, [ut supra.]{.rubric} 979.](#s-raymundi-de-pennafort-oratio)
+[Et fit com. S. Raymundi, Ant.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio.]{.oration-ref} [Deus, qui beatum, [ut supra.]{.rubric} 979.](#s-raymundi-de-pennafort-oratio)
 
 [Deinde in Quadrag. fit com. Feriæ.]{.rubric}
 
@@ -6679,7 +6679,7 @@ Stans beata Agatha in medio carceris, expansis manibus, orabat ad Dominum: Domin
 
 [Omnia]{.rubric} [[de Comm. nec Virg.]{.rubric}](04-commune-sanctorum.md#commune-nec-virginum-nec-martyrum) <!-- pdf 1087 = p. 982 -->[]{#pg-982} [[nec Mart.]{.rubric} xcviii.](04-commune-sanctorum.md#commune-nec-virginum-nec-martyrum) [præter sequentia.]{.rubric}
 
-[]{#s-margaritae-de-cortona-i-vesperae}[In i. Vesperis, Capitulum]{.rubric} [[ut ad Laudes.]{.rubric}](#s-margaritae-de-cortona-capitulum)
+[]{#s-margaritae-de-cortona-i-vesperae}[In i. Vesperis]{.hour}, [Capitulum]{.capitulum-ref} [[ut ad Laudes.]{.rubric}](#s-margaritae-de-cortona-capitulum)
 
 ::: heading
 []{#hymnus-jam-satis-culpis}[Hymnus.]{.hymn}
@@ -6724,11 +6724,11 @@ Parcite lapsis. Amen.
 
 []{#s-margaritae-de-cortona-ad-magnificat-i}De excelso misit ignem in ossibus meis, et erudivit me; expandit rete pedibus meis, convertit me retrorsum.
 
-[Deinde fit com. S. Angelæ, Antiph.]{.rubric} [Veni sponsa.](04-commune-sanctorum.md#commune-virginum) ℣. Diffusa. [Oratio]{.rubric}<!-- sic: stop omitted --> [Deus, qui novum [ut supra.]{.rubric} 980.](#s-angelae-mericiae-oratio)
+[Deinde fit com. S. Angelæ, Antiph.]{.rubric} [Veni sponsa.](04-commune-sanctorum.md#commune-virginum) ℣. Diffusa. [Oratio]{.oration}<!-- sic: stop omitted --> [Deus, qui novum [ut supra.]{.rubric} 980.](#s-angelae-mericiae-oratio)
 
 [In Quadrag. fit com. Feriæ.]{.rubric}
 
-[]{#s-margaritae-de-cortona-matutinum}[Ad Matutinum, Invitat.]{.rubric} Laudemus Deum nostrum, \* In Conversione beatæ Margaritæ.
+[]{#s-margaritae-de-cortona-matutinum}[Ad Matutinum]{.hour}, [Invitat.]{.invitatory} Laudemus Deum nostrum, \* In Conversione beatæ Margaritæ.
 
 ::: heading
 []{#hymnus-pater-superni-luminis}[Hymnus.]{.hymn}
@@ -6913,7 +6913,7 @@ Ut cognovit, resipuit seraphici Ordinis Magdalena; dimissa sunt ei peccata multa
 
 [In odorem.](04-commune-sanctorum.md#commune-nec-virginum-nec-martyrum-laudes)
 
-[Capitulum.]{.rubric} [In lectulo, [ut supra.]{.rubric}](#s-margaritae-de-cortona-capitulum) ℟. [br.]{.rubric} [Specie tua. ℣. Adjuvabit eam. xcv.](04-commune-sanctorum.md#commune-virginum-ad-tertiam)
+[Capitulum.]{.capitulum-ref} [In lectulo, [ut supra.]{.rubric}](#s-margaritae-de-cortona-capitulum) ℟. [br.]{.responsory-ref} [Specie tua. ℣. Adjuvabit eam. xcv.](04-commune-sanctorum.md#commune-virginum-ad-tertiam)
 
 ::: heading
 [Ad Sextam]{.hour}, [Antiph.]{.antiphon}
@@ -6927,7 +6927,7 @@ Ut cognovit, resipuit seraphici Ordinis Magdalena; dimissa sunt ei peccata multa
 
 [P]{.lettrine}[one]{.smallcaps} me ut signaculum super cor tuum, ut signaculum super brachium tuum: quia fortis est ut mors dilectio: dura sicut infernus æmulatio, lampades ejus, lampades ignis, atque flammarum.
 
-℟. [br.]{.rubric} [Adjuvabit eam. ℣. Elegit eam. xcv.](04-commune-sanctorum.md#commune-virginum-ad-sextam)
+℟. [br.]{.responsory-ref} [Adjuvabit eam. ℣. Elegit eam. xcv.](04-commune-sanctorum.md#commune-virginum-ad-sextam)
 
 ::: heading
 [Ad Nonam]{.hour}, [Antiph.]{.antiphon}
@@ -6941,7 +6941,7 @@ Ut cognovit, resipuit seraphici Ordinis Magdalena; dimissa sunt ei peccata multa
 
 [A]{.lettrine}[quæ]{.smallcaps} multæ non potuerunt extinguere charitatem nec flumina obruent illam: si dederit homo omnem substantiam domus suæ pro dilectione quasi nihil despiciet eam.
 
-℟. [br.]{.rubric} [Elegit eam Deus. ℣. Diffusa est. xcvi.](04-commune-sanctorum.md#commune-virginum-ad-nonam)
+℟. [br.]{.responsory-ref} [Elegit eam Deus. ℣. Diffusa est. xcvi.](04-commune-sanctorum.md#commune-virginum-ad-nonam)
 
 []{#s-margaritae-de-cortona-ii-vesperae}[In ii. Vesperis omnia]{.rubric} [[ut in primis.]{.rubric}](#s-margaritae-de-cortona-i-vesperae)
 
@@ -6951,7 +6951,7 @@ Ut cognovit, resipuit seraphici Ordinis Magdalena; dimissa sunt ei peccata multa
 
 Ego dilecto meo, et ad me conversio ejus: inveni quem diligit anima mea, tenui eum, nec dimittam.
 
-[Oratio.]{.rubric} [Deus, qui famulam tuam, [ut supra.]{.rubric}](#s-margaritae-de-cortona-oratio)
+[Oratio.]{.oration-ref} [Deus, qui famulam tuam, [ut supra.]{.rubric}](#s-margaritae-de-cortona-oratio)
 
 [Deinde fit com.]{.rubric} [[Cathedræ S. Petri,]{.rubric}](#p986-cathedra-s-petri-antiochiae) [postea]{.rubric} [[S. Pauli]{.rubric}](#commemoratio-s-pauli) [[ut infra,]{.rubric}](#p986-cathedra-s-petri-antiochiae) [ac tandem Feriæ in Quadrag.]{.rubric}
 
@@ -7150,7 +7150,7 @@ Ego dilecto meo, et ad me conversio ejus: inveni quem diligit anima mea, tenui e
 
 [Omnia]{.rubric} [[de Comm. Conf. non Pont.]{.rubric} lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Amavit.
+[Antiph.]{.antiphon-ref} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Amavit.
 
 ::: heading
 [Oratio.]{.oration}
@@ -7208,7 +7208,7 @@ Ego dilecto meo, et ad me conversio ejus: inveni quem diligit anima mea, tenui e
 
 [Omnia]{.rubric} [[de Communi unius Mart.]{.rubric} xxii.](04-commune-sanctorum.md#commune-unius-martyris) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} [Iste sanctus.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Gloria et.
+[Antiph.]{.antiphon-ref} [Iste sanctus.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Gloria et.
 
 ::: heading
 [Oratio.]{.oration}
@@ -7216,7 +7216,7 @@ Ego dilecto meo, et ad me conversio ejus: inveni quem diligit anima mea, tenui e
 
 []{#s-ignatii-oratio}[I]{.lettrine}[nfirmitatem]{.smallcaps} nostram respice, omnipotens Deus; et quia pondus propriæ actionis gravat, beati Ignatii, Martyris tui atque Pontificis, intercessio gloriosa nos protegat. Per Dominum.
 
-[Pro com. B. Sebastiani, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio.]{.rubric} [Deus, qui beatum, [ut sup.]{.rubric} 990.](#b-sebastiani-ab-apparitio-oratio)
+[Pro com. B. Sebastiani, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio.]{.oration-ref} [Deus, qui beatum, [ut sup.]{.rubric} 990.](#b-sebastiani-ab-apparitio-oratio)
 
 [In Quadrag. fit com Feriæ.]{.rubric}<!-- sic: stop omitted after com -->
 
@@ -7302,7 +7302,7 @@ Ego dilecto meo, et ad me conversio ejus: inveni quem diligit anima mea, tenui e
 
 [Omnia]{.rubric} [[de Communi Virginum.]{.rubric} lxxxvi.](04-commune-sanctorum.md#commune-virginum) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} [Veni.](04-commune-sanctorum.md#commune-virginum) ℣. Specie.
+[Antiph.]{.antiphon-ref} [Veni.](04-commune-sanctorum.md#commune-virginum) ℣. Specie.
 
 ::: heading
 [Oratio.]{.oration}
@@ -7364,7 +7364,7 @@ Ego dilecto meo, et ad me conversio ejus: inveni quem diligit anima mea, tenui e
 
 []{#b-thomae-a-cora-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui beatum Thomam tuo amore succensum interiori mortificatione et eximia in proximum dilectione decorasti: ejus meritis precibusque concede; ut nosmetipsos pro te abnegantes, et charitatis opera jugiter exequentes æterna præmia consequi mereamur. Per Dominum.
 
-[Pro com. B. Eustochii, Antiph.]{.rubric} [Veni sponsa Christi.](04-commune-sanctorum.md#commune-virginum) ℣. Diffusa est. [Oratio.]{.rubric} [Omnipotens, [ut supra.]{.rubric} 993.](#b-eustochii-oratio)
+[Pro com. B. Eustochii, Antiph.]{.rubric} [Veni sponsa Christi.](04-commune-sanctorum.md#commune-virginum) ℣. Diffusa est. [Oratio.]{.oration-ref} [Omnipotens, [ut supra.]{.rubric} 993.](#b-eustochii-oratio)
 
 [In i. Nocturno Lectiones de Scriptura occurrente. In Quadr.]{.rubric} [Beatus vir. [de comm. ii. loco.]{.rubric}](04-commune-sanctorum.md#commune-confessoris-non-pontificis-i-nocturno-ii)
 
@@ -7421,7 +7421,7 @@ Ego dilecto meo, et ad me conversio ejus: inveni quem diligit anima mea, tenui e
 
 []{#b-mathiae-de-nazaraeis-oratio}[D]{.lettrine}[omine]{.smallcaps} Jesu Christe, qui beatam Mathiam Virginem tuam ad tibi caste et pie serviendum uberibus donis attraxisti: ejus, quæsumus, intercessione concede: ut casto corde tibi adhærentes, æternam gloriæ coronam consequamur. Qui vivis et regnas.
 
-[Deinde fit com. B. Thomæ, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio]{.rubric}<!-- sic: stop omitted --> [Deus, qui beatum. [ut supra.]{.rubric} 995.](#b-thomae-a-cora-oratio)
+[Deinde fit com. B. Thomæ, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio]{.oration}<!-- sic: stop omitted --> [Deus, qui beatum. [ut supra.]{.rubric} 995.](#b-thomae-a-cora-oratio)
 
 [Postea fit com. Feriæ.]{.rubric}
 
@@ -7469,7 +7469,7 @@ Ego dilecto meo, et ad me conversio ejus: inveni quem diligit anima mea, tenui e
 
 [Omnia]{.rubric} [[de Communi Virginum.]{.rubric} lxxxvi.](04-commune-sanctorum.md#commune-virginum) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} [Veni sponsa.](04-commune-sanctorum.md#commune-virginum) ℣. Specie.
+[Antiph.]{.antiphon-ref} [Veni sponsa.](04-commune-sanctorum.md#commune-virginum) ℣. Specie.
 
 ::: heading
 [Oratio.]{.oration}
@@ -7477,7 +7477,7 @@ Ego dilecto meo, et ad me conversio ejus: inveni quem diligit anima mea, tenui e
 
 []{#b-agnetis-pragensis-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui beatam Agnetem Virginem per regalium deliciarum contemptum, et humilem tuæ crucis sequelam ad cœlum sublimasti; tribue nobis, quæsumus, ut ejus precibus et imitatione, æternæ gloriæ mereamur esse participes. Qui vivis.
 
-[Et fit com. B. Mathiæ, Antiph.]{.rubric} [Simile est.](04-commune-sanctorum.md#commune-virginum) ℣. Diffusa. [Oratio.]{.rubric} [Domine Jesu Christe, [ut supra]{.rubric}](#b-mathiae-de-nazaraeis-oratio) [et Feriæ in Quadragesima.]{.rubric}
+[Et fit com. B. Mathiæ, Antiph.]{.rubric} [Simile est.](04-commune-sanctorum.md#commune-virginum) ℣. Diffusa. [Oratio.]{.oration-ref} [Domine Jesu Christe, [ut supra]{.rubric}](#b-mathiae-de-nazaraeis-oratio) [et Feriæ in Quadragesima.]{.rubric}
 
 [In i. Nocturno Lectiones de Scriptura occurrente. In Quadrag.]{.rubric} [De virginibus, [ut in Comm.]{.rubric} lxxxviii.](04-commune-sanctorum.md#commune-virginum-i-nocturno)
 
@@ -7531,7 +7531,7 @@ Ego dilecto meo, et ad me conversio ejus: inveni quem diligit anima mea, tenui e
 
 []{#s-titi-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui beatum Titum, Confessorem tuum atque <!-- pdf 1105 = p. 1000 -->[]{#pg-1000} Pontificem, apostolicis virtutibus decorasti: ejus meritis et intercessione concede; ut juste et pie viventes in hoc sæculo, ad cœlestem patriam pervenire mereamur. Per Dominum.
 
-[Et fit com. B. Agnetis, Antiph.]{.rubric} [Veni sponsa.](04-commune-sanctorum.md#commune-virginum) ℣. Diffusa. [Oratio.]{.rubric} [Deus, qui beatam Agnetem, [ut supra.]{.rubric} 998.](#b-agnetis-pragensis-oratio)
+[Et fit com. B. Agnetis, Antiph.]{.rubric} [Veni sponsa.](04-commune-sanctorum.md#commune-virginum) ℣. Diffusa. [Oratio.]{.oration-ref} [Deus, qui beatam Agnetem, [ut supra.]{.rubric} 998.](#b-agnetis-pragensis-oratio)
 
 [Postea fit com. Feriæ.]{.rubric}
 
@@ -7579,7 +7579,7 @@ Ego dilecto meo, et ad me conversio ejus: inveni quem diligit anima mea, tenui e
 
 [Omnia]{.rubric} [[de Communi Conf. non Pont.]{.rubric} lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Amavit.
+[Antiph.]{.antiphon-ref} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Amavit.
 
 ::: heading
 [Oratio.]{.oration}
@@ -7627,7 +7627,7 @@ Ego dilecto meo, et ad me conversio ejus: inveni quem diligit anima mea, tenui e
 
 [Lectio ix. de Homilia Feriæ in Quadrag. et de ea fit com. in Laudibus.]{.rubric}
 
-[Postea de S. Lucio, Antiph.]{.rubric} [Qui odit.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Justus. [Oratio]{.rubric} [Deus qui nos, [ut supra.]{.rubric} 1001.](#s-lucii-oratio)
+[Postea de S. Lucio, Antiph.]{.rubric} [Qui odit.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Justus. [Oratio]{.oration-ref} [Deus qui nos, [ut supra.]{.rubric} 1001.](#s-lucii-oratio)
 
 [Vesp. de]{.rubric} [[sequenti,]{.rubric}](#p1002-s-joannis-josephi) [com. Feriæ.]{.rubric}
 
@@ -7910,7 +7910,7 @@ Christo confixus cruci, mortificationem ejus portavit in corpore; et ideo Deus e
 []{#s-coletae-oratio}[D]{.lettrine}[omine]{.smallcaps} Jesu Christe, qui beatam Coletam Virginem tuam cœlestibus donis cumulasti: tribue, quæsumus; ut ejus virtutes æmulantes in terris, æternis gaudiis cum ipsa perfruamur in cœlis. Qui vivis, et regnas.
 
 [Et fit com. S. Joannis-Joseph. Antiph.]{.rubric} []{#s-joannis-josephi-commemoratio}Non sunt condignæ passiones hujus temporis ad futuram gloriam, quæ revelabitur in nobis. \
-℣. Justum. [Oratio.]{.rubric} [Deus, qui beatum. [ut supra.]{.rubric} 1002.](#s-joannis-josephi-oratio)
+℣. Justum. [Oratio.]{.oration-ref} [Deus, qui beatum. [ut supra.]{.rubric} 1002.](#s-joannis-josephi-oratio)
 
 [Deinde Feriæ in Quadrag.]{.rubric}
 
@@ -8033,7 +8033,7 @@ Christo confixus cruci, mortificationem ejus portavit in corpore; et ideo Deus e
 
 []{#s-joannis-de-deo-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui beatum Joannem, tuo amore succensum, inter flammas innoxium incedere fecisti, et per eum Ecclesiam tuam nova prole fœcundasti: præsta, ipsius suffragantibus meritis; ut igne charitatis tuæ vitia nostra curentur, et remedia nobis æterna proveniant. Per Dominum.
 
-[Deinde fit com. S. Thomæ, Antiph.]{.rubric} [O Doctor.](04-commune-sanctorum.md#commune-doctorum-ad-magnificat) ℣. Justum. [Oratio]{.rubric} [Deus, qui Ecclesiam. 1008.](#s-thomae-de-aquino-oratio)
+[Deinde fit com. S. Thomæ, Antiph.]{.rubric} [O Doctor.](04-commune-sanctorum.md#commune-doctorum-ad-magnificat) ℣. Justum. [Oratio]{.oration-ref} [Deus, qui Ecclesiam. 1008.](#s-thomae-de-aquino-oratio)
 
 [Postea Feriæ in Quadrag.]{.rubric}
 
@@ -8134,7 +8134,7 @@ Christo confixus cruci, mortificationem ejus portavit in corpore; et ideo Deus e
 
 []{#s-catharinae-de-bononia-oratio}[C]{.lettrine}[oncede]{.smallcaps} nos famulos tuos, Deus, beatæ Catharinæ Virginis suffragiis adjuvari: cujus odore unguentorum trahimur ad tua sancta lætantes. Per Dominum.
 
-[Deinde fit com. S. Joannis de Deo, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio]{.rubric} [Deus, qui beatum, [ut supra.]{.rubric} 1010.](#s-joannis-de-deo-oratio)
+[Deinde fit com. S. Joannis de Deo, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio]{.oration-ref} [Deus, qui beatum, [ut supra.]{.rubric} 1010.](#s-joannis-de-deo-oratio)
 
 [Postea Feriæ occurrentis.]{.rubric}
 
@@ -8208,7 +8208,7 @@ Christo confixus cruci, mortificationem ejus portavit in corpore; et ideo Deus e
 
 [In ii. Vesperis ad Magnificat.]{.rubric}
 
-[Antiph.]{.rubric} []{#s-catharinae-de-bononia-ii-vesperae}O paupertatis, obedientiæ, ac pudicitiæ specimen, beata Catharina, quæ hodie ad sponsi tui nuptias vocata es, duc nos per semitas justitiæ ad veræ pacis cumulum: ut summum Regem gloriæ tecum possideamus in æternum.
+[Antiph.]{.antiphon} []{#s-catharinae-de-bononia-ii-vesperae}O paupertatis, obedientiæ, ac pudicitiæ specimen, beata Catharina, quæ hodie ad sponsi tui nuptias vocata es, duc nos per semitas justitiæ ad veræ pacis cumulum: ut summum Regem gloriæ tecum possideamus in æternum.
 
 [Deinde fit com.]{.rubric} [[sequentis]{.rubric}](#p1014-ss-quadraginta-martyrum) [et Feriæ.]{.rubric}
 
@@ -8222,7 +8222,7 @@ Christo confixus cruci, mortificationem ejus portavit in corpore; et ideo Deus e
 
 [Omnia]{.rubric} [[de Comm. plur. Mart.]{.rubric} xli.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} [Istorum.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. Lætamini.
+[Antiph.]{.antiphon-ref} [Istorum.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. Lætamini.
 
 <!-- pdf 1120 = p. 1015 -->
 
@@ -8284,7 +8284,7 @@ Christo confixus cruci, mortificationem ejus portavit in corpore; et ideo Deus e
 
 []{#s-franciscae-romanae-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui beatam Franciscam famulam tuam, inter cetera gratiæ tuæ dona, familiari Angeli consuetudine decorasti: concede, quæsumus; ut, intercessionis ejus auxilio, Angelorum consortium consequi mereamur. Per Dominum.
 
-[Pro com. SS. Quadraginta Mart. Antiph.]{.rubric} [Gaudent.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. Exultabunt. [Oratio.]{.rubric} [Præsta, [ut supra.]{.rubric} 1015.](#ss-quadraginta-martyrum-oratio)
+[Pro com. SS. Quadraginta Mart. Antiph.]{.rubric} [Gaudent.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. Exultabunt. [Oratio.]{.oration-ref} [Præsta, [ut supra.]{.rubric} 1015.](#ss-quadraginta-martyrum-oratio)
 
 [Postea Feriæ occurrentis.]{.rubric}
 
@@ -8342,7 +8342,7 @@ Christo confixus cruci, mortificationem ejus portavit in corpore; et ideo Deus e
 
 []{#s-gregorii-papae-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui animæ famuli tui Gregorii æternæ beatitudinis præmia contulisti: concede propitius; ut qui peccatorum nostrorum pondere premimur, ejus apud te precibus sublevemur. Per Dominum.
 
-[Deinde fit com. S. Franciscæ, Antiph.]{.rubric} [Manum,](04-commune-sanctorum.md#commune-nec-virginum-nec-martyrum) ℣. Diffusa. [Oratio.]{.rubric} [Deus, qui beatam, [ut supra.]{.rubric} 1016.](#s-franciscae-romanae-oratio)
+[Deinde fit com. S. Franciscæ, Antiph.]{.rubric} [Manum,](04-commune-sanctorum.md#commune-nec-virginum-nec-martyrum) ℣. Diffusa. [Oratio.]{.oration-ref} [Deus, qui beatam, [ut supra.]{.rubric} 1016.](#s-franciscae-romanae-oratio)
 
 [Postea fit com. Feriæ.]{.rubric}
 
@@ -8481,7 +8481,7 @@ Christo confixus cruci, mortificationem ejus portavit in corpore; et ideo Deus e
 
 []{#b-petri-de-treja-oratio}[D]{.lettrine}[eus]{.smallcaps} qui beatum Petrum Confessorem tuum cœlestibus donis cumulasti: præsta quæsumus; ut ejus patrocinio gaudeamus in terris, et gloriæ consortio perfruamur in cœlis. Per Dominum.
 
-[Deinde fit com. B. Rogerii, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio.]{.rubric} [Deus qui Seraphico, [ut supra.]{.rubric} 1020.](#b-rogerii-oratio)
+[Deinde fit com. B. Rogerii, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio.]{.oration-ref} [Deus qui Seraphico, [ut supra.]{.rubric} 1020.](#b-rogerii-oratio)
 
 []{#festum-translatio-s-bonaventurae}[Postea Feriæ occurrentis; demum Translat. S. Bonaventuræ, Antiph.]{.rubric} [O Doctor... beate Bonaventura.](04-commune-sanctorum.md#commune-doctorum-ad-magnificat) \
 ℣. Ora pro nobis, beate Bonaventura. \
@@ -8545,7 +8545,7 @@ Christo confixus cruci, mortificationem ejus portavit in corpore; et ideo Deus e
 
 []{#commemoratio-reliquiarum-oratio}[A]{.lettrine}[uge]{.smallcaps} in nobis, Domine, resurrectionis fidem, qui in Sanctorum tuorum Reliquiis mirabilia operaris; et fac nos immortalis gloriæ participes, cujus in eorum cineribus pignora veneramur. Per Dominum.
 
-[Et fit com. B. Petri, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio.]{.rubric} [Deus, qui beatum, [ut supra.]{.rubric} 1021.](#b-petri-de-treja-oratio)
+[Et fit com. B. Petri, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio.]{.oration-ref} [Deus, qui beatum, [ut supra.]{.rubric} 1021.](#b-petri-de-treja-oratio)
 
 [Postea commemoratio Feriæ.]{.rubric}
 
@@ -8595,7 +8595,7 @@ Christo confixus cruci, mortificationem ejus portavit in corpore; et ideo Deus e
 
 [Omnia]{.rubric} [[de Communi Conf. non Pont.]{.rubric} lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [præter seq.]{.rubric}
 
-[Antiph.]{.rubric} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Amavit.
+[Antiph.]{.antiphon-ref} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Amavit.
 
 ::: heading
 [Oratio.]{.oration}
@@ -8651,7 +8651,7 @@ Christo confixus cruci, mortificationem ejus portavit in corpore; et ideo Deus e
 
 [Omnia]{.rubric} [[de Comm. Conf. Pont.]{.rubric} liv.](04-commune-sanctorum.md#commune-confessoris-pontificis) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} [Sacerdos.](04-commune-sanctorum.md#commune-confessoris-pontificis) ℣. Amavit.
+[Antiph.]{.antiphon-ref} [Sacerdos.](04-commune-sanctorum.md#commune-confessoris-pontificis) ℣. Amavit.
 
 ::: heading
 [Oratio.]{.oration}
@@ -8659,7 +8659,7 @@ Christo confixus cruci, mortificationem ejus portavit in corpore; et ideo Deus e
 
 []{#s-patritii-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui ad prædicandam gentibus gloriam tuam beatum Patritium, Confessorem atque Pontificem, mittere dignatus es: ejus meritis et intercessione concede; ut quæ nobis agenda præcipis, te miserante adimplere possimus. Per Dominum.
 
-[Et fit com. B. Petri, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio,]{.rubric} [Mentis nostræ, [ut supra.]{.rubric} 1023.](#b-petri-senensis-oratio)
+[Et fit com. B. Petri, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio]{.oration-ref}, [Mentis nostræ, [ut supra.]{.rubric} 1023.](#b-petri-senensis-oratio)
 
 [Deinde fit com. Feriæ.]{.rubric}
 
@@ -8713,7 +8713,7 @@ Christo confixus cruci, mortificationem ejus portavit in corpore; et ideo Deus e
 
 []{#b-salvatoris-ab-horta-oratio}[C]{.lettrine}[oncede]{.smallcaps}, quæsumus omnipotens Deus, ut beati Salvatoris Confessoris tui memoriam recolentes: ipsius intercessione a cunctis malis liberemur in terris, et ad gaudia sempiterna pervenire mereamur in cœlis. Per Dominum.
 
-[Deinde fit com. S. Patritii, Antiph.]{.rubric} [Amavit.](04-commune-sanctorum.md#commune-confessoris-pontificis) ℣. Justum. [Oratio.]{.rubric} [Deus, qui ad prædicandam, [ut supra.]{.rubric} 1025.](#s-patritii-oratio)
+[Deinde fit com. S. Patritii, Antiph.]{.rubric} [Amavit.](04-commune-sanctorum.md#commune-confessoris-pontificis) ℣. Justum. [Oratio.]{.oration-ref} [Deus, qui ad prædicandam, [ut supra.]{.rubric} 1025.](#s-patritii-oratio)
 
 [Postea commemoratio Feriæ.]{.rubric}
 
@@ -8761,7 +8761,7 @@ Christo confixus cruci, mortificationem ejus portavit in corpore; et ideo Deus e
 []{#s-joseph-i-vesperae}[Ad Vesperas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Jacob autem genuit Joseph virum Mariæ, de qua natus est Jesus, qui vocatur Christus. [Ps.]{.rubric} [Dixit Dominus, [cum rel<!-- "i" not visible in scan -->quis ut in i. Vesperis Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
+1. Jacob autem genuit Joseph virum Mariæ, de qua natus est Jesus, qui vocatur Christus. [Ps.]{.psalm-ref} [Dixit Dominus, [cum rel<!-- "i" not visible in scan -->quis ut in i. Vesperis Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
 2. Missus est Angelus Gabriel a Deo ad Virginem desponsatam viro cui nomen erat Joseph, de domo David, et nomen Virginis Maria.
 3. Cum esset desponsata Mater Jesu Maria Joseph, antequam convenirent, inventa est in utero habens de Spiritu sancto.
 
@@ -8818,7 +8818,7 @@ Amen.
 
 [In Quadrag. com. Feriæ.]{.rubric}
 
-[]{#s-joseph-matutinum}[Ad Matutinum, Invitatorium.]{.rubric} Christum Dei Filium, qui putari dignatus es filius Joseph, \* Venite, adoremus. [Ps.]{.rubric} [Venite exultemus. 1.](01-psalterium.md#psalmus-94)
+[]{#s-joseph-matutinum}[Ad Matutinum]{.hour}, [Invitatorium.]{.invitatory} Christum Dei Filium, qui putari dignatus es filius Joseph, \* Venite, adoremus. [Ps.]{.psalm-ref} [Venite exultemus. 1.](01-psalterium.md#psalmus-94)
 
 ::: heading
 []{#hymnus-caelitum-joseph-decus}[Hymnus.]{.hymn}
@@ -8853,11 +8853,11 @@ Gaudia vitæ. Amen.
 [In primo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Ascendit Joseph a Galilæa <!-- pdf 1134 = p. 1029 -->[]{#pg-1029} de civitate Nazareth in Judæam, in civitatem David, quæ vocatur Bethlehem, ut profiteretur cum Maria. [Psalmi]{.rubric} [[de Comm. Conf. non Pont.]{.rubric} lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis)
+[Antiph.]{.antiphon} Ascendit Joseph a Galilæa <!-- pdf 1134 = p. 1029 -->[]{#pg-1029} de civitate Nazareth in Judæam, in civitatem David, quæ vocatur Bethlehem, ut profiteretur cum Maria. [Psalmi]{.psalm-ref} [[de Comm. Conf. non Pont.]{.rubric} lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis)
 
-[Antiph.]{.rubric} Venerunt pastores festinantes: et invenerunt Mariam, et Joseph, et Infantem positum in præsepio.
+[Antiph.]{.antiphon} Venerunt pastores festinantes: et invenerunt Mariam, et Joseph, et Infantem positum in præsepio.
 
-[Antiph.]{.rubric} Ecce Angelus Domini apparuit in somnis Joseph, dicens: Surge, et accipe puerum, et matrem ejus, et fuge in Ægyptum.
+[Antiph.]{.antiphon} Ecce Angelus Domini apparuit in somnis Joseph, dicens: Surge, et accipe puerum, et matrem ejus, et fuge in Ægyptum.
 
 ℣. Constituit dominum domus suæ: \
 ℟. Et principem omnis possessionis suæ.
@@ -8892,11 +8892,11 @@ Gaudia vitæ. Amen.
 [In secundo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Consurgens Joseph, accepit puerum, et matrem ejus nocte, et secessit in Ægyptum: et erat ibi usque ad obitum Herodis.
+[Antiph.]{.antiphon} Consurgens Joseph, accepit puerum, et matrem ejus nocte, et secessit in Ægyptum: et erat ibi usque ad obitum Herodis.
 
-[Antiph.]{.rubric} Defuncto Herode, Angelus Domini apparuit in somnis Joseph in Ægypto, dicens: Surge, et accipe puerum et matrem ejus et vade in terram Israel: defuncti sunt enim, qui quærebant animam pueri.
+[Antiph.]{.antiphon} Defuncto Herode, Angelus Domini apparuit in somnis Joseph in Ægypto, dicens: Surge, et accipe puerum et matrem ejus et vade in terram Israel: defuncti sunt enim, qui quærebant animam pueri.
 
-[Antiph.]{.rubric} Accepit Joseph puerum, et matrem ejus et venit in terram Israel.
+[Antiph.]{.antiphon} Accepit Joseph puerum, et matrem ejus et venit in terram Israel.
 
 ℣. Magna est gloria ejus in salutari tuo. \
 ℟. Gloriam, et magnum decorem impones super eum.
@@ -8935,11 +8935,11 @@ Gaudia vitæ. Amen.
 []{#pg-1031}[In tertio Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Audiens Joseph, quod Archelaus regnaret in Judæa pro Herode patre suo, timuit illo ire.
+[Antiph.]{.antiphon} Audiens Joseph, quod Archelaus regnaret in Judæa pro Herode patre suo, timuit illo ire.
 
-[Antiph.]{.rubric} Admonitus in somnis Joseph, secessit in partes Galilææ, et veniens habitavit in civitate, quæ vocatur Nazareth: ut adimpleretur quod dictum est per Prophetas: Quoniam Nazaræus vocabitur.
+[Antiph.]{.antiphon} Admonitus in somnis Joseph, secessit in partes Galilææ, et veniens habitavit in civitate, quæ vocatur Nazareth: ut adimpleretur quod dictum est per Prophetas: Quoniam Nazaræus vocabitur.
 
-[Antiph.]{.rubric} Erat Pater Jesu, et Mater mirantes super his, quæ dicebantur de illo, et benedixit illis Simeon.
+[Antiph.]{.antiphon} Erat Pater Jesu, et Mater mirantes super his, quæ dicebantur de illo, et benedixit illis Simeon.
 
 ℣. Justus germinabit sicut lilium. \
 ℟. Et florebit in æternum ante Dominum.
@@ -8986,7 +8986,7 @@ Gaudia vitæ. Amen.
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Ibant Parentes Jesu \* per omnes annos in Jerusalem in die solemni Paschæ. [Ps.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Ibant Parentes Jesu \* per omnes annos in Jerusalem in die solemni Paschæ. [Ps.]{.psalm-ref} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 
 <!-- pdf 1137 = p. 1032 -->
 2. []{#pg-1032}Cum redirent, \* remansit puer Jesus in Jerusalem, et non cognoverunt Parentes ejus.
@@ -9052,7 +9052,7 @@ Omne per ævum. Amen.
 
 Cum redirent.
 
-[Capitulum.]{.rubric} [Vir fidelis, [ut supra.]{.rubric}](#s-joseph-capitulum) ℟. [br.]{.rubric} Constituit eum \* dominum domus suæ. Constituit. ℣. Et principem omnis possessionis suæ. Dominum domus. Gloria Patri. Constituit. ℣. Magna est gloria ejus in salutari tuo. ℟. Gloriam et magnum decorem impones super eum.
+[Capitulum.]{.capitulum-ref} [Vir fidelis, [ut supra.]{.rubric}](#s-joseph-capitulum) ℟. [br.]{.responsory} Constituit eum \* dominum domus suæ. Constituit. ℣. Et principem omnis possessionis suæ. Dominum domus. Gloria Patri. Constituit. ℣. Magna est gloria ejus in salutari tuo. ℟. Gloriam et magnum decorem impones super eum.
 
 ::: heading
 [Ad Sextam]{.hour}, [Antiph.]{.antiphon}
@@ -9066,7 +9066,7 @@ Non invenientes.
 
 [D]{.lettrine}[ilectus]{.smallcaps} Deo et hominibus, cujus memoria in benedictione est. In fide et lenitate ipsius sanctum fecit illum, et elegit eum ex omni carne.
 
-℟. [br.]{.rubric} Magna est gloria ejus \* in salutari tuo. Magna. ℣. Gloriam, et magnum decorem impones super eum. In. Gloria Patri. Magna. ℣. Justus germinabit sicut lilium. ℟. Et florebit in æternum ante Dominum.
+℟. [br.]{.responsory} Magna est gloria ejus \* in salutari tuo. Magna. ℣. Gloriam, et magnum decorem impones super eum. In. Gloria Patri. Magna. ℣. Justus germinabit sicut lilium. ℟. Et florebit in æternum ante Dominum.
 
 ::: heading
 [Ad Nonam]{.hour}, [Antiph.]{.antiphon}
@@ -9082,7 +9082,7 @@ Descendit Jesus.
 
 [P]{.lettrine}[rofugum]{.smallcaps} justum deduxit sapientia per vias rectas, et ostendit illi regnum Dei, et dedit illi scientiam Sanctorum: honestavit illum in laboribus, et complevit labores illius.
 
-℟. [br.]{.rubric} Justus germinabit \* Sicut lilium. Justus. ℣. Et florebit in æternum ante Dominum. Sicut. Gloria Patri. Justus. ℣. Plantatus in domo Domini. ℟. In atriis domus Dei nostri.
+℟. [br.]{.responsory} Justus germinabit \* Sicut lilium. Justus. ℣. Et florebit in æternum ante Dominum. Sicut. Gloria Patri. Justus. ℣. Plantatus in domo Domini. ℟. In atriis domus Dei nostri.
 
 []{#s-joseph-ii-vesperae}[In ii. Vesperis, Antiph. et Capitulum]{.rubric} [[de Laudibus.]{.rubric} 1031.](#s-joseph-laudes) [Psalmi et Hymnus]{.rubric} [[ut in i. Vesperis.]{.rubric} 1027.](#s-joseph-i-vesperae) ℣. Gloria et divitiæ in domo ejus. ℟. Et justitia ejus manet in sæculum sæculi.
 
@@ -9092,7 +9092,7 @@ Descendit Jesus.
 
 []{#s-joseph-ad-magnificat-ii}Ecce fidelis servus et prudens quem constituit Dominus super familiam suam.
 
-[Oratio.]{.rubric} [Sanctissimæ, [ut sup.]{.rubric}](#s-joseph-oratio)
+[Oratio.]{.oration-ref} [Sanctissimæ, [ut sup.]{.rubric}](#s-joseph-oratio)
 
 [Postea fit com.]{.rubric} [[sequentis]{.rubric}](#p1033-b-joannis-de-parma) [et Feriæ in Quadrag.]{.rubric}
 
@@ -9106,7 +9106,7 @@ Descendit Jesus.
 
 [Omnia]{.rubric} [[de Communi Conf. non Pont.]{.rubric} lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Amavit.
+[Antiph.]{.antiphon-ref} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Amavit.
 
 ::: heading
 [Oratio.]{.oration}
@@ -9162,7 +9162,7 @@ Descendit Jesus.
 
 [Omnia]{.rubric} [[de Communi Conf. non Pont.]{.rubric} lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [praeter sequentia.]{.rubric}<!-- sic: "ae" for "æ" -->
 
-[Antiph.]{.rubric} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Amavit eum.
+[Antiph.]{.antiphon-ref} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Amavit eum.
 
 ::: heading
 [Oratio.]{.oration}
@@ -9222,7 +9222,7 @@ Descendit Jesus.
 
 []{#s-benvenuti-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui beatum Benvenutum Confessorem tuum atque Pontificem pastorali sollicitudine jugiter vigilare tribuisti; concede quæsumus; ut ejus interventione, quæ nobis agenda præcipis, exequentes, ad gloriæ tuæ fastigium feliciter perducamur. Per Dominum.
 
-[Deinde fit com. S. Benedicti, Abb. Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio]{.rubric} [Intercessio, [ut supra.]{.rubric} 1034.](#s-benedicti-oratio)
+[Deinde fit com. S. Benedicti, Abb. Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio]{.oration-ref} [Intercessio, [ut supra.]{.rubric} 1034.](#s-benedicti-oratio)
 
 [Postea Feriæ occurrentis.]{.rubric}
 
@@ -9380,11 +9380,11 @@ Gloria mundo. Amen.
 [Oratio]{.oration-ref} [[ut ad Laudes.]{.ref}](#s-gabrielis-oratio)
 :::
 
-[Deinde fit com. S. Petri Damiani, Antiph.]{.rubric} [O Doctor.](04-commune-sanctorum.md#commune-doctorum-ad-magnificat) ℣. Justum. [Oratio.]{.rubric} [Concede nos, [ut supra.]{.rubric} 1037.](#s-petri-damiani-oratio)
+[Deinde fit com. S. Petri Damiani, Antiph.]{.rubric} [O Doctor.](04-commune-sanctorum.md#commune-doctorum-ad-magnificat) ℣. Justum. [Oratio.]{.oration-ref} [Concede nos, [ut supra.]{.rubric} 1037.](#s-petri-damiani-oratio)
 
 [Postea Feriæ occurrentis.]{.rubric}
 
-[]{#s-gabrielis-matutinum}[Ad Matutinum, Invitatorium.]{.rubric} Regem Archangelorum Dominum, \* Venite, adoremus. [Ps.]{.rubric} [Venite, exultemus. 1.](01-psalterium.md#psalmus-94)
+[]{#s-gabrielis-matutinum}[Ad Matutinum]{.hour}, [Invitatorium.]{.invitatory} Regem Archangelorum Dominum, \* Venite, adoremus. [Ps.]{.psalm-ref} [Venite, exultemus. 1.](01-psalterium.md#psalmus-94)
 
 ::: heading
 []{#hymnus-en-noctis-medium}[Hymnus.]{.hymn}
@@ -9420,11 +9420,11 @@ Amen.
 [In primo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Dixit Angelus Gabriel ad Danielem: Intellige, fili hominis, quoniam in tempore finis implebitur visio. [Psalm.]{.rubric} [Domine Dominus noster. 6.](01-psalterium.md#psalmus-8)
+[Antiph.]{.antiphon} Dixit Angelus Gabriel ad Danielem: Intellige, fili hominis, quoniam in tempore finis implebitur visio. [Psalm.]{.psalm-ref} [Domine Dominus noster. 6.](01-psalterium.md#psalmus-8)
 
-[Antiph.]{.rubric} Ecce vir Gabriel, quem videram in visione, cito volans tetigit me in tempore sacrificii vespertini, et docuit me. [Psalm.]{.rubric} [In Domino confido. 8.](01-psalterium.md#psalmus-10)
+[Antiph.]{.antiphon} Ecce vir Gabriel, quem videram in visione, cito volans tetigit me in tempore sacrificii vespertini, et docuit me. [Psalm.]{.psalm-ref} [In Domino confido. 8.](01-psalterium.md#psalmus-10)
 
-[Antiph.]{.rubric} Cumque Gabriel loqueretur ad me, collapsus sum pronus in terram, et tetigit me, et statuit me in gradu meo. [Ps.]{.rubric} [Domine, quis habitabit. 9.](01-psalterium.md#psalmus-14)
+[Antiph.]{.antiphon} Cumque Gabriel loqueretur ad me, collapsus sum pronus in terram, et tetigit me, et statuit me in gradu meo. [Ps.]{.psalm-ref} [Domine, quis habitabit. 9.](01-psalterium.md#psalmus-14)
 
 <!-- pdf 1145 = p. 1040 -->
 []{#pg-1040}℣. Stetit Angelus juxta aram templi. \
@@ -9460,12 +9460,12 @@ Amen.
 [In secundo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Gabriel Angelus apparuit Zachariæ, dicens: Uxor tua Elisabeth pariet tibi filium, et vocabis nomen ejus Joannem. [Psalm.]{.rubric} [Cœli enarrant gloriam Dei. 13.](01-psalterium.md#psalmus-18)
+[Antiph.]{.antiphon} Gabriel Angelus apparuit Zachariæ, dicens: Uxor tua Elisabeth pariet tibi filium, et vocabis nomen ejus Joannem. [Psalm.]{.psalm-ref} [Cœli enarrant gloriam Dei. 13.](01-psalterium.md#psalmus-18)
 
-[Antiph.]{.rubric} Et dixit Zacharias ad Angelum: unde hoc sciam? Ego enim sum senex, et uxor mea processit in diebus suis. [Psalm.]{.rubric} [Domini est terra. 27.](01-psalterium.md#psalmus-23)
+[Antiph.]{.antiphon} Et dixit Zacharias ad Angelum: unde hoc sciam? Ego enim sum senex, et uxor mea processit in diebus suis. [Psalm.]{.psalm-ref} [Domini est terra. 27.](01-psalterium.md#psalmus-23)
 
 <!-- pdf 1146 = p. 1041 -->
-[]{#pg-1041}[Antiph.]{.rubric} Respondens autem Angelus dixit ei: Ego sum Gabriel, qui asto ante Deum, et missus sum loqui ad te, et hæc tibi evangelizare. [Psalm.]{.rubric} [Benedicam Dominum. 44.](01-psalterium.md#psalmus-33)
+[]{#pg-1041}[Antiph.]{.antiphon} Respondens autem Angelus dixit ei: Ego sum Gabriel, qui asto ante Deum, et missus sum loqui ad te, et hæc tibi evangelizare. [Psalm.]{.psalm-ref} [Benedicam Dominum. 44.](01-psalterium.md#psalmus-33)
 
 ℣. Ascendit fumus aromatum in conspectu Domini. \
 ℟. De manu Angeli.
@@ -9502,11 +9502,11 @@ Amen.
 [In tertio Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Missus est Gabriel Angelus ad Mariam virginem desponsatam Joseph. [Psalm.]{.rubric} [Cantate Domino. 88.](01-psalterium.md#psalmus-95)
+[Antiph.]{.antiphon} Missus est Gabriel Angelus ad Mariam virginem desponsatam Joseph. [Psalm.]{.psalm-ref} [Cantate Domino. 88.](01-psalterium.md#psalmus-95)
 
-[Antiph.]{.rubric} Gabriel Angelus Mariæ dixit: Ecce Elisabeth cognata tua, et ipsa concepit filium in senectute sua. [Psalm.]{.rubric} [Dominus regnavit. 89.](01-psalterium.md#psalmus-96)
+[Antiph.]{.antiphon} Gabriel Angelus Mariæ dixit: Ecce Elisabeth cognata tua, et ipsa concepit filium in senectute sua. [Psalm.]{.psalm-ref} [Dominus regnavit. 89.](01-psalterium.md#psalmus-96)
 
-[Antiph.]{.rubric} Suscipe verbum, virgo Maria, quod tibi a Domino per Angelum Gabrielem transmissum est. [Psalm.]{.rubric} [Benedic . . . . et omnia quæ intra me sunt. 95.](01-psalterium.md#psalmus-102)
+[Antiph.]{.antiphon} Suscipe verbum, virgo Maria, quod tibi a Domino per Angelum Gabrielem transmissum est. [Psalm.]{.psalm-ref} [Benedic . . . . et omnia quæ intra me sunt. 95.](01-psalterium.md#psalmus-102)
 
 ℣. In conspectu Angelorum psallam tibi, Deus meus: \
 ℟. Adorabo ad templum sanctum tuum, et confitebor nomini tuo.
@@ -9557,7 +9557,7 @@ Amen.
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Ingresso Zacharia \* templum Domini, apparuit ei Gabriel Angelus stans a dextris altaris incensi. [Ps.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Ingresso Zacharia \* templum Domini, apparuit ei Gabriel Angelus stans a dextris altaris incensi. [Ps.]{.psalm-ref} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 2. Ait autem Angelus: \* Ne timeas, Zacharia, quoniam exaudita est deprecatio tua.
 3. Ego sum Gabriel \* Angelus qui asto ante Deum, et missus sum loqui ad te.
 4. Gabriel Angelus locutus est Mariæ dicens: Ecce concipies in utero, et paries filium, et vocabis nomen ejus Jesum.
@@ -9569,7 +9569,7 @@ Amen.
 
 [E]{.lettrine}[cce]{.smallcaps} vir Gabriel, quem videram in visione a principio, cito volans tetigit me in tempore sacrificii vespertini. Et docuit me, et locutus est mihi, dixitque: Daniel nunc egressus sum, ut docerem te, et intelligeres.
 
-[Hymnus.]{.rubric} [Mentibus lætis, [ut supra in Vesperis.]{.rubric} 1038.](#hymnus-mentibus-laetis)
+[Hymnus.]{.hymn-ref} [Mentibus lætis, [ut supra in Vesperis.]{.rubric} 1038.](#hymnus-mentibus-laetis)
 
 ℣. Stetit Angelus juxta aram templi. \
 ℟. Habens thuribulum aureum in manu sua.
@@ -9594,9 +9594,9 @@ Amen.
 
 Ait autem Angelus<!-- sic: stop omitted -->
 
-[Capitulum.]{.rubric} [Ecce vir Gabriel, [ut supra.]{.rubric}](#s-gabrielis-capitulum)
+[Capitulum.]{.capitulum-ref} [Ecce vir Gabriel, [ut supra.]{.rubric}](#s-gabrielis-capitulum)
 
-℟. [br.]{.rubric} Stetit Angelus \* Juxta aram templi. Stetit. ℣. Habens thuribulum aureum in manu sua. Juxta. Gloria Patri. Stetit. ℣. Ascendit fumus aromatum in conspectu Domini. ℟. De manu Angeli.
+℟. [br.]{.responsory} Stetit Angelus \* Juxta aram templi. Stetit. ℣. Habens thuribulum aureum in manu sua. Juxta. Gloria Patri. Stetit. ℣. Ascendit fumus aromatum in conspectu Domini. ℟. De manu Angeli.
 
 ::: heading
 [Ad Sextam]{.hour}, [Antiph.]{.antiphon}
@@ -9610,7 +9610,7 @@ Ego sum Gabriel.
 
 [E]{.lettrine}[go]{.smallcaps} autem veni ut indicarem tibi, quia vir desideriorum es. Septuaginta hebdomades abbreviatæ sunt, ut finem accipiat peccatum, et impleatur visio et prophetia, et ungatur Sanctus sanctorum.
 
-℟. [br.]{.rubric} Ascendit fumus aromatum, \* In conspectu Domini. Ascendit. ℣. De manu Angeli. In. Gloria Patri. Ascendit. ℣. In conspectu Angelorum psallam tibi, Deus meus. ℟. Adorabo ad templum sanctum tuum, et confitebor nomini tuo.
+℟. [br.]{.responsory} Ascendit fumus aromatum, \* In conspectu Domini. Ascendit. ℣. De manu Angeli. In. Gloria Patri. Ascendit. ℣. In conspectu Angelorum psallam tibi, Deus meus. ℟. Adorabo ad templum sanctum tuum, et confitebor nomini tuo.
 
 ::: heading
 [Ad Nonam]{.hour}, [Antiph.]{.antiphon}
@@ -9624,11 +9624,11 @@ Dixit autem Maria.
 
 [S]{.lettrine}[cito]{.smallcaps} ergo, et animadverte: Ab exitu sermonis, ut iterum ædificetur Jerusalem, usque ad Christum ducem, hebdomades septem, et hebdomades sexaginta duæ erunt.
 
-℟. [br.]{.rubric} In conspectu Angelorum \* Psallam tibi, Deus meus. In. ℣. Adorabo ad templum sanctum tuum, et confitebor nomini tuo. Psallam. Gloria Patri. In. ℣. Adorate Deum. ℟. Omnes Angeli ejus.
+℟. [br.]{.responsory} In conspectu Angelorum \* Psallam tibi, Deus meus. In. ℣. Adorabo ad templum sanctum tuum, et confitebor nomini tuo. Psallam. Gloria Patri. In. ℣. Adorate Deum. ℟. Omnes Angeli ejus.
 
 []{#s-gabrielis-ii-vesperae}[Vesperæ de]{.rubric} [[Annuntiatione B. M. V.]{.rubric}](#p1044-annuntiatio-bmv) [cum com. S. Gabrielis Archangeli, et Feriæ in Quadrag. Si vero dicendæ sint ii. Vesperæ S. Gabrielis, tunc dicuntur Antiph., et Capitulum]{.rubric} [[de Laudibus,]{.rubric}](#s-gabrielis-laudes) [Psalmi de]{.rubric} [Dominica. 105.](01-psalterium.md#psalterium-vesperae) [et loco ultimi, Ps.]{.rubric} [Confitebor... quoniam audisti. 116.](01-psalterium.md#psalmus-137)
 
-[Hymnus]{.rubric} [[ut in i. Vesperis,]{.rubric}](#hymnus-mentibus-laetis) [℣. et Antiph. ad Magnificat, ut infra.]{.rubric}
+[Hymnus]{.hymn-ref} [[ut in i. Vesperis,]{.rubric}](#hymnus-mentibus-laetis) [℣. et Antiph. ad Magnificat, ut infra.]{.rubric}
 
 ::: heading
 [DIE XXV. MARTII.]{#p1044-annuntiatio-bmv .date}
@@ -9640,9 +9640,9 @@ Dixit autem Maria.
 
 [Si hoc Festum incidat in Majori Hebdomada aut Pascha, fiet ut in]{.rubric} [[Rubricis peculiaribus ad Num. 7. Titulo X.]{.rubric}](00-praefatio.md#rp-ad-tit-x-num-7)
 
-[]{#annuntiatio-bmv-i-vesperae}[Ad Vesperas, Antiph. et Capitulum]{.rubric} [[de Laudibus,]{.rubric}](#annuntiatio-bmv-laudes) [Psalmi]{.rubric} [[ut in Festis B. M. V.]{.rubric} cxxiv.](04-commune-sanctorum.md#festa-bmv-per-annum)
+[]{#annuntiatio-bmv-i-vesperae}[Ad Vesperas, Antiph. et Capitulum]{.rubric} [[de Laudibus,]{.rubric}](#annuntiatio-bmv-laudes) [Psalmi]{.psalm-ref} [[ut in Festis B. M. V.]{.rubric} cxxiv.](04-commune-sanctorum.md#festa-bmv-per-annum)
 
-[Hymnus.]{.rubric} [Ave maris stella. cxxv.](04-commune-sanctorum.md#hymnus-ave-maris-stella)
+[Hymnus.]{.hymn-ref} [Ave maris stella. cxxv.](04-commune-sanctorum.md#hymnus-ave-maris-stella)
 
 ℣. Ave Maria, gratia plena. \
 ℟. Dominus tecum.
@@ -9661,13 +9661,13 @@ Dixit autem Maria.
 ℣. In conspectu Angelorum psallam tibi, Deus meus. \
 ℟. Adorabo ad templum sanctum tuum, et confitebor nomini tuo.
 
-[Oratio.]{.rubric} [Deus, qui inter, [ut supra.]{.rubric} 1044.](#s-gabrielis-oratio)
+[Oratio.]{.oration-ref} [Deus, qui inter, [ut supra.]{.rubric} 1044.](#s-gabrielis-oratio)
 
 [Postea com. Feriæ in Quadrag.]{.rubric}
 
 [Ad Completorium et Horas diei in fine Hymnorum dicitur:]{.rubric} Jesu, tibi sit gloria, Qui natus es de Virgine.
 
-[]{#annuntiatio-bmv-matutinum}[Ad Matutinum, Invitatorium.]{.rubric} Ave Maria, gratia plena: \* Dominus tecum. [Ps.]{.rubric} [Venite. 1.](01-psalterium.md#psalmus-94)
+[]{#annuntiatio-bmv-matutinum}[Ad Matutinum]{.hour}, [Invitatorium.]{.invitatory} Ave Maria, gratia plena: \* Dominus tecum. [Ps.]{.psalm-ref} [Venite. 1.](01-psalterium.md#psalmus-94)
 
 [Hymnus, Antiph. Psalmi et ℣℣. Nocturnorum]{.rubric} [[ut in Festis B. M. V.]{.rubric} cxxvi.](04-commune-sanctorum.md#festa-bmv-per-annum-matutinum) [cum nona Antiph.]{.rubric} Angelus Domini, [ut ibidem.]{.rubric}
 
@@ -9751,7 +9751,7 @@ Dixit autem Maria.
 
 []{#annuntiatio-bmv-r7}℟. Congratulamini mihi, omnes qui diligitis Dominum, quia cum essem parvula, placui Altissimo: \* Et de meis visceribus genui Deum, et hominem. ℣. Beatam me dicent omnes generationes, quia ancillam humilem respexit Deus. Et.
 
-[Benedictio.]{.rubric} Cujus festum colimus, ipsa Virgo virginum.
+[Benedictio.]{.blessing} Cujus festum colimus, ipsa Virgo virginum.
 
 ::: heading
 [Lectio viii.]{.lesson}
@@ -9777,7 +9777,7 @@ Dixit autem Maria.
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Missus est \* Gabriel Angelus ad Mariam Virginem desponsatam Joseph. [Psalm.]{.rubric} [Dominus regnavit, [cum reliq.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Missus est \* Gabriel Angelus ad Mariam Virginem desponsatam Joseph. [Psalm.]{.psalm-ref} [Dominus regnavit, [cum reliq.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 2. Ave Maria, \* gratia plena: Dominus tecum: benedicta tu in mulieribus.
 3. Ne timeas, Maria, \* invenisti gratiam apud Dominum: ecce concipies, et paries Filium.
 4. Dabit ei Dominus sedem David patris ejus, et regnabit in æternum.
@@ -9789,7 +9789,7 @@ Dixit autem Maria.
 
 [E]{.lettrine}[cce]{.smallcaps} virgo concipiet, et pariet filium, et vocabitur nomen ejus Emmanuel. Butyrum, et mel comedet, ut sciat reprobare malum, et eligere bonum.
 
-[Hymn.]{.rubric} [O gloriosa Virginum. cxxxiv.](04-commune-sanctorum.md#hymnus-o-gloriosa-virginum)
+[Hymn.]{.hymn-ref} [O gloriosa Virginum. cxxxiv.](04-commune-sanctorum.md#hymnus-o-gloriosa-virginum)
 
 ℣. Ave Maria, gratia plena. \
 ℟. Dominus tecum.
@@ -9816,7 +9816,7 @@ Dixit autem Maria.
 
 Ave Maria.
 
-[Capit.]{.rubric} [Ecce virgo, [ut supra.]{.rubric}](#annuntiatio-bmv-capitulum) ℟. [br.]{.rubric} [Specie. ℣. Adjuvabit. cxxxiv.](04-commune-sanctorum.md#festa-bmv-per-annum-ad-tertiam)
+[Capit.]{.capitulum-ref} [Ecce virgo, [ut supra.]{.rubric}](#annuntiatio-bmv-capitulum) ℟. [br.]{.responsory-ref} [Specie. ℣. Adjuvabit. cxxxiv.](04-commune-sanctorum.md#festa-bmv-per-annum-ad-tertiam)
 
 ::: heading
 [Ad Sextam]{.hour}, [Antiph.]{.antiphon}
@@ -9830,7 +9830,7 @@ Ne timeas, Maria.
 
 [D]{.lettrine}[abit]{.smallcaps} illi Dominus Deus sedem David patris ejus: et regnabit in domo Jacob in æternum, et regni ejus non erit finis.
 
-℟. [br.]{.rubric} [Adjuvabit. ℣. Elegit. cxxxv.](04-commune-sanctorum.md#festa-bmv-per-annum-ad-sextam)
+℟. [br.]{.responsory-ref} [Adjuvabit. ℣. Elegit. cxxxv.](04-commune-sanctorum.md#festa-bmv-per-annum-ad-sextam)
 
 ::: heading
 [Ad Nonam]{.hour}. [Antiph.]{.antiphon}
@@ -9844,7 +9844,7 @@ Ecce ancilla Domini.
 
 [E]{.lettrine}[gredietur]{.smallcaps} virga de radice Jesse, et flos de radice ejus ascendet. Et requiescet super eum Spiritus Domini.
 
-℟. [br.]{.rubric} [Elegit. ℣. Diffusa. cxxxv.](04-commune-sanctorum.md#festa-bmv-per-annum-ad-nonam)
+℟. [br.]{.responsory-ref} [Elegit. ℣. Diffusa. cxxxv.](04-commune-sanctorum.md#festa-bmv-per-annum-ad-nonam)
 
 []{#annuntiatio-bmv-ii-vesperae}[In ii. Vesperis omnia]{.rubric} [[ut in i.]{.rubric}](#annuntiatio-bmv-i-vesperae)
 
@@ -9857,7 +9857,7 @@ Ecce ancilla Domini.
 
 []{#annuntiatio-bmv-ad-magnificat-ii}Gabriel Angelus locutus est Mariæ, dicens: Ave gratia plena: Dominus tecum: Benedicta tu in mulieribus.
 
-[Oratio.]{.rubric} [Deus, qui, [ut supra.]{.rubric}](#annuntiatio-bmv-oratio)
+[Oratio.]{.oration-ref} [Deus, qui, [ut supra.]{.rubric}](#annuntiatio-bmv-oratio)
 
 [Postea fit com.]{.rubric} [[sequentis,]{.rubric}](#p1048-b-rizzerii) [et Feriæ in Quadrag.]{.rubric}
 
@@ -9871,7 +9871,7 @@ Ecce ancilla Domini.
 
 [Omnia]{.rubric} [[de Comm. Conf. non Pont.]{.rubric} lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Amavit.
+[Antiph.]{.antiphon-ref} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Amavit.
 
 ::: heading
 [Oratio.]{.oration}
@@ -9936,7 +9936,7 @@ Ecce ancilla Domini.
 
 []{#b-peregrini-oratio}[O]{.lettrine}[mnipotens]{.smallcaps}, et misericors Deus, qui nobis in beato Peregrino Confessore tuo insigne humilitatis exemplar tribuisti: præsta quæsumus; ut ipsius vestigiis inhærentes in terris, promissa humilibus præmia <!-- pdf 1155 = p. 1050 -->[]{#pg-1050} consequamur in cœlis. Per Dominum.
 
-[Et fit com. B. Rizzerii, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio]{.rubric} [[ut supra.]{.rubric} 1048.](#b-rizzerii-oratio)
+[Et fit com. B. Rizzerii, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio]{.oration-ref} [[ut supra.]{.rubric} 1048.](#b-rizzerii-oratio)
 
 [Deinde Feriæ occurrentis.]{.rubric}
 
@@ -9994,7 +9994,7 @@ Ecce ancilla Domini.
 
 []{#b-marci-de-monte-gallo-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui per beatum Marcum Confessorem tuum ad tui et proximi amorem fideles excitasti: quæsumus; ut ejus precibus et meritis charitatis opera jugiter exercere mereamur. Per Dominum.
 
-[Deinde fit com. B. Peregrini, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio.]{.rubric} [Omnipotens, [ut supra.]{.rubric} 1049.](#b-peregrini-oratio) [Postea Feriæ.]{.rubric}
+[Deinde fit com. B. Peregrini, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio.]{.oration-ref} [Omnipotens, [ut supra.]{.rubric} 1049.](#b-peregrini-oratio) [Postea Feriæ.]{.rubric}
 
 [In i. Nocturno Lectiones de Scriptura occurrente. In Quadrag.]{.rubric} [Justus. lxxii.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-i-nocturno)
 
@@ -10046,7 +10046,7 @@ Ecce ancilla Domini.
 
 []{#b-paulae-gambara-costa-oratio}[D]{.lettrine}[omine]{.smallcaps} Jesu, qui beatam Paulam tuæ crucis imitatione in via sanctitatis perfecisti: ejus meritis et exemplo concede, ita nos hujus vitæ ærumnas tolerare; ut in hora exitus nostri crucis amplexu consolemur. Qui vivis et regnas.
 
-[Et fit com. B. Marci, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio.]{.rubric} [Deus, qui, [ut supra.]{.rubric} 1051.](#b-marci-de-monte-gallo-oratio)
+[Et fit com. B. Marci, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio.]{.oration-ref} [Deus, qui, [ut supra.]{.rubric} 1051.](#b-marci-de-monte-gallo-oratio)
 
 [Deinde fit com. Feriæ.]{.rubric}
 
@@ -10100,7 +10100,7 @@ Ecce ancilla Domini.
 
 []{#b-angelae-fulginatis-oratio}[D]{.lettrine}[eus]{.smallcaps} dulcedo cordium, et lumen Beatorum, qui beatam Angelam famulam tuam mira rerum cœlestium contemplatione recreasti: concede; ut ipsius meritis et intercessione, ita te cognoscamus in terris, ut in revelatione gloriæ tuæ gaudere mereamur in cœlis. Per Dominum.
 
-[Et fit com. B. Paulæ, Antiph.]{.rubric} [Manum.](04-commune-sanctorum.md#commune-nec-virginum-nec-martyrum) ℣. Diffusa. [Oratio.]{.rubric} [Domine Jesu, [ut supra.]{.rubric} 1052.](#b-paulae-gambara-costa-oratio)
+[Et fit com. B. Paulæ, Antiph.]{.rubric} [Manum.](04-commune-sanctorum.md#commune-nec-virginum-nec-martyrum) ℣. Diffusa. [Oratio.]{.oration-ref} [Domine Jesu, [ut supra.]{.rubric} 1052.](#b-paulae-gambara-costa-oratio)
 
 [Deinde Feriæ occurrentis.]{.rubric}
 
@@ -10148,7 +10148,7 @@ Ecce ancilla Domini.
 
 [Omnia]{.rubric} [[de Comm. Conf. non Pont.]{.rubric} lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} Similabo. ℣. Amavit.
+[Antiph.]{.antiphon} Similabo. ℣. Amavit.
 
 ::: heading
 [Oratio.]{.oration}
@@ -10204,7 +10204,7 @@ Ecce ancilla Domini.
 
 [¶ Si hæc Feria vi. impedita fuerit Festo altioris ritus vel dignitatis, transfertur in Sabbatum sequens, dummodo non fiat in eo de Festo altioris gradus; <!-- pdf 1161 = p. 1056 -->[]{#pg-1056} quia tunc illo anno omittitur.]{.rubric}
 
-[]{#septem-dolorum-bmv-i-vesperae}[Ad Vesperas, Antiph. et Capitulum]{.rubric} [[de Laudibus.]{.rubric}](#septem-dolorum-bmv-laudes) [Psalmi]{.rubric} [[ut in Vesperis Feriæ v. in Cœna Domini.]{.rubric} 468.](02-proprium-de-tempore.md#feria-v-in-coena-domini-vesperae)
+[]{#septem-dolorum-bmv-i-vesperae}[Ad Vesperas, Antiph. et Capitulum]{.rubric} [[de Laudibus.]{.rubric}](#septem-dolorum-bmv-laudes) [Psalmi]{.psalm-ref} [[ut in Vesperis Feriæ v. in Cœna Domini.]{.rubric} 468.](02-proprium-de-tempore.md#feria-v-in-coena-domini-vesperae)
 
 ::: heading
 []{#hymnus-stabat-mater-dolorosa}[Hymnus.]{.hymn}
@@ -10256,7 +10256,7 @@ Amen.
 ℣. Ora pro nobis, Virgo dolorosissima. \
 ℟. Ut digni efficiamur promissionibus Christi.
 
-[]{#septem-dolorum-bmv-ad-magnificat-i}[Ad Magnificat, Antiph.]{.rubric} Tuam ipsius animam (ait ad Mariam Simeon) pertransibit gladius.
+[]{#septem-dolorum-bmv-ad-magnificat-i}[Ad Magnificat, Antiph.]{.antiphon} Tuam ipsius animam (ait ad Mariam Simeon) pertransibit gladius.
 
 ::: heading
 [Oratio]{.oration-ref} [[ut ad Laudes.]{.ref}](#septem-dolorum-bmv-oratio)
@@ -10266,7 +10266,7 @@ Amen.
 
 [Ad Completorium et per Horas diei, in fine Hymnorum dicitur:]{.rubric} Jesu, tibi sit gloria, Qui natus es de Virgine.
 
-[]{#septem-dolorum-bmv-matutinum}[Ad Matutinum, Invitatorium.]{.rubric} Dolores gloriosæ recolentes Virginis, Dominum pro nobis passum, \* Venite, adoremus. [Psalm.]{.rubric} [Venite, exultemus. 1.](01-psalterium.md#psalmus-94)
+[]{#septem-dolorum-bmv-matutinum}[Ad Matutinum]{.hour}, [Invitatorium.]{.invitatory} Dolores gloriosæ recolentes Virginis, Dominum pro nobis passum, \* Venite, adoremus. [Psalm.]{.psalm-ref} [Venite, exultemus. 1.](01-psalterium.md#psalmus-94)
 
 ::: heading
 []{#hymnus-sancta-mater-istud-agas}[Hymnus.]{.hymn}
@@ -10293,11 +10293,11 @@ Amen.
 [In primo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Astiterunt reges terræ, et principes convenerunt in unum adversus Dominum, et adversus Christum ejus. [Psalm.]{.rubric} [Quare fremuerunt. 4.](01-psalterium.md#psalmus-2)
+[Antiph.]{.antiphon} Astiterunt reges terræ, et principes convenerunt in unum adversus Dominum, et adversus Christum ejus. [Psalm.]{.psalm-ref} [Quare fremuerunt. 4.](01-psalterium.md#psalmus-2)
 
-[Antiph.]{.rubric} Voce mea ad Dominum clamavi, et exaudivit me de monte sancto suo. [Psalm.]{.rubric} [Domine, quid multiplicati. 5.](01-psalterium.md#psalmus-3)
+[Antiph.]{.antiphon} Voce mea ad Dominum clamavi, et exaudivit me de monte sancto suo. [Psalm.]{.psalm-ref} [Domine, quid multiplicati. 5.](01-psalterium.md#psalmus-3)
 
-[Antiph.]{.rubric} Factum est cor meum tamquam cera liquescens in medio ventris mei. [Psalm.]{.rubric} [Usquequo, Domine, oblivisceris. 8.](01-psalterium.md#psalmus-12)
+[Antiph.]{.antiphon} Factum est cor meum tamquam cera liquescens in medio ventris mei. [Psalm.]{.psalm-ref} [Usquequo, Domine, oblivisceris. 8.](01-psalterium.md#psalmus-12)
 
 ℣. Posuit me desolatam. \
 ℟. Tota die mœrore confectam.
@@ -10334,14 +10334,14 @@ Amen.
 [In secundo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Inimici mei dixerunt mala mihi: Quando morietur, et peribit nomen ejus? [Psalm.]{.rubric} [Beatus qui intelligit. 54.](01-psalterium.md#psalmus-40)
+[Antiph.]{.antiphon} Inimici mei dixerunt mala mihi: Quando morietur, et peribit nomen ejus? [Psalm.]{.psalm-ref} [Beatus qui intelligit. 54.](01-psalterium.md#psalmus-40)
 
-[Antiph.]{.rubric} Deus, vitam meam annuntiavi tibi: posuisti lacrymas meas in conspectu tuo.
+[Antiph.]{.antiphon} Deus, vitam meam annuntiavi tibi: posuisti lacrymas meas in conspectu tuo.
 
 <!-- pdf 1163 = p. 1058 -->
-[]{#pg-1058}[Psalm.]{.rubric} [Miserere mei, Deus, quoniam. 62.](01-psalterium.md#psalmus-55)
+[]{#pg-1058}[Psalm.]{.psalm-ref} [Miserere mei, Deus, quoniam. 62.](01-psalterium.md#psalmus-55)
 
-[Antiph.]{.rubric} Filii hominum, dentes eorum arma et sagittæ, lingua eorum gladius acutus. [Psalm.]{.rubric} [Miserere.... miserere mei. 63.](01-psalterium.md#psalmus-56)
+[Antiph.]{.antiphon} Filii hominum, dentes eorum arma et sagittæ, lingua eorum gladius acutus. [Psalm.]{.psalm-ref} [Miserere.... miserere mei. 63.](01-psalterium.md#psalmus-56)
 
 ℣. Facies mea intumuit a fletu. \
 ℟. Et palpebræ meæ caligaverunt.
@@ -10378,11 +10378,11 @@ Amen.
 [In tertio Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Intenderunt arcum rem amaram, ut sagittent in occultis immaculatum. [Psalm.]{.rubric} [Exaudi, Deus... cum deprecor. 65.](01-psalterium.md#psalmus-63)
+[Antiph.]{.antiphon} Intenderunt arcum rem amaram, ut sagittent in occultis immaculatum. [Psalm.]{.psalm-ref} [Exaudi, Deus... cum deprecor. 65.](01-psalterium.md#psalmus-63)
 
-[Antiph.]{.rubric} Factus sum sicut homo sine adjutorio, inter mortuos liber. [Psalm.]{.rubric} [Domine Deus salutis. 85.](01-psalterium.md#psalmus-87)
+[Antiph.]{.antiphon} Factus sum sicut homo sine adjutorio, inter mortuos liber. [Psalm.]{.psalm-ref} [Domine Deus salutis. 85.](01-psalterium.md#psalmus-87)
 
-[Antiph.]{.rubric} Replevit me amaritudine, inebriavit me absynthio. [Psalm.]{.rubric} [Deus, laudem meam. 101.](01-psalterium.md#psalmus-108)
+[Antiph.]{.antiphon} Replevit me amaritudine, inebriavit me absynthio. [Psalm.]{.psalm-ref} [Deus, laudem meam. 101.](01-psalterium.md#psalmus-108)
 
 ℣. Deus, vitam meam annuntiavi tibi. \
 ℟. Posuisti lacrymas meas in conspectu tuo.
@@ -10405,7 +10405,7 @@ Amen.
 
 []{#septem-dolorum-bmv-r7}℟. Doleo super te, fili mi Jesu, decorus nimis, et amabilis super amorem mulierum: \* Sicut enim mater unicum diligit filium, ita ego te diligebam. ℣. Defecit in dolore vita mea, et anni mei in gemitibus. Sicut.
 
-[Benedictio.]{.rubric} Cujus festum colimus, ipsa Virgo virginum.
+[Benedictio.]{.blessing} Cujus festum colimus, ipsa Virgo virginum.
 
 ::: heading
 [Lectio viii.]{.lesson}
@@ -10424,7 +10424,7 @@ Amen.
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Vadam ad montem \* myrrhæ, et ad collem thuris. [Psalm.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Vadam ad montem \* myrrhæ, et ad collem thuris. [Psalm.]{.psalm-ref} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 2. Dilectus meus \* candidus, et rubicundus, comæ capitis ejus sicut purpura Regis vincta canalibus.
 3. Quo abiit \* dilectus tuus, o pulcherrima mulierum? quo dilectus tuus declinavit?
 4. Fasciculus myrrhæ dilectus meus mihi,<!-- sic: asterisk omitted --> inter ubera mea commorabitur.
@@ -10489,9 +10489,9 @@ Paradisi gloria. Amen.
 
 Dilectus meus.
 
-[Capit.]{.rubric} [Quis credidit, [ut sup.]{.rubric}](#septem-dolorum-bmv-capitulum)
+[Capit.]{.capitulum-ref} [Quis credidit, [ut sup.]{.rubric}](#septem-dolorum-bmv-capitulum)
 
-℟. [br.]{.rubric} Posuit me, \* Desolatam. Posuit. ℣. Tota die mœrore confectam. Desolatam. Gloria Patri. Posuit. ℣. Facies mea intumuit a fletu. ℟. Et palpebræ meæ caligaverunt.
+℟. [br.]{.responsory} Posuit me, \* Desolatam. Posuit. ℣. Tota die mœrore confectam. Desolatam. Gloria Patri. Posuit. ℣. Facies mea intumuit a fletu. ℟. Et palpebræ meæ caligaverunt.
 
 ::: heading
 [Ad Sextam]{.hour}, [Antiph.]{.antiphon}
@@ -10505,7 +10505,7 @@ Quo abiit.
 
 [I]{.lettrine}[pse]{.smallcaps} vulneratus est propter iniquitates nostras, attritus est propter scelera nostra. Disciplina pacis nostræ super eum, et livore ejus sanati sumus.
 
-℟. [br.]{.rubric} Facies mea \* Intumuit a fletu. Facies. ℣. Et palpebræ meæ caligaverunt. Intumuit. Gloria Patri. Facies. ℣. Deus, vitam meam annuntiavi tibi. ℟. Posuisti lacrymas meas in conspectu tuo.
+℟. [br.]{.responsory} Facies mea \* Intumuit a fletu. Facies. ℣. Et palpebræ meæ caligaverunt. Intumuit. Gloria Patri. Facies. ℣. Deus, vitam meam annuntiavi tibi. ℟. Posuisti lacrymas meas in conspectu tuo.
 
 ::: heading
 [Ad Nonam]{.hour}, [Antiph.]{.antiphon}
@@ -10521,7 +10521,7 @@ Fulcite me floribus.
 
 [G]{.lettrine}[enerationem]{.smallcaps} ejus quis enarrabit? quia abscissus est de terra viventium: propter scelus populi mei percussi eum.
 
-℟. [br.]{.rubric} Deus, vitam meam \* Annuntiavi tibi. Deus. ℣. Posuisti lacrymas meas in conspectu tuo. Annuntiavi. Gloria Patri. Deus. ℣. Ora pro nobis, Virgo dolorosissima. ℟. Ut digni efficiamur promissionibus Christi.
+℟. [br.]{.responsory} Deus, vitam meam \* Annuntiavi tibi. Deus. ℣. Posuisti lacrymas meas in conspectu tuo. Annuntiavi. Gloria Patri. Deus. ℣. Ora pro nobis, Virgo dolorosissima. ℟. Ut digni efficiamur promissionibus Christi.
 
 []{#septem-dolorum-bmv-ii-vesperae}[In ii. Vesperis omnia]{.rubric} [[ut in i.]{.rubric}](#septem-dolorum-bmv-i-vesperae)
 
@@ -10534,7 +10534,7 @@ Fulcite me floribus.
 
 []{#septem-dolorum-bmv-ad-magnificat-ii}Cum vidisset Jesus Matrem stantem juxta Crucem, et discipulum quem diligebat, dicit Matri suæ: Mulier, ecce filius tuus. Deinde dicit discipulo: Ecce Mater tua.
 
-[Oratio.]{.rubric} [Deus in cujus, [ut supra.]{.rubric}](#septem-dolorum-bmv-oratio)
+[Oratio.]{.oration-ref} [Deus in cujus, [ut supra.]{.rubric}](#septem-dolorum-bmv-oratio)
 
 [Et fit commemoratio Feriæ.]{.rubric}
 
@@ -10552,7 +10552,7 @@ Fulcite me floribus.
 
 [Omnia]{.rubric} [[de Comm. Virg.]{.rubric} lxxxvi.](04-commune-sanctorum.md#commune-virginum) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} Veni Sponsa. ℣. Specie.
+[Antiph.]{.antiphon} Veni Sponsa. ℣. Specie.
 
 ::: heading
 [Oratio.]{.oration}
@@ -10560,7 +10560,7 @@ Fulcite me floribus.
 
 []{#s-martinae-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui inter cetera potentiæ tuæ miracula etiam in sexu fragili victoriam martyrii contulisti: concede propitius; ut qui beatæ Martinæ, Virginis et Martyris tuæ, natalitia colimus, per ejus ad te exempla gradiamur. Per Dominum.
 
-[Et fit comm. B. Marci. Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio]{.rubric} [Deus qui, [ut supra.]{.rubric}](#b-marci-fantutii-oratio)
+[Et fit comm. B. Marci. Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio]{.oration-ref} [Deus qui, [ut supra.]{.rubric}](#b-marci-fantutii-oratio)
 
 [In Quadrag. com. Feriæ.]{.rubric}
 
@@ -10677,7 +10677,7 @@ Quo clemens animos beas. Amen.
 
 [Omnia]{.rubric} [[de Comm. Conf. non Pont.]{.rubric} lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} Similabo. ℣. Amavit.
+[Antiph.]{.antiphon} Similabo. ℣. Amavit.
 
 ::: heading
 [Oratio.]{.oration}
@@ -10744,7 +10744,7 @@ Quo clemens animos beas. Amen.
 
 []{#s-benedicti-a-s-philadelpho-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui beatum Benedictum Confessorem tuum cœlestibus donis locupletasti, eumque in Ecclesia tua signis et virtutibus clarere fecisti: præsta, quæsumus; ut ejus meritis et precibus tua beneficia capiamus. Per Dominum.
 
-[Et fit com. S. Francisci de Paula, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio.]{.rubric} [Deus, humilium [ut supra.]{.rubric} 1063.](#s-francisci-de-paula-oratio)
+[Et fit com. S. Francisci de Paula, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio.]{.oration-ref} [Deus, humilium [ut supra.]{.rubric} 1063.](#s-francisci-de-paula-oratio)
 
 [In Quadrag. fit com. Feriæ.]{.rubric}
 
@@ -10794,7 +10794,7 @@ Quo clemens animos beas. Amen.
 
 [Omnia]{.rubric} [[de Communi Conf. Pont.]{.rubric} liv.](04-commune-sanctorum.md#commune-confessoris-pontificis) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} [O Doctor.... beate Isidore.](04-commune-sanctorum.md#commune-doctorum-ad-magnificat) ℣. Amavit.
+[Antiph.]{.antiphon-ref} [O Doctor.... beate Isidore.](04-commune-sanctorum.md#commune-doctorum-ad-magnificat) ℣. Amavit.
 
 ::: heading
 [Oratio.]{.oration}
@@ -10892,7 +10892,7 @@ Quo clemens animos beas. Amen.
 
 []{#s-vincentii-ferreri-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui Ecclesiam tuam beati Vincentii, Confessoris tui, meritis et prædicatione illustrare dignatus es: concede nobis famulis tuis; ut et ipsius instruamur exemplis, et ab omnibus ejus patrocinio liberemur adversis. Per Dominum.
 
-[Deinde fit com. S. Isidori, Antiph.]{.rubric} [O Doctor.](04-commune-sanctorum.md#commune-doctorum-ad-magnificat) ℣. Justum. [Oratio.]{.rubric} [Deus, qui populo, [ut supra.]{.rubric} 1065.](#s-isidori-oratio)
+[Deinde fit com. S. Isidori, Antiph.]{.rubric} [O Doctor.](04-commune-sanctorum.md#commune-doctorum-ad-magnificat) ℣. Justum. [Oratio.]{.oration-ref} [Deus, qui populo, [ut supra.]{.rubric} 1065.](#s-isidori-oratio)
 
 [In Quadragesima fi<!-- "t" not visible in scan -->t com. Feriæ.]{.rubric}
 
@@ -11002,7 +11002,7 @@ Quo clemens animos beas. Amen.
 
 []{#b-antoniae-a-florentia-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui beatam Antoniam famulam tuam per omnes vitæ semitas ad te mirabiliter traduxisti: tribue quæsumus; ut ejus meritis et exemplis ad cœlestem patriam perducamur. Per Dominum.
 
-[Deinde fit com. B. Bentivolii, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio.]{.rubric} [Deus, qui gloriam, [ut supra.]{.rubric} 1069.](#b-bentivolii-oratio)
+[Deinde fit com. B. Bentivolii, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio.]{.oration-ref} [Deus, qui gloriam, [ut supra.]{.rubric} 1069.](#b-bentivolii-oratio)
 
 [Postea Feriæ in Quadrag.]{.rubric}
 
@@ -11058,7 +11058,7 @@ Quo clemens animos beas. Amen.
 
 []{#b-juliani-a-s-augustino-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui beatum Julianum Confessorem tuum per humilitatis et innocentiæ semitas ad cœlestis gloriæ fastigium perduxisti: fac nos per ejus vestigia gradientes superbe non sapere, et ad te puris mentibus pervenire. Per Dominum.
 
-[Deinde fit com. B. Antoniæ, Antiph.]{.rubric} [Manum suam.](04-commune-sanctorum.md#commune-nec-virginum-nec-martyrum) ℣. Diffusa. [Oratio.]{.rubric} [Deus, qui beatam, [ut supra.]{.rubric} 1070.](#b-antoniae-a-florentia-oratio)
+[Deinde fit com. B. Antoniæ, Antiph.]{.rubric} [Manum suam.](04-commune-sanctorum.md#commune-nec-virginum-nec-martyrum) ℣. Diffusa. [Oratio.]{.oration-ref} [Deus, qui beatam, [ut supra.]{.rubric} 1070.](#b-antoniae-a-florentia-oratio)
 
 [Postea Feriæ in Quadrag]{.rubric}<!-- sic: stop omitted -->
 
@@ -11108,7 +11108,7 @@ Quo clemens animos beas. Amen.
 
 [In hymno,]{.rubric} [Meruit supremos.](04-commune-sanctorum.md#hymnus-iste-confessor)
 
-[Antiph.]{.rubric} Similabo. ℣. Amavit.
+[Antiph.]{.antiphon} Similabo. ℣. Amavit.
 
 ::: heading
 [Oratio.]{.oration}
@@ -11116,7 +11116,7 @@ Quo clemens animos beas. Amen.
 
 []{#b-archangeli-a-calataphimo-oratio}[C]{.lettrine}[lementissime]{.smallcaps} Deus, qui beatum Archangelum Confessorem tuum solitudinis cultorem evangelicæ prædicationis gratia sublimasti: concede nobis famulis tuis; ut ejusdem imitantes exempla, consequamur et præmia. Per Dominum.
 
-[Deinde fit com. B. Juliani. Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio.]{.rubric} [Deus qui. [ut supra.]{.rubric} 1072.](#b-juliani-a-s-augustino-oratio)
+[Deinde fit com. B. Juliani. Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio.]{.oration-ref} [Deus qui. [ut supra.]{.rubric} 1072.](#b-juliani-a-s-augustino-oratio)
 
 [In i. Nocturno Lectiones de Scriptura occurrente. In Quadrag.]{.rubric} [Beatus vir. [de comm. ii. loco.]{.rubric}](04-commune-sanctorum.md#commune-confessoris-non-pontificis-i-nocturno-ii)
 
@@ -11162,7 +11162,7 @@ Quo clemens animos beas. Amen.
 
 [In hymno,]{.rubric} [Meruit supremos.](04-commune-sanctorum.md#hymnus-iste-confessor)
 
-[Antiph.]{.rubric} Similabo. ℣. Amavit.
+[Antiph.]{.antiphon} Similabo. ℣. Amavit.
 
 ::: heading
 [Oratio.]{.oration}
@@ -11170,7 +11170,7 @@ Quo clemens animos beas. Amen.
 
 []{#b-caroli-a-setia-oratio}[D]{.lettrine}[omine]{.smallcaps} Jesu Christe, qui e sacrosancto Corpore tuo, divinæ charitatis jaculo emisso, Beati Caroli cor mirabiliter vulnerasti; ejus intercessione nos <!-- pdf 1180 = p. 1075 -->[]{#pg-1075} propitius respice, et tui amoris igne corda nostra clementer accende. Qui vivis...
 
-[Deinde fit com. B. Archangeli. Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio.]{.rubric} [Clementissime. [ut supra.]{.rubric} 1073.](#b-archangeli-a-calataphimo-oratio)
+[Deinde fit com. B. Archangeli. Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio.]{.oration-ref} [Clementissime. [ut supra.]{.rubric} 1073.](#b-archangeli-a-calataphimo-oratio)
 
 [In i. Nocturno Lectiones de Scriptura occurrente. In Quadrag.]{.rubric} [Beatus vir. [de comm. ii. loco.]{.rubric}](04-commune-sanctorum.md#commune-confessoris-non-pontificis-i-nocturno-ii)
 
@@ -11224,7 +11224,7 @@ Quo clemens animos beas. Amen.
 
 []{#s-leonis-papae-oratio}[E]{.lettrine}[xaudi]{.smallcaps}, quæsumus Domine, preces nostras, quas in beati Leonis, Confessoris tui atque Pontificis, solemnitate deferimus: et qui tibi digne meruit famulari, ejus intercedentibus meritis ab omnibus nos absolve peccatis. Per Dominum.
 
-[Et fit com. B. Caroli. Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio.]{.rubric} [Domine Jesu. [ut supra.]{.rubric} 1074.](#b-caroli-a-setia-oratio)
+[Et fit com. B. Caroli. Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio.]{.oration-ref} [Domine Jesu. [ut supra.]{.rubric} 1074.](#b-caroli-a-setia-oratio)
 
 [Feriæ in Quadr.]{.rubric}
 
@@ -11332,7 +11332,7 @@ Quo clemens animos beas. Amen.
 
 [Omnia]{.rubric} [[de Comm. Conf. non Pont.]{.rubric} lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [præter sequentia,]{.rubric}<!-- sic: comma for stop -->
 
-[Antiph.]{.rubric} Similabo. ℣. Amavit.
+[Antiph.]{.antiphon} Similabo. ℣. Amavit.
 
 ::: heading
 [Oratio.]{.oration}
@@ -11340,7 +11340,7 @@ Quo clemens animos beas. Amen.
 
 []{#b-angeli-a-clavasio-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui ad expugnandos Ecclesiæ tuæ hostes, beatum Angelum Confessorem tuum invicta animi fortitudine roborasti: ejus nobis meritis et intercessione concede; ut, omnium hostium superatis insidiis, perpetua pace lætemur. Per Dominum.
 
-[Deinde fit com. S. Leonis Papæ. Antiph.]{.rubric} [O Doctor.](04-commune-sanctorum.md#commune-doctorum-ad-magnificat) ℣. Justum. [Oratio.]{.rubric} [Exaudi, quæsumus, [ut supra.]{.rubric} 1076.](#s-leonis-papae-oratio)
+[Deinde fit com. S. Leonis Papæ. Antiph.]{.rubric} [O Doctor.](04-commune-sanctorum.md#commune-doctorum-ad-magnificat) ℣. Justum. [Oratio.]{.oration-ref} [Exaudi, quæsumus, [ut supra.]{.rubric} 1076.](#s-leonis-papae-oratio)
 
 [Postea Feriæ si venerit in Quadrag.]{.rubric}
 
@@ -11580,7 +11580,7 @@ Amen.
 
 [In hymno,]{.rubric} [Meruit supremos.](04-commune-sanctorum.md#hymnus-iste-confessor)
 
-[In utrisque Vesperis Antiph.]{.rubric} [O Doctor.](04-commune-sanctorum.md#commune-doctorum-ad-magnificat) ℣. Amavit.
+[In utrisque Vesperis]{.hour} [Antiph.]{.antiphon-ref} [O Doctor.](04-commune-sanctorum.md#commune-doctorum-ad-magnificat) ℣. Amavit.
 
 ::: heading
 [Oratio.]{.oration}
@@ -11636,7 +11636,7 @@ Amen.
 
 [¶ Hac die, in qua S. P. N. Franciscus anno 1209. Professionem emisit cum sociis suis, in manibus Innocentii tertii, omnes utriusque sexus Personæ, quibus usus hujus Breviarii concessus reperitur, renovare curent suam Professionem, et aliquam specialem devotionem assumere, in qua anno sequenti jugiter exerceantur: fietque communio generalis ab illis, qui Sacerdotes non fuerint, et pro omnibus impendetur a Superioribus facultas ad absolutiones a casibus reservatis. Cætera vide]{.rubric} [in fine Rubricarum, etc.]{.rubric}<!-- unresolved: no text on the renewal of Profession is printed at the end of the Rubricæ in this volume -->
 
-[]{#s-raphaelis-i-vesperae}[In i. Vesperis Antiph. et Capitulum]{.rubric} [[de Laudibus,]{.rubric}](#s-raphaelis-laudes) [Psalm.]{.rubric} [Dixit Dominus, [cum reliquis ut in i. Vesperis Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
+[]{#s-raphaelis-i-vesperae}[In i. Vesperis Antiph. et Capitulum]{.rubric} [[de Laudibus,]{.rubric}](#s-raphaelis-laudes) [Psalm.]{.psalm-ref} [Dixit Dominus, [cum reliquis ut in i. Vesperis Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
 
 ::: heading
 []{#hymnus-tibi-christe-splendor-patris}[Hymnus.]{.hymn}
@@ -11683,25 +11683,25 @@ Extat ante sæcula. Amen.
 [Oratio]{.oration-ref} [[ut ad Laudes.]{.ref}](#s-raphaelis-oratio)
 :::
 
-[Deinde fit com. S. Cyrilli. Antiph.]{.rubric} [O Doctor.](04-commune-sanctorum.md#commune-doctorum-ad-magnificat) ℣. Justum. [Oratio]{.rubric} [[ut supra.]{.rubric} 1085.](#s-cyrilli-alexandrini-oratio)
+[Deinde fit com. S. Cyrilli. Antiph.]{.rubric} [O Doctor.](04-commune-sanctorum.md#commune-doctorum-ad-magnificat) ℣. Justum. [Oratio]{.oration-ref} [[ut supra.]{.rubric} 1085.](#s-cyrilli-alexandrini-oratio)
 
 [In Quadrag. fit com. Feriæ.]{.rubric}
 
-[]{#s-raphaelis-matutinum}[Ad Matutinum, Invitatorium.]{.rubric} Regem Archangelorum Dominum, \* Venite adoremus<!-- sic: stop omitted --> [Ps.]{.rubric} [Venite. 1.](01-psalterium.md#psalmus-94)
+[]{#s-raphaelis-matutinum}[Ad Matutinum]{.hour}, [Invitatorium.]{.invitatory} Regem Archangelorum Dominum, \* Venite adoremus<!-- sic: stop omitted --> [Ps.]{.psalm-ref} [Venite. 1.](01-psalterium.md#psalmus-94)
 
-[Hymnus.]{.rubric} [Tibi Christe, [ut supra.]{.rubric}](#hymnus-tibi-christe-splendor-patris)
+[Hymnus.]{.hymn-ref} [Tibi Christe, [ut supra.]{.rubric}](#hymnus-tibi-christe-splendor-patris)
 
 ::: heading
 [In primo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Ingressus Tobias invenit juvenem præcinctum, et quasi paratum ad ambulandum: et ignorans, quod Angelus esset, salutavit eum. [Psalm.]{.rubric} [Domine Dominus noster. 6.](01-psalterium.md#psalmus-8)
+[Antiph.]{.antiphon} Ingressus Tobias invenit juvenem præcinctum, et quasi paratum ad ambulandum: et ignorans, quod Angelus esset, salutavit eum. [Psalm.]{.psalm-ref} [Domine Dominus noster. 6.](01-psalterium.md#psalmus-8)
 
 [Si hoc Festum celebretur temp. Paschali, tunc Psalmi dicuntur sub unica Antiph. prima cujusque Nocturni juxta ritum ejusdem temporis.]{.rubric}
 
-[Antiph.]{.rubric} Angelus Raphæl seipsum occultans, ait: Ego sum Azarias, magni Ananiæ filius. [Psalm.]{.rubric} [In Domino confido. 8.](01-psalterium.md#psalmus-10)
+[Antiph.]{.antiphon} Angelus Raphæl seipsum occultans, ait: Ego sum Azarias, magni Ananiæ filius. [Psalm.]{.psalm-ref} [In Domino confido. 8.](01-psalterium.md#psalmus-10)
 
-[Antiph.]{.rubric} Sanum ducam filium tuum in regionem Medorum, et sanum tibi reducam. [Psalm.]{.rubric} [Domine, quis habitabit. 9.](01-psalterium.md#psalmus-14)
+[Antiph.]{.antiphon} Sanum ducam filium tuum in regionem Medorum, et sanum tibi reducam. [Psalm.]{.psalm-ref} [Domine, quis habitabit. 9.](01-psalterium.md#psalmus-14)
 
 ℣. Data sunt Angelo incensa multa. \
 ℟. Ut adoleret ea ante altare aureum, quod est ante oculos Domini.
@@ -11739,11 +11739,11 @@ Extat ante sæcula. Amen.
 [In secundo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Dixit autem Angelus: Apprehende branchiam piscis, et trahe eum extra aquas. [Psalm.]{.rubric} [Cœli enarrant. 13.](01-psalterium.md#psalmus-18)
+[Antiph.]{.antiphon} Dixit autem Angelus: Apprehende branchiam piscis, et trahe eum extra aquas. [Psalm.]{.psalm-ref} [Cœli enarrant. 13.](01-psalterium.md#psalmus-18)
 
-[Antiph.]{.rubric} Obsecro te, Azaria frater, ut dicas mihi, quod remedium habebunt ista, quæ de pisce servare jussisti. [Psalm.]{.rubric} [Domini est terra. 27.](01-psalterium.md#psalmus-23)
+[Antiph.]{.antiphon} Obsecro te, Azaria frater, ut dicas mihi, quod remedium habebunt ista, quæ de pisce servare jussisti. [Psalm.]{.psalm-ref} [Domini est terra. 27.](01-psalterium.md#psalmus-23)
 
-[Antiph.]{.rubric} Lumina fel sanat, sed virtus cordis et jecoris, diaboli expellit potestatem. [Psalm.]{.rubric} [Benedicam Dominum. 44.](01-psalterium.md#psalmus-33)
+[Antiph.]{.antiphon} Lumina fel sanat, sed virtus cordis et jecoris, diaboli expellit potestatem. [Psalm.]{.psalm-ref} [Benedicam Dominum. 44.](01-psalterium.md#psalmus-33)
 
 ℣. Ascendit fumus aromatum in conspectu Domini. \
 ℟. De manu Angeli.
@@ -11780,11 +11780,11 @@ Extat ante sæcula. Amen.
 [In tertio Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Est hic Sara Raguelis filia, quæ tibi conjugio dabitur, et omnis substantia ejus. [Psalm.]{.rubric} [Cantate Domino... cantate 88.](01-psalterium.md#psalmus-95)
+[Antiph.]{.antiphon} Est hic Sara Raguelis filia, quæ tibi conjugio dabitur, et omnis substantia ejus. [Psalm.]{.psalm-ref} [Cantate Domino... cantate 88.](01-psalterium.md#psalmus-95)
 
-[Antiph.]{.rubric} Septem viros habuit, quos dæmonium oppressit; timeo ne mihi simile contingat. [Psalm.]{.rubric} [Dominus regnavit 89.](01-psalterium.md#psalmus-96)<!-- sic: stop omitted -->
+[Antiph.]{.antiphon} Septem viros habuit, quos dæmonium oppressit; timeo ne mihi simile contingat. [Psalm.]{.psalm-ref} [Dominus regnavit 89.](01-psalterium.md#psalmus-96)<!-- sic: stop omitted -->
 
-[Antiph.]{.rubric} Per tres dies orationi cum uxore tua vacabis, ut in semine Abrahæ benedictionem in filiis consequaris. [Psalm.]{.rubric} [Benedic, anima mea. 95.](01-psalterium.md#psalmus-102)
+[Antiph.]{.antiphon} Per tres dies orationi cum uxore tua vacabis, ut in semine Abrahæ benedictionem in filiis consequaris. [Psalm.]{.psalm-ref} [Benedic, anima mea. 95.](01-psalterium.md#psalmus-102)
 
 ℣. Apprehendit Angelus Raphael dæmonium. \
 ℟. Et relegavit illud in deserto superioris Ægypti.
@@ -11807,7 +11807,7 @@ Extat ante sæcula. Amen.
 
 []{#s-raphaelis-r7}℟. Benedicite Deum cœli, dixit Angelus Raphael, et coram omnibus viventibus confitemini ei: \* Quia fecit vobiscum misericordiam suam. ℣. Ipsum benedicite, et cantate illi, et narrate omnia mirabilia ejus. Quia.
 
-[Benedictio.]{.rubric} Cujus festum colimus.
+[Benedictio.]{.blessing} Cujus festum colimus.
 
 ::: heading
 [Lectio viii.]{.lesson}
@@ -11833,7 +11833,7 @@ Extat ante sæcula. Amen.
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Missus est \* Angelus Raphael ad Tobiam et Saram, ut curaret eos. [Ps.]{.rubric} [Dominus regnavit, [cum reliq.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Missus est \* Angelus Raphael ad Tobiam et Saram, ut curaret eos. [Ps.]{.psalm-ref} [Dominus regnavit, [cum reliq.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 2. Ingressus Angelus \* ad Tobiam, salutavit eum et dixit: Gaudium sit tibi semper.
 3. Forti animo \* esto, Tobias: in proximo enim est, ut a Deo cureris.
 4. Benedicite Deum cœli,<!-- sic: asterisk omitted --> et coram omnibus viventibus confitemini illi, quia fecit vobiscum misericordiam suam.
@@ -11892,9 +11892,9 @@ Gloria mundo. Amen.
 
 Ingressus Angelus.
 
-[Capit.]{.rubric} [Quando orabas, [ut supra.]{.rubric}](#s-raphaelis-capitulum)
+[Capit.]{.capitulum-ref} [Quando orabas, [ut supra.]{.rubric}](#s-raphaelis-capitulum)
 
-℟. [br.]{.rubric} Stetit Angelus \* Juxta aram templi. Stetit. ℣. Habens thuribulum aureum in manu sua. Juxta. Gloria Patri. Stetit. ℣. Ascendit fumus aromatum in conspectu Domini. ℟. De manu Angeli.
+℟. [br.]{.responsory} Stetit Angelus \* Juxta aram templi. Stetit. ℣. Habens thuribulum aureum in manu sua. Juxta. Gloria Patri. Stetit. ℣. Ascendit fumus aromatum in conspectu Domini. ℟. De manu Angeli.
 
 ::: heading
 [Ad Sextam]{.hour}, [Antiph.]{.antiphon}
@@ -11908,7 +11908,7 @@ Forti animo.
 
 [E]{.lettrine}[t]{.smallcaps} nunc misit me Dominus, ut curarem te, et Saram uxorem filii tui a dæmonio liberarem. Ego enim sum Raphael Angelus, unus ex septem, qui astamus ante Dominum.
 
-℟. [br.]{.rubric} Ascendit fumus aromatum \* In conspectu Domini.
+℟. [br.]{.responsory} Ascendit fumus aromatum \* In conspectu Domini.
 
 <!-- pdf 1198 = p. 1093 -->
 []{#pg-1093}Ascendit. ℣. De manu Angeli. In. Gloria Patri. Ascendit. ℣. In conspectu Angelorum psallam tibi, Deus meus. ℟. Adorabo ad templum sanctum tuum, et confitebor nomini tuo.
@@ -11925,9 +11925,9 @@ Pax vobis.
 
 [T]{.lettrine}[empus]{.smallcaps} est, ut revertar ad eum qui me misit: vos autem benedicite Deum, et narrate omnia mirabilia ejus.
 
-℟. [br.]{.rubric} In conspectu Angelorum \* Psallam tibi, Deus meus. In. ℣. Adorabo ad templum sanctum tuum, et confitebor nomini tuo. Psallam. Gloria Patri. In. ℣. Adorate Deum. ℟. Omnes Angeli ejus.
+℟. [br.]{.responsory} In conspectu Angelorum \* Psallam tibi, Deus meus. In. ℣. Adorabo ad templum sanctum tuum, et confitebor nomini tuo. Psallam. Gloria Patri. In. ℣. Adorate Deum. ℟. Omnes Angeli ejus.
 
-[]{#s-raphaelis-ii-vesperae}[In ii. Vesp. Antiph. et Capit.]{.rubric} [[de Laud.]{.rubric}](#s-raphaelis-laudes) [Psalmi]{.rubric} [[de Dom.]{.rubric} 105.](01-psalterium.md#psalterium-vesperae) [et loco ultimi, Psalm.]{.rubric} [Confitebor tibi, Domine, in toto corde meo, quoniam audisti. 116.](01-psalterium.md#psalmus-137) [Hymnus, et ℣.]{.rubric} [[ut in i. Vesperis.]{.rubric}](#s-raphaelis-i-vesperae)
+[]{#s-raphaelis-ii-vesperae}[In ii. Vesp. Antiph. et Capit.]{.rubric} [[de Laud.]{.rubric}](#s-raphaelis-laudes) [Psalmi]{.psalm-ref} [[de Dom.]{.rubric} 105.](01-psalterium.md#psalterium-vesperae) [et loco ultimi, Psalm.]{.rubric} [Confitebor tibi, Domine, in toto corde meo, quoniam audisti. 116.](01-psalterium.md#psalmus-137) [Hymnus, et ℣.]{.rubric} [[ut in i. Vesperis.]{.rubric}](#s-raphaelis-i-vesperae)
 
 ::: heading
 [Ad Magnificat, Antiph.]{.antiphon}
@@ -11935,7 +11935,7 @@ Pax vobis.
 
 []{#s-raphaelis-ad-magnificat-ii}Princeps gloriosissime, Raphael Archangele, esto memor nostri: hic et ubique semper precare pro nobis Filium Dei.
 
-[Oratio.]{.rubric} [Deus qui beatum, [ut supra.]{.rubric} 1092.](#s-raphaelis-oratio)
+[Oratio.]{.oration-ref} [Deus qui beatum, [ut supra.]{.rubric} 1092.](#s-raphaelis-oratio)
 
 [Deinde fit com.]{.rubric} [[sequentis,]{.rubric}](#p1093-s-cyrilli-hierosolymitani) [in Quadrag. Feriæ, et S. Aniceti Papæ Mart.]{.rubric}
 
@@ -12057,7 +12057,7 @@ Pax vobis.
 
 []{#b-andreae-hibernonii-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui beatum Andream Confessorem tuum admirabilis innocentiæ et contemplationis <!-- pdf 1201 = p. 1096 -->[]{#pg-1096} munere decorasti: ejus nobis precibus concede; ut inter mundi illecebras et pericula, tibi uni toto corde adhærere valeamus. Per Dominum.
 
-[Deinde fit com. S. Cyrilli Antiph.]{.rubric} [O Doctor.](04-commune-sanctorum.md#commune-doctorum-ad-magnificat) ℣. Justum. [Oratio]{.rubric} [Da nobis, [ut supra.]{.rubric} 1093.](#s-cyrilli-hierosolymitani-oratio)
+[Deinde fit com. S. Cyrilli Antiph.]{.rubric} [O Doctor.](04-commune-sanctorum.md#commune-doctorum-ad-magnificat) ℣. Justum. [Oratio]{.oration-ref} [Da nobis, [ut supra.]{.rubric} 1093.](#s-cyrilli-hierosolymitani-oratio)
 
 [In i. Nocturno Lectiones de Scriptura occurrente. In Quadrag.]{.rubric} [Beatus vir. [de comm. ii. loco.]{.rubric}](04-commune-sanctorum.md#commune-confessoris-non-pontificis-i-nocturno-ii)
 
@@ -12135,7 +12135,7 @@ Pax vobis.
 
 [Omnia]{.rubric} [[de Communi Conf. non Pont.]{.rubric} lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} Similabo. ℣. Amavit.
+[Antiph.]{.antiphon} Similabo. ℣. Amavit.
 
 ::: heading
 [Oratio.]{.oration}
@@ -12193,7 +12193,7 @@ Pax vobis.
 
 []{#s-anselmi-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui populo tuo æternæ salutis beatum Anselmum ministrum tribuisti: præsta, quæsumus; ut quem Doctorem vitæ habuimus in terris intercessorem habere mereamur in cœlis. Per Dominum.
 
-[Pro com. B. Conradi Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio]{.rubric} [[ut supra.]{.rubric} 1098.](#b-conradi-ab-asculo-oratio)
+[Pro com. B. Conradi Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio]{.oration-ref} [[ut supra.]{.rubric} 1098.](#b-conradi-ab-asculo-oratio)
 
 [In i. Nocturno Lectiones]{.rubric} [Sapientiam, [de Comm. Doct.]{.rubric} lxv.](04-commune-sanctorum.md#commune-doctorum-i-nocturno)<!-- sic: colon for stop -->
 
@@ -12237,7 +12237,7 @@ Pax vobis.
 
 [Omnia]{.rubric} [[de Communi Mart. temp. Pasch.]{.rubric} xxxv.](04-commune-sanctorum.md#commune-martyrum-tempore-paschali) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} Lux perpetua. \
+[Antiph.]{.antiphon} Lux perpetua. \
 ℣. Sancti.
 
 ::: heading
@@ -12301,7 +12301,7 @@ Pax vobis.
 
 []{#b-aegidii-assisiensis-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui beatum Ægidium Confessorem tuum ad excelsæ contemplationis verticem sublimare dignatus es: ipsius intercessione concede; ut actionibus nostris in te semper intenti, pacem quæ exsuperat omnem sensum, consequamur. Per Dominum.
 
-[Deinde fit com. SS. Soteris et Caji, Antiph.]{.rubric} [Sancti.](04-commune-sanctorum.md#commune-martyrum-tempore-paschali) ℣. Pretiosa. [Oratio]{.rubric} [Beatorum Martyrum, [ut supra.]{.rubric} 1101.](#ss-soteris-et-caji-oratio)
+[Deinde fit com. SS. Soteris et Caji, Antiph.]{.rubric} [Sancti.](04-commune-sanctorum.md#commune-martyrum-tempore-paschali) ℣. Pretiosa. [Oratio]{.oration-ref} [Beatorum Martyrum, [ut supra.]{.rubric} 1101.](#ss-soteris-et-caji-oratio)
 
 [In i. Nocturno Lectiones de Scriptura occurrente.]{.rubric}
 
@@ -12353,7 +12353,7 @@ Pax vobis.
 
 []{#s-fidelis-a-sigmaringa-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui beatum Fidelem Seraphico spiritus ardore succensum in veræ Fidei propagatione martyrii palma, et gloriosis miraculis decorare dignatus es: ejus, quæsumus, meritis et intercessione, ita nos per gratiam tuam in fide et charitate confirma; ut in servitio tuo fideles usque ad mortem inveniri mereamur. Per Dominum.
 
-[Et fit com. B. Ægidii, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio]{.rubric} [Deus, qui beatum Ægidium, [ut supra.]{.rubric} 1102.](#b-aegidii-assisiensis-oratio)
+[Et fit com. B. Ægidii, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio]{.oration-ref} [Deus, qui beatum Ægidium, [ut supra.]{.rubric} 1102.](#b-aegidii-assisiensis-oratio)
 
 [In i. Nocturno Lectiones,]{.rubric} [Fratres, Debitores, [de Comm. plur. Mart.]{.rubric} xliii.](04-commune-sanctorum.md#commune-plurimorum-martyrum-i-nocturno) [℟℟. vero sumuntur]{.rubric} [[de Comm. Mart. temp. Pasch.]{.rubric} xxxvi.](04-commune-sanctorum.md#commune-martyrum-tempore-paschali-matutinum)
 
@@ -12405,7 +12405,7 @@ Pax vobis.
 
 []{#s-marci-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui beatum Marcum Evangelistam tuum evangelicæ prædicationis gratia sublimasti: tribue, quæsumus; ejus nos semper et eruditione proficere, et oratione defendi. Per Dominum.
 
-[Deinde fit com. S. Fidelis, Antiph.]{.rubric} [Sancti.](04-commune-sanctorum.md#commune-martyrum-tempore-paschali) ℣. Pretiosa. [Oratio.]{.rubric} [Deus, qui beatum, [ut supra.]{.rubric} 1103.](#s-fidelis-a-sigmaringa-oratio)
+[Deinde fit com. S. Fidelis, Antiph.]{.rubric} [Sancti.](04-commune-sanctorum.md#commune-martyrum-tempore-paschali) ℣. Pretiosa. [Oratio.]{.oration-ref} [Deus, qui beatum, [ut supra.]{.rubric} 1103.](#s-fidelis-a-sigmaringa-oratio)
 
 [In i. Noct. Lectiones,]{.rubric} [Et factum est, [de Comm. Evang.]{.rubric} xvi.](04-commune-sanctorum.md#commune-evangelistarum-i-nocturno) [cum ℟℟.]{.rubric} [[de Comm. Apost. temp. Pasch.]{.rubric} xx.](04-commune-sanctorum.md#commune-apostolorum-tempore-paschali)
 
@@ -12457,7 +12457,7 @@ Pax vobis.
 
 [Omnia]{.rubric} [[ut in Festis B. M. V. præter sequentia.]{.rubric} cxxiv.](04-commune-sanctorum.md#festa-bmv-per-annum)
 
-[]{#bmv-de-bono-consilio-ad-magnificat}[Ad Magnificat, Antiph.]{.rubric} Sancta Maria, succurre miseris, juva pusillanimes, refove flebiles, ora pro populo, interveni pro clero, intercede pro devoto femineo sexu, sentiant omnes tuum juvamen, quicumque celebrant tuæ sanctæ imaginis apparitionem, alleluja.
+[]{#bmv-de-bono-consilio-ad-magnificat}[Ad Magnificat, Antiph.]{.antiphon} Sancta Maria, succurre miseris, juva pusillanimes, refove flebiles, ora pro populo, interveni pro clero, intercede pro devoto femineo sexu, sentiant omnes tuum juvamen, quicumque celebrant tuæ sanctæ imaginis apparitionem, alleluja.
 
 ::: heading
 [Oratio.]{.oration}
@@ -12616,7 +12616,7 @@ Trinus et unus. Amen.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-[In Laudibus fit com. SS. Cleti et Marcellini, Antiph.]{.rubric} [Filiæ Jerusalem.](04-commune-sanctorum.md#commune-martyrum-tempore-paschali) ℣. Pretiosa. [Oratio]{.rubric} [Beatorum Martyrum, [ut supra.]{.rubric} 1106.](#ss-cleti-et-marcellini-oratio)
+[In Laudibus fit com. SS. Cleti et Marcellini, Antiph.]{.rubric} [Filiæ Jerusalem.](04-commune-sanctorum.md#commune-martyrum-tempore-paschali) ℣. Pretiosa. [Oratio]{.oration-ref} [Beatorum Martyrum, [ut supra.]{.rubric} 1106.](#ss-cleti-et-marcellini-oratio)
 
 [In ii. Vesperis fit com.]{.rubric} [[sequentis,]{.rubric}](#p1110-b-jacobi-illyrici) [et B. Joannæ Mariæ de Maille.]{.rubric}
 
@@ -12630,7 +12630,7 @@ Trinus et unus. Amen.
 
 [Omnia]{.rubric} [[de Comm. Conf. non Pont.]{.rubric} lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} Similabo. ℣. Amavit.
+[Antiph.]{.antiphon} Similabo. ℣. Amavit.
 
 ::: heading
 [Oratio.]{.oration}
@@ -12686,7 +12686,7 @@ Trinus et unus. Amen.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-[In Laudibus com. B. Joannæ Mariæ de Maille, Antiph.]{.rubric} [Date ei.](04-commune-sanctorum.md#commune-nec-virginum-nec-martyrum-laudes) ℣. Diffusa. [Oratio.]{.rubric} [Domine Jesu Christe, [ut supra.]{.rubric} 1110.](#b-joannae-mariae-de-maille-oratio)
+[In Laudibus com. B. Joannæ Mariæ de Maille, Antiph.]{.rubric} [Date ei.](04-commune-sanctorum.md#commune-nec-virginum-nec-martyrum-laudes) ℣. Diffusa. [Oratio.]{.oration-ref} [Domine Jesu Christe, [ut supra.]{.rubric} 1110.](#b-joannae-mariae-de-maille-oratio)
 
 [Vesperæ de]{.rubric} [[sequenti,]{.rubric}](#p1112-b-luchesii) [com. præc. et S. Vitalis Mart.]{.rubric}
 
@@ -12706,7 +12706,7 @@ Trinus et unus. Amen.
 
 []{#b-luchesii-oratio}[D]{.lettrine}[ives]{.smallcaps} in misericordia Deus, qui beatum Luchesium ad pœnitentiam evocatum, pietatis et misericordiæ meritis clarere voluisti: da nobis ejus intercessione et exemplo, dignos facere pœnitentiæ fructus, et indulgentiam tuam pietatis et charitatis operibus promereri. Per Dominum.
 
-[Deinde fit com. B. Jacobi, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio.]{.rubric} [Præsta, [ut supra.]{.rubric} 1110.](#b-jacobi-illyrici-oratio)
+[Deinde fit com. B. Jacobi, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio.]{.oration-ref} [Præsta, [ut supra.]{.rubric} 1110.](#b-jacobi-illyrici-oratio)
 
 []{#festum-vitalis}[Postea S. Vitalis Mart. Antiph.]{.rubric} [Lux perpetua. ℣. Sancti et justi. xxvii.](04-commune-sanctorum.md#commune-unius-martyris)
 
@@ -12759,7 +12759,7 @@ Trinus et unus. Amen.
 
 [Si hoc Festum incidat in]{.rubric} [[Feriam ii. Rogationum,]{.rubric}](02-proprium-de-tempore.md#feria-ii-in-rogationibus) [omittitur Lectio ix. de S. Vitale Mart. et legitur ix. Lectio de Homilia Rogationum et de ea fit com. in Laudibus ac S. Vitalis Mart. quod et in similibus observetur, cum inciderint in dictam Feriam ii. Rogationum vel in]{.rubric} [[Vigiliam Ascensionis.]{.rubric}](02-proprium-de-tempore.md#vigilia-ascensionis)
 
-[Secus in Laudibus fit com. S. Vitalis, Mart. Antiph.]{.rubric} [Filiæ Jerusalem.](04-commune-sanctorum.md#commune-martyrum-tempore-paschali) ℣. Pretiosa. [Oratio.]{.rubric} [Præsta, [ut supra.]{.rubric} 1112.](#s-vitalis-oratio)
+[Secus in Laudibus fit com. S. Vitalis, Mart. Antiph.]{.rubric} [Filiæ Jerusalem.](04-commune-sanctorum.md#commune-martyrum-tempore-paschali) ℣. Pretiosa. [Oratio.]{.oration-ref} [Præsta, [ut supra.]{.rubric} 1112.](#s-vitalis-oratio)
 
 [In ii. Vesperis fit com.]{.rubric} [[sequentis.]{.rubric}](#p1113-s-petri-martyris)
 
@@ -12833,7 +12833,7 @@ Trinus et unus. Amen.
 
 []{#s-catharinae-senensis-oratio}[D]{.lettrine}[a]{.smallcaps}, quæsumus omnipotens Deus: ut qui beatæ Catharinæ, Virginis tuæ natalitia colimus, et annua solemnitate lætemur, et tantæ virtutis proficiamus exemplo. Per Dominum.
 
-[Pro com. S. Petri, Antiph.]{.rubric} [Sancti.](04-commune-sanctorum.md#commune-martyrum-tempore-paschali) ℣. Pretiosa. [Oratio.]{.rubric} [Præsta, [ut supra.]{.rubric} 1113.](#s-petri-martyris-oratio)
+[Pro com. S. Petri, Antiph.]{.rubric} [Sancti.](04-commune-sanctorum.md#commune-martyrum-tempore-paschali) ℣. Pretiosa. [Oratio.]{.oration-ref} [Præsta, [ut supra.]{.rubric} 1113.](#s-petri-martyris-oratio)
 
 [In i. Nocturno Lectiones de Scriptura occurrente.]{.rubric}
 
@@ -12881,7 +12881,7 @@ Trinus et unus. Amen.
 []{#ss-sepulchri-i-vesperae}[Ad Vesperas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Exaltate Dominum Deum nostrum, et adorate scabellum pedum ejus; quoniam sanctum est, alleluja. [Psalm.]{.rubric} [Dixit Dominus, [cum reliquis ut in i. Vesperis Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
+1. Exaltate Dominum Deum nostrum, et adorate scabellum pedum ejus; quoniam sanctum est, alleluja. [Psalm.]{.psalm-ref} [Dixit Dominus, [cum reliquis ut in i. Vesperis Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
 
 2. Introibimus in tabernaculum ejus, adorabimus in loco, ubi steterunt pedes ejus, alleluja.
 
@@ -12944,7 +12944,7 @@ In sempiterna sæcula. Amen.
 ℣. Tuum Sepulchrum adoramus Domine, alleluja. \
 ℟. Et recolimus tuam gloriosam Resurrectionem, alleluja.
 
-[]{#ss-sepulchri-ad-magnificat-i}[Ad Magnificat, Antiph.]{.rubric} Deponentes Dominum de Cruce, posuerunt eum in monumento, quod erat excisum in petra, in quo nondum quisquam positus fuerat, alleluja.
+[]{#ss-sepulchri-ad-magnificat-i}[Ad Magnificat, Antiph.]{.antiphon} Deponentes Dominum de Cruce, posuerunt eum in monumento, quod erat excisum in petra, in quo nondum quisquam positus fuerat, alleluja.
 
 ::: heading
 [Oratio.]{.oration}
@@ -12958,7 +12958,7 @@ In sempiterna sæcula. Amen.
 []{#ss-sepulchri-matutinum}[Ad Matutinum]{.hour}, [Invitatorium.]{.invitatory}
 :::
 
-Surrexit Dominus de Sepulchro: \* Alleluja. [Ps.]{.rubric} [Venite, exultemus. 1.](01-psalterium.md#invitatorium-venite)
+Surrexit Dominus de Sepulchro: \* Alleluja. [Ps.]{.psalm-ref} [Venite, exultemus. 1.](01-psalterium.md#invitatorium-venite)
 
 ::: heading
 [Hymnus]{.hymn-ref} [[ut in i. Vesperis.]{.ref}](#hymnus-sacri-sepulchri-gloriam)
@@ -12968,7 +12968,7 @@ Surrexit Dominus de Sepulchro: \* Alleluja. [Ps.]{.rubric} [Venite, exultemus. 1
 [In primo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} En lectulum Salomonis sexaginta fortes ambiunt ex fortissimis Israel, omnes tenentes gladios, et ad bella doctissimi, alleluja. [Psalmi trium Nocturnorum]{.rubric} [[de Comm. Dedicationis Ecclesiæ qui dicuntur sub una Antiph.]{.rubric} civ.](04-commune-sanctorum.md#commune-dedicationis-ecclesiae-matutinum)
+[Antiph.]{.antiphon} En lectulum Salomonis sexaginta fortes ambiunt ex fortissimis Israel, omnes tenentes gladios, et ad bella doctissimi, alleluja. [Psalmi trium Nocturnorum]{.rubric} [[de Comm. Dedicationis Ecclesiæ qui dicuntur sub una Antiph.]{.rubric} civ.](04-commune-sanctorum.md#commune-dedicationis-ecclesiae-matutinum)
 
 <!-- pdf 1222 = p. 1117 -->
 []{#pg-1117}℣. Ipsum gentes deprecabuntur, alleluja. \
@@ -13004,7 +13004,7 @@ Surrexit Dominus de Sepulchro: \* Alleluja. [Ps.]{.rubric} [Venite, exultemus. 1
 [In secundo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Super muros tuos Jerusalem constitui custodes, tota die, et tota nocte in perpetuum non tacebunt laudare nomen Domini, alleluja.
+[Antiph.]{.antiphon} Super muros tuos Jerusalem constitui custodes, tota die, et tota nocte in perpetuum non tacebunt laudare nomen Domini, alleluja.
 
 ℣. Factus est in pace locus ejus, alleluja. \
 ℟. Et habitatio ejus in Sion, alleluja.
@@ -13041,7 +13041,7 @@ Surrexit Dominus de Sepulchro: \* Alleluja. [Ps.]{.rubric} [Venite, exultemus. 1
 [In tertio Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Et thronus ejus sicut sol in conspectu meo, et sicut luna perfecta in æternum, et testis in cœlo fidelis, alleluja.
+[Antiph.]{.antiphon} Et thronus ejus sicut sol in conspectu meo, et sicut luna perfecta in æternum, et testis in cœlo fidelis, alleluja.
 
 ℣. Erit mihi Dominus in Deum, alleluja. \
 ℟. Et lapis iste vocabitur domus Dei, alleluja.
@@ -13080,7 +13080,7 @@ Surrexit Dominus de Sepulchro: \* Alleluja. [Ps.]{.rubric} [Venite, exultemus. 1
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Vota mea Domino reddam in conspectu omnis populi ejus, in atriis domus Domini, in medio tui Jerusalem, alleluja. [Psalm.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Vota mea Domino reddam in conspectu omnis populi ejus, in atriis domus Domini, in medio tui Jerusalem, alleluja. [Psalm.]{.psalm-ref} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 
 2. Ingredieris in abundantia Sepulchrum, sicut infertur acervus tritici in tempore suo, alleluja.
 
@@ -13090,7 +13090,7 @@ Surrexit Dominus de Sepulchro: \* Alleluja. [Ps.]{.rubric} [Venite, exultemus. 1
 
 5. In sole posuit Tabernaculum suum, et ipse tamquam sponsus procedens de thalamo suo, alleluja.
 
-[Capitulum.]{.rubric} [Cum consummassent, [ut in i. Vesperis.]{.rubric}](#ss-sepulchri-capitulum)
+[Capitulum.]{.capitulum-ref} [Cum consummassent, [ut in i. Vesperis.]{.rubric}](#ss-sepulchri-capitulum)
 
 ::: heading
 []{#hymnus-audite-tristes-inferi}[Hymnus.]{.hymn}
@@ -13139,7 +13139,7 @@ In sempiterna sæcula. Amen.
 ℣. Dum esset Rex in accubitu suo, alleluja. \
 ℟. Nardus mea dedit odorem suum, alleluja.
 
-[]{#ss-sepulchri-ad-benedictus}[Ad Benedictus, Antiph.]{.rubric} Abeuntes Judæi munierunt Sepulchrum; advolventes lapidem ad ostium monumenti, et signantes eum cum custodibus, alleluja.
+[]{#ss-sepulchri-ad-benedictus}[Ad Benedictus, Antiph.]{.antiphon} Abeuntes Judæi munierunt Sepulchrum; advolventes lapidem ad ostium monumenti, et signantes eum cum custodibus, alleluja.
 
 ::: heading
 [Oratio.]{.oration} <!-- "t" not visible in scan -->
@@ -13163,9 +13163,9 @@ Vota mea.
 
 Ingredieris.
 
-[Capit.]{.rubric} [Cum consummassent.](#ss-sepulchri-capitulum)
+[Capit.]{.capitulum-ref} [Cum consummassent.](#ss-sepulchri-capitulum)
 
-℟. [br.]{.rubric} Tuum Sepulchrum adoramus, Domine. \* Alleluja, alleluja. Tuum. ℣. Et recolimus tuam gloriosam Resurrectionem. Alleluja, alleluja. Gloria Patri. Tuum. \
+℟. [br.]{.responsory} Tuum Sepulchrum adoramus, Domine. \* Alleluja, alleluja. Tuum. ℣. Et recolimus tuam gloriosam Resurrectionem. Alleluja, alleluja. Gloria Patri. Tuum. \
 ℣. Vere locus iste sanctus est, alleluja. \
 ℟. Et ego nesciebam, alleluja.
 
@@ -13181,7 +13181,7 @@ Qui expectant mortem.
 
 [E]{.lettrine}[t]{.smallcaps} accepto Corpore Joseph, involvit illud in Sindone munda, et posuit in monumento suo novo, quod exciderat in petra.
 
-℟. [br.]{.rubric} Vere locus iste sanctus est: \* Alleluja, alleluja. Vere. ℣. Et ego nesciebam. Alleluja.<!-- sic: stop for comma --> alleluja. Gloria Patri. Vere. \
+℟. [br.]{.responsory} Vere locus iste sanctus est: \* Alleluja, alleluja. Vere. ℣. Et ego nesciebam. Alleluja.<!-- sic: stop for comma --> alleluja. Gloria Patri. Vere. \
 ℣. Te decet hymnus, Deus, in Sion, alleluja. \
 ℟. Et tibi reddetur votum in Jerusalem, alleluja.
 
@@ -13197,7 +13197,7 @@ In sole posuit.
 
 [U]{.lettrine}[na]{.smallcaps} sabbati valde diluculo, venerunt mulieres ad monumentum, portantes, quæ paraverunt, aromata, et invenerunt lapidem revolutum a monumento.
 
-℟. [br.]{.rubric} Te decet hymnus Deus in Sion. \* Alleluja, alleluja. Te decet. ℣. Et tibi reddetur votum in Jerusalem. Alleluja, alleluja. Gloria Patri. Te decet. \
+℟. [br.]{.responsory} Te decet hymnus Deus in Sion. \* Alleluja, alleluja. Te decet. ℣. Et tibi reddetur votum in Jerusalem. Alleluja, alleluja. Gloria Patri. Te decet. \
 ℣. Lapidem, quem reprobaverunt, alleluja. \
 ℟. Hic factus est in caput anguli, alleluja.
 
@@ -13206,7 +13206,7 @@ In sole posuit.
 ℣. Ipsum gentes deprecabuntur, alleluja. \
 ℟. Et erit Sepulchrum ejus gloriosum, alleluja.
 
-[]{#ss-sepulchri-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.rubric} Introeuntes in monumentum, viderunt juvenem sedentem a dextris, coopertum stola candida, et obstupuerunt, alleluja.
+[]{#ss-sepulchri-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.antiphon} Introeuntes in monumentum, viderunt juvenem sedentem a dextris, coopertum stola candida, et obstupuerunt, alleluja.
 
 [Deinde fit com. Dominicæ.]{.rubric}
 
@@ -13220,7 +13220,7 @@ In sole posuit.
 
 [¶ Si hoc Festum occurrat, vel concurrat cum Festo S. Marci, vel SS. Philippi et Jacobi, videatur]{.rubric} [[Rubrica pecul. ad Num. 6. Tit. x.]{.rubric}](00-praefatio.md#rp-ad-tit-x-num-6) [et]{.rubric} [[ad Num. 2. Tit. xi.]{.rubric}](00-praefatio.md#rp-ad-tit-xi)
 
-[]{#patrocinium-s-joseph-i-vesperae}[Ad Vesp. Antiph. et Capit.]{.rubric} [[de Laud.]{.rubric}](#patrocinium-s-joseph-laudes) [Psalmi]{.rubric} [[de Dominica]{.rubric} 105.](01-psalterium.md#psalterium-vesperae) [et loco ult. Psal.]{.rubric} [Laudate Dominum omnes gentes. 109.](01-psalterium.md#psalmus-116)
+[]{#patrocinium-s-joseph-i-vesperae}[Ad Vesp. Antiph. et Capit.]{.rubric} [[de Laud.]{.rubric}](#patrocinium-s-joseph-laudes) [Psalmi]{.psalm-ref} [[de Dominica]{.rubric} 105.](01-psalterium.md#psalterium-vesperae) [et loco ult. Psal.]{.rubric} [Laudate Dominum omnes gentes. 109.](01-psalterium.md#psalmus-116)
 
 ::: heading
 []{#hymnus-te-joseph-celebrent-p1121}[Hymnus.]{.hymn}
@@ -13256,7 +13256,7 @@ Amen.
 ℣. Constituit eum dominum domus suæ, alleluja. \
 ℟. Et principem omnis possessionis suæ, alleluja.
 
-[]{#patrocinium-s-joseph-ad-magnificat-i}[Ad Magnificat, Antiph.]{.rubric} Cum esset desponsata Mater Jesu Maria Joseph, antequam convenirent, inventa est in utero habens de Spiritu sancto, alleluja.
+[]{#patrocinium-s-joseph-ad-magnificat-i}[Ad Magnificat, Antiph.]{.antiphon} Cum esset desponsata Mater Jesu Maria Joseph, antequam convenirent, inventa est in utero habens de Spiritu sancto, alleluja.
 
 ::: heading
 [Oratio]{.oration-ref} [[ut ad Laudes.]{.ref}](#patrocinium-s-joseph-oratio)
@@ -13268,15 +13268,15 @@ Amen.
 []{#patrocinium-s-joseph-matutinum}[Ad Matutinum]{.hour}, [Invitatorium.]{.invitatory}
 :::
 
-Laudemus Deum nostrum, \* In veneratione beati Joseph, Protectoris nostri, alleluja. [Psalm.]{.rubric} [Venite. 1.](01-psalterium.md#invitatorium-venite)
+Laudemus Deum nostrum, \* In veneratione beati Joseph, Protectoris nostri, alleluja. [Psalm.]{.psalm-ref} [Venite. 1.](01-psalterium.md#invitatorium-venite)
 
-[Hymn.]{.rubric} [Te Joseph, [ut supra.]{.rubric}](#hymnus-te-joseph-celebrent-p1121)
+[Hymn.]{.hymn-ref} [Te Joseph, [ut supra.]{.rubric}](#hymnus-te-joseph-celebrent-p1121)
 
 ::: heading
 [In primo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Angelus Domini apparuit in somnis Joseph, dicens: Surge, et accipe puerum, et matrem ejus, et fuge in Ægyptum, et esto ibi usque dum dicam tibi, alleluja. [Psalmi trium Nocturnorum]{.rubric} [[de Comm. Conf. non Pont.]{.rubric} lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-matutinum)
+[Antiph.]{.antiphon} Angelus Domini apparuit in somnis Joseph, dicens: Surge, et accipe puerum, et matrem ejus, et fuge in Ægyptum, et esto ibi usque dum dicam tibi, alleluja. [Psalmi trium Nocturnorum]{.rubric} [[de Comm. Conf. non Pont.]{.rubric} lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-matutinum)
 
 ℣. Confitebor nomini tuo, alleluja. \
 ℟. Quoniam adjutor, et protector factus es mihi, alleluja.
@@ -13311,7 +13311,7 @@ Laudemus Deum nostrum, \* In veneratione beati Joseph, Protectoris nostri, allel
 [In secundo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Angelus Domini apparuit in somnis Joseph, dicens: Surge, et accipe puerum, et matrem ejus, et vade in terram Israel: defuncti sunt enim, qui quærebant animam pueri, alleluja.
+[Antiph.]{.antiphon} Angelus Domini apparuit in somnis Joseph, dicens: Surge, et accipe puerum, et matrem ejus, et vade in terram Israel: defuncti sunt enim, qui quærebant animam pueri, alleluja.
 
 ℣. Respice de cœlo, et vide, et visita vineam istam, alleluja. \
 ℟. Et perfice eam, alleluja.
@@ -13349,7 +13349,7 @@ Laudemus Deum nostrum, \* In veneratione beati Joseph, Protectoris nostri, allel
 [In tertio Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Consurgens Joseph, accepit puerum, et matrem ejus, et venit in terram Israel: et habitavit in civitate, quæ vocatur Nazareth, alleluja.
+[Antiph.]{.antiphon} Consurgens Joseph, accepit puerum, et matrem ejus, et venit in terram Israel: et habitavit in civitate, quæ vocatur Nazareth, alleluja.
 
 ℣. Invocavi Dominum Patrem Domini mei, alleluja. \
 ℟. Ut non derelinquat me in die tribulationis, alleluja.
@@ -13392,7 +13392,7 @@ Laudemus Deum nostrum, \* In veneratione beati Joseph, Protectoris nostri, allel
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Jacob autem \* genuit Joseph virum Mariæ, de qua natus est Jesus, qui vocatur Christus, alleluja. <!-- pdf 1231 = p. 1126 -->[]{#pg-1126} [Ps.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Jacob autem \* genuit Joseph virum Mariæ, de qua natus est Jesus, qui vocatur Christus, alleluja. <!-- pdf 1231 = p. 1126 -->[]{#pg-1126} [Ps.]{.psalm-ref} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 
 2. Missus est \* Angelus Gabriel a Deo in civitatem Galilææ, cui nomen Nazareth, ad Virginem desponsatam viro, cui nomen erat Joseph, alleluja.
 
@@ -13440,7 +13440,7 @@ Gaudia vitæ. Amen.
 ℣. Dedisti mihi protectionem salutis tuæ, alleluja. \
 ℟. Et dextera tua suscepit me, alleluja.
 
-[]{#patrocinium-s-joseph-ad-benedictus}[Ad Benedictus, Antiph.]{.rubric} Joseph, fili David, noli timere accipere Mariam conjugem tuam, quod enim in ea natum est, de Spiritu sancto est, alleluja.
+[]{#patrocinium-s-joseph-ad-benedictus}[Ad Benedictus, Antiph.]{.antiphon} Joseph, fili David, noli timere accipere Mariam conjugem tuam, quod enim in ea natum est, de Spiritu sancto est, alleluja.
 
 ::: heading
 [Oratio.]{.oration}
@@ -13456,9 +13456,9 @@ Gaudia vitæ. Amen.
 
 Missus est.
 
-[Capitulum.]{.rubric} [Benedictiones [ut supra.]{.rubric}](#patrocinium-s-joseph-capitulum)
+[Capitulum.]{.capitulum-ref} [Benedictiones [ut supra.]{.rubric}](#patrocinium-s-joseph-capitulum)
 
-℟. [br.]{.rubric} Constituit eum dominum domus suæ. \* Alleluja, alleluja. Constituit. ℣. Et principem omnis possessionis suæ. Alleluja, alleluja. Gloria Patri. Constituit. \
+℟. [br.]{.responsory} Constituit eum dominum domus suæ. \* Alleluja, alleluja. Constituit. ℣. Et principem omnis possessionis suæ. Alleluja, alleluja. Gloria Patri. Constituit. \
 ℣. Confitebor nomini tuo, alleluja. \
 ℟. Quoniam adjutor et protector factus es mihi, alleluja.
 
@@ -13474,7 +13474,7 @@ Ascendit autem.
 
 [D]{.lettrine}[eus]{.smallcaps} patris tui erit adjutor tuus, et Omnipotens benedicet <!-- pdf 1232 = p. 1127 -->[]{#pg-1127} tibi benedictionibus cœli desuper.
 
-℟. [br.]{.rubric} Confitebor nomini tuo, \* Alleluja, alleluja. Confitebor. ℣. Quoniam adjutor et protector factus es mihi, Alleluja, alleluja. Gloria Patri. Confitebor. \
+℟. [br.]{.responsory} Confitebor nomini tuo, \* Alleluja, alleluja. Confitebor. ℣. Quoniam adjutor et protector factus es mihi, Alleluja, alleluja. Gloria Patri. Confitebor. \
 ℣. Justus germinabit sicut lilium, alleluja. \
 ℟. Et florebit in æternum ante Dominum, alleluja.
 
@@ -13490,7 +13490,7 @@ Et ipse Jesus.
 
 [F]{.lettrine}[ilius]{.smallcaps} accrescens Joseph, filius accrescens, et decorus aspectu: filiæ discurrerunt super murum.
 
-℟. [br.]{.rubric} Justus germinabit sicut lilium, \* Alleluja, alleluja. Justus. ℣. Et florebit in æternum ante Dominum, Alleluja, alleluja. Gloria Patri. Justus. \
+℟. [br.]{.responsory} Justus germinabit sicut lilium, \* Alleluja, alleluja. Justus. ℣. Et florebit in æternum ante Dominum, Alleluja, alleluja. Gloria Patri. Justus. \
 ℣. Plantatus in domo Domini, alleluja. \
 ℟. In atriis domus Dei nostri, alleluja.
 
@@ -13499,7 +13499,7 @@ Et ipse Jesus.
 ℣. Sub umbra illius, quem desideraveram, sedi, alleluja. \
 ℟. Et fructus ejus dulcis gutturi meo, alleluja.
 
-[]{#patrocinium-s-joseph-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.rubric} Fili, quid fecisti nobis sic? ecce pater tuus, et ego dolentes quærebamus te, alleluja.
+[]{#patrocinium-s-joseph-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.antiphon} Fili, quid fecisti nobis sic? ecce pater tuus, et ego dolentes quærebamus te, alleluja.
 
 [Deinde fit com. Dominicæ.]{.rubric}
 
@@ -13527,17 +13527,17 @@ Et ipse Jesus.
 [Duplex ii. classis.]{.rank}
 :::
 
-[]{#ss-philippi-et-jacobi-i-vesperae}[Ad Vesperas, Antiph.]{.rubric} [[de Laudibus,]{.rubric}](#ss-philippi-et-jacobi-laudes) [Psalm.]{.rubric} [Dixit Dominus, [cum reliquis ut in i. Vesperis Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
+[]{#ss-philippi-et-jacobi-i-vesperae}[Ad Vesperas]{.hour}, [Antiph.]{.antiphon-ref} [[de Laudibus,]{.rubric}](#ss-philippi-et-jacobi-laudes) [Psalm.]{.psalm-ref} [Dixit Dominus, [cum reliquis ut in i. Vesperis Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
 
-[Capitulum.]{.rubric} [Stabunt. xxi.](04-commune-sanctorum.md#commune-apostolorum-tempore-paschali) [Hymnus.]{.rubric} [Tristes ℣. Sancti. xix.](04-commune-sanctorum.md#commune-apostolorum-tempore-paschali)
+[Capitulum.]{.capitulum-ref} [Stabunt. xxi.](04-commune-sanctorum.md#commune-apostolorum-tempore-paschali) [Hymnus.]{.hymn-ref} [Tristes ℣. Sancti. xix.](04-commune-sanctorum.md#commune-apostolorum-tempore-paschali)
 
-[]{#ss-philippi-et-jacobi-ad-magnificat-i}[Ad Magnificat, Antiph.]{.rubric} Non turbetur cor vestrum, neque formidet: creditis in Deum et in me credite: in domo Patris mei mansiones multæ sunt, alleluja, alleluja.
+[]{#ss-philippi-et-jacobi-ad-magnificat-i}[Ad Magnificat, Antiph.]{.antiphon} Non turbetur cor vestrum, neque formidet: creditis in Deum et in me credite: in domo Patris mei mansiones multæ sunt, alleluja, alleluja.
 
 ::: heading
 [Oratio]{.oration-ref} [[ut ad Laudes.]{.ref}](#ss-philippi-et-jacobi-oratio)
 :::
 
-[Et fit com. S. Catharinæ, Antiph.]{.rubric} [Veni sponsa.](04-commune-sanctorum.md#commune-virginum) ℣. Diffusa. [Oratio]{.rubric} [Da quæsumus. 1114.](#s-catharinae-senensis-oratio)
+[Et fit com. S. Catharinæ, Antiph.]{.rubric} [Veni sponsa.](04-commune-sanctorum.md#commune-virginum) ℣. Diffusa. [Oratio]{.oration-ref} [Da quæsumus. 1114.](#s-catharinae-senensis-oratio)
 
 []{#ss-philippi-et-jacobi-matutinum}[Ad Matutinum omnia]{.rubric} [[de Communi Apost. tempore Paschali]{.rubric}](04-commune-sanctorum.md#commune-apostolorum-tempore-paschali) [præter Lectiones.]{.rubric}
 
@@ -13616,7 +13616,7 @@ Et ipse Jesus.
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Domine, \* ostende nobis Patrem, et sufficit nobis, alleluja. [Ps.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Domine, \* ostende nobis Patrem, et sufficit nobis, alleluja. [Ps.]{.psalm-ref} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 
 2. Philippe, \* qui videt me, videt et Patrem meum, alleluja.
 
@@ -13626,9 +13626,9 @@ Et ipse Jesus.
 
 5. Si diligitis me, \* mandata mea servate, alleluja, alleluja, alleluja.
 
-[Capit.]{.rubric} [Stabunt.](04-commune-sanctorum.md#commune-apostolorum-tempore-paschali) [Hymnus.]{.rubric} [Paschale. ℣. Pretiosa. xxi.](04-commune-sanctorum.md#commune-apostolorum-tempore-paschali)
+[Capit.]{.capitulum-ref} [Stabunt.](04-commune-sanctorum.md#commune-apostolorum-tempore-paschali) [Hymnus.]{.hymn-ref} [Paschale. ℣. Pretiosa. xxi.](04-commune-sanctorum.md#commune-apostolorum-tempore-paschali)
 
-[]{#ss-philippi-et-jacobi-ad-benedictus}[Ad Benedictus, Antiph.]{.rubric} Ego sum via, veritas, et vita: nemo venit ad Patrem, nisi per me, alleluja.
+[]{#ss-philippi-et-jacobi-ad-benedictus}[Ad Benedictus, Antiph.]{.antiphon} Ego sum via, veritas, et vita: nemo venit ad Patrem, nisi per me, alleluja.
 
 ::: heading
 [Oratio.]{.oration}
@@ -13640,15 +13640,15 @@ Et ipse Jesus.
 
 []{#ss-philippi-et-jacobi-ii-vesperae}[In ii. Vesperis Antiphonæ de Laudibus, Psalmi ut in]{.rubric} [[ii. Vesp. de Communi Apost.]{.rubric} xiii.](04-commune-sanctorum.md#commune-apostolorum-ii-vesperae)
 
-[Capitulum.]{.rubric} [Stabunt justi. xxi.](04-commune-sanctorum.md#commune-apostolorum-tempore-paschali) [Hymnus.]{.rubric} [Tristes. xix.](04-commune-sanctorum.md#commune-apostolorum-tempore-paschali)
+[Capitulum.]{.capitulum-ref} [Stabunt justi. xxi.](04-commune-sanctorum.md#commune-apostolorum-tempore-paschali) [Hymnus.]{.hymn-ref} [Tristes. xix.](04-commune-sanctorum.md#commune-apostolorum-tempore-paschali)
 
 ℣. Pretiosa in conspectu Domini, alleluja. \
 ℟. Mors sanctorum ejus, alleluja.
 
-[]{#ss-philippi-et-jacobi-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.rubric} Si manseritis in me, et verba mea in vobis manserint, quodcumque petieritis, fiet vobis, alleluja, alleluja, alleluja.
+[]{#ss-philippi-et-jacobi-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.antiphon} Si manseritis in me, et verba mea in vobis manserint, quodcumque petieritis, fiet vobis, alleluja, alleluja, alleluja.
 
 <!-- pdf 1235 = p. 1130 -->
-[]{#pg-1130}[Oratio.]{.rubric} [Deus, qui nos annua, [ut supra]{.rubric} 1129.](#ss-philippi-et-jacobi-oratio)<!-- sic: stop omitted after "supra" -->
+[]{#pg-1130}[Oratio.]{.oration-ref} [Deus, qui nos annua, [ut supra]{.rubric} 1129.](#ss-philippi-et-jacobi-oratio)<!-- sic: stop omitted after "supra" -->
 
 [Deinde fit com.]{.rubric} [[S. Athanasii.]{.rubric}](#p1130-s-athanasii)
 
@@ -13662,7 +13662,7 @@ Et ipse Jesus.
 
 [Omnia]{.rubric} [[de Comm. Conf. Pont.]{.rubric} liv.](04-commune-sanctorum.md#commune-confessoris-pontificis) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} [O Doctor.... beate Athanasi.](04-commune-sanctorum.md#commune-doctorum-ad-magnificat) ℣. Amavit.
+[Antiph.]{.antiphon-ref} [O Doctor.... beate Athanasi.](04-commune-sanctorum.md#commune-doctorum-ad-magnificat) ℣. Amavit.
 
 ::: heading
 [Oratio]{.oration} <!-- sic: stop omitted -->
@@ -13748,7 +13748,7 @@ Et ipse Jesus.
 
 [In ii. Vesperis Antiph. ad Magnificat]{.rubric} [Crucem sanctam, [ut infra.]{.rubric}](#inventio-s-crucis-ad-magnificat-ii) [Alias, ut sequitur.]{.rubric}
 
-[]{#inventio-s-crucis-i-vesperae}[Ad Vesperas, Antiph. et Capitulum]{.rubric} [[de Laudibus.]{.rubric}](#inventio-s-crucis-laudes) [Psalmi]{.rubric} [[de Dominica.]{.rubric} 105.](01-psalterium.md#psalterium-vesperae) [et loco ultimi, Psalm.]{.rubric} [Laudate Dominum omnes gentes. 109.](01-psalterium.md#psalmus-116)
+[]{#inventio-s-crucis-i-vesperae}[Ad Vesperas, Antiph. et Capitulum]{.rubric} [[de Laudibus.]{.rubric}](#inventio-s-crucis-laudes) [Psalmi]{.psalm-ref} [[de Dominica.]{.rubric} 105.](01-psalterium.md#psalterium-vesperae) [et loco ultimi, Psalm.]{.rubric} [Laudate Dominum omnes gentes. 109.](01-psalterium.md#psalmus-116)
 
 ::: heading
 []{#hymnus-vexilla-regis-inventio}[Hymnus.]{.hymn}
@@ -13792,19 +13792,19 @@ Largiris, adde præmium. Amen.
 ℣. Hoc signum Crucis erit in cœlo, alleluja. \
 ℟. Cum Dominus ad judicandum venerit, alleluja.
 
-[]{#inventio-s-crucis-ad-magnificat-i}[Ad Magnificat, Antiph.]{.rubric} O Crux, splendidior cunctis astris, mundo celebris, hominibus multum amabilis, sanctior universi, quæ sola fuisti digna portare talentum mundi, dulce lignum, dulces clavos: dulcia ferens pondera: salva præsentem catervam in tuis hodie laudibus congregatam, alleluja, alleluja.
+[]{#inventio-s-crucis-ad-magnificat-i}[Ad Magnificat, Antiph.]{.antiphon} O Crux, splendidior cunctis astris, mundo celebris, hominibus multum amabilis, sanctior universi, quæ sola fuisti digna portare talentum mundi, dulce lignum, dulces clavos: dulcia ferens pondera: salva præsentem catervam in tuis hodie laudibus congregatam, alleluja, alleluja.
 
 ::: heading
 [Oratio]{.oration-ref} [[ut ad Laudes.]{.ref}](#inventio-s-crucis-oratio)
 :::
 
-[Deinde pro com. S. Athanasii, <!-- pdf 1238 = p. 1133 -->[]{#pg-1133} Antiph.]{.rubric} [O Doctor](04-commune-sanctorum.md#commune-doctorum-ad-magnificat)<!-- sic: stop omitted --> ℣. Justum. [Oratio.]{.rubric} [Exaudi, quæsumus. 1130.](#s-athanasii-oratio)
+[Deinde pro com. S. Athanasii, <!-- pdf 1238 = p. 1133 -->[]{#pg-1133} Antiph.]{.rubric} [O Doctor](04-commune-sanctorum.md#commune-doctorum-ad-magnificat)<!-- sic: stop omitted --> ℣. Justum. [Oratio.]{.oration-ref} [Exaudi, quæsumus. 1130.](#s-athanasii-oratio)
 
 ::: heading
 []{#inventio-s-crucis-matutinum}[Ad Matutinum]{.hour}, [Invitatorium.]{.invitatory}
 :::
 
-Christum Regem crucifixum, \* Venite adoremus, alleluja. [Ps.]{.rubric} [Venite. 1.](01-psalterium.md#invitatorium-venite)
+Christum Regem crucifixum, \* Venite adoremus, alleluja. [Ps.]{.psalm-ref} [Venite. 1.](01-psalterium.md#invitatorium-venite)
 
 ::: heading
 []{#hymnus-pange-lingua-inventio}[Hymnus.]{.hymn}
@@ -13856,7 +13856,7 @@ Laudet universitas. Amen.
 [In primo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Inventæ Crucis festa recolimus, cujus præconium universum per orbem micanti lumine fulget, alleluja. [Psalmi in i. et ii. Nocturno]{.rubric} [[de Comm. unius Martyris.]{.rubric} xxiii.](04-commune-sanctorum.md#commune-unius-martyris-matutinum)
+[Antiph.]{.antiphon} Inventæ Crucis festa recolimus, cujus præconium universum per orbem micanti lumine fulget, alleluja. [Psalmi in i. et ii. Nocturno]{.rubric} [[de Comm. unius Martyris.]{.rubric} xxiii.](04-commune-sanctorum.md#commune-unius-martyris-matutinum)
 
 ℣. Hoc signum Crucis erit in cœlo, alleluja. \
 ℟. Cum Dominus ad judicandum venerit, alleluja.
@@ -13895,7 +13895,7 @@ Laudet universitas. Amen.
 [In secundo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Felix ille triumphus fit salus ægris, vitæ lignum, mortis remedium, alleluja.
+[Antiph.]{.antiphon} Felix ille triumphus fit salus ægris, vitæ lignum, mortis remedium, alleluja.
 
 ℣. Adoramus te, Christe, et benedicimus tibi, alleluja. \
 ℟. Quia per Crucem tuam redemisti mundum, alleluja.
@@ -13928,7 +13928,7 @@ Laudet universitas. Amen.
 [In tertio Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Adoramus te, Christe, et benedicimus tibi, quia per Crucem tuam redemisti mundum, alleluja. [Psalmi ut in]{.rubric} [[iii. Nocturno de Comm. Virg.]{.rubric} xcii.](04-commune-sanctorum.md#commune-virginum-iii-nocturno)
+[Antiph.]{.antiphon} Adoramus te, Christe, et benedicimus tibi, quia per Crucem tuam redemisti mundum, alleluja. [Psalmi ut in]{.rubric} [[iii. Nocturno de Comm. Virg.]{.rubric} xcii.](04-commune-sanctorum.md#commune-virginum-iii-nocturno)
 
 ℣. Omnis terra adoret te, et psallat tibi, alleluja. \
 ℟. Psalmum dicat nomini tuo, Domine, alleluja.
@@ -13951,7 +13951,7 @@ Laudet universitas. Amen.
 
 []{#inventio-s-crucis-r7}℟. Dulce lignum, dulces clavos, dulce pondus sustinuit; \* Quæ sola digna fuit portare pretium hujus sæculi, alleluja. ℣. Hoc signum Crucis erit in cœlo, cum Dominus ad judicandum venerit. Quæ.
 
-[Benedictio.]{.rubric} [Divinum auxilium.](00-praefatio.md#benedictio-8)
+[Benedictio.]{.blessing-ref} [Divinum auxilium.](00-praefatio.md#benedictio-8)
 
 [Si hoc Festum transferendum sit in aliam diem non habentem <!-- pdf 1241 = p. 1136 -->[]{#pg-1136} Lectionem propriam alicujus sancti Simplicis, tunc ex viii. Lectione fiet viii. et ix. Octava terminatur his verbis:]{.rubric} sed Jesus non se credit eis, [et nona incipit ab his:]{.rubric} Intendat, et intelligat, [scilicet ab hoc signo ¶.]{.rubric}
 
@@ -13979,7 +13979,7 @@ Laudet universitas. Amen.
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1.<!-- numeral not visible in scan --> O magnum pietatis opus! \* mors mortua tunc est in ligno quando mortua vita fuit, alleluja. [Ps.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1.<!-- numeral not visible in scan --> O magnum pietatis opus! \* mors mortua tunc est in ligno quando mortua vita fuit, alleluja. [Ps.]{.psalm-ref} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 
 <!-- pdf 1242 = p. 1137 -->
 2. []{#pg-1137}Salva nos, \* Christe Salvator, per virtutem Crucis: qui salvasti Petrum in mari, miserere nobis, alleluja.
@@ -14045,7 +14045,7 @@ Laudet universitas. Amen.
 ℣. Adoramus te, Christe, et benedicimus tibi, alleluja. \
 ℟. Quia per Crucem tuam redemisti mundum, alleluja.
 
-[]{#inventio-s-crucis-ad-benedictus}[Ad Benedictus, Antiph.]{.rubric} Super omnia ligna cedrorum tu sola excelsior, in qua vita mundi pependit, in qua Christus triumphavit, et mors mortem superavit in æternum, alleluja.
+[]{#inventio-s-crucis-ad-benedictus}[Ad Benedictus, Antiph.]{.antiphon} Super omnia ligna cedrorum tu sola excelsior, in qua vita mundi pependit, in qua Christus triumphavit, et mors mortem superavit in æternum, alleluja.
 
 ::: heading
 [Oratio.]{.oration}
@@ -14067,7 +14067,7 @@ Laudet universitas. Amen.
 
 Salva nos.
 
-[Capit.]{.rubric} [Fratres: Hoc enim, [ut sup.]{.rubric}](#inventio-s-crucis-capitulum) ℟. [br.]{.rubric} Hoc signum Crucis erit in cœlo, \* Alleluja, alleluja.
+[Capit.]{.capitulum-ref} [Fratres: Hoc enim, [ut sup.]{.rubric}](#inventio-s-crucis-capitulum) ℟. [br.]{.responsory} Hoc signum Crucis erit in cœlo, \* Alleluja, alleluja.
 
 <!-- pdf 1243 = p. 1138 -->
 []{#pg-1138}Hoc. ℣. Cum Dominus ad judicandum venerit. Alleluja, alleluja. Gloria Patri. Hoc. \
@@ -14086,7 +14086,7 @@ Ecce Crucem.
 
 [M]{.lettrine}[ihi]{.smallcaps} autem absit gloriari, nisi in Cruce Domini nostri Jesu Christi: per quem mihi mundus crucifixus est, et ego mundo.
 
-℟. [br.]{.rubric} Adoramus te, Christe et benedicimus tibi. \* Alleluja, alleluja. Adoramus. ℣. Quia per Crucem tuam redemisti mundum. Alleluja, alleluja. Gloria Patri. Adoramus. \
+℟. [br.]{.responsory} Adoramus te, Christe et benedicimus tibi. \* Alleluja, alleluja. Adoramus. ℣. Quia per Crucem tuam redemisti mundum. Alleluja, alleluja. Gloria Patri. Adoramus. \
 ℣. Omnis terra adoret te, et psallat tibi, alleluja. \
 ℟. Psalmum dicat nomini tuo, Domine, alleluja.
 
@@ -14102,7 +14102,7 @@ Per signum Crucis.
 
 [H]{.lettrine}[umiliavit]{.smallcaps} semetipsum factus obediens usque ad mortem, mortem autem Crucis: propter quod et Deus exaltavit illum, et donavit illi nomen, quod est super omne nomen.
 
-℟. [br.]{.rubric} Omnis terra adoret te, et psallat tibi. \* Alleluja, alleluja. Omnis. ℣. Psalmum dicat nomini tuo, Domine. Alleluja, alleluja. Gloria Patri. Omnis. \
+℟. [br.]{.responsory} Omnis terra adoret te, et psallat tibi. \* Alleluja, alleluja. Omnis. ℣. Psalmum dicat nomini tuo, Domine. Alleluja, alleluja. Gloria Patri. Omnis. \
 ℣. Hoc signum Crucis erit in cœlo, alleluja. \
 ℟. Cum Dominus ad judicandum venerit, alleluja.
 
@@ -14111,9 +14111,9 @@ Per signum Crucis.
 ℣. Hoc signum Crucis erit in cœlo, alleluja. \
 ℟. Cum Dominus ad judicandum venerit, alleluja.
 
-[]{#inventio-s-crucis-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.rubric} Crucem sanctam subiit, qui infernum confregit, accinctus est potentia, surrexit die tertia, allel.
+[]{#inventio-s-crucis-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.antiphon} Crucem sanctam subiit, qui infernum confregit, accinctus est potentia, surrexit die tertia, allel.
 
-[Oratio.]{.rubric} [Deus, qui in præclara, [ut supra.]{.rubric} 1137.](#inventio-s-crucis-oratio)
+[Oratio.]{.oration-ref} [Deus, qui in præclara, [ut supra.]{.rubric} 1137.](#inventio-s-crucis-oratio)
 
 [Et fit com.]{.rubric} [[sequentis.]{.rubric}](#p1138-s-monicae)
 
@@ -14127,7 +14127,7 @@ Per signum Crucis.
 
 [Omnia]{.rubric} [[de Comm. nec Virg. nec Mart.]{.rubric} xcviii.](04-commune-sanctorum.md#commune-nec-virginum-nec-martyrum) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} Simile. ℣. Specie tua.
+[Antiph.]{.antiphon} Simile. ℣. Specie tua.
 
 ::: heading
 [Oratio.]{.oration}
@@ -14223,7 +14223,7 @@ Per signum Crucis.
 
 []{#s-pii-quinti-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui ad conterendos Ecclesiæ tuæ hostes, et ad divinum cultum reparandum, beatum Pium Pontificem Maximum eligere dignatus es: fac nos ipsius defendi præsidiis, et ita tuis inhærere obsequiis, ut omnium hostium superatis insidiis perpetua pace lætemur. Per Dominum.
 
-[Pro com. S. Monicæ, Antiph.]{.rubric} [Manum.](04-commune-sanctorum.md#commune-nec-virginum-nec-martyrum) ℣. Diffusa. [Oratio.]{.rubric} [Deus, mœrentium. 1138.](#s-monicae-oratio)
+[Pro com. S. Monicæ, Antiph.]{.rubric} [Manum.](04-commune-sanctorum.md#commune-nec-virginum-nec-martyrum) ℣. Diffusa. [Oratio.]{.oration-ref} [Deus, mœrentium. 1138.](#s-monicae-oratio)
 
 ::: heading
 [In i. Nocturno]{.nocturn} [Lectiones de Scriptura occurrente.]{.rubric}
@@ -14275,7 +14275,7 @@ Per signum Crucis.
 
 []{#s-joannis-ante-portam-latinam-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui conspicis, quia nos undique mala nostra perturbant: præsta, quæsumus; ut beati Joannis, Apostoli tui et Evangelistæ, intercessio gloriosa nos protegat. Per Dominum.
 
-[Deinde fit com. S. Pii, Antiph.]{.rubric} [Dum esset summus Pontifex.](04-commune-sanctorum.md#commune-confessoris-pontificis) ℣. Justum. [Oratio]{.rubric} [Deus, qui ad conterendos. 1140.](#s-pii-quinti-oratio)
+[Deinde fit com. S. Pii, Antiph.]{.rubric} [Dum esset summus Pontifex.](04-commune-sanctorum.md#commune-confessoris-pontificis) ℣. Justum. [Oratio]{.oration-ref} [Deus, qui ad conterendos. 1140.](#s-pii-quinti-oratio)
 
 [In i. Nocturno legitur initium Epistolæ i. B. Joannis, ut in]{.rubric} [[Dominica infra Oct. Ascensionis]{.rubric}](02-proprium-de-tempore.md#dominica-infra-octavam-ascensionis-matutinum) [nisi eo tempore legatur de Libro Apocalypsis, vel de ejus Epistola: tunc enim ponuntur Lect. eo die occurr.]{.rubric}
 
@@ -14355,7 +14355,7 @@ Per signum Crucis.
 
 [Omnia]{.rubric} [[de Comm. unius Mart. temp. Pasch.]{.rubric} xxxiv.](04-commune-sanctorum.md#commune-martyrum-tempore-paschali) [præter seq.]{.rubric}
 
-[Antiph.]{.rubric} [Lux perpetua.](04-commune-sanctorum.md#commune-martyrum-tempore-paschali) ℣. Sancti.
+[Antiph.]{.antiphon-ref} [Lux perpetua.](04-commune-sanctorum.md#commune-martyrum-tempore-paschali) ℣. Sancti.
 
 ::: heading
 [Oratio.]{.oration}
@@ -14405,7 +14405,7 @@ Per signum Crucis.
 
 [¶ Si hoc festum celebretur extra tempus Paschale, omnia dicuntur ut in ejus]{.rubric} [[Dedicatione, die xxx. Septembr.]{.rubric}](#p1507-dedicatio-s-michaelis) [præter Lect. ii. et iii. Noct., quæ dicuntur ut infra.]{.rubric}
 
-[]{#apparitio-s-michaelis-i-vesperae}[Ad Vesperas Antiph. et Capit.]{.rubric} [[de Laud.,]{.rubric}](#apparitio-s-michaelis-laudes) [Psalmi]{.rubric} [[de Dominica,]{.rubric} 105.](01-psalterium.md#psalterium-vesperae) [et loco ultimi, Ps.]{.rubric} [Laudate Dominum omnes gentes. 109.](01-psalterium.md#psalmus-116)
+[]{#apparitio-s-michaelis-i-vesperae}[Ad Vesperas Antiph. et Capit.]{.rubric} [[de Laud.,]{.rubric}](#apparitio-s-michaelis-laudes) [Psalmi]{.psalm-ref} [[de Dominica,]{.rubric} 105.](01-psalterium.md#psalterium-vesperae) [et loco ultimi, Ps.]{.rubric} [Laudate Dominum omnes gentes. 109.](01-psalterium.md#psalmus-116)
 
 ::: heading
 []{#hymnus-te-splendor-et-virtus-patris}[Hymnus.]{.hymn}
@@ -14439,25 +14439,25 @@ In sempiterna sæcula. Amen.
 ℣. Stetit Angelus juxta aram templi, alleluja. \
 ℟. Habens thuribulum aureum in manu sua, alleluja.
 
-[]{#apparitio-s-michaelis-ad-magnificat-i}[Ad Magnificat, Antiph.]{.rubric} Dum sacrum mysterium cerneret Joannes, Archangelus Michael tuba cecinit: Ignosce Domine Deus noster, qui aperis librum, et solvis signacula ejus, alleluja.
+[]{#apparitio-s-michaelis-ad-magnificat-i}[Ad Magnificat, Antiph.]{.antiphon} Dum sacrum mysterium cerneret Joannes, Archangelus Michael tuba cecinit: Ignosce Domine Deus noster, qui aperis librum, et solvis signacula ejus, alleluja.
 
 ::: heading
 [Oratio]{.oration-ref} [[ut ad Laudes.]{.ref}](#apparitio-s-michaelis-oratio)
 :::
 
-[Et fit com. S. Stanislai. Antiph.]{.rubric} [Sancti.](04-commune-sanctorum.md#commune-martyrum-tempore-paschali) ℣. Pretiosa. [Oratio.]{.rubric} [Deus, pro cujus honore, [ut supra.]{.rubric} 1143.](#s-stanislai-oratio)
+[Et fit com. S. Stanislai. Antiph.]{.rubric} [Sancti.](04-commune-sanctorum.md#commune-martyrum-tempore-paschali) ℣. Pretiosa. [Oratio.]{.oration-ref} [Deus, pro cujus honore, [ut supra.]{.rubric} 1143.](#s-stanislai-oratio)
 
 ::: heading
 []{#apparitio-s-michaelis-matutinum}[Ad Matutinum]{.hour}, [Invitatorium.]{.invitatory}
 :::
 
-Regem Archangelorum Dominum, \* Venite adoremus, alleluja. <!-- pdf 1250 = p. 1145 -->[]{#pg-1145} [Psalm.]{.rubric} [Venite.](01-psalterium.md#invitatorium-venite) [Hymnus.]{.rubric} [Te splendor, [ut supra.]{.rubric} 1144.](#hymnus-te-splendor-et-virtus-patris)
+Regem Archangelorum Dominum, \* Venite adoremus, alleluja. <!-- pdf 1250 = p. 1145 -->[]{#pg-1145} [Psalm.]{.psalm-ref} [Venite.](01-psalterium.md#invitatorium-venite) [Hymnus.]{.hymn-ref} [Te splendor, [ut supra.]{.rubric} 1144.](#hymnus-te-splendor-et-virtus-patris)
 
 ::: heading
 [In primo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Concussum est mare, et contremuit terra, ubi Archangelus Michael descendebat de cœlo. [Ps.]{.rubric} [Domine Dominus noster. 5.](01-psalterium.md#psalmus-8)<!-- sic: Ps. 8 begins on p. 6 --> [In Domino confido. 8.](01-psalterium.md#psalmus-10) [Domine quis habitabit. 9.](01-psalterium.md#psalmus-14)
+[Antiph.]{.antiphon} Concussum est mare, et contremuit terra, ubi Archangelus Michael descendebat de cœlo. [Ps.]{.psalm-ref} [Domine Dominus noster. 5.](01-psalterium.md#psalmus-8)<!-- sic: Ps. 8 begins on p. 6 --> [In Domino confido. 8.](01-psalterium.md#psalmus-10) [Domine quis habitabit. 9.](01-psalterium.md#psalmus-14)
 
 ℣. Stetit Angelus juxta aram templi, alleluja. \
 ℟. Habens thuribulum aureum in manu sua, alleluja.
@@ -14492,7 +14492,7 @@ Regem Archangelorum Dominum, \* Venite adoremus, alleluja. <!-- pdf 1250 = p. 11
 [In secundo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Michael Archangele, veni in adjutorium populo Dei alleluja. [Psalmi]{.rubric} [Cœli enarrant gloriam Dei. 13.](01-psalterium.md#psalmus-18) [Domini est terra. 27.](01-psalterium.md#psalmus-23) [Benedicam Dominum in omni tempore. 44.](01-psalterium.md#psalmus-33)
+[Antiph.]{.antiphon} Michael Archangele, veni in adjutorium populo Dei alleluja. [Psalmi]{.psalm-ref} [Cœli enarrant gloriam Dei. 13.](01-psalterium.md#psalmus-18) [Domini est terra. 27.](01-psalterium.md#psalmus-23) [Benedicam Dominum in omni tempore. 44.](01-psalterium.md#psalmus-33)
 
 ℣. Ascendit fumus aromatum in conspectu Domini, alleluja. \
 ℟. De manu Angeli, alleluja.
@@ -14525,7 +14525,7 @@ Regem Archangelorum Dominum, \* Venite adoremus, alleluja. <!-- pdf 1250 = p. 11
 [In tertio Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Angelus Archangelus Michael, Dei nuntius pro animabus justis, alleluja, alleluja. [Ps.]{.rubric} [Cantate Domino canticum novum: \* cantate. 88.](01-psalterium.md#psalmus-95) [Dominus regnavit, exultet. 89.](01-psalterium.md#psalmus-96) [Benedic anima mea Domino: \* et omnia. 95.](01-psalterium.md#psalmus-102)
+[Antiph.]{.antiphon} Angelus Archangelus Michael, Dei nuntius pro animabus justis, alleluja, alleluja. [Ps.]{.psalm-ref} [Cantate Domino canticum novum: \* cantate. 88.](01-psalterium.md#psalmus-95) [Dominus regnavit, exultet. 89.](01-psalterium.md#psalmus-96) [Benedic anima mea Domino: \* et omnia. 95.](01-psalterium.md#psalmus-102)
 
 ℣. In conspectu Angelorum psallam tibi Deus meus, alleluja. \
 ℟. Adorabo ad templum sanctum tuum, et confitebor nomini tuo, alleluja<!-- sic: stop omitted -->
@@ -14548,7 +14548,7 @@ Regem Archangelorum Dominum, \* Venite adoremus, alleluja. <!-- pdf 1250 = p. 11
 
 []{#apparitio-s-michaelis-r7}℟. In conspectu Gentium nolite timere; vos enim in cordibus vestris adorate, et timete Dominum: \* Angelus enim ejus vobiscum est, alleluja. ℣. Stetit Angelus juxta aram templi, habens thuribulum aureum in manu sua. Angelus.
 
-[Benedictio.]{.rubric} [Quorum festum colimus.](00-praefatio.md#benedictio-quorum-festum)
+[Benedictio.]{.blessing-ref} [Quorum festum colimus.](00-praefatio.md#benedictio-quorum-festum)
 
 ::: heading
 [Lectio viii.]{.lesson}
@@ -14572,7 +14572,7 @@ Regem Archangelorum Dominum, \* Venite adoremus, alleluja. <!-- pdf 1250 = p. 11
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Stetit Angelus juxta aram templi, habens thuribulum aureum in manu sua, alleluja. [Ps.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Stetit Angelus juxta aram templi, habens thuribulum aureum in manu sua, alleluja. [Ps.]{.psalm-ref} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 
 2. Dum præliaretur Michael Archangelus cum dracone, audita est vox dicentium: Salus Deo nostro, alleluja.
 
@@ -14625,7 +14625,7 @@ Gloria mundum. Amen.
 ℣. Stetit Angelus juxta aram templi, alleluja. \
 ℟. Habens thuribulum aureum in manu sua, alleluja.
 
-[]{#apparitio-s-michaelis-ad-benedictus}[Ad Benedictus, Antiph.]{.rubric} Factum est silentium in cœlo, dum draco committeret bellum: et Michael pugnavit cum eo, et fecit victoriam, alleluja.
+[]{#apparitio-s-michaelis-ad-benedictus}[Ad Benedictus, Antiph.]{.antiphon} Factum est silentium in cœlo, dum draco committeret bellum: et Michael pugnavit cum eo, et fecit victoriam, alleluja.
 
 ::: heading
 [Oratio.]{.oration}
@@ -14641,9 +14641,9 @@ Gloria mundum. Amen.
 
 Dum præliaretur.
 
-[Capit.]{.rubric} [Significavit Deus, [ut supra.]{.rubric}](#apparitio-s-michaelis-capitulum)
+[Capit.]{.capitulum-ref} [Significavit Deus, [ut supra.]{.rubric}](#apparitio-s-michaelis-capitulum)
 
-℟. [br.]{.rubric} Stetit Angelus, juxta aram templi. \* Alleluja, alleluja. Stetit. ℣. Habens thuribulum aureum in manu sua. Alleluja, alleluja. Gloria Patri. Stetit. \
+℟. [br.]{.responsory} Stetit Angelus, juxta aram templi. \* Alleluja, alleluja. Stetit. ℣. Habens thuribulum aureum in manu sua. Alleluja, alleluja. Gloria Patri. Stetit. \
 ℣. Ascendit fumus aromatum in conspectu Domini, alleluja. \
 ℟. De manu Angeli, alleluja.
 
@@ -14659,7 +14659,7 @@ Archangele Michael.
 
 [A]{.lettrine}[udivi]{.smallcaps} vocem Angelorum multorum in circuitu throni, et animalium, et seniorum: et erat numerus eorum millia millium, voce magna dicentium: Salus Deo nostro.
 
-℟. [br.]{.rubric} Ascendit fumus aromatum in conspectu Domini. \* Alleluja, alleluja. Ascendit. ℣. De manu Angeli. Alleluja, alleluja. Gloria Patri. Ascendit. \
+℟. [br.]{.responsory} Ascendit fumus aromatum in conspectu Domini. \* Alleluja, alleluja. Ascendit. ℣. De manu Angeli. Alleluja, alleluja. Gloria Patri. Ascendit. \
 ℣. In conspectu Angelorum psallam tibi Deus meus, alleluja. \
 ℟. Adorabo ad templum sanctum tuum, et confitebor nomini tuo, alleluja.
 
@@ -14675,18 +14675,18 @@ Angeli, Archangeli.
 
 [F]{.lettrine}[actum]{.smallcaps} est prælium magnum in cœlo: Michael, et Angeli ejus præliabantur cum dracone, et draco pugnabat, et Angeli ejus: et non prævaluerunt, neque locus inventus est eorum amplius in cœlo.
 
-℟. [br.]{.rubric} In conspectu Angelorum psallam tibi Deus meus. \* Alleluja, alleluja. In conspectu. ℣. Adorabo ad templum sanctum tuum et confitebor nomini tuo. Alleluja, alleluja. Gloria Patri. In conspectu. \
+℟. [br.]{.responsory} In conspectu Angelorum psallam tibi Deus meus. \* Alleluja, alleluja. In conspectu. ℣. Adorabo ad templum sanctum tuum et confitebor nomini tuo. Alleluja, alleluja. Gloria Patri. In conspectu. \
 ℣. Adorate Deum, alleluja. \
 ℟. Omnes Angeli ejus, alleluja.<!-- sic: double stop -->
 
-[]{#apparitio-s-michaelis-ii-vesperae}[In ii. Vesp. Antiph. et Capit.]{.rubric} [[de Laud.]{.rubric}](#apparitio-s-michaelis-laudes) [Psalmi]{.rubric} [[de Dominica,]{.rubric} 105.](01-psalterium.md#psalterium-vesperae) [et loco ultimi, Psalm.]{.rubric} [Confitebor tibi Domine... quoniam audisti. 116.](01-psalterium.md#psalmus-137)
+[]{#apparitio-s-michaelis-ii-vesperae}[In ii. Vesp. Antiph. et Capit.]{.rubric} [[de Laud.]{.rubric}](#apparitio-s-michaelis-laudes) [Psalmi]{.psalm-ref} [[de Dominica,]{.rubric} 105.](01-psalterium.md#psalterium-vesperae) [et loco ultimi, Psalm.]{.rubric} [Confitebor tibi Domine... quoniam audisti. 116.](01-psalterium.md#psalmus-137)
 
-[Hymnus.]{.rubric} [Te splendor, [ut in i. Vesp.]{.rubric} 1144.](#hymnus-te-splendor-et-virtus-patris)
+[Hymnus.]{.hymn-ref} [Te splendor, [ut in i. Vesp.]{.rubric} 1144.](#hymnus-te-splendor-et-virtus-patris)
 
 ℣. In conspectu Angelorum psallam tibi Deus meus, alleluja. \
 ℟. Adorabo ad templum sanctum tuum, et confitebor nomini tuo, alleluja.
 
-[]{#apparitio-s-michaelis-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.rubric} Princeps gloriosissime Michael Archangele, esto memor nostri: hic et ubique semper precare pro nobis Filium Dei, alleluja, alleluja.
+[]{#apparitio-s-michaelis-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.antiphon} Princeps gloriosissime Michael Archangele, esto memor nostri: hic et ubique semper precare pro nobis Filium Dei, alleluja, alleluja.
 
 [Deinde fit com.]{.rubric} [[seq.]{.rubric}](#p1149-s-gregorii-nazianzeni)
 
@@ -14700,7 +14700,7 @@ Angeli, Archangeli.
 
 [Omnia]{.rubric} [[de Communi Conf. Pont.]{.rubric} liv.](04-commune-sanctorum.md#commune-confessoris-pontificis) [præter sequentia.]{.rubric}
 
-[Ad Magnificat, Antiph.]{.rubric} [O Doctor... beate Gregori.](04-commune-sanctorum.md#commune-doctorum-ad-magnificat) ℣. Amavit.
+[Ad Magnificat, Antiph.]{.antiphon-ref} [O Doctor... beate Gregori.](04-commune-sanctorum.md#commune-doctorum-ad-magnificat) ℣. Amavit.
 
 ::: heading
 [Oratio.]{.oration}
@@ -14758,7 +14758,7 @@ Angeli, Archangeli.
 
 []{#s-antonini-oratio}[S]{.lettrine}[ancti]{.smallcaps} Antonini, Domine, Confessoris tui atque Pontificis, meritis adjuvemur: ut, sicut te in illo mirabilem prædicamus, ita in nos misericordem fuisse gloriemur. Per Dominum.
 
-[Et fit com. S. Gregorii Nazianzeni, Antiph.]{.rubric} [O Doctor.](04-commune-sanctorum.md#commune-doctorum-ad-magnificat) ℣. Justum. [Oratio.]{.rubric} [Deus, qui populo. 1149.](#s-gregorii-nazianzeni-oratio)
+[Et fit com. S. Gregorii Nazianzeni, Antiph.]{.rubric} [O Doctor.](04-commune-sanctorum.md#commune-doctorum-ad-magnificat) ℣. Justum. [Oratio.]{.oration-ref} [Deus, qui populo. 1149.](#s-gregorii-nazianzeni-oratio)
 
 []{#festum-gordianus-et-epimachus}[Deinde SS. MM. Gordiani et Epimachi, Antiph.]{.rubric} [Lux perpetua.](04-commune-sanctorum.md#commune-martyrum-tempore-paschali) ℣. Sancti et justi.
 
@@ -14810,7 +14810,7 @@ Angeli, Archangeli.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-[In Laudibus pro com. SS. MM. Gordiani et Epimachi, Antiph.]{.rubric} [Filiæ Jerusalem.](04-commune-sanctorum.md#commune-martyrum-tempore-paschali) ℣. Pretiosa. [Oratio.]{.rubric} [Da, quæsumus. 1150.](#ss-gordiani-et-epimachi-oratio)
+[In Laudibus pro com. SS. MM. Gordiani et Epimachi, Antiph.]{.rubric} [Filiæ Jerusalem.](04-commune-sanctorum.md#commune-martyrum-tempore-paschali) ℣. Pretiosa. [Oratio.]{.oration-ref} [Da, quæsumus. 1150.](#ss-gordiani-et-epimachi-oratio)
 
 [In ii. Vesperis com.]{.rubric} [[seq.]{.rubric}](#p1152-s-georgii)
 
@@ -14854,7 +14854,7 @@ Angeli, Archangeli.
 
 []{#ss-nerei-et-soc-oratio}[S]{.lettrine}[emper]{.smallcaps} nos, Domine, Martyrum tuorum Nerei, Achillei, Domitillæ, atque Pancratii foveat, quæsumus, beata solemnitas: et tuo dignos reddat obsequio. Per Dominum.
 
-[Pro com. S. Georgii, Antiph.]{.rubric} [Sancti.](04-commune-sanctorum.md#commune-martyrum-tempore-paschali) ℣. Pretiosa. [Oratio.]{.rubric} [Deus, qui nos, [ut supra.]{.rubric}](#s-georgii-oratio)
+[Pro com. S. Georgii, Antiph.]{.rubric} [Sancti.](04-commune-sanctorum.md#commune-martyrum-tempore-paschali) ℣. Pretiosa. [Oratio.]{.oration-ref} [Deus, qui nos, [ut supra.]{.rubric}](#s-georgii-oratio)
 
 ::: heading
 [In i. Nocturno]{.nocturn} [Lectiones de Scriptura occurrente.]{.rubric}
@@ -14986,7 +14986,7 @@ Angeli, Archangeli.
 
 [Omnia]{.rubric} [[de Comm. Conf. non Pont.]{.rubric} lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} Similabo. ℣. Amavit.
+[Antiph.]{.antiphon} Similabo. ℣. Amavit.
 
 ::: heading
 [Oratio.]{.oration}
@@ -15046,7 +15046,7 @@ Angeli, Archangeli.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-[In Laud. fit com. S. Bonifacii Mart. Antiph.]{.rubric} [Filiæ Jerusalem.](04-commune-sanctorum.md#commune-martyrum-tempore-paschali) ℣. Pretiosa. [Oratio.]{.rubric} [Da, quæsumus, [ut supra.]{.rubric} 1155.](#s-bonifacii-oratio)
+[In Laud. fit com. S. Bonifacii Mart. Antiph.]{.rubric} [Filiæ Jerusalem.](04-commune-sanctorum.md#commune-martyrum-tempore-paschali) ℣. Pretiosa. [Oratio.]{.oration-ref} [Da, quæsumus, [ut supra.]{.rubric} 1155.](#s-bonifacii-oratio)
 
 [In Vesp. com.]{.rubric} [[sequentis.]{.rubric}](#p1158-b-benvenuti-a-recineto)
 
@@ -15060,7 +15060,7 @@ Angeli, Archangeli.
 
 [Omnia]{.rubric} [[de Comm. Conf. non Pont.]{.rubric} lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} Similabo. ℣. Amavit.
+[Antiph.]{.antiphon} Similabo. ℣. Amavit.
 
 ::: heading
 [Oratio.]{.oration}
@@ -15118,7 +15118,7 @@ Angeli, Archangeli.
 
 []{#s-joannis-nepomuceni-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui ob invictum beati Joannis sacramentale silentium nova Ecclesiam tuam martyrii corona decorasti: da nobis ejus intercessione et exemplo linguam caute custodire, ac omnia potius mala, quam animæ detrimentum, in hoc sæculo tolerare. Per Dominum.
 
-[Et fit com. B. Benvenuti, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio,]{.rubric} [Largire misericors, [ut supra.]{.rubric} 1158.](#b-benvenuti-a-recineto-oratio)
+[Et fit com. B. Benvenuti, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio]{.oration-ref}, [Largire misericors, [ut supra.]{.rubric} 1158.](#b-benvenuti-a-recineto-oratio)
 
 []{#festum-ubaldus}[Deinde S. Ubaldi, Antiph.]{.rubric} [Sacerdos.](04-commune-sanctorum.md#commune-confessoris-pontificis) ℣. Amavit.
 
@@ -15164,7 +15164,7 @@ Angeli, Archangeli.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-[In Laudibus fit com. Sancti Ubaldi, Antiph.]{.rubric} [Euge.](04-commune-sanctorum.md#commune-confessoris-pontificis) ℣. Justum. [Oratio,]{.rubric} [Auxilium, [ut supra.]{.rubric} 1159.](#s-ubaldi-oratio)
+[In Laudibus fit com. Sancti Ubaldi, Antiph.]{.rubric} [Euge.](04-commune-sanctorum.md#commune-confessoris-pontificis) ℣. Justum. [Oratio]{.oration-ref}, [Auxilium, [ut supra.]{.rubric} 1159.](#s-ubaldi-oratio)
 
 [Vesp. de]{.rubric} [[seq.]{.rubric}](#p1161-s-paschalis-baylon) [com. præc.]{.rubric}
 
@@ -15182,7 +15182,7 @@ Angeli, Archangeli.
 []{#s-paschalis-baylon-i-vesperae}[In i. Vesperis]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. De torrente in via bibit, propterea exaltavit caput. [Psalmi]{.rubric} [[de Dominica]{.rubric} 105.](01-psalterium.md#psalterium-vesperae) [et loco ultimi Psalm.]{.rubric} [Laudate Dominum, omnes Gentes. 109.](01-psalterium.md#psalmus-116)
+1. De torrente in via bibit, propterea exaltavit caput. [Psalmi]{.psalm-ref} [[de Dominica]{.rubric} 105.](01-psalterium.md#psalterium-vesperae) [et loco ultimi Psalm.]{.rubric} [Laudate Dominum, omnes Gentes. 109.](01-psalterium.md#psalmus-116)
 
 2. Memoriam fecit Dominus mirabilium suorum, escam dedit timentibus se.
 
@@ -15235,7 +15235,7 @@ Sæpe cibari. Amen.
 ℣. Ora pro nobis, beate Paschalis. \
 ℟. Ut digni efficiamur promissionibus Christi.
 
-[]{#s-paschalis-baylon-ad-magnificat-i}[Ad Magnificat, Antiph.]{.rubric} Exaltavit humilem Dominus, et esurientem implevit bonis.
+[]{#s-paschalis-baylon-ad-magnificat-i}[Ad Magnificat, Antiph.]{.antiphon} Exaltavit humilem Dominus, et esurientem implevit bonis.
 
 ::: heading
 [Oratio.]{.oration}
@@ -15247,7 +15247,7 @@ Sæpe cibari. Amen.
 []{#s-paschalis-baylon-matutinum}[Ad Matutinum]{.hour}, [Invitat.]{.invitatory}
 :::
 
-Christum Regem, qui humilem exaltavit Paschalem, \* Venite adoremus. [Psalm.]{.rubric} [Venite 1.](01-psalterium.md#invitatorium-venite)<!-- sic: stop omitted -->
+Christum Regem, qui humilem exaltavit Paschalem, \* Venite adoremus. [Psalm.]{.psalm-ref} [Venite 1.](01-psalterium.md#invitatorium-venite)<!-- sic: stop omitted -->
 
 ::: heading
 []{#hymnus-splendor-paternae-gloriae-paschalis}[Hymnus.]{.hymn}
@@ -15301,13 +15301,13 @@ Jussis tuis obtemperant. Amen.
 []{#pg-1163}[In primo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Beatus vir, qui in lege Domini meditatur: voluntas ejus permanet die ac nocte: et omnia quæcumque faciet, semper prosperabuntur.
+[Antiph.]{.antiphon} Beatus vir, qui in lege Domini meditatur: voluntas ejus permanet die ac nocte: et omnia quæcumque faciet, semper prosperabuntur.
 
-[Psalmi]{.rubric} [[de Comm. Conf. non Pont.]{.rubric} lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-matutinum)
+[Psalmi]{.psalm-ref} [[de Comm. Conf. non Pont.]{.rubric} lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-matutinum)
 
-[Antiph.]{.rubric} Beatus iste sanctus, qui confisus est in Domino, prædicavit præceptum Domini, constitutus est in monte sancto ejus.
+[Antiph.]{.antiphon} Beatus iste sanctus, qui confisus est in Domino, prædicavit præceptum Domini, constitutus est in monte sancto ejus.
 
-[Antiph.]{.rubric} Non timebo millia populi circumdantis me: quia susceptor meus es, Domine.
+[Antiph.]{.antiphon} Non timebo millia populi circumdantis me: quia susceptor meus es, Domine.
 
 ℣. Amavit eum Dominus, et ornavit eum. \
 ℟. Stolam gloriæ induit eum.
@@ -15344,11 +15344,11 @@ Jussis tuis obtemperant. Amen.
 []{#pg-1164}[In secundo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Scitote quoniam mirificavit Dominus sanctum suum: Dominus exaudiet me, cum clamavero ad eum.
+[Antiph.]{.antiphon} Scitote quoniam mirificavit Dominus sanctum suum: Dominus exaudiet me, cum clamavero ad eum.
 
-[Antiph.]{.rubric} Gloriabuntur in te omnes, qui diligunt nomen tuum, quoniam tu benedixisti justo.
+[Antiph.]{.antiphon} Gloriabuntur in te omnes, qui diligunt nomen tuum, quoniam tu benedixisti justo.
 
-[Antiph.]{.rubric} Omnia subjecisti sub pedibus ejus, oves et boves universas: insuper et pecora campi.
+[Antiph.]{.antiphon} Omnia subjecisti sub pedibus ejus, oves et boves universas: insuper et pecora campi.
 
 ℣. Os justi meditabitur sapientiam. \
 ℟. Et lingua ejus loquetur judicium.
@@ -15381,11 +15381,11 @@ Jussis tuis obtemperant. Amen.
 [In tertio Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Domine, iste sanctus habitabit in tabernaculo tuo, operatus est justitiam, requiescet in monte sancto tuo.
+[Antiph.]{.antiphon} Domine, iste sanctus habitabit in tabernaculo tuo, operatus est justitiam, requiescet in monte sancto tuo.
 
-[Antiph.]{.rubric} Multorum vitam petiit a te, et tribuisti eis longitudinem dierum.
+[Antiph.]{.antiphon} Multorum vitam petiit a te, et tribuisti eis longitudinem dierum.
 
-[Antiph.]{.rubric} Hic accipiet benedictionem a Domino, et misericordiam a Deo salutari suo: quia hæc est generatio quærentium Dominum.
+[Antiph.]{.antiphon} Hic accipiet benedictionem a Domino, et misericordiam a Deo salutari suo: quia hæc est generatio quærentium Dominum.
 
 ℣. Lex Dei ejus in corde ipsius. \
 ℟. Et non supplantabuntur gressus ejus.
@@ -15431,7 +15431,7 @@ Jussis tuis obtemperant. Amen.
 [et per Horas]{.hour} [Antiph.]{.antiphon}
 :::
 
-1. Ecce jam regnat \* in cœlo decorem indutus, quem in terra lacera vestis contexit. [Psalm.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Ecce jam regnat \* in cœlo decorem indutus, quem in terra lacera vestis contexit. [Psalm.]{.psalm-ref} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 
 2. Introivit exultans \* in conspectu Dei, ut ovis mitissima pascuæ ejus.
 
@@ -15497,7 +15497,7 @@ Stulto sopore torpeat. Amen.
 ℣. Ora pro nobis, beate Paschalis. \
 ℟. Ut digni efficiamur promissionibus Christi.
 
-[]{#s-paschalis-baylon-ad-benedictus}[Ad Benedictus Antiph.]{.rubric} In sanctitate et justitia ambulavit Paschalis, coram Domino, et accepit scientiam salutis ad ædificationem plebis ejus.
+[]{#s-paschalis-baylon-ad-benedictus}[Ad Benedictus Antiph.]{.antiphon} In sanctitate et justitia ambulavit Paschalis, coram Domino, et accepit scientiam salutis ad ædificationem plebis ejus.
 
 ::: heading
 [Oratio.]{.oration}
@@ -15511,9 +15511,9 @@ Stulto sopore torpeat. Amen.
 
 Introivit exultans.
 
-[Capitulum.]{.rubric} [Videte vocationem vestram [ut in Vesperis.]{.rubric}](#s-paschalis-baylon-capitulum)
+[Capitulum.]{.capitulum-ref} [Videte vocationem vestram [ut in Vesperis.]{.rubric}](#s-paschalis-baylon-capitulum)
 
-℟. [br.]{.rubric} [Amavit. ℣. Os justi. lxxviii.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-ad-tertiam)
+℟. [br.]{.responsory-ref} [Amavit. ℣. Os justi. lxxviii.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-ad-tertiam)
 
 ::: heading
 [Ad Sextam]{.hour}, [Antiph.]{.antiphon}
@@ -15521,9 +15521,9 @@ Introivit exultans.
 
 Eduxit fontes.
 
-[Capit.]{.rubric} [Nos autem, [ut in Laudibus.]{.rubric}](#s-paschalis-baylon-capitulum-laudes)
+[Capit.]{.capitulum-ref} [Nos autem, [ut in Laudibus.]{.rubric}](#s-paschalis-baylon-capitulum-laudes)
 
-℟. [br.]{.rubric} [Os justi. ℣. Lex Dei. lxxix.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-ad-sextam)
+℟. [br.]{.responsory-ref} [Os justi. ℣. Lex Dei. lxxix.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-ad-sextam)
 
 ::: heading
 [Ad Nonam]{.hour}, [Antiph.]{.antiphon}
@@ -15537,11 +15537,11 @@ Beneplacitum est.
 
 [D]{.lettrine}[ico]{.smallcaps} enim per gratiam quæ data est mihi, omnibus qui sunt inter vos: Non plus sapere, quam oportet sapere, sed sapere ad sobrietatem.
 
-℟. [br.]{.rubric} [Lex Dei. ℣. Justum. lxxix.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-ad-nonam)
+℟. [br.]{.responsory-ref} [Lex Dei. ℣. Justum. lxxix.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-ad-nonam)
 
 []{#s-paschalis-baylon-ii-vesperae}[In ii. Vesp. omnia]{.rubric} [[ut in i.]{.rubric}](#s-paschalis-baylon-i-vesperae) [præter]{.rubric}
 
-[]{#s-paschalis-baylon-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.rubric} Exultavit spiritus meus in Deo salutari meo, quia respexit humilitatem servi sui.
+[]{#s-paschalis-baylon-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.antiphon} Exultavit spiritus meus in Deo salutari meo, quia respexit humilitatem servi sui.
 
 ::: heading
 [Oratio]{.oration-ref} [[ut infra ad Laudes.]{.ref}](#s-paschalis-baylon-oratio-laudes)
@@ -15559,7 +15559,7 @@ Beneplacitum est.
 
 [Omnia]{.rubric} [[de Communi Conf. non Pont.]{.rubric} lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [præter seq.]{.rubric}
 
-[Antiph.]{.rubric} Similabo. ℣. Amavit.
+[Antiph.]{.antiphon} Similabo. ℣. Amavit.
 
 ::: heading
 [Oratio.]{.oration}
@@ -15652,7 +15652,7 @@ Beneplacitum est.
 [Pro com. S. Felicis, Antiph.]{.rubric} <!-- continued on p. 1170 -->
 
 <!-- pdf 1275 = p. 1170 -->
-[]{#pg-1170}[Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio.]{.rubric} [Fac nos, Domine, [ut supra.]{.rubric} 1167.](#s-felicis-a-cantalicio-oratio)
+[]{#pg-1170}[Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio.]{.oration-ref} [Fac nos, Domine, [ut supra.]{.rubric} 1167.](#s-felicis-a-cantalicio-oratio)
 
 []{#festum-pudentiana}[Deinde S. Pudentianæ, Virg. Antiph.]{.rubric} [Veni, sponsa.](04-commune-sanctorum.md#commune-virginum) ℣. Specie.
 
@@ -15702,7 +15702,7 @@ Beneplacitum est.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-[In Laud. fit com. S. Pudentianæ, Antiph.]{.rubric} [Simile.](04-commune-sanctorum.md#commune-virginum) ℣. Diffusa. [Oratio.]{.rubric} [Exaudi, [ut supra.]{.rubric}](#s-pudentianae-oratio)
+[In Laud. fit com. S. Pudentianæ, Antiph.]{.rubric} [Simile.](04-commune-sanctorum.md#commune-virginum) ℣. Diffusa. [Oratio.]{.oration-ref} [Exaudi, [ut supra.]{.rubric}](#s-pudentianae-oratio)
 
 [Vesperæ de]{.rubric} [[sequenti,]{.rubric}](#p1171-s-bernardini) [com. præc.]{.rubric}
 
@@ -15752,7 +15752,7 @@ Omne per ævum. Amen.
 
 [In utrisque Vesperis et Laudibus]{.rubric} ℣. Ora pro nobis, beate Bernardine. ℟. Ut digni efficiamur.
 
-[]{#s-bernardini-ad-magnificat-i}[Ad Magnificat, Antiph.]{.rubric} Dedit illi virtutem super omnia dæmonia, et misit illum prædicare regnum Dei, et sanare infirmos.
+[]{#s-bernardini-ad-magnificat-i}[Ad Magnificat, Antiph.]{.antiphon} Dedit illi virtutem super omnia dæmonia, et misit illum prædicare regnum Dei, et sanare infirmos.
 
 ::: heading
 [Oratio.]{.oration}
@@ -15760,7 +15760,7 @@ Omne per ævum. Amen.
 
 []{#s-bernardini-oratio}[D]{.lettrine}[omine]{.smallcaps} Jesu, qui beato Bernardino, Confessori tuo, eximium sancti nominis tui amorem tribuisti: ejus, quæsumus, meritis et intercessione <!-- pdf 1277 = p. 1172 -->[]{#pg-1172} spiritum nobis tuæ dilectionis benignus infunde. Qui vivis.
 
-[Pro com. S. Ivonis, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio.]{.rubric} [Deus, qui beatum Ivonem, [ut supra.]{.rubric} 1169.](#s-ivonis-oratio)
+[Pro com. S. Ivonis, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio.]{.oration-ref} [Deus, qui beatum Ivonem, [ut supra.]{.rubric} 1169.](#s-ivonis-oratio)
 
 ::: heading
 [In primo Nocturno.]{.nocturn}
@@ -15887,15 +15887,15 @@ Trine, qui regnas Deus, et coronas \
 Aureas servo tribuis fideli \
 Omne per ævum. Amen.
 
-[]{#s-bernardini-ad-benedictus}[Ad Benedictus, Antiph.]{.rubric} Loquebatur, et annuntiabat Dominum Jesum, et erat manus Domini cum eo.
+[]{#s-bernardini-ad-benedictus}[Ad Benedictus, Antiph.]{.antiphon} Loquebatur, et annuntiabat Dominum Jesum, et erat manus Domini cum eo.
 
-[Oratio.]{.rubric} [Domine Jesu, [ut supra.]{.rubric} 1171.](#s-bernardini-oratio)
+[Oratio.]{.oration-ref} [Domine Jesu, [ut supra.]{.rubric} 1171.](#s-bernardini-oratio)
 
-[]{#s-bernardini-ii-vesperae}[In ii. Vesperis Hymnus.]{.rubric} [Se Deo, [ut ad Laudes.]{.rubric}](#hymnus-se-deo-totum-cupiens-dicari)
+[]{#s-bernardini-ii-vesperae}[In ii. Vesperis]{.hour} [Hymnus.]{.hymn-ref} [Se Deo, [ut ad Laudes.]{.rubric}](#hymnus-se-deo-totum-cupiens-dicari)
 
-[]{#s-bernardini-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.rubric} Manum tuam, Domine, orante servo tuo, extendebas ad sanitates, et signa et prodigia fieri, per nomen sancti Filii tui Jesu.
+[]{#s-bernardini-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.antiphon} Manum tuam, Domine, orante servo tuo, extendebas ad sanitates, et signa et prodigia fieri, per nomen sancti Filii tui Jesu.
 
-[Oratio]{.rubric} [[ut supra.]{.rubric}](#s-bernardini-oratio) [Et fit com.]{.rubric} [[sequentis.]{.rubric}](#p1175-s-venantii)
+[Oratio]{.oration-ref} [[ut supra.]{.rubric}](#s-bernardini-oratio) [Et fit com.]{.rubric} [[sequentis.]{.rubric}](#p1175-s-venantii)
 
 ::: heading
 [DIE XXI. MAJI.]{#p1175-s-venantii .date}
@@ -16034,7 +16034,7 @@ Beata nobis gaudia. Amen.
 
 [Omnia]{.rubric} [[de Comm. nec Virg. nec Mart.]{.rubric} xcviii.](04-commune-sanctorum.md#commune-nec-virginum-nec-martyrum) [præter seq.]{.rubric}
 
-[Antiph.]{.rubric} Simile. ℣. Specie.
+[Antiph.]{.antiphon} Simile. ℣. Specie.
 
 ::: heading
 [Oratio.]{.oration}
@@ -16093,7 +16093,7 @@ Beata nobis gaudia. Amen.
 []{#s-petri-coelestini-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui beatum Petrum Cœlestinum ad summi Pontificatus apicem sublimasti, quique illum humilitati postponere docuisti: concede propitius; ut ejus exemplo cuncta mundi despicere, et ad promissa humilibus præmia pervenire feliciter mereamur. Per Dominum.
 
 <!-- pdf 1284 = p. 1179 -->
-[]{#pg-1179}[Pro commemoratione B. Humilianæ, Antiph.]{.rubric} [Manum.](04-commune-sanctorum.md#commune-nec-virginum-nec-martyrum) ℣. Diffusa. [Oratio.]{.rubric} [Omnipotens, [ut supra.]{.rubric} 1177.](#b-humilianae-oratio)
+[]{#pg-1179}[Pro commemoratione B. Humilianæ, Antiph.]{.rubric} [Manum.](04-commune-sanctorum.md#commune-nec-virginum-nec-martyrum) ℣. Diffusa. [Oratio.]{.oration-ref} [Omnipotens, [ut supra.]{.rubric} 1177.](#b-humilianae-oratio)
 
 [In i. Nocturno Lectiones de Scriptura occurrente.]{.rubric}
 
@@ -16182,7 +16182,7 @@ Carmine laudent. Amen.
 
 ℣. [Dignare me, etc.](04-commune-sanctorum.md#festa-bmv-per-annum)
 
-[]{#bmv-auxilium-christianorum-ad-magnificat-i}[Ad Magnificat, Antiph.]{.rubric} Ecce Maria erat spes nostra, ad quam confugimus in auxilium, ut liberaret nos, et venit in adjutorium nobis.
+[]{#bmv-auxilium-christianorum-ad-magnificat-i}[Ad Magnificat, Antiph.]{.antiphon} Ecce Maria erat spes nostra, ad quam confugimus in auxilium, ut liberaret nos, et venit in adjutorium nobis.
 
 ::: heading
 [Oratio.]{.oration}
@@ -16190,9 +16190,9 @@ Carmine laudent. Amen.
 
 []{#bmv-auxilium-christianorum-oratio}[O]{.lettrine}[mnipotens]{.smallcaps}, et misericors Deus qui ad defensionem populi christiani in beatissima virgine Maria perpetuum Auxilium mirabiliter constituisti: concede propitius; ut tali præsidio muniti certantes in vita, victoriam de hoste maligno consequi valeamus in morte. Per Dominum.
 
-[Pro com. S. Petri Antiph.]{.rubric} [Dum esset.](04-commune-sanctorum.md#commune-confessoris-pontificis) ℣. Justum. [Oratio,]{.rubric} [Deus qui, [ut supra.]{.rubric} 1178.](#s-petri-coelestini-oratio)
+[Pro com. S. Petri Antiph.]{.rubric} [Dum esset.](04-commune-sanctorum.md#commune-confessoris-pontificis) ℣. Justum. [Oratio]{.oration-ref}, [Deus qui, [ut supra.]{.rubric} 1178.](#s-petri-coelestini-oratio)
 
-[]{#bmv-auxilium-christianorum-matutinum}[Ad Matutinum, Hymnus,]{.rubric} [Sæpe dum Christi, [ut supra.]{.rubric}](#hymnus-saepe-dum-christi-populus)
+[]{#bmv-auxilium-christianorum-matutinum}[Ad Matutinum]{.hour}, [Hymnus]{.hymn-ref}, [Sæpe dum Christi, [ut supra.]{.rubric}](#hymnus-saepe-dum-christi-populus)
 
 ::: heading
 [In secundo Nocturno.]{.nocturn}
@@ -16301,13 +16301,13 @@ Trinitas, summo celebranda plausu, \
 Te fide mentes resonoque linguæ \
 Carmine laudent. Amen.
 
-[]{#bmv-auxilium-christianorum-ad-benedictus}[Ad Benedictus, Antiph.]{.rubric} Ad te, o sancta Dei Genitrix, <!-- pdf 1289 = p. 1184 -->[]{#pg-1184} clamavimus, et per te venit Domini auxilium nobis.
+[]{#bmv-auxilium-christianorum-ad-benedictus}[Ad Benedictus, Antiph.]{.antiphon} Ad te, o sancta Dei Genitrix, <!-- pdf 1289 = p. 1184 -->[]{#pg-1184} clamavimus, et per te venit Domini auxilium nobis.
 
-[Oratio.]{.rubric} [Omnipotens, [ut supra.]{.rubric} 1180.](#bmv-auxilium-christianorum-oratio)
+[Oratio.]{.oration-ref} [Omnipotens, [ut supra.]{.rubric} 1180.](#bmv-auxilium-christianorum-oratio)
 
 []{#bmv-auxilium-christianorum-ii-vesperae}[In ii. Vesperis, omnia dicuntur]{.rubric} [[ut in i.]{.rubric}](#bmv-auxilium-christianorum-i-vesperae) [præter]{.rubric}
 
-[]{#bmv-auxilium-christianorum-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.rubric} Sancta Maria, succurre miseris, juva pusillanimes, refove flebiles, ora pro populo, interveni pro clero, intercede pro devoto femineo sexu: sentiant omnes tuum juvamen quicumque sanctum tuum implorant auxilium.
+[]{#bmv-auxilium-christianorum-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.antiphon} Sancta Maria, succurre miseris, juva pusillanimes, refove flebiles, ora pro populo, interveni pro clero, intercede pro devoto femineo sexu: sentiant omnes tuum juvamen quicumque sanctum tuum implorant auxilium.
 
 [Et fit comm.]{.rubric} [[sequentis]{.rubric}](#p1184-translatio-s-francisci) [et S. Urbani Papæ et Mart.]{.rubric}
 
@@ -16321,7 +16321,7 @@ Carmine laudent. Amen.
 []{#translatio-s-francisci-i-vesperae}[In i. Vesperis]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Ecce qui in vita sua suffulsit domum, et in diebus suis corroboravit templum. [Ps.]{.rubric} [Dixit Dominus, [cum reliquis ut in i. Vesp. Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
+1. Ecce qui in vita sua suffulsit domum, et in diebus suis corroboravit templum. [Ps.]{.psalm-ref} [Dixit Dominus, [cum reliquis ut in i. Vesp. Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
 
 2. Directus est divinitus in pœnitentiam gentis, et in diebus peccatorum corroboravit pietatem.
 
@@ -16379,7 +16379,7 @@ Omne per ævum. Amen.
 ℣. Ora pro nobis beate Pater noster Francisce. \
 ℟. Ut digni efficiamur promissionibus Christi.
 
-[]{#translatio-s-francisci-ad-magnificat-i}[Ad Magnificat, Antiph.]{.rubric} Quasi stella matutina in medio nebulæ, et quasi luna plena in <!-- pdf 1290 = p. 1185 -->[]{#pg-1185} diebus suis lucet, et quasi sol refulgens, sic ille effulsit in templo Dei.
+[]{#translatio-s-francisci-ad-magnificat-i}[Ad Magnificat, Antiph.]{.antiphon} Quasi stella matutina in medio nebulæ, et quasi luna plena in <!-- pdf 1290 = p. 1185 -->[]{#pg-1185} diebus suis lucet, et quasi sol refulgens, sic ille effulsit in templo Dei.
 
 ::: heading
 [Oratio.]{.oration}
@@ -16439,11 +16439,11 @@ Omne per ævum. Amen.
 [In primo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Orietur in tenebris lux tua, et tenebræ tuæ erunt sicut meridies. [Psalmi]{.rubric} [[de Communi Conf. non Pont.]{.rubric} lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-matutinum) [præter ultimum ut infra.]{.rubric}
+[Antiph.]{.antiphon} Orietur in tenebris lux tua, et tenebræ tuæ erunt sicut meridies. [Psalmi]{.psalm-ref} [[de Communi Conf. non Pont.]{.rubric} lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-matutinum) [præter ultimum ut infra.]{.rubric}
 
-[Antiph.]{.rubric} Germinabit sicut lilium, et erumpet radix ejus ut Libani, et erit quasi oliva gloria ejus.
+[Antiph.]{.antiphon} Germinabit sicut lilium, et erumpet radix ejus ut Libani, et erit quasi oliva gloria ejus.
 
-[Antiph.]{.rubric} Quasi sol oriens mundo in altissimis Dei, et lucerna splendens super candelabrum sanctum.
+[Antiph.]{.antiphon} Quasi sol oriens mundo in altissimis Dei, et lucerna splendens super candelabrum sanctum.
 
 ℣. Posuit me sibi quasi in signum. \
 ℟. Circumdedit me lanceis suis.
@@ -16480,11 +16480,11 @@ Omne per ævum. Amen.
 [In secundo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} In viis tuis splendebit lumen, qui enim humiliatus fuerit, erit in gloria.
+[Antiph.]{.antiphon} In viis tuis splendebit lumen, qui enim humiliatus fuerit, erit in gloria.
 
-[Antiph.]{.rubric} Sicut abundant passiones Christi in nobis, ita et per Christum abundat consolatio nostra.
+[Antiph.]{.antiphon} Sicut abundant passiones Christi in nobis, ita et per Christum abundat consolatio nostra.
 
-[Antiph.]{.rubric} Fons parvus crevit in fluvium maximum: lux et sol ortus est, humiles exaltati sunt.
+[Antiph.]{.antiphon} Fons parvus crevit in fluvium maximum: lux et sol ortus est, humiles exaltati sunt.
 
 ℣. Sagittæ tuæ infixæ sunt mihi. \
 ℟. Et confirmasti super me manum tuam.
@@ -16523,11 +16523,11 @@ Omne per ævum. Amen.
 [In tertio Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Circa illum corona fratrum, quasi plantatio cedri in monte Libano, sic circa illum steterunt quasi rami palmæ omnes filii ejus in gloria sua.
+[Antiph.]{.antiphon} Circa illum corona fratrum, quasi plantatio cedri in monte Libano, sic circa illum steterunt quasi rami palmæ omnes filii ejus in gloria sua.
 
-[Antiph.]{.rubric} Curavit gentem suam, et liberavit eam a perditione, ingressum domus et atrii amplificavit.
+[Antiph.]{.antiphon} Curavit gentem suam, et liberavit eam a perditione, ingressum domus et atrii amplificavit.
 
-[Antiph.]{.rubric} Inflammatum est cor meum, et renes mei commutati sunt: ut jumentum factus sum apud te, et ego semper tecum. [Psalm.]{.rubric} [Quam bonus Israel Deus. 73.](01-psalterium.md#psalmus-72)
+[Antiph.]{.antiphon} Inflammatum est cor meum, et renes mei commutati sunt: ut jumentum factus sum apud te, et ego semper tecum. [Psalm.]{.psalm-ref} [Quam bonus Israel Deus. 73.](01-psalterium.md#psalmus-72)
 
 ℣. Manus meæ stillaverunt myrrham. \
 ℟. Et digiti mei pleni myrrha probatissima.
@@ -16574,7 +16574,7 @@ Omne per ævum. Amen.
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Magnus Pater multitudinis gentium, et non est inventus similis illi in gloria. [Ps.]{.rubric} [Dominus regnavit, [cum reliq.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Magnus Pater multitudinis gentium, et non est inventus similis illi in gloria. [Ps.]{.psalm-ref} [Dominus regnavit, [cum reliq.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 
 2. Humiliavit se in conspectu Domini, et exaltavit illum, quia Deus superbis resistit, humilibus autem dat gratiam.
 
@@ -16626,9 +16626,9 @@ Omne per ævum. Amen.
 
 ℣. Ora pro nobis, [etc.]{.rubric}
 
-[]{#translatio-s-francisci-ad-benedictus}[Ad Benedictus, Antiph.]{.rubric} Tu signaculum similitudinis, plenus sapientia, et perfectus decore, omnis lapis pretiosus operimentum tuum.
+[]{#translatio-s-francisci-ad-benedictus}[Ad Benedictus, Antiph.]{.antiphon} Tu signaculum similitudinis, plenus sapientia, et perfectus decore, omnis lapis pretiosus operimentum tuum.
 
-[Oratio]{.rubric} [[ut supra.]{.rubric} 1185.](#translatio-s-francisci-oratio)
+[Oratio]{.oration-ref} [[ut supra.]{.rubric} 1185.](#translatio-s-francisci-oratio)
 
 [In Laud. fit com. S. Urbani Papæ et Mart. Antiph. et ℣. pro qualitate temporis. Oratio,]{.rubric} [Da, quæsumus, [ut supra.]{.rubric} 1185.](#s-urbani-oratio)
 
@@ -16638,9 +16638,9 @@ Omne per ævum. Amen.
 
 Humiliavit se.
 
-[Capit.]{.rubric} [Fratres, Mihi autem.](#translatio-s-francisci-capitulum-laudes)
+[Capit.]{.capitulum-ref} [Fratres, Mihi autem.](#translatio-s-francisci-capitulum-laudes)
 
-℟. [br.]{.rubric} Posuit me sibi \* Quasi in signum. Posuit. ℣. Circumdedit me lanceis suis. Quasi. Gloria Patri. Posuit. \
+℟. [br.]{.responsory} Posuit me sibi \* Quasi in signum. Posuit. ℣. Circumdedit me lanceis suis. Quasi. Gloria Patri. Posuit. \
 ℣. Sagittæ tuæ infixæ sunt mihi. \
 ℟. Et confirmasti super me manum tuam.
 
@@ -16656,7 +16656,7 @@ Charitas Dei.
 
 [E]{.lettrine}[t]{.smallcaps} quicumque hanc regulam secuti fuerint, pax super illos, et misericordia, et super Israel Dei.
 
-℟. [br.]{.rubric} Sagittæ tuæ \* Infixæ sunt mihi. Sagittæ. ℣. Et confirmasti super me manum tuam. Infixæ sunt. Gloria Patri. Sagittæ. \
+℟. [br.]{.responsory} Sagittæ tuæ \* Infixæ sunt mihi. Sagittæ. ℣. Et confirmasti super me manum tuam. Infixæ sunt. Gloria Patri. Sagittæ. \
 ℣. Manus meæ stillaverunt myrrham. \
 ℟. Et digiti mei pleni myrrha probatissima.
 
@@ -16672,7 +16672,7 @@ Radix illius.
 
 [D]{.lettrine}[e]{.smallcaps} cetero nemo mihi molestus sit, ego enim stigmata Domini Jesu in corpore meo porto. Gratia Domini nostri Jesu Christi cum spiritu vestro, fratres. Amen.
 
-℟. [br.]{.rubric} Manus meæ \* Stillaverunt myrrham Manus.<!-- sic: stop omitted --> ℣. Et digiti mei pleni myrrha probatissima. Stillaverunt. Gloria Patri. Manus. \
+℟. [br.]{.responsory} Manus meæ \* Stillaverunt myrrham Manus.<!-- sic: stop omitted --> ℣. Et digiti mei pleni myrrha probatissima. Stillaverunt. Gloria Patri. Manus. \
 ℣. Cor meum, et caro mea. \
 ℟. Exultaverunt in Deum vivum.
 
@@ -16680,7 +16680,7 @@ Radix illius.
 []{#translatio-s-francisci-ii-vesperae}[In ii. Vesperis]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Si complantati facti sumus <!-- pdf 1296 = p. 1191 -->[]{#pg-1191} similitudini mortis ejus, simul et resurrectionis erimus, quia vetus homo noster Crucifixus est. [Psalmi]{.rubric} [[de Dominica,]{.rubric} 105.](01-psalterium.md#psalterium-vesperae) [præter ultimum ut infra.]{.rubric}
+1. Si complantati facti sumus <!-- pdf 1296 = p. 1191 -->[]{#pg-1191} similitudini mortis ejus, simul et resurrectionis erimus, quia vetus homo noster Crucifixus est. [Psalmi]{.psalm-ref} [[de Dominica,]{.rubric} 105.](01-psalterium.md#psalterium-vesperae) [præter ultimum ut infra.]{.rubric}
 
 2. In omni opere dedit confessionem sancto; de omni corde suo laudavit Dominum, et dilexit Deum, qui fecit illum.
 
@@ -16690,7 +16690,7 @@ Radix illius.
 
 5. Convertisti planctum meum in gaudium mihi; conscidisti saccum meum, et circumdedisti me lætitia.
 
-[Psalm.]{.rubric} [Voce mea ad Dominum clamavi. 118.](01-psalterium.md#psalmus-141)
+[Psalm.]{.psalm-ref} [Voce mea ad Dominum clamavi. 118.](01-psalterium.md#psalmus-141)
 
 ::: heading
 [Capitulum.]{.capitulum} [Galat. 6.]{.citation}
@@ -16739,7 +16739,7 @@ Gaudia vitæ. Amen.
 
 ℣. Ora pro nobis, [etc.]{.rubric}
 
-[]{#translatio-s-francisci-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.rubric} Oculus Dei respexit illum in bono, et erexit eum ab humilitate ipsius, et exaltavit caput ejus, et mirati sunt in illo multi, et honoraverunt Deum.
+[]{#translatio-s-francisci-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.antiphon} Oculus Dei respexit illum in bono, et erexit eum ab humilitate ipsius, et exaltavit caput ejus, et mirati sunt in illo multi, et honoraverunt Deum.
 
 [Et fit com.]{.rubric} [[seq.]{.rubric}](#p1191-s-philippi-nerii) [et S. Eleutherii Papæ et Mart.]{.rubric} [[ut infra.]{.rubric}](#s-eleutherii-oratio)
 
@@ -16757,7 +16757,7 @@ Gaudia vitæ. Amen.
 
 [Omnia]{.rubric} [[de Comm. Conf. non Pont.]{.rubric} lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} Similabo. ℣. Amavit.
+[Antiph.]{.antiphon} Similabo. ℣. Amavit.
 
 ::: heading
 [Oratio.]{.oration}
@@ -16832,7 +16832,7 @@ Gaudia vitæ. Amen.
 
 [Omnia]{.rubric} [[de Comm. Virginum,]{.rubric} lxxxvi.](04-commune-sanctorum.md#commune-virginum) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} [Veni sponsa.](04-commune-sanctorum.md#commune-virginum) ℣. Specie.
+[Antiph.]{.antiphon-ref} [Veni sponsa.](04-commune-sanctorum.md#commune-virginum) ℣. Specie.
 
 ::: heading
 [Oratio.]{.oration}
@@ -16840,7 +16840,7 @@ Gaudia vitæ. Amen.
 
 []{#s-mariae-magdalenae-de-pazzis-oratio}[D]{.lettrine}[eus]{.smallcaps}, virginitatis amator, qui beatam Mariam Magdalenam Virginem tuo amore succensam, cœlestibus donis decorasti: da, ut quam festiva celebritate veneramur, puritate et charitate imitemur. Per Dominum.
 
-[Deinde in Italia fit com. Sancti Philippi Nerii, Antiph.]{.rubric} Hic vir. ℣. Justum. [Oratio,]{.rubric} [Deus, qui beatum, [ut supra.]{.rubric} 1191.](#s-philippi-nerii-oratio)
+[Deinde in Italia fit com. Sancti Philippi Nerii, Antiph.]{.rubric} Hic vir. ℣. Justum. [Oratio]{.oration-ref}, [Deus, qui beatum, [ut supra.]{.rubric} 1191.](#s-philippi-nerii-oratio)
 
 []{#festum-joannes}[Postea S. Joannis Papæ et Mart. Antiph. et ℣. pro qualitate temporis.]{.rubric}
 
@@ -16912,7 +16912,7 @@ Gaudia vitæ. Amen.
 
 []{#s-gregorii-septimi-oratio}[D]{.lettrine}[eus]{.smallcaps}, in te sperantium fortitudo, qui beatum Gregorium, Confessorem tuum atque Pontificem, pro tuenda Ecclesiæ libertate, virtute constantiæ roborasti: da nobis, ejus exemplo et intercessione omnia adversantia fortiter superare. Per Dominum.
 
-[Pro com. S. Mariæ Magdalenæ, Antiph.]{.rubric} [Veni sponsa.](04-commune-sanctorum.md#commune-virginum) ℣. Diffusa. [Oratio,]{.rubric} [Deus virginitatis, [ut supra.]{.rubric} 1193.](#s-mariae-magdalenae-de-pazzis-oratio)
+[Pro com. S. Mariæ Magdalenæ, Antiph.]{.rubric} [Veni sponsa.](04-commune-sanctorum.md#commune-virginum) ℣. Diffusa. [Oratio]{.oration-ref}, [Deus virginitatis, [ut supra.]{.rubric} 1193.](#s-mariae-magdalenae-de-pazzis-oratio)
 
 [In i. Nocturno Lectiones de Scriptura occurrente.]{.rubric}
 
@@ -16963,7 +16963,7 @@ Gaudia vitæ. Amen.
 
 []{#b-joannis-de-prado-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui contra Mahumeticam pravitatem beatum Joannem verbi tui præconem eximium effecisti: concede; ut, sicut ipse pro tuæ Fidei dilatatione martyrii palmam meruit obtinere, sic nos ejus intercessione fidei nostræ præmia consequi mereamur. Per Dominum.
 
-[Et fit com. S. Gregorii Antiph.]{.rubric} Dum esset. ℣. Justum. [Oratio]{.rubric} [[ut supra.]{.rubric} 1195.](#s-gregorii-septimi-oratio)
+[Et fit com. S. Gregorii Antiph.]{.rubric} Dum esset. ℣. Justum. [Oratio]{.oration-ref} [[ut supra.]{.rubric} 1195.](#s-gregorii-septimi-oratio)
 
 []{#festum-herculanus-a-plagario}[Deinde B. Herculani a Plagario, Conf. i. Ord. Antiph.]{.rubric} Similabo. ℣. Amavit.
 
@@ -17009,7 +17009,7 @@ Gaudia vitæ. Amen.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-[In Laudibus fit com. B. Herculani, Antiph.]{.rubric} Euge serve. ℣. Justum, [Oratio,]{.rubric} [Deus, qui per, [ut supra.]{.rubric} 1197.](#b-herculani-oratio)
+[In Laudibus fit com. B. Herculani, Antiph.]{.rubric} Euge serve. ℣. Justum, [Oratio]{.oration-ref}, [Deus, qui per, [ut supra.]{.rubric} 1197.](#b-herculani-oratio)
 
 [Vesperæ a Capit. de sequenti com. præc. et S. Felicis Papæ et Mart.]{.rubric}
 
@@ -17093,7 +17093,7 @@ Gaudia vitæ. Amen.
 
 [Omnia]{.rubric} [[de Comm. Conf. non Pont.]{.rubric} lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} Similabo. ℣. Amavit.
+[Antiph.]{.antiphon} Similabo. ℣. Amavit.
 
 ::: heading
 [Oratio.]{.oration}
@@ -17141,7 +17141,7 @@ Gaudia vitæ. Amen.
 
 [In iii. Nocturno Homilia in Evang.]{.rubric} [Nolite timere. lxxxi.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-iii-nocturno-ii)
 
-[In Laudibus fit com. S. Petronillæ, Virg. Antiph.]{.rubric} Simile. ℣. Diffusa. [Oratio,]{.rubric} [Exaudi, [ut supra.]{.rubric} 1201.](#s-petronillae-oratio)
+[In Laudibus fit com. S. Petronillæ, Virg. Antiph.]{.rubric} Simile. ℣. Diffusa. [Oratio]{.oration-ref}, [Exaudi, [ut supra.]{.rubric} 1201.](#s-petronillae-oratio)
 
 [Vesperæ a Capitulo de seq. com. præc.]{.rubric}
 
@@ -17157,17 +17157,17 @@ Gaudia vitæ. Amen.
 []{#ss-cordis-jesu-i-vesperae}[In i. Vesperis]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. De torrente in via bibet, propterea exaltabit caput. [Ps.]{.rubric} [Dixit Dominus. 105.](01-psalterium.md#psalmus-109)
+1. De torrente in via bibet, propterea exaltabit caput. [Ps.]{.psalm-ref} [Dixit Dominus. 105.](01-psalterium.md#psalmus-109)
 
-2. Miserator Dominus, redemptionem <!-- pdf 1308 = p. 1203 -->[]{#pg-1203} misit populo suo. [Ps.]{.rubric} [Confitebor. 105.](01-psalterium.md#psalmus-110)
+2. Miserator Dominus, redemptionem <!-- pdf 1308 = p. 1203 -->[]{#pg-1203} misit populo suo. [Ps.]{.psalm-ref} [Confitebor. 105.](01-psalterium.md#psalmus-110)
 
-3. Apud Dominum misericordia, et copiosa apud eum redemptio. [Ps.]{.rubric} [De profundis. 112.](01-psalterium.md#psalmus-129)
+3. Apud Dominum misericordia, et copiosa apud eum redemptio. [Ps.]{.psalm-ref} [De profundis. 112.](01-psalterium.md#psalmus-129)
 
-4. Super misericordia tua, Domine, confitebor tibi in toto corde meo. [Ps.]{.rubric} [Confitebor..... quoniam audisti. 116.](01-psalterium.md#psalmus-137)
+4. Super misericordia tua, Domine, confitebor tibi in toto corde meo. [Ps.]{.psalm-ref} [Confitebor..... quoniam audisti. 116.](01-psalterium.md#psalmus-137)
 
-5. Suavis Dominus universis, et miserationes ejus super omnia opera ejus. [Ps.]{.rubric} [Exaltabo te Deus. 120.](01-psalterium.md#psalmus-144)
+5. Suavis Dominus universis, et miserationes ejus super omnia opera ejus. [Ps.]{.psalm-ref} [Exaltabo te Deus. 120.](01-psalterium.md#psalmus-144)
 
-[Capitulum.]{.rubric} [Egredimini, [ut ad Laudes.]{.rubric} 1207.](#ss-cordis-jesu-capitulum-laudes)
+[Capitulum.]{.capitulum-ref} [Egredimini, [ut ad Laudes.]{.rubric} 1207.](#ss-cordis-jesu-capitulum-laudes)
 
 ::: heading
 []{#hymnus-quicumque-certum-quaeritis}[Hymnus.]{.hymn}
@@ -17207,25 +17207,25 @@ Amen.
 ℣. Miserator et misericors Dominus. \
 ℟. Longanimis, et multum misericors.
 
-[]{#ss-cordis-jesu-ad-magnificat-i}[Ad Magnificat, Antiph.]{.rubric} Misericordia Domini a progenie in progenies timentibus eum, alleluja.
+[]{#ss-cordis-jesu-ad-magnificat-i}[Ad Magnificat, Antiph.]{.antiphon} Misericordia Domini a progenie in progenies timentibus eum, alleluja.
 
-[Oratio]{.rubric} [[ut ad Laudes.]{.rubric}](#ss-cordis-jesu-oratio) [Non fit com. Oct. Corporis Christi.]{.rubric}
+[Oratio]{.oration-ref} [[ut ad Laudes.]{.rubric}](#ss-cordis-jesu-oratio) [Non fit com. Oct. Corporis Christi.]{.rubric}
 
 ::: heading
 []{#ss-cordis-jesu-matutinum}[Ad Matutinum]{.hour}, [Invitatorium.]{.invitatory}
 :::
 
-Cor Jesu, charitatis victimam, \* Venite, adoremus. [Psalm.]{.rubric} [Venite. 1.](01-psalterium.md#invitatorium-venite) [Hymnus,]{.rubric} [Quicumque [ut supra.]{.rubric}](#hymnus-quicumque-certum-quaeritis)
+Cor Jesu, charitatis victimam, \* Venite, adoremus. [Psalm.]{.psalm-ref} [Venite. 1.](01-psalterium.md#invitatorium-venite) [Hymnus]{.hymn-ref}, [Quicumque [ut supra.]{.rubric}](#hymnus-quicumque-certum-quaeritis)
 
 ::: heading
 [In primo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Factum est cor meum tamquam cera liquescens in medio ventris mei. [Ps.]{.rubric} [Deus, Deus meus, respice in me. 29.](01-psalterium.md#psalmus-21)
+[Antiph.]{.antiphon} Factum est cor meum tamquam cera liquescens in medio ventris mei. [Ps.]{.psalm-ref} [Deus, Deus meus, respice in me. 29.](01-psalterium.md#psalmus-21)
 
-[Antiph.]{.rubric} Speravit cor meum in Domino, et adjutus sum: et refloruit caro mea. [Ps.]{.rubric} [Ad te Domine clamabo. 41.](01-psalterium.md#psalmus-27)
+[Antiph.]{.antiphon} Speravit cor meum in Domino, et adjutus sum: et refloruit caro mea. [Ps.]{.psalm-ref} [Ad te Domine clamabo. 41.](01-psalterium.md#psalmus-27)
 
-[Antiph.]{.rubric} Convertisti planctum meum in gaudium mihi, et circumdedisti me lætitia. [Ps.]{.rubric} [Exaltabo te, Domine. 42.](01-psalterium.md#psalmus-29)
+[Antiph.]{.antiphon} Convertisti planctum meum in gaudium mihi, et circumdedisti me lætitia. [Ps.]{.psalm-ref} [Exaltabo te, Domine. 42.](01-psalterium.md#psalmus-29)
 
 ℣. Ego autem in Domino gaudebo. \
 ℟. Et exultabo in Deo Jesu meo.
@@ -17260,11 +17260,11 @@ Cor Jesu, charitatis victimam, \* Venite, adoremus. [Psalm.]{.rubric} [Venite. 1
 [In secundo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Gustate, et videte, quoniam suavis est Dominus: beatus vir, qui sperat in eo. [Ps.]{.rubric} [Benedicam Dominum in omni tempore. 44.](01-psalterium.md#psalmus-33)
+[Antiph.]{.antiphon} Gustate, et videte, quoniam suavis est Dominus: beatus vir, qui sperat in eo. [Ps.]{.psalm-ref} [Benedicam Dominum in omni tempore. 44.](01-psalterium.md#psalmus-33)
 
-[Antiph.]{.rubric} Propter veritatem, et mansuetudinem, et justitiam: intende, prospere procede et regna. [Ps.]{.rubric} [Eructavit cor meum. 56.](01-psalterium.md#psalmus-44)
+[Antiph.]{.antiphon} Propter veritatem, et mansuetudinem, et justitiam: intende, prospere procede et regna. [Ps.]{.psalm-ref} [Eructavit cor meum. 56.](01-psalterium.md#psalmus-44)
 
-[Antiph.]{.rubric} Judicabit populum in justitia, et pauperes in judicio. <!-- pdf 1310 = p. 1205 -->[]{#pg-1205} [Ps.]{.rubric} [Deus, judicium tuum regi da. 72.](01-psalterium.md#psalmus-71)
+[Antiph.]{.antiphon} Judicabit populum in justitia, et pauperes in judicio. <!-- pdf 1310 = p. 1205 -->[]{#pg-1205} [Ps.]{.psalm-ref} [Deus, judicium tuum regi da. 72.](01-psalterium.md#psalmus-71)
 
 ℣. Mihi autem adhærere Deo bonum est. \
 ℟. Ponere in Domino Deo spem meam.
@@ -17301,11 +17301,11 @@ Cor Jesu, charitatis victimam, \* Venite, adoremus. [Psalm.]{.rubric} [Venite. 1
 [In tertio Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Misericordiam et veritatem diligit Deus: gratiam et gloriam dabit Dominus. [Ps.]{.rubric} [Quam dilecta tabernacula tua. 84.](01-psalterium.md#psalmus-83)
+[Antiph.]{.antiphon} Misericordiam et veritatem diligit Deus: gratiam et gloriam dabit Dominus. [Ps.]{.psalm-ref} [Quam dilecta tabernacula tua. 84.](01-psalterium.md#psalmus-83)
 
-[Antiph.]{.rubric} Dominus dabit benignitatem: loquetur pacem in plebem suam. [Ps.]{.rubric} [Benedixisti, Domine, terram tuam. 84.](01-psalterium.md#psalmus-84)
+[Antiph.]{.antiphon} Dominus dabit benignitatem: loquetur pacem in plebem suam. [Ps.]{.psalm-ref} [Benedixisti, Domine, terram tuam. 84.](01-psalterium.md#psalmus-84)
 
-[Antiph.]{.rubric} Suavis et mitis es, Domine, et multæ misericordiæ omnibus invocantibus te. [Ps.]{.rubric} [Inclina, Domine, aurem tuam. 84.](01-psalterium.md#psalmus-85)
+[Antiph.]{.antiphon} Suavis et mitis es, Domine, et multæ misericordiæ omnibus invocantibus te. [Ps.]{.psalm-ref} [Inclina, Domine, aurem tuam. 84.](01-psalterium.md#psalmus-85)
 
 ℣. Misericordia Domini ab æterno. \
 ℟. Et usque in æternum, super timentes eum.
@@ -17350,7 +17350,7 @@ Cor Jesu, charitatis victimam, \* Venite, adoremus. [Psalm.]{.rubric} [Venite. 1
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Discite a me, \* quia mitis sum, et humilis corde, et invenietis requiem animabus vestris. [Ps.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Discite a me, \* quia mitis sum, et humilis corde, et invenietis requiem animabus vestris. [Ps.]{.psalm-ref} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 
 2. Suavis est Dominus, \* et in æternum misericordia ejus.
 
@@ -17404,7 +17404,7 @@ In sæculorum sæcula. Amen.
 ℣. Misericordia Domini ab æterno. \
 ℟. Et usque in æternum super timentes eum.
 
-[]{#ss-cordis-jesu-ad-benedictus}[Ad Benedictus, Antiph.]{.rubric} Per viscera misericordiæ suæ visitavit nos Deus, et fecit redemptionem populi sui, alleluja.
+[]{#ss-cordis-jesu-ad-benedictus}[Ad Benedictus, Antiph.]{.antiphon} Per viscera misericordiæ suæ visitavit nos Deus, et fecit redemptionem populi sui, alleluja.
 
 ::: heading
 [Oratio.]{.oration}
@@ -17420,9 +17420,9 @@ In sæculorum sæcula. Amen.
 
 Suavis est Dominus.
 
-[Capit.]{.rubric} [Egredimini, [ut supra.]{.rubric}](#ss-cordis-jesu-capitulum-laudes)
+[Capit.]{.capitulum-ref} [Egredimini, [ut supra.]{.rubric}](#ss-cordis-jesu-capitulum-laudes)
 
-℟. [br.]{.rubric} Misericordia tua, Domine, \* Plena est terra. Misericordia tua. ℣. Justificationes tuas doce me. Plena. Gloria Patri. Misericordia. \
+℟. [br.]{.responsory} Misericordia tua, Domine, \* Plena est terra. Misericordia tua. ℣. Justificationes tuas doce me. Plena. Gloria Patri. Misericordia. \
 ℣. Secundum misericordiam tuam vivifica me, Domine. \
 ℟. Et custodiam testimonia oris tui.
 
@@ -17438,7 +17438,7 @@ Sitivit in te.
 
 [P]{.lettrine}[one]{.smallcaps} me ut signaculum super cor tuum, ut signaculum super brachium tuum: quia fortis est ut mors dilectio.
 
-℟. [br.]{.rubric} Secundum misericordiam tuam, \* Vivifica me, Domine. Secundum. ℣. Et custodiam testimonia oris tui. Vivifica. Gloria Patri. Secundum. \
+℟. [br.]{.responsory} Secundum misericordiam tuam, \* Vivifica me, Domine. Secundum. ℣. Et custodiam testimonia oris tui. Vivifica. Gloria Patri. Secundum. \
 ℣. Fac cum servo tuo secundum misericordiam tuam. \
 ℟. Et doce me justificationes tuas..<!-- sic: double stop -->
 
@@ -17454,7 +17454,7 @@ Beneplacitum est.
 
 [I]{.lettrine}[mproperium]{.smallcaps} expectavit cor meum, et miseriam. Et sustinui, qui simul contristaretur, et non fuit: et qui consolaretur, et non inveni.
 
-℟. [br.]{.rubric} Fac cum servo tuo \* Secundum misericordiam tuam. Fac. ℣. Et justificationes tuas doce me. Secundum. Gloria Patri. Fac. \
+℟. [br.]{.responsory} Fac cum servo tuo \* Secundum misericordiam tuam. Fac. ℣. Et justificationes tuas doce me. Secundum. Gloria Patri. Fac. \
 ℣. Veniat super me misericordia tua, Domine. \
 ℟. Salutare tuum, secundum eloquium tuum.
 
@@ -17463,9 +17463,9 @@ Beneplacitum est.
 ℣. Misericordia Domini a progenie in progenies. \
 ℟. Timentibus eum.
 
-[]{#ss-cordis-jesu-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.rubric} Suscepit nos Dominus in sinum et cor suum, recordatus misericordiæ suæ, alleluja.
+[]{#ss-cordis-jesu-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.antiphon} Suscepit nos Dominus in sinum et cor suum, recordatus misericordiæ suæ, alleluja.
 
-[Oratio.]{.rubric} [Fac nos, [ut supra.]{.rubric}](#ss-cordis-jesu-oratio)
+[Oratio.]{.oration-ref} [Fac nos, [ut supra.]{.rubric}](#ss-cordis-jesu-oratio)
 
 ::: heading
 [FESTA JUNII.]{.month}
@@ -17487,7 +17487,7 @@ Beneplacitum est.
 
 []{#b-jacobi-a-strepa-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui in beato Jacobo Confessore tuo atque Pontifice Apostolicum evangelizandi spiritum mirabiliter renovasti: præsta, quæsumus; ut ipso intercedente, fide ac moribus tibi jugiter adhæreamus. Per Dominum.
 
-[Et fit com. B<!-- sic: stop omitted --> Gherardi, Antiph.]{.rubric} Hic vir. ℣. Justum. [Oratio,]{.rubric} [Deus qui per jugem, [ut supra.]{.rubric} 1201.](#b-gherardi-a-villamagna-oratio)
+[Et fit com. B<!-- sic: stop omitted --> Gherardi, Antiph.]{.rubric} Hic vir. ℣. Justum. [Oratio]{.oration-ref}, [Deus qui per jugem, [ut supra.]{.rubric} 1201.](#b-gherardi-a-villamagna-oratio)
 
 [In i. Nocturno Lectiones de Scriptura occurrente.]{.rubric}
 
@@ -17575,7 +17575,7 @@ Beneplacitum est.
 
 []{#b-baptistae-varani-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui beatam Baptistam Virginem tuam in contemplatione unigeniti Filii tui passionis amoris igne flagrare fecisti: concede quæsumus; ut ejus precibus et intercessione, eam semper venerando recolentes, fructus ejusdem percipere mereamur. Per eumdem Dominum nostrum.
 
-[Et fit com. B. Jacobi, Antiph.]{.rubric} Amavit. ℣. Justum. [Oratio.]{.rubric} [Deus, qui in beato, [ut sup.]{.rubric} 1208.](#b-jacobi-a-strepa-oratio)
+[Et fit com. B. Jacobi, Antiph.]{.rubric} Amavit. ℣. Justum. [Oratio.]{.oration-ref} [Deus, qui in beato, [ut sup.]{.rubric} 1208.](#b-jacobi-a-strepa-oratio)
 
 []{#festum-marcellinus-et-soc}[Deinde SS. Marcellini, Petri, atque Erasmi Mart. Antiph. et ℣. pro qualitate temporis.]{.rubric}
 
@@ -17645,7 +17645,7 @@ Beneplacitum est.
 
 []{#b-andreae-de-hyspello-oratio}[C]{.lettrine}[lementissime]{.smallcaps} Deus, qui beati Andreæ Confessoris tui meritis et intercessione, aeris serenitatem, et pluviam poscentibus tribuisti congruentem: mentes nostras imbribus tuæ gratiæ perfunde; ut sordibus peccatorum abstersis, perpetua vultus tui hilaritate perfrui mereamur. Per Dominum nostrum.
 
-[Et fit com. B. Baptistæ, Antiph.]{.rubric} [Veni sponsa.](04-commune-sanctorum.md#commune-virginum) ℣. Diffusa. [Oratio,]{.rubric} [Deus, qui beatam Baptistam, [ut supra.]{.rubric} 1212.](#b-baptistae-varani-oratio)
+[Et fit com. B. Baptistæ, Antiph.]{.rubric} [Veni sponsa.](04-commune-sanctorum.md#commune-virginum) ℣. Diffusa. [Oratio]{.oration-ref}, [Deus, qui beatam Baptistam, [ut supra.]{.rubric} 1212.](#b-baptistae-varani-oratio)
 
 [In i. Nocturno Lectiones de Scriptura occurrente.]{.rubric}
 
@@ -17695,7 +17695,7 @@ Beneplacitum est.
 
 []{#s-francisci-caracciolo-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui beatum Franciscum novi Ordinis Institutorem, orandi studio et pœnitentiæ amore decorasti: da famulis tuis in ejus imitatione ita proficere: ut semper orantes, et corpus in servitutem redigentes, ad cœlestem gloriam pervenire mereantur. Per Dominum.
 
-[Et fit com. B. Andreæ, Antiph.]{.rubric} Hic vir. ℣. Justum. [Oratio,]{.rubric} [Clementissime Deus, [ut supra.]{.rubric} 1214.](#b-andreae-de-hyspello-oratio)
+[Et fit com. B. Andreæ, Antiph.]{.rubric} Hic vir. ℣. Justum. [Oratio]{.oration-ref}, [Clementissime Deus, [ut supra.]{.rubric} 1214.](#b-andreae-de-hyspello-oratio)
 
 [In i. Nocturno Lectiones de Scriptura occurrente.]{.rubric}
 
@@ -17745,7 +17745,7 @@ Beneplacitum est.
 
 []{#b-pacifici-a-ceredano-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui beatum Pacificum Confessorem tuum verbo atque exemplo clarere fecisti: præsta, quæsumus; ut ejusdem vestigia sectantes, ad cœlestem patriam perducamur. Per Dominum.
 
-[Et fit com. S. Francisci, Antiph.]{.rubric} Hic vir. ℣. Justum. [Oratio,]{.rubric} [Deus, qui beatum, [ut supra.]{.rubric} 1215.](#s-francisci-caracciolo-oratio)
+[Et fit com. S. Francisci, Antiph.]{.rubric} Hic vir. ℣. Justum. [Oratio]{.oration-ref}, [Deus, qui beatum, [ut supra.]{.rubric} 1215.](#s-francisci-caracciolo-oratio)
 
 <!-- pdf 1322 = p. 1217 -->
 []{#pg-1217}[In i. Nocturno Lectiones de Scriptura occurrente.]{.rubric}
@@ -17796,7 +17796,7 @@ Beneplacitum est.
 
 []{#s-norberti-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui beatum Norbertum, Confessorem tuum atque Pontificem, verbi tui præconem <!-- pdf 1323 = p. 1218 -->[]{#pg-1218} eximium effecisti, et per eum Ecclesiam tuam nova prole fœcundasti: præsta, quæsumus; ut, ejusdem suffragantibus meritis, quod ore simul et opere docuit, te adjuvante exercere valeamus. Per Dominum.
 
-[Et fit com. B. Pacifici, Antiph.]{.rubric} Hic vir. ℣. Justum. [Oratio,]{.rubric} [Deus, qui beatum Pacificum, [ut supra.]{.rubric} 1216.](#b-pacifici-a-ceredano-oratio)
+[Et fit com. B. Pacifici, Antiph.]{.rubric} Hic vir. ℣. Justum. [Oratio]{.oration-ref}, [Deus, qui beatum Pacificum, [ut supra.]{.rubric} 1216.](#b-pacifici-a-ceredano-oratio)
 
 [In i. Nocturno Lectiones de Scriptura occurrente.]{.rubric}
 
@@ -17846,7 +17846,7 @@ Beneplacitum est.
 
 []{#bb-stephani-raymundi-oratio}[D]{.lettrine}[eus]{.smallcaps}, pro cujus amore ac fidei tuendæ zelo beati Stephanus, Raymundus et Socii gladiis impiorum occubuere, <!-- pdf 1324 = p. 1219 -->[]{#pg-1219} præsta quæsumus, ut eorum suffragiis in fide stabiles, te semper ex animo diligamus. Per Dominum.
 
-[Deinde fit com. S. Norberti, Antiph.]{.rubric} Amavit. ℣. Justum. [Oratio,]{.rubric} [Deus, qui beatum Norbertum, [ut supra.]{.rubric} 1217.](#s-norberti-oratio)
+[Deinde fit com. S. Norberti, Antiph.]{.rubric} Amavit. ℣. Justum. [Oratio]{.oration-ref}, [Deus, qui beatum Norbertum, [ut supra.]{.rubric} 1217.](#s-norberti-oratio)
 
 [In i. Nocturno Lectiones,]{.rubric} [Fratres: Debitores. xliii.](04-commune-sanctorum.md#commune-plurimorum-martyrum-i-nocturno)
 
@@ -17892,7 +17892,7 @@ Beneplacitum est.
 
 [Omnia]{.rubric} [[de Comm. Conf. non Pont.]{.rubric} lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} Similabo. ℣. Amavit.
+[Antiph.]{.antiphon} Similabo. ℣. Amavit.
 
 ::: heading
 [Oratio.]{.oration}
@@ -17952,7 +17952,7 @@ Beneplacitum est.
 
 []{#s-pauli-a-cruce-oratio}[D]{.lettrine}[omine]{.smallcaps} Jesu Christe, qui ad mysterium Crucis prædicandum sanctum Paulum singulari charitate donasti, et per eum novam in Ecclesia familiam florescere voluisti: ipsius nobis intercessione concede; ut Passionem tuam jugiter recolentes in terris, ejusdem fructum consequi mereamur in cœlis. Qui vivis et regnas.
 
-[Pro comm. B. Bartholomæi, Antiph.]{.rubric} Hic vir. ℣. Justum. [Oratio,]{.rubric} [[ut supra]{.rubric} 1220.](#b-bartholomaei-pucci-oratio)
+[Pro comm. B. Bartholomæi, Antiph.]{.rubric} Hic vir. ℣. Justum. [Oratio]{.oration-ref}, [[ut supra]{.rubric} 1220.](#b-bartholomaei-pucci-oratio)
 
 []{#festum-primus-et-felicianus}[Deinde fit com. SS. Primi et Feliciani, Mart. Antiph.]{.rubric} [Istorum.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. Lætamini.
 
@@ -18020,7 +18020,7 @@ Beneplacitum est.
 
 []{#b-jolentae-oratio}[O]{.lettrine}[mnipotens]{.smallcaps} sempiterne Deus, qui beatam Jolentam ab honoribus divitiisque misericorditer abstraxisti, et humilem Filii tui crucem et carnis mortificationem eligere fecisti; ejus meritis et intercessione concede, ut terrena omnia despiciamus, ac cœlestia sincero corde quæramus. Per eumdem Dominum.
 
-[Et fit com. S. Pauli a Cruce, Antiph.]{.rubric} Hic vir. ℣. Justum. [Oratio,]{.rubric} [Domine Jesu Christe, [ut supra.]{.rubric} 1221.](#s-pauli-a-cruce-oratio)
+[Et fit com. S. Pauli a Cruce, Antiph.]{.rubric} Hic vir. ℣. Justum. [Oratio]{.oration-ref}, [Domine Jesu Christe, [ut supra.]{.rubric} 1221.](#s-pauli-a-cruce-oratio)
 
 []{#festum-margarita-regina-scotiae}[Deinde S. Margaritæ Reginæ Viduæ, Antiph.]{.rubric} [Date ei.](04-commune-sanctorum.md#commune-nec-virginum-nec-martyrum-laudes) ℣. Diffusa.
 
@@ -18073,7 +18073,7 @@ Beneplacitum est.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-[In Laud.. fit com. S. Margaritæ Reginæ Vid. Antiph.]{.rubric}<!-- sic: double stop --> Simile est. ℣. Specie. [Oratio,]{.rubric} [Deus, qui beatam, [ut supra.]{.rubric} 1223.](#s-margaritae-reginae-oratio)
+[In Laud.. fit com. S. Margaritæ Reginæ Vid. Antiph.]{.rubric}<!-- sic: double stop --> Simile est. ℣. Specie. [Oratio]{.oration-ref}, [Deus, qui beatam, [ut supra.]{.rubric} 1223.](#s-margaritae-reginae-oratio)
 
 [Vesp. de seq. com. præc.]{.rubric}
 
@@ -18093,7 +18093,7 @@ Beneplacitum est.
 
 []{#s-barnabae-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui nos beati Barnabæ Apostoli tui meritis <!-- pdf 1331 = p. 1226 -->[]{#pg-1226} et intercessione lætificas: concede propitius; ut qui tua per eum beneficia poscimus, dono tuæ gratiæ consequamur. Per Dominum.
 
-[Pro com. B. Jolentæ, Antiph.]{.rubric} Manum. ℣.<!-- stop not visible in scan --> Diffusa. [Oratio,]{.rubric} [Omnipotens, [ut supra.]{.rubric}](#b-jolentae-oratio)
+[Pro com. B. Jolentæ, Antiph.]{.rubric} Manum. ℣.<!-- stop not visible in scan --> Diffusa. [Oratio]{.oration-ref}, [Omnipotens, [ut supra.]{.rubric}](#b-jolentae-oratio)
 
 ::: heading
 [In primo Nocturno.]{.nocturn}
@@ -18197,7 +18197,7 @@ Beneplacitum est.
 
 [Omnia]{.rubric} [[de Comm. Conf. non Pont.]{.rubric} lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} Similabo. ℣. Amavit.
+[Antiph.]{.antiphon} Similabo. ℣. Amavit.
 
 ::: heading
 [Oratio.]{.oration}
@@ -18255,7 +18255,7 @@ Beneplacitum est.
 
 [In Laud. fit com. SS. Mart. Antiph. ℣. pro qualitate temporis.]{.rubric}
 
-[Oratio]{.rubric} [[ut supra.]{.rubric} 1228.](#ss-basilidis-et-soc-oratio)
+[Oratio]{.oration-ref} [[ut supra.]{.rubric} 1228.](#ss-basilidis-et-soc-oratio)
 
 [Vesperæ de seq. com. præc.]{.rubric}
 
@@ -18269,7 +18269,7 @@ Beneplacitum est.
 []{#s-antonii-de-padua-i-vesperae}[In i. Vesperis]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Gaudeat Ecclesia, quam in beatorum sponsus ornat gloria matrem filiorum. [Ps.]{.rubric} [Dixit Dominus, [cum reliquis ut in i. Vesperis Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
+1. Gaudeat Ecclesia, quam in beatorum sponsus ornat gloria matrem filiorum. [Ps.]{.psalm-ref} [Dixit Dominus, [cum reliquis ut in i. Vesperis Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
 
 2. Sapiente filio pater gloriatur, hoc et in Antonio digne commendatur.
 
@@ -18328,19 +18328,19 @@ Paraclitus hoc Spiritus. Amen.
 ℣. Ora pro nobis, beate Antoni. \
 ℟. Ut digni efficiamur promissionibus Christi.
 
-[]{#s-antonii-de-padua-ad-magnificat-i}[Ad Magnificat, Antiph.]{.rubric} O proles Hispaniæ, pavor infidelium, nova lux Italiæ, nobile depositum urbis Paduanæ: fer, Antoni, gratiæ Christi patrocinium; ne prolapsis veniæ tempus breve creditum defluat inane.
+[]{#s-antonii-de-padua-ad-magnificat-i}[Ad Magnificat, Antiph.]{.antiphon} O proles Hispaniæ, pavor infidelium, nova lux Italiæ, nobile depositum urbis Paduanæ: fer, Antoni, gratiæ Christi patrocinium; ne prolapsis veniæ tempus breve creditum defluat inane.
 
 ::: heading
 [Oratio]{.oration-ref} [[ut ad Laudes.]{.ref}](#s-antonii-de-padua-oratio)
 :::
 
-[Et fit com. B. Guidi, Antiph.]{.rubric} Hic vir. ℣. Justum. [Oratio.]{.rubric} [Deus, qui beatum Guidum, [ut supra.]{.rubric} 1228.](#b-guidi-cortonensis-oratio)
+[Et fit com. B. Guidi, Antiph.]{.rubric} Hic vir. ℣. Justum. [Oratio.]{.oration-ref} [Deus, qui beatum Guidum, [ut supra.]{.rubric} 1228.](#b-guidi-cortonensis-oratio)
 
 ::: heading
 []{#s-antonii-de-padua-matutinum}[Ad Matutinum]{.hour}, [Invitatorium.]{.invitatory}
 :::
 
-Jam Christum chorus humilis alacrius in jubilo collaudet: \* In quo sacerdos nobilis Antonius de veritate gaudet. [Ps.]{.rubric} [Venite. 1.](01-psalterium.md#invitatorium-venite)
+Jam Christum chorus humilis alacrius in jubilo collaudet: \* In quo sacerdos nobilis Antonius de veritate gaudet. [Ps.]{.psalm-ref} [Venite. 1.](01-psalterium.md#invitatorium-venite)
 
 ::: heading
 []{#hymnus-laus-regi-plena-gaudio}[Hymnus.]{.hymn}
@@ -18376,11 +18376,11 @@ Amen.
 [In primo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Quasi secus alveum rivuli plantatus, fructum temporaneum dedit hic beatus. [Psalmi]{.rubric} [[de Comm. Conf. non Pont.]{.rubric} lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-matutinum)
+[Antiph.]{.antiphon} Quasi secus alveum rivuli plantatus, fructum temporaneum dedit hic beatus. [Psalmi]{.psalm-ref} [[de Comm. Conf. non Pont.]{.rubric} lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-matutinum)
 
-[Antiph.]{.rubric} Monte Sion prædicat Domini præceptum, et talentum duplicat cœlitus acceptum.
+[Antiph.]{.antiphon} Monte Sion prædicat Domini præceptum, et talentum duplicat cœlitus acceptum.
 
-[Antiph.]{.rubric} Conterit miraculis hæreses <!-- pdf 1336 = p. 1231 -->[]{#pg-1231} docentes, fidem Christi jaculis temere lædentes.
+[Antiph.]{.antiphon} Conterit miraculis hæreses <!-- pdf 1336 = p. 1231 -->[]{#pg-1231} docentes, fidem Christi jaculis temere lædentes.
 
 ℣. Amavit eum Dominus, et ornavit eum. \
 ℟. Stolam gloriæ induit eum.
@@ -18415,11 +18415,11 @@ Amen.
 [In secundo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Grave cor quærentium nugas, vanitatem, discit per Antonium vitæ veritatem.
+[Antiph.]{.antiphon} Grave cor quærentium nugas, vanitatem, discit per Antonium vitæ veritatem.
 
-[Antiph.]{.rubric} Contra virum sanguinum clamat, et dolosum, quod hoc genus hominum Deo sit exosum.
+[Antiph.]{.antiphon} Contra virum sanguinum clamat, et dolosum, quod hoc genus hominum Deo sit exosum.
 
-[Antiph.]{.rubric} Laus perfecta profluit ex lactentis ore, in quo Christus destruit hostem cum ultore.
+[Antiph.]{.antiphon} Laus perfecta profluit ex lactentis ore, in quo Christus destruit hostem cum ultore.
 
 ℣. Os justi meditabitur sapientiam. \
 ℟. Et lingua ejus loquetur judicium.
@@ -18454,11 +18454,11 @@ Amen.
 [In tertio Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Gaude quondam sæculi transiens viator, summi tabernaculi nunc inhabitator.
+[Antiph.]{.antiphon} Gaude quondam sæculi transiens viator, summi tabernaculi nunc inhabitator.
 
-[Antiph.]{.rubric} Nobis fac propitium, a quo recepisti cordis desiderium, vitam, quam petisti.
+[Antiph.]{.antiphon} Nobis fac propitium, a quo recepisti cordis desiderium, vitam, quam petisti.
 
-[Antiph.]{.rubric} Duc in montem Domini: ora nos, Antoni, junctos Deo homini, loco sancto poni.
+[Antiph.]{.antiphon} Duc in montem Domini: ora nos, Antoni, junctos Deo homini, loco sancto poni.
 
 ℣. Lex Dei ejus in corde ipsius. \
 ℟. Et non supplantabuntur gressus ejus.
@@ -18503,7 +18503,7 @@ Amen.
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Domus ab Antonio \* supra petram Dominum posita perstabit, quam maris elatio, fluctus, seu vox fluminum ultra non turbabit. [Ps.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Domus ab Antonio \* supra petram Dominum posita perstabit, quam maris elatio, fluctus, seu vox fluminum ultra non turbabit. [Ps.]{.psalm-ref} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 
 2. Lætus tuo \* jubilat in conspectu, Domine, quo jam introivit: lumen quod es, similat hunc tibi, qui lumine fruitur, quo vivit.
 
@@ -18574,9 +18574,9 @@ Gaude, felix Padua, quæ thesaurum possides, cujus clara visio dignum fore locul
 
 Lætus tuo.
 
-[Capit.]{.rubric} [Optavi, et datus est, [ut supra.]{.rubric}](#s-antonii-de-padua-capitulum-laudes)
+[Capit.]{.capitulum-ref} [Optavi, et datus est, [ut supra.]{.rubric}](#s-antonii-de-padua-capitulum-laudes)
 
-℟. [br.]{.rubric} [Amavit. ℣. Os justi, [de Communi.]{.rubric} lxxviii.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-ad-tertiam)
+℟. [br.]{.responsory-ref} [Amavit. ℣. Os justi, [de Communi.]{.rubric} lxxviii.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-ad-tertiam)
 
 ::: heading
 [Ad Sextam]{.hour}, [Antiph.]{.antiphon}
@@ -18590,7 +18590,7 @@ Totus in te sitiens.
 
 [V]{.lettrine}[enerunt]{.smallcaps} autem mihi omnia bona pariter cum illa, et innumerabilis honestas per manus illius, et lætatus sum in omnibus: quoniam antecedebat me ista sapientia, et ignorabam quoniam horum omnium mater est. Quam sine fictione didici, et sine invidia communico, et honestatem illius non abscondo.
 
-℟. [br.]{.rubric} [Os justi. ℣. Lex Dei, [de Communi.]{.rubric} lxxix.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-ad-sextam)
+℟. [br.]{.responsory-ref} [Os justi. ℣. Lex Dei, [de Communi.]{.rubric} lxxix.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-ad-sextam)
 
 ::: heading
 [Ad Nonam]{.hour}, [Antiph.]{.antiphon}
@@ -18604,7 +18604,7 @@ Sono tubæ, tympano.
 
 [M]{.lettrine}[ihi]{.smallcaps} autem dedit Deus dicere ex sententia, et præsumere digna horum, quæ mihi dantur: quoniam ipse sapientiæ dux est, et sapientium emendator.
 
-℟. [br.]{.rubric} [Lex Dei ejus. ℣. Justum, [de Communi.]{.rubric} lxxix.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-ad-nonam)
+℟. [br.]{.responsory-ref} [Lex Dei ejus. ℣. Justum, [de Communi.]{.rubric} lxxix.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-ad-nonam)
 
 []{#s-antonii-de-padua-ii-vesperae}[In ii. Vesperis Antiph. et Capitulum]{.rubric} [[de Laudibus.]{.rubric}](#s-antonii-de-padua-laudes) [Psal. Hymnus et ℣.]{.rubric} [[ut in i. Vesperis.]{.rubric}](#s-antonii-de-padua-i-vesperae)
 
@@ -18614,7 +18614,7 @@ Sono tubæ, tympano.
 
 O Jesu perpetua lux, tot in Antonio signis dans splendorem, de quo non incongrua nobis gloriatio tibi dat honorem. Gratia per hunc tua nos in vase proprio ferre da liquorem, lampade non vacua lumen det religio, charitas ardorem: donec in domo sua, Pater frui præmio donet post laborem.
 
-[Oratio,]{.rubric} [Ecclesiam, [ut supra.]{.rubric}](#s-antonii-de-padua-oratio)
+[Oratio]{.oration-ref}, [Ecclesiam, [ut supra.]{.rubric}](#s-antonii-de-padua-oratio)
 
 [Deinde fit com.]{.rubric} [[S. Basilii.]{.rubric}](#p1235-s-basilii)
 
@@ -18628,7 +18628,7 @@ O Jesu perpetua lux, tot in Antonio signis dans splendorem, de quo non incongrua
 
 [Omnia]{.rubric} [[de Comm. Conf. Pont.]{.rubric} liv.](04-commune-sanctorum.md#commune-confessoris-pontificis) [præter sequentia.]{.rubric}
 
-[Ad Magnificat, Antiph.]{.rubric} [O Doctor... beate Basili.](04-commune-sanctorum.md#commune-doctorum-ad-magnificat) ℣. Amavit.
+[Ad Magnificat, Antiph.]{.antiphon-ref} [O Doctor... beate Basili.](04-commune-sanctorum.md#commune-doctorum-ad-magnificat) ℣. Amavit.
 
 ::: heading
 []{#s-basilii-oratio}[Oratio.]{.oration}
@@ -18730,7 +18730,7 @@ O Jesu perpetua lux, tot in Antonio signis dans splendorem, de quo non incongrua
 
 [D]{.lettrine}[eus]{.smallcaps}, auctor pacis, et amator charitatis, qui beatum Joannem Confessorem tuum mirifica dissidentes componendi gratia decorasti: ejus meritis et intercessione concede; ut in tua charitate firmati, nullis a te tentationibus separemur. Per Dominum.
 
-[Et fit com. S. Basilii, Antiph.]{.rubric} [O Doctor.](04-commune-sanctorum.md#commune-doctorum-ad-magnificat) ℣. Justum. [Oratio,]{.rubric} [Exaudi, [u supra.]{.rubric} 1235.](#s-basilii-oratio) <!-- "t" of "ut" not visible in scan -->
+[Et fit com. S. Basilii, Antiph.]{.rubric} [O Doctor.](04-commune-sanctorum.md#commune-doctorum-ad-magnificat) ℣. Justum. [Oratio]{.oration-ref}, [Exaudi, [u supra.]{.rubric} 1235.](#s-basilii-oratio) <!-- "t" of "ut" not visible in scan -->
 
 [Deinde Octavæ S. Antonii.]{.rubric}
 
@@ -18784,7 +18784,7 @@ O Jesu perpetua lux, tot in Antonio signis dans splendorem, de quo non incongrua
 
 [In Laudibus fit com. Octavæ S. Antonii.]{.rubric}
 
-[Pro SS. Mart. Antiph.]{.rubric} Vestri capilli. ℣. Exultabunt. [Oratio,]{.rubric} [Da Ecclesiæ tuæ, [ut supra.]{.rubric} 1237.](#ss-viti-modesti-crescentiae-oratio)
+[Pro SS. Mart. Antiph.]{.rubric} Vestri capilli. ℣. Exultabunt. [Oratio]{.oration-ref}, [Da Ecclesiæ tuæ, [ut supra.]{.rubric} 1237.](#ss-viti-modesti-crescentiae-oratio)
 
 [Vesperæ de sequenti, commemor. præc. Octavæ S. Antonii.]{.rubric}
 
@@ -18804,7 +18804,7 @@ O Jesu perpetua lux, tot in Antonio signis dans splendorem, de quo non incongrua
 
 [O]{.lettrine}[mnipotens]{.smallcaps} et misericors Deus, qui ad succurrendum humano generi beatam Virginem Mariam unigeniti Filii tui Matrem esse voluisti: da nobis, quæsumus, ut ea intercedente, diabolica vitare contagia et sincera tibi mente servire valeamus. Per eumdem Dominum.
 
-[Et fit com. S. Joannis a S. Facundo, Antiph.]{.rubric} Hic vir. ℣. Justum. [Oratio,]{.rubric} [Deus, auctor pacis, [ut supra.]{.rubric} 1237.](#s-joannis-a-s-facundo-oratio)
+[Et fit com. S. Joannis a S. Facundo, Antiph.]{.rubric} Hic vir. ℣. Justum. [Oratio]{.oration-ref}, [Deus, auctor pacis, [ut supra.]{.rubric} 1237.](#s-joannis-a-s-facundo-oratio)
 
 [Deinde Octavæ S. Antonii.]{.rubric}
 
@@ -18900,7 +18900,7 @@ O Jesu perpetua lux, tot in Antonio signis dans splendorem, de quo non incongrua
 
 [Omnia]{.rubric} [[de Communi unius Martyris,]{.rubric} xxii.](04-commune-sanctorum.md#commune-unius-martyris) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} Iste sanctus. ℣. Gloria.
+[Antiph.]{.antiphon} Iste sanctus. ℣. Gloria.
 
 ::: heading
 []{#s-bonifacii-oratio-p1241}[Oratio.]{.oration}
@@ -19009,7 +19009,7 @@ O Jesu perpetua lux, tot in Antonio signis dans splendorem, de quo non incongrua
 [D]{.lettrine}[eus]{.smallcaps}, qui Anglorum gentes, prædicatione et miraculis beati Augustini Confessoris tui atque Pontificis, veræ fidei luce illustrare dignatus es: concede; ut, ipso interveniente, errantium corda ad veritatis tuæ redeant unitatem, et nos in tua simus voluntate concordes. Per Dominum.
 
 <!-- pdf 1349 = p. 1244 -->
-[]{#pg-1244}[Pro com. S. Bonifacii Antiph.]{.rubric} Qui vult. ℣. Justus. [Oratio,]{.rubric} [Deus, qui multitudinem, [ut supra.]{.rubric} 1241.](#s-bonifacii-oratio-p1241)
+[]{#pg-1244}[Pro com. S. Bonifacii Antiph.]{.rubric} Qui vult. ℣. Justus. [Oratio]{.oration-ref}, [Deus, qui multitudinem, [ut supra.]{.rubric} 1241.](#s-bonifacii-oratio-p1241)
 
 []{#festum-marcus-et-marcellianus}[Deinde fit com. Oct. S. Antonii. Postea com. SS. Marci et Marcelliani Mart. Antiph.]{.rubric} Istorum. ℣. Lætamini.
 
@@ -19065,7 +19065,7 @@ O Jesu perpetua lux, tot in Antonio signis dans splendorem, de quo non incongrua
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-[In Laudibus fit com. Oct. S. Antonii et SS. Mart. Antiph.]{.rubric} Vestri capilli. ℣. Exultabunt. [Oratio,]{.rubric} [Præsta, [ut supra.]{.rubric} 1244.](#ss-marci-et-marcelliani-oratio)
+[In Laudibus fit com. Oct. S. Antonii et SS. Mart. Antiph.]{.rubric} Vestri capilli. ℣. Exultabunt. [Oratio]{.oration-ref}, [Præsta, [ut supra.]{.rubric} 1244.](#ss-marci-et-marcelliani-oratio)
 
 [Vesp. a Capit. de seq. com. præc., Octavæ S. Antonii et Ss. Mart., ut infra.]{.rubric}
 
@@ -19085,7 +19085,7 @@ O Jesu perpetua lux, tot in Antonio signis dans splendorem, de quo non incongrua
 
 [D]{.lettrine}[eus]{.smallcaps}, qui beatam Michelinam a terrenis solutam affectibus ad amorem tuum dispositione admirabili transtulisti: tribue nobis, quæsumus; ut ejus meritis, et imitatione, a noxiis cupiditatibus expediti, quæ tibi sunt placita liberis mentibus exequamur. Per Dominum.
 
-[Pro com. S. Augustini, Antiph.]{.rubric} Amavit. ℣. Justum. [Oratio,]{.rubric} [[ut supra.]{.rubric} 1243.](#s-augustini-cantuariensis-oratio)
+[Pro com. S. Augustini, Antiph.]{.rubric} Amavit. ℣. Justum. [Oratio]{.oration-ref}, [[ut supra.]{.rubric} 1243.](#s-augustini-cantuariensis-oratio)
 
 [Et fit com. Octavæ S. Antonii.]{.rubric}
 
@@ -19143,9 +19143,9 @@ O Jesu perpetua lux, tot in Antonio signis dans splendorem, de quo non incongrua
 
 [In Laudibus fit com. Octavæ S. Antonii.]{.rubric}
 
-[Deinde SS. Mart. Antiph.]{.rubric} Vestri capilli. ℣. Exultabunt. [Oratio,]{.rubric} [Deus, qui nos annua, [ut supra.]{.rubric} 1245.](#ss-gervasii-et-protasii-oratio)
+[Deinde SS. Mart. Antiph.]{.rubric} Vestri capilli. ℣. Exultabunt. [Oratio]{.oration-ref}, [Deus, qui nos annua, [ut supra.]{.rubric} 1245.](#ss-gervasii-et-protasii-oratio)
 
-[Vesperæ a Capitulo de die Octava S. Antonii, ut]{.rubric} [[in i. Vesperis Festi]{.rubric} 1230.](#s-antonii-de-padua-capitulum) [cum com. B. Michelinæ, Antiph.]{.rubric} Manum. ℣. Diffusa. [Oratio,]{.rubric} [Deus, qui beatam, [ut supra.]{.rubric} 1245.](#b-michelinae-oratio)
+[Vesperæ a Capitulo de die Octava S. Antonii, ut]{.rubric} [[in i. Vesperis Festi]{.rubric} 1230.](#s-antonii-de-padua-capitulum) [cum com. B. Michelinæ, Antiph.]{.rubric} Manum. ℣. Diffusa. [Oratio]{.oration-ref}, [Deus, qui beatam, [ut supra.]{.rubric} 1245.](#b-michelinae-oratio)
 
 []{#festum-silverius}[Postea S. Silverii, Papæ et Mart. Antiph.]{.rubric} Iste sanctus. ℣. Gloria et.
 
@@ -19239,7 +19239,7 @@ O Jesu perpetua lux, tot in Antonio signis dans splendorem, de quo non incongrua
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-[In Laudibus fit com. S. Silverii Papæ et Mart. Antiph.]{.rubric} Qui odit. ℣. Justus. [Oratio,]{.rubric} [Infirmitatem, [ut supra.]{.rubric} 1247.](#s-silverii-oratio)
+[In Laudibus fit com. S. Silverii Papæ et Mart. Antiph.]{.rubric} Qui odit. ℣. Justus. [Oratio]{.oration-ref}, [Infirmitatem, [ut supra.]{.rubric} 1247.](#s-silverii-oratio)
 
 [Vesperæ a Capitulo de sequenti, com. Octavæ.]{.rubric}
 
@@ -19375,7 +19375,7 @@ Soli tibi sit gloria. Amen.
 
 [D]{.lettrine}[eus]{.smallcaps}, qui beatam Julianam, Virginem tuam, extremo morbo laborantem, pretioso Filii tui Corpore mirabiliter recreare dignatus es: concede, quæsumus; ut, ejus intercedentibus meritis, nos quoque eodem in mortis agone refecti ac roborati, ad cœlestem patriam perducamur. Per eumdem Dominum.
 
-[Et fit com. S. Aloysii, Antiph.]{.rubric} Hic vir. ℣. Justum. [Oratio.]{.rubric} [Cœlestium, [ut supra.]{.rubric} 1249.](#s-aloysii-oratio)
+[Et fit com. S. Aloysii, Antiph.]{.rubric} Hic vir. ℣. Justum. [Oratio.]{.oration-ref} [Cœlestium, [ut supra.]{.rubric} 1249.](#s-aloysii-oratio)
 
 []{#festum-paulinus}[Deinde S. Paulini Episc. et Conf. Antiph.]{.rubric} Sacerdos. ℣. Amavit.
 
@@ -19428,7 +19428,7 @@ Soli tibi sit gloria. Amen.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-[In Laudibus fit com. S. Paulini Episc. et Conf. Antiph.]{.rubric} Euge serve. ℣. Justum. [Oratio]{.rubric} [Da, quæsumus, [ut supra.]{.rubric} 1252.](#s-paulini-oratio)
+[In Laudibus fit com. S. Paulini Episc. et Conf. Antiph.]{.rubric} Euge serve. ℣. Justum. [Oratio]{.oration-ref} [Da, quæsumus, [ut supra.]{.rubric} 1252.](#s-paulini-oratio)
 
 [Vesperæ a Capit. de sequenti com. præc.]{.rubric}
 
@@ -19450,7 +19450,7 @@ Soli tibi sit gloria. Amen.
 
 [D]{.lettrine}[eus]{.smallcaps}, qui ad evangelizandum pauperibus, et ecclesiastici Ordinis decorem promovendum, beatum Vincentium apostolica virtute roborasti: præsta, quæsumus; ut, cujus pia merita veneramur, virtutum quoque instruamur exemplis. Per Dominum.
 
-[Pro comm. B. Julianæ Antiph.]{.rubric} Veni. ℣. Diffusa. [Oratio,]{.rubric} [[ut supra.]{.rubric} 1252.](#s-julianae-falconeriae-oratio)
+[Pro comm. B. Julianæ Antiph.]{.rubric} Veni. ℣. Diffusa. [Oratio]{.oration-ref}, [[ut supra.]{.rubric} 1252.](#s-julianae-falconeriae-oratio)
 
 [In i. Nocturno Lectiones de Scriptura occurrente.]{.rubric}
 
@@ -19531,7 +19531,7 @@ Soli tibi sit gloria. Amen.
 []{#nativitas-s-joannis-baptistae-i-vesperae}[Ad Vesperas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Ipse præibit ante illum in spiritu et virtute Eliæ, parare Domino plebem perfectam. [Ps.]{.rubric} [Dixit Dominus, [cum reliquis ut in i. Vesperis Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
+1. Ipse præibit ante illum in spiritu et virtute Eliæ, parare Domino plebem perfectam. [Ps.]{.psalm-ref} [Dixit Dominus, [cum reliquis ut in i. Vesperis Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
 
 2. Joannes est nomen ejus: vinum et siceram non bibet, et multi in nativitate ejus gaudebunt.
 
@@ -19598,7 +19598,7 @@ Ingresso Zacharia templum Domini, apparuit ei Gabriel Angelus, stans a dextris a
 
 Regem Præcursoris Dominum, \* Venite, adoremus.
 
-[Ps.]{.rubric} [Venite. 1.](01-psalterium.md#invitatorium-venite)
+[Ps.]{.psalm-ref} [Venite. 1.](01-psalterium.md#invitatorium-venite)
 
 ::: heading
 []{#hymnus-antra-deserti}[Hymnus.]{.hymn}
@@ -19633,11 +19633,11 @@ Temporis ævo. Amen.
 [In primo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Priusquam te formarem \* in utero, novi te: et antequam progredereris, sanctificavi te. [Psalmi]{.rubric} [[de Communi Conf. non Pont.]{.rubric} lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-matutinum) [præter ultimum ut infra.]{.rubric}
+[Antiph.]{.antiphon} Priusquam te formarem \* in utero, novi te: et antequam progredereris, sanctificavi te. [Psalmi]{.psalm-ref} [[de Communi Conf. non Pont.]{.rubric} lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-matutinum) [præter ultimum ut infra.]{.rubric}
 
-[Antiph.]{.rubric} Ad omnia quæ mittam te, \* dicit Dominus, ibis: ne timeas, et quæ mandavero tibi, loqueris ad eos.
+[Antiph.]{.antiphon} Ad omnia quæ mittam te, \* dicit Dominus, ibis: ne timeas, et quæ mandavero tibi, loqueris ad eos.
 
-[Antiph.]{.rubric} Ne timeas a facie \* eorum, quia ego tecum sum, dicit Dominus.
+[Antiph.]{.antiphon} Ne timeas a facie \* eorum, quia ego tecum sum, dicit Dominus.
 
 ℣. Fuit homo missus a Deo. \
 ℟. Cui nomen erat Joannes.
@@ -19672,11 +19672,11 @@ Temporis ævo. Amen.
 [In secundo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Misit \* Dominus manum suam, et tetigit os meum, et Prophetam in gentibus dedit me Dominus.
+[Antiph.]{.antiphon} Misit \* Dominus manum suam, et tetigit os meum, et Prophetam in gentibus dedit me Dominus.
 
-[Antiph.]{.rubric} Ecce \* dedi verba mea in ore tuo: ecce constitui te super gentes, et regna.
+[Antiph.]{.antiphon} Ecce \* dedi verba mea in ore tuo: ecce constitui te super gentes, et regna.
 
-[Antiph.]{.rubric} Dominus ab utero, \* vocavit me de ventre matris meæ recordatus est nominis mei.
+[Antiph.]{.antiphon} Dominus ab utero, \* vocavit me de ventre matris meæ recordatus est nominis mei.
 
 ℟. Inter natos mulierum non surrexit major, ℣. Joanne Baptista. <!-- sic: ℟ and ℣ so printed -->
 
@@ -19712,11 +19712,11 @@ Temporis ævo. Amen.
 [In tertio Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Posuit os meum Dominus \* quasi gladium acutum: sub umbra manus suæ protexit me.
+[Antiph.]{.antiphon} Posuit os meum Dominus \* quasi gladium acutum: sub umbra manus suæ protexit me.
 
-[Antiph.]{.rubric} Formans me ex utero \* servum sibi Dominus, dicit: Dedi te in lucem gentium, ut sis salus mea usque ad extremum terræ.
+[Antiph.]{.antiphon} Formans me ex utero \* servum sibi Dominus, dicit: Dedi te in lucem gentium, ut sis salus mea usque ad extremum terræ.
 
-[Antiph.]{.rubric} Reges videbunt, \* et consurgent principes, et adorabunt Dominum Deum tuum, qui elegit te. [Ps.]{.rubric} [Benedicam. 44.](01-psalterium.md#psalmus-33)
+[Antiph.]{.antiphon} Reges videbunt, \* et consurgent principes, et adorabunt Dominum Deum tuum, qui elegit te. [Ps.]{.psalm-ref} [Benedicam. 44.](01-psalterium.md#psalmus-33)
 
 ℣. Elisabeth Zachariæ magnum virum genuit. \
 ℟. Joannem Baptistam Præcursorem Domini.
@@ -19763,7 +19763,7 @@ Temporis ævo. Amen.
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Elisabeth Zachariæ magnum virum genuit, Joannem Baptistam Præcursorem Domini. [Ps.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92) <!-- asterisk not visible in scan -->
+1. Elisabeth Zachariæ magnum virum genuit, Joannem Baptistam Præcursorem Domini. [Ps.]{.psalm-ref} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92) <!-- asterisk not visible in scan -->
 
 2. Innuebant patri ejus, \* quem vellet vocari eum: et scripsit, dicens: Joannes est nomen ejus.
 
@@ -19829,9 +19829,9 @@ Apertum est \* os Zachariæ, et prophetavit, dicens: Benedictus Deus Israel.
 
 Innuebant.
 
-[Capit.]{.rubric} [Audite insulæ, [ut supra.]{.rubric}](#nativitas-s-joannis-baptistae-capitulum-laudes)
+[Capit.]{.capitulum-ref} [Audite insulæ, [ut supra.]{.rubric}](#nativitas-s-joannis-baptistae-capitulum-laudes)
 
-℟. [br.]{.rubric} Fuit homo \* Missus a Deo. Fuit. ℣. Cui nomen erat Joannes. Missus. Gloria Patri. Fuit. \
+℟. [br.]{.responsory} Fuit homo \* Missus a Deo. Fuit. ℣. Cui nomen erat Joannes. Missus. Gloria Patri. Fuit. \
 ℣. Inter natos mulierum non surrexit major. \
 ℟. Joanne Baptista.
 
@@ -19847,7 +19847,7 @@ Joannes vocabitur.
 
 [E]{.lettrine}[t]{.smallcaps} nunc hæc dicit Dominus, formans me ex utero servum sibi: Dedi te in lucem gentium, ut sis salus mea usque ad extremum terræ.
 
-℟. [br.]{.rubric} Inter natos mulierum \* Non surrexit major. Inter. ℣. Joanne Baptista. Non. Gloria Patri. Inter. \
+℟. [br.]{.responsory} Inter natos mulierum \* Non surrexit major. Inter. ℣. Joanne Baptista. Non. Gloria Patri. Inter. \
 ℣. Elisabeth. Zachariæ magnum virum genuit. \
 ℟. Joannem Baptistam Præcursorem Domini. <!-- sic: "Elisabeth." stop -->
 
@@ -19863,7 +19863,7 @@ Tu puer.
 
 [R]{.lettrine}[eges]{.smallcaps} videbunt, et consurgent principes, et adorabunt Dominum Deum tuum, et sanctum Israel, qui elegit te.
 
-℟. [br.]{.rubric} Elisabeth Zachariæ \* Magnum virum genuit. Elisabeth. ℣. Joannem Baptistam, Præcursorem Domini. Magnum. Gloria Patri. Elisabeth. \
+℟. [br.]{.responsory} Elisabeth Zachariæ \* Magnum virum genuit. Elisabeth. ℣. Joannem Baptistam, Præcursorem Domini. Magnum. Gloria Patri. Elisabeth. \
 ℣. Iste puer magnus coram Domino. \
 ℟. Nam et manus ejus cum ipso est.
 
@@ -19879,7 +19879,7 @@ Tu puer.
 
 Puer, qui natus est nobis, \* plus quam Propheta est: hic est enim, de quo Salvator ait: Inter natos mulierum non surrexit major Joanne Baptista.
 
-[Oratio,]{.rubric} [Deus, qui præsentem, [ut supra.]{.rubric} 1261.](#nativitas-s-joannis-baptistae-oratio)
+[Oratio]{.oration-ref}, [Deus, qui præsentem, [ut supra.]{.rubric} 1261.](#nativitas-s-joannis-baptistae-oratio)
 
 [Deinde fit com. sequentis.]{.rubric}
 
@@ -19893,7 +19893,7 @@ Puer, qui natus est nobis, \* plus quam Propheta est: hic est enim, de quo Salva
 
 [Omnia]{.rubric} [[de Comm. Conf. non Pont.]{.rubric} lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} Similabo. ℣. Amavit.
+[Antiph.]{.antiphon} Similabo. ℣. Amavit.
 
 ::: heading
 []{#s-gulielmi-oratio}[Oratio.]{.oration}
@@ -19931,7 +19931,7 @@ Puer, qui natus est nobis, \* plus quam Propheta est: hic est enim, de quo Salva
 
 [In iii. Nocturno Homilia in Evang.]{.rubric} [Ecce nos reliquimus, [de Comm. Abb.]{.rubric} lxxxii.](04-commune-sanctorum.md#commune-abbatum-iii-nocturno)
 
-[In Laudibus fit com. Octavæ S. Joannis, Antiph.]{.rubric} [Apertum est.](#nativitas-s-joannis-baptistae-ad-benedictus) ℣. Iste puer. [Oratio,]{.rubric} [Deus, qui. 1261.](#nativitas-s-joannis-baptistae-oratio)
+[In Laudibus fit com. Octavæ S. Joannis, Antiph.]{.rubric} [Apertum est.](#nativitas-s-joannis-baptistae-ad-benedictus) ℣. Iste puer. [Oratio]{.oration-ref}, [Deus, qui. 1261.](#nativitas-s-joannis-baptistae-oratio)
 
 [Vesperæ a Capitulo de sequenti, com. præc. et Octavæ.]{.rubric}
 
@@ -19945,17 +19945,17 @@ Puer, qui natus est nobis, \* plus quam Propheta est: hic est enim, de quo Salva
 
 [Omnia]{.rubric} [[de Communi plur. Mart.]{.rubric} xli.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [præter sequentia.]{.rubric}
 
-[]{#ss-joannis-et-pauli-i-vesperae}[In i. Vesperis quando dicendæ sunt, Antiph.]{.rubric} [[de Laudibus,]{.rubric}](#ss-joannis-et-pauli-laudes) [Psalm.]{.rubric} [Dixit Dominus, [cum reliquis ut in i. Vesperis Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
+[]{#ss-joannis-et-pauli-i-vesperae}[In i. Vesperis quando dicendæ sunt, Antiph.]{.rubric} [[de Laudibus,]{.rubric}](#ss-joannis-et-pauli-laudes) [Psalm.]{.psalm-ref} [Dixit Dominus, [cum reliquis ut in i. Vesperis Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
 
-[]{#ss-joannis-et-pauli-ad-magnificat-i}[Ad Magnificat, Antiph.]{.rubric} Assisterunt justi ante Dominum, et ab invicem non sunt separati: calicem Domini biberunt, et amici Dei appellati sunt.
+[]{#ss-joannis-et-pauli-ad-magnificat-i}[Ad Magnificat, Antiph.]{.antiphon} Assisterunt justi ante Dominum, et ab invicem non sunt separati: calicem Domini biberunt, et amici Dei appellati sunt.
 
 ::: heading
 [Oratio]{.oration-ref} [[ut ad Laudes.]{.ref}](#ss-joannis-et-pauli-oratio)
 :::
 
-[Et fit com. S. Gulielmi, Abbatis, Antiph.]{.rubric} Hic vir. ℣. Justum. [Oratio,]{.rubric} [Deus, qui, [ut supra.]{.rubric} 1262.](#s-gulielmi-oratio) <!-- sic: "1262.." double stop -->
+[Et fit com. S. Gulielmi, Abbatis, Antiph.]{.rubric} Hic vir. ℣. Justum. [Oratio]{.oration-ref}, [Deus, qui, [ut supra.]{.rubric} 1262.](#s-gulielmi-oratio) <!-- sic: "1262.." double stop -->
 
-[Deinde Octavæ S. Joannis, Antiph.]{.rubric} [Puer, qui natus.](#nativitas-s-joannis-baptistae-ad-magnificat-ii) ℣. Iste puer. [Oratio,]{.rubric} [Deus, qui præsentem, [ut supra.]{.rubric} 1261.](#nativitas-s-joannis-baptistae-oratio)
+[Deinde Octavæ S. Joannis, Antiph.]{.rubric} [Puer, qui natus.](#nativitas-s-joannis-baptistae-ad-magnificat-ii) ℣. Iste puer. [Oratio]{.oration-ref}, [Deus, qui præsentem, [ut supra.]{.rubric} 1261.](#nativitas-s-joannis-baptistae-oratio)
 
 []{#ss-joannis-et-pauli-matutinum}[In i. Nocturno Lectiones,]{.rubric} [Fratres: Debitores. xliii.](04-commune-sanctorum.md#commune-plurimorum-martyrum-i-nocturno)
 
@@ -20001,7 +20001,7 @@ Puer, qui natus est nobis, \* plus quam Propheta est: hic est enim, de quo Salva
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Paulus et Joannes \* dixerunt Juliano: Nos unum Deum colimus qui fecit cœlum et terram. [Ps.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Paulus et Joannes \* dixerunt Juliano: Nos unum Deum colimus qui fecit cœlum et terram. [Ps.]{.psalm-ref} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 
 2. Paulus et Joannes \* dixerunt Terentiano: Si tuus dominus est Julianus, habeto pacem cum illo: nobis alius non est, nisi Dominus Jesus Christus.
 
@@ -20023,11 +20023,11 @@ Isti sunt Sancti, qui pro Christi amore minas hominum contempserunt: sancti Mart
 
 [Q]{.lettrine}[uæsumus]{.smallcaps}, omnipotens Deus, ut nos geminata lætitia hodiernæ festivitatis excipiat, quæ de beatorum Joannis et Pauli glorificatione procedit; quos eadem fides et passio vere fecit esse germanos. Per Dominum.
 
-[Et fit com. Octavæ, S. Joannis, Antiph.]{.rubric} [Apertum est.](#nativitas-s-joannis-baptistae-ad-benedictus) ℣. Iste puer. [Oratio,]{.rubric} [Deus, qui, [ut supra.]{.rubric} 1261.](#nativitas-s-joannis-baptistae-oratio)
+[Et fit com. Octavæ, S. Joannis, Antiph.]{.rubric} [Apertum est.](#nativitas-s-joannis-baptistae-ad-benedictus) ℣. Iste puer. [Oratio]{.oration-ref}, [Deus, qui, [ut supra.]{.rubric} 1261.](#nativitas-s-joannis-baptistae-oratio)
 
 [Vesperæ de sequenti, com. præc. et Octavæ.]{.rubric}
 
-[Si contigerit Festum SS. Joannis et Pauli habere ii. Vesperas integras tunc Antiph.]{.rubric} [[de Laudibus,]{.rubric}](#ss-joannis-et-pauli-laudes) [Psalmi]{.rubric} [[de Dominica]{.rubric} 105.](01-psalterium.md#psalterium-vesperae) [et loco ultimi, Ps.]{.rubric} [Credidi. 108.](01-psalterium.md#psalmus-115) [Ad Magnificat, Antiph.]{.rubric} [Isti sunt, [ut infra.]{.rubric}](#ss-joannis-et-pauli-ad-magnificat-ii)
+[Si contigerit Festum SS. Joannis et Pauli habere ii. Vesperas integras tunc Antiph.]{.rubric} [[de Laudibus,]{.rubric}](#ss-joannis-et-pauli-laudes) [Psalmi]{.psalm-ref} [[de Dominica]{.rubric} 105.](01-psalterium.md#psalterium-vesperae) [et loco ultimi, Ps.]{.rubric} [Credidi. 108.](01-psalterium.md#psalmus-115) [Ad Magnificat, Antiph.]{.antiphon-ref} [Isti sunt, [ut infra.]{.rubric}](#ss-joannis-et-pauli-ad-magnificat-ii)
 
 <!-- pdf 1370 = p. 1265 -->
 
@@ -20047,7 +20047,7 @@ Isti sunt Sancti, qui pro Christi amore minas hominum contempserunt: sancti Mart
 
 [D]{.lettrine}[omine]{.smallcaps} Jesu, qui beatum Benvenutum Confessorem perfecta sui abnegatione imitatorem tui gloriosum effecisti: da nobis, quæsumus; ut voluntatem tuam semper exequentes, ejusdem gloriæ participes esse mereamur. Qui vivis, et regnas.
 
-[]{#ss-joannis-et-pauli-ad-magnificat-ii}[Et fit com. SS. Joannis et Pauli, Mart. Antiph.]{.rubric} Isti sunt duæ olivæ, et duo candelabra lucentia ante Dominum: habent potestatem claudere cœlum nubibus, et aperire portas ejus, quia linguæ eorum claves cœli factæ sunt. ℣. Exultabunt. [Oratio,]{.rubric} [Quæsumus, [ut supra.]{.rubric} 1264.](#ss-joannis-et-pauli-oratio)
+[]{#ss-joannis-et-pauli-ad-magnificat-ii}[Et fit com. SS. Joannis et Pauli, Mart. Antiph.]{.rubric} Isti sunt duæ olivæ, et duo candelabra lucentia ante Dominum: habent potestatem claudere cœlum nubibus, et aperire portas ejus, quia linguæ eorum claves cœli factæ sunt. ℣. Exultabunt. [Oratio]{.oration-ref}, [Quæsumus, [ut supra.]{.rubric} 1264.](#ss-joannis-et-pauli-oratio)
 
 [Deinde Oct. S. Joann. Bapt.]{.rubric}
 
@@ -20097,7 +20097,7 @@ Isti sunt Sancti, qui pro Christi amore minas hominum contempserunt: sancti Mart
 
 [Omnia]{.rubric} [[de Communi Conf. Pont.]{.rubric} liv.](04-commune-sanctorum.md#commune-confessoris-pontificis) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} Sacerdos. ℣. Amavit.
+[Antiph.]{.antiphon} Sacerdos. ℣. Amavit.
 
 ::: heading
 []{#s-leonis-secundi-oratio}[Oratio.]{.oration}
@@ -20105,7 +20105,7 @@ Isti sunt Sancti, qui pro Christi amore minas hominum contempserunt: sancti Mart
 
 [D]{.lettrine}[eus]{.smallcaps}, qui beatum Leonem Pontificem Sanctorum tuorum meritis coæquasti: concede propitius; ut, qui commemorationis ejus festa percolimus, vitæ quoque imitemur exempla. Per Dominum.
 
-[Et fit com. Octavæ S. Joannis Baptistæ, Antiph.]{.rubric} [Puer, qui natus.](#nativitas-s-joannis-baptistae-ad-magnificat-ii) ℣. Iste puer. [Oratio,]{.rubric} [Deus, qui. [ut supra.]{.rubric} 1262.](#nativitas-s-joannis-baptistae-oratio) <!-- sic: 1262 printed; the prayer is on p. 1261 -->
+[Et fit com. Octavæ S. Joannis Baptistæ, Antiph.]{.rubric} [Puer, qui natus.](#nativitas-s-joannis-baptistae-ad-magnificat-ii) ℣. Iste puer. [Oratio]{.oration-ref}, [Deus, qui. [ut supra.]{.rubric} 1262.](#nativitas-s-joannis-baptistae-oratio) <!-- sic: 1262 printed; the prayer is on p. 1261 -->
 
 [In i. Nocturno Lectiones de Scriptura occurrente.]{.rubric}
 
@@ -20159,7 +20159,7 @@ Isti sunt Sancti, qui pro Christi amore minas hominum contempserunt: sancti Mart
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-[In Laudibus fit com. Octavæ S. Joannis, Antiph.]{.rubric} [Apertum est.](#nativitas-s-joannis-baptistae-ad-benedictus) ℣. Iste puer. [Oratio,]{.rubric} [Deus, qui. 1261.](#nativitas-s-joannis-baptistae-oratio)
+[In Laudibus fit com. Octavæ S. Joannis, Antiph.]{.rubric} [Apertum est.](#nativitas-s-joannis-baptistae-ad-benedictus) ℣. Iste puer. [Oratio]{.oration-ref}, [Deus, qui. 1261.](#nativitas-s-joannis-baptistae-oratio)
 
 [Deinde Vig. Ant. et ℟. de Feria currenti, ut in Psalterio.]{.rubric} <!-- sic: ℟ for ℣ -->
 
@@ -20179,7 +20179,7 @@ Isti sunt Sancti, qui pro Christi amore minas hominum contempserunt: sancti Mart
 [Duplex i. cl. cum Octava.]{.rank}
 :::
 
-[]{#ss-petri-et-pauli-i-vesperae}[Ad Vesperas, Antiph. et Capitulum]{.rubric} [[de Laudibus,]{.rubric}](#ss-petri-et-pauli-laudes) [Psalm.]{.rubric} [Dixit Dominus, [cum reliquis ut in i. Vesperis Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
+[]{#ss-petri-et-pauli-i-vesperae}[Ad Vesperas, Antiph. et Capitulum]{.rubric} [[de Laudibus,]{.rubric}](#ss-petri-et-pauli-laudes) [Psalm.]{.psalm-ref} [Dixit Dominus, [cum reliquis ut in i. Vesperis Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
 
 ::: heading
 []{#hymnus-decora-lux-aeternitatis}[Hymnus.]{.hymn}
@@ -20324,7 +20324,7 @@ Tu es pastor ovium, Princeps Apostolorum, tibi traditæ sunt claves regni cœlor
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Petrus et Joannes \* ascendebant in templum ad horam orationis nonam. [Ps.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Petrus et Joannes \* ascendebant in templum ad horam orationis nonam. [Ps.]{.psalm-ref} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 
 2. Argentum et aurum \* non est mihi: quod autem habeo, hoc tibi do.
 
@@ -20380,9 +20380,9 @@ Quodcumque ligaveris super terram, erit ligatum et in cœlis: et quodcumque solv
 
 Argentum et aurum.
 
-[Capit.]{.rubric} [Misit Herodes, [ut supra.]{.rubric}](#ss-petri-et-pauli-capitulum-laudes)
+[Capit.]{.capitulum-ref} [Misit Herodes, [ut supra.]{.rubric}](#ss-petri-et-pauli-capitulum-laudes)
 
-℟. [br.]{.rubric} [In omnem. ℣. Constitues. xii.](04-commune-sanctorum.md#commune-apostolorum-ad-tertiam)
+℟. [br.]{.responsory-ref} [In omnem. ℣. Constitues. xii.](04-commune-sanctorum.md#commune-apostolorum-ad-tertiam)
 
 ::: heading
 [Ad Sextam]{.hour}, [Antiph.]{.antiphon}
@@ -20397,7 +20397,7 @@ Dixit Angelus.
 [P]{.lettrine}[etrus]{.smallcaps} quidem servabatur in carcere. Oratio autem fiebat sine intermissione ab Ecclesia ad Deum pro eo.
 
 <!-- pdf 1377 = p. 1272 -->
-[]{#pg-1272}℟. [br.]{.rubric} [Constitues. ℣. Nimis. xii.](04-commune-sanctorum.md#commune-apostolorum-ad-sextam)
+[]{#pg-1272}℟. [br.]{.responsory-ref} [Constitues. ℣. Nimis. xii.](04-commune-sanctorum.md#commune-apostolorum-ad-sextam)
 
 ::: heading
 [Ad Nonam]{.hour}, [Antiph.]{.antiphon}
@@ -20411,13 +20411,13 @@ Tu es Petrus.
 
 [E]{.lettrine}[t]{.smallcaps} Petrus ad se reversus, dixit: Nunc scio vere, quia misit Dominus Angelum suum, et eripuit me de manu Herodis, et de omni expectatione plebis Judæorum.
 
-℟. [br.]{.rubric} [Nimis honorati. ℣. Annuntiaverunt. xii.](04-commune-sanctorum.md#commune-apostolorum-ad-nonam)
+℟. [br.]{.responsory-ref} [Nimis honorati. ℣. Annuntiaverunt. xii.](04-commune-sanctorum.md#commune-apostolorum-ad-nonam)
 
 []{#ss-petri-et-pauli-ii-vesperae}[Ad Vesperas ubi non est faciendum Officium S. Pauli in Ecclesia propria, dicuntur Antiph. et Psalmi]{.rubric} [[ut in ii. Vesperis de Comm. Apost.]{.rubric} xiii.](04-commune-sanctorum.md#commune-apostolorum-ii-vesperae)
 
 [℟. Capit.]{.rubric} [Misit Herodes, [ut supra.]{.rubric} 1271.](#ss-petri-et-pauli-capitulum-laudes) <!-- sic: ℟ before "Capit." -->
 
-[Hymnus]{.rubric} [[ut in i. Vesperis.]{.rubric} 1267.](#hymnus-decora-lux-aeternitatis)
+[Hymnus]{.hymn-ref} [[ut in i. Vesperis.]{.rubric} 1267.](#hymnus-decora-lux-aeternitatis)
 
 ℣. Annuntiaverunt opera Dei. \
 ℟. Et facta ejus intellexerunt.
@@ -20428,7 +20428,7 @@ Tu es Petrus.
 
 Hodie Simon Petrus ascendit crucis patibulum, alleluja, hodie clavicularius regni gaudens migravit ad Christum: hodie Paulus Apostolus, lumen orbis terræ, inclinato capite, pro Christi nomine martyrio coronatus est, alleluja.
 
-[Oratio,]{.rubric} [Deus, qui hodiernam, [ut supra.]{.rubric} 1271.](#ss-petri-et-pauli-oratio)
+[Oratio]{.oration-ref}, [Deus, qui hodiernam, [ut supra.]{.rubric} 1271.](#ss-petri-et-pauli-oratio)
 
 [Et non fit com. S. Pauli, nec Octavæ S. Joannis.]{.rubric}
 
@@ -20436,9 +20436,9 @@ Hodie Simon Petrus ascendit crucis patibulum, alleluja, hodie clavicularius regn
 [UBI VERO FIT OFFICIUM S. Pauli in Ecclesia propria.]{.rubric}
 :::
 
-[Ad Vesperas Antiph. et Capitulum]{.rubric} [[de Laudibus S. Pauli, infra.]{.rubric} 1276.](#commemoratio-s-pauli-laudes) [Psalm.]{.rubric} [Dixit Dominus, [cum reliquis ut in i. Vesperis Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
+[Ad Vesperas Antiph. et Capitulum]{.rubric} [[de Laudibus S. Pauli, infra.]{.rubric} 1276.](#commemoratio-s-pauli-laudes) [Psalm.]{.psalm-ref} [Dixit Dominus, [cum reliquis ut in i. Vesperis Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
 
-[Hymn.]{.rubric} [Egregie Doctor. 1271.](#hymnus-egregie-doctor-paule-p1271)
+[Hymn.]{.hymn-ref} [Egregie Doctor. 1271.](#hymnus-egregie-doctor-paule-p1271)
 
 ℣. Tu es vas electionis, sancte Paule Apostole. \
 ℟. Prædicator veritatis in universo mundo.
@@ -20473,19 +20473,19 @@ Sancte Paule Apostole, prædicator veritatis, et Doctor gentium, intercede pro n
 []{#commemoratio-s-pauli-matutinum}[Ad Matutinum]{.hour}, [Invitatorium.]{.invitatory}
 :::
 
-Regem Apostolorum Dominum, \* Venite, adoremus. [Ps.]{.rubric} [Venite, exultemus. 1.](01-psalterium.md#invitatorium-venite)
+Regem Apostolorum Dominum, \* Venite, adoremus. [Ps.]{.psalm-ref} [Venite, exultemus. 1.](01-psalterium.md#invitatorium-venite)
 
-[Hymnus,]{.rubric} [Egregie Doctor, [ut supra.]{.rubric} 1271.](#hymnus-egregie-doctor-paule-p1271)
+[Hymnus]{.hymn-ref}, [Egregie Doctor, [ut supra.]{.rubric} 1271.](#hymnus-egregie-doctor-paule-p1271)
 
 ::: heading
 [In primo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Qui operatus est Petro in Apostolatum, operatus est et mihi inter gentes: et cognoverunt gratiam, quæ data est mihi a Christo Domino. [Psal.]{.rubric} [[de Communi Apost.]{.rubric} iv.](04-commune-sanctorum.md#commune-apostolorum-matutinum)
+[Antiph.]{.antiphon} Qui operatus est Petro in Apostolatum, operatus est et mihi inter gentes: et cognoverunt gratiam, quæ data est mihi a Christo Domino. [Psal.]{.psalm-ref} [[de Communi Apost.]{.rubric} iv.](04-commune-sanctorum.md#commune-apostolorum-matutinum)
 
-[Antiph.]{.rubric} Scio cui credidi, et certus sum, quia potens est depositum meum servare in illum diem, justus judex.
+[Antiph.]{.antiphon} Scio cui credidi, et certus sum, quia potens est depositum meum servare in illum diem, justus judex.
 
-[Antiph.]{.rubric} Mihi vivere Christus est, et mori lucrum: gloriari <!-- pdf 1378 = p. 1273 -->[]{#pg-1273} me oportet in Cruce Domini nostri Jesu Christi.
+[Antiph.]{.antiphon} Mihi vivere Christus est, et mori lucrum: gloriari <!-- pdf 1378 = p. 1273 -->[]{#pg-1273} me oportet in Cruce Domini nostri Jesu Christi.
 
 ℣. In omnem terram exivit sonus eorum. \
 ℟. Et in fines orbis terræ verba eorum.
@@ -20522,12 +20522,12 @@ Regem Apostolorum Dominum, \* Venite, adoremus. [Ps.]{.rubric} [Venite, exultemu
 [In secundo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Tu es vas electionis, sancte Paule Apostole, prædicator veritatis in universo mundo.
+[Antiph.]{.antiphon} Tu es vas electionis, sancte Paule Apostole, prædicator veritatis in universo mundo.
 
-[Antiph.]{.rubric} Magnus sanctus Paulus vas electionis, vere digne est glorificandus, qui et meruit thronum duodecimum possidere.
+[Antiph.]{.antiphon} Magnus sanctus Paulus vas electionis, vere digne est glorificandus, qui et meruit thronum duodecimum possidere.
 
 <!-- pdf 1379 = p. 1274 -->
-[]{#pg-1274}[Antiph.]{.rubric} Bonum certamen certavi, cursum consummavi, fidem servavi.
+[]{#pg-1274}[Antiph.]{.antiphon} Bonum certamen certavi, cursum consummavi, fidem servavi.
 
 ℣. Constitues eos principes super omnem terram. \
 ℟. Memores erunt nominis tui, Domine.
@@ -20564,11 +20564,11 @@ Regem Apostolorum Dominum, \* Venite, adoremus. [Ps.]{.rubric} [Venite, exultemu
 []{#pg-1275}[In tertio Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Saulus, qui et Paulus, magnus prædicator, a Deo confortatus convalescebat, et confundebat Judæos.
+[Antiph.]{.antiphon} Saulus, qui et Paulus, magnus prædicator, a Deo confortatus convalescebat, et confundebat Judæos.
 
-[Antiph.]{.rubric} Ne magnitudo revelationum extollat me, datus est mihi stimulus carnis meæ, angelus satanæ, qui me colaphizet; propter quod ter Dominum rogavi, ut auferretur a me; et dixit mihi Dominus: Sufficit tibi Paule, gratia mea.
+[Antiph.]{.antiphon} Ne magnitudo revelationum extollat me, datus est mihi stimulus carnis meæ, angelus satanæ, qui me colaphizet; propter quod ter Dominum rogavi, ut auferretur a me; et dixit mihi Dominus: Sufficit tibi Paule, gratia mea.
 
-[Antiph.]{.rubric} Reposita est mihi corona justitiæ, quam reddet mihi Dominus in illa die, justus judex.
+[Antiph.]{.antiphon} Reposita est mihi corona justitiæ, quam reddet mihi Dominus in illa die, justus judex.
 
 ℣. Nimis honorati sunt amici tui, Deus. \
 ℟. Nimis confortatus est principatus eorum.
@@ -20616,7 +20616,7 @@ Regem Apostolorum Dominum, \* Venite, adoremus. [Ps.]{.rubric} [Venite, exultemu
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Ego plantavi, \* Apollo rigavit, Deus autem incrementum dedit, alleluja. [Psalm.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Ego plantavi, \* Apollo rigavit, Deus autem incrementum dedit, alleluja. [Psalm.]{.psalm-ref} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 
 2. Libenter gloriabor \* in infirmitatibus meis, ut inhabitet in me virtus Christi.
 
@@ -20632,7 +20632,7 @@ Regem Apostolorum Dominum, \* Venite, adoremus. [Ps.]{.rubric} [Venite, exultemu
 
 []{#commemoratio-s-pauli-capitulum-laudes}[B]{.lettrine}[onum]{.smallcaps} certamen certavi, cursum consummavi, fidem servavi. In reliquo reposita est mihi corona justitiæ, quam reddet mihi Dominus in illa die justus judex.
 
-[Hymnus,]{.rubric} [Exultet orbis. xii.](04-commune-sanctorum.md#hymnus-exultet-orbis-gaudiis)
+[Hymnus]{.hymn-ref}, [Exultet orbis. xii.](04-commune-sanctorum.md#hymnus-exultet-orbis-gaudiis)
 
 ℣. Tu es vas electionis, sancte Paule Apostole. \
 ℟. Prædicator veritatis in universo mundo.
@@ -20649,9 +20649,9 @@ Vos qui secuti estis me, sedebitis super sedes, judicantes duodecim tribus Israe
 
 [D]{.lettrine}[eus]{.smallcaps}, qui multitudinem gentium beati Pauli Apostoli prædicatione docuisti: da nobis quæsumus; ut, cujus natalitia colimus, ejus apud te patrocinia sentiamus. Per Dominum.
 
-[Et fit com. S. Petri, Antiph.]{.rubric} Tu es pastor. ℣. Tu es Petrus. [Oratio,]{.rubric} [Deus, qui beato Petro, [ut supra.]{.rubric} 1272.](#s-petri-oratio)
+[Et fit com. S. Petri, Antiph.]{.rubric} Tu es pastor. ℣. Tu es Petrus. [Oratio]{.oration-ref}, [Deus, qui beato Petro, [ut supra.]{.rubric} 1272.](#s-petri-oratio)
 
-[Deinde Oct. S. Joannis, Antiph.]{.rubric} [Apertum est.](#nativitas-s-joannis-baptistae-ad-benedictus) ℣. Iste puer. [Oratio,]{.rubric} [Deus, qui præsentem, [ut supra.]{.rubric} 1261.](#nativitas-s-joannis-baptistae-oratio)
+[Deinde Oct. S. Joannis, Antiph.]{.rubric} [Apertum est.](#nativitas-s-joannis-baptistae-ad-benedictus) ℣. Iste puer. [Oratio]{.oration-ref}, [Deus, qui præsentem, [ut supra.]{.rubric} 1261.](#nativitas-s-joannis-baptistae-oratio)
 
 ::: heading
 [Ad Tertiam]{.hour}, [Antiph.]{.antiphon}
@@ -20659,9 +20659,9 @@ Vos qui secuti estis me, sedebitis super sedes, judicantes duodecim tribus Israe
 
 Libenter gloriabor.
 
-[Capit.]{.rubric} [Bonum certamen, [ut supra.]{.rubric}](#commemoratio-s-pauli-capitulum-laudes)
+[Capit.]{.capitulum-ref} [Bonum certamen, [ut supra.]{.rubric}](#commemoratio-s-pauli-capitulum-laudes)
 
-℟. [br.]{.rubric} [In omnem. ℣. Constitues. xii.](04-commune-sanctorum.md#commune-apostolorum-ad-tertiam)
+℟. [br.]{.responsory-ref} [In omnem. ℣. Constitues. xii.](04-commune-sanctorum.md#commune-apostolorum-ad-tertiam)
 
 ::: heading
 [Ad Sextam]{.hour}, [Antiph.]{.antiphon}
@@ -20675,7 +20675,7 @@ Gratia Dei.
 
 [N]{.lettrine}[e]{.smallcaps} magnitudo revelationum extollat me, datus est mihi stimulus carnis meæ, angelus satanæ, qui me colaphizet. Propter quod ter Dominum rogavi, ut discederet a me: et dixit mihi: Sufficit tibi gratia mea.
 
-℟. [br.]{.rubric} [Constitues. ℣. Nimis. xii.](04-commune-sanctorum.md#commune-apostolorum-ad-sextam)
+℟. [br.]{.responsory-ref} [Constitues. ℣. Nimis. xii.](04-commune-sanctorum.md#commune-apostolorum-ad-sextam)
 
 ::: heading
 [Ad Nonam]{.hour}, [Antiph.]{.antiphon}
@@ -20689,7 +20689,7 @@ Ter virgis cæsus sum.
 
 [E]{.lettrine}[go]{.smallcaps} enim sum minimus Apostolorum, qui non sum dignus vocari Apostolus, quoniam persecutus sum Ecclesiam Dei. Gratia autem Dei sum id quod sum, et gratia ejus in me vacua non fuit.
 
-℟. [br.]{.rubric} [Nimis. ℣. Annuntiaverunt. xii.](04-commune-sanctorum.md#commune-apostolorum-ad-nonam)
+℟. [br.]{.responsory-ref} [Nimis. ℣. Annuntiaverunt. xii.](04-commune-sanctorum.md#commune-apostolorum-ad-nonam)
 
 <!-- pdf 1382 = p. 1277 -->
 []{#pg-1277}[]{#commemoratio-s-pauli-ii-vesperae}[Ad Vesp. Ant. et Ps., ut in]{.rubric} [[ii. Vesp. de Comm. Apost.]{.rubric} xiii.](04-commune-sanctorum.md#commune-apostolorum-ii-vesperae)
@@ -20710,7 +20710,7 @@ Ter virgis cæsus sum.
 []{#pretiosissimi-sanguinis-i-vesperae}[Ad Vesperas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Quis est iste, qui venit de Edom, tinctis vestibus de Bosra? Iste formosus in stola sua. [Psalm.]{.rubric} [Dixit Dominus [cum reliquis ut in i. Vesperis Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
+1. Quis est iste, qui venit de Edom, tinctis vestibus de Bosra? Iste formosus in stola sua. [Psalm.]{.psalm-ref} [Dixit Dominus [cum reliquis ut in i. Vesperis Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
 
 2. Ego qui loquor justitiam, et propugnator sum ad salvandum.
 
@@ -20780,7 +20780,7 @@ Accessistis ad Sion montem, et civitatem Dei viventis, Jerusalem cœlestem, et t
 []{#pretiosissimi-sanguinis-matutinum}[Ad Matutinum]{.hour} [Invitatorium.]{.invitatory}
 :::
 
-Christum Dei Filium, qui suo <!-- pdf 1383 = p. 1278 -->[]{#pg-1278} nos redemit Sanguine, \* Venite, adoremus. [Ps.]{.rubric} [Venite. 1.](01-psalterium.md#invitatorium-venite)
+Christum Dei Filium, qui suo <!-- pdf 1383 = p. 1278 -->[]{#pg-1278} nos redemit Sanguine, \* Venite, adoremus. [Ps.]{.psalm-ref} [Venite. 1.](01-psalterium.md#invitatorium-venite)
 
 ::: heading
 []{#hymnus-ira-justa-conditoris-p1278}[Hymnus.]{.hymn}
@@ -20833,17 +20833,17 @@ Amen.
 [In primo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Postquam consummati sunt dies octo, ut circumcideretur puer, vocatum est nomen ejus Jesus. <!-- asterisk not visible in scan -->
+[Antiph.]{.antiphon} Postquam consummati sunt dies octo, ut circumcideretur puer, vocatum est nomen ejus Jesus. <!-- asterisk not visible in scan -->
 
-[Psalm.]{.rubric} [Quare fremuerunt gentes. 4.](01-psalterium.md#psalmus-2)
+[Psalm.]{.psalm-ref} [Quare fremuerunt gentes. 4.](01-psalterium.md#psalmus-2)
 
-[Antiph.]{.rubric} Factus in agonia, prolixius orabat, et factus est sudor ejus sicut guttæ sanguinis decurrentis in terram. <!-- asterisk not visible in scan -->
+[Antiph.]{.antiphon} Factus in agonia, prolixius orabat, et factus est sudor ejus sicut guttæ sanguinis decurrentis in terram. <!-- asterisk not visible in scan -->
 
-[Psalm.]{.rubric} [Domine, quid multiplicati sunt. 5.](01-psalterium.md#psalmus-3)
+[Psalm.]{.psalm-ref} [Domine, quid multiplicati sunt. 5.](01-psalterium.md#psalmus-3)
 
-[Antiph.]{.rubric} Judas, qui eum tradidit, pœnitentia ductus, retulit triginta argenteos, dicens: Peccavi, tradens Sanguinem justum. <!-- asterisk not visible in scan -->
+[Antiph.]{.antiphon} Judas, qui eum tradidit, pœnitentia ductus, retulit triginta argenteos, dicens: Peccavi, tradens Sanguinem justum. <!-- asterisk not visible in scan -->
 
-[Psalm.]{.rubric} [Conserva me, Domine. 10.](01-psalterium.md#psalmus-15)
+[Psalm.]{.psalm-ref} [Conserva me, Domine. 10.](01-psalterium.md#psalmus-15)
 
 ℣. Redemisti nos, Domine. \
 ℟. In Sanguine tuo.
@@ -20880,17 +20880,17 @@ Amen.
 [In secundo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Pilatus volens populo satisfacere, tradidit illis Jesum flagellis cæsum. <!-- asterisk not visible in scan -->
+[Antiph.]{.antiphon} Pilatus volens populo satisfacere, tradidit illis Jesum flagellis cæsum. <!-- asterisk not visible in scan -->
 
-[Psalm.]{.rubric} [Dominus regit me. 28.](01-psalterium.md#psalmus-22)
+[Psalm.]{.psalm-ref} [Dominus regit me. 28.](01-psalterium.md#psalmus-22)
 
-[Antiph.]{.rubric} Videns autem, quia nihil proficeret, accepta aqua, lavit manus coram populo, dicens: Innocens ego sum a sanguine justi hujus. <!-- asterisk not visible in scan -->
+[Antiph.]{.antiphon} Videns autem, quia nihil proficeret, accepta aqua, lavit manus coram populo, dicens: Innocens ego sum a sanguine justi hujus. <!-- asterisk not visible in scan -->
 
-[Psalm.]{.rubric} [Exaltabo te Domine, 42.](01-psalterium.md#psalmus-29)
+[Psalm.]{.psalm-ref} [Exaltabo te Domine, 42.](01-psalterium.md#psalmus-29)
 
-[Antiph.]{.rubric} Et respondens universus populus, dixit: Sanguis ejus super nos, et super filios nostros. <!-- asterisk not visible in scan -->
+[Antiph.]{.antiphon} Et respondens universus populus, dixit: Sanguis ejus super nos, et super filios nostros. <!-- asterisk not visible in scan -->
 
-[Psalm.]{.rubric} [Exaudi, Deus, orationem meam. 65.](01-psalterium.md#psalmus-63)
+[Psalm.]{.psalm-ref} [Exaudi, Deus, orationem meam. 65.](01-psalterium.md#psalmus-63)
 
 ℣. Sanguis Jesu Christi Filii Dei. <!-- stop after ℣ not visible in scan --> \
 ℟. Emundet nos ab omni peccato.
@@ -20926,17 +20926,17 @@ Amen.
 [In tertio Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Exivit ergo Jesus, portans coronam spineam et purpureum vestimentum, et dicit eis: Ecce homo. <!-- asterisk not visible in scan -->
+[Antiph.]{.antiphon} Exivit ergo Jesus, portans coronam spineam et purpureum vestimentum, et dicit eis: Ecce homo. <!-- asterisk not visible in scan -->
 
-[Psalm.]{.rubric} [Ut quid, Deus, repulisti in finem. 74.](01-psalterium.md#psalmus-73)
+[Psalm.]{.psalm-ref} [Ut quid, Deus, repulisti in finem. 74.](01-psalterium.md#psalmus-73)
 
-[Antiph.]{.rubric} Et bajulans sibi crucem, exivit in eum, qui dicitur Calvariæ locum: ubi crucifixerunt eum. <!-- asterisk not visible in scan -->
+[Antiph.]{.antiphon} Et bajulans sibi crucem, exivit in eum, qui dicitur Calvariæ locum: ubi crucifixerunt eum. <!-- asterisk not visible in scan -->
 
-[Psalm.]{.rubric} [Domine Deus salutis meæ. 85.](01-psalterium.md#psalmus-87)
+[Psalm.]{.psalm-ref} [Domine Deus salutis meæ. 85.](01-psalterium.md#psalmus-87)
 
-[Antiph.]{.rubric} Ut viderunt eum jam mortuum, non fregerunt ejus crura, sed unus militum lancea latus ejus aperuit, et continuo exivit sanguis et aqua. <!-- asterisk not visible in scan -->
+[Antiph.]{.antiphon} Ut viderunt eum jam mortuum, non fregerunt ejus crura, sed unus militum lancea latus ejus aperuit, et continuo exivit sanguis et aqua. <!-- asterisk not visible in scan -->
 
-[Psalm.]{.rubric} [Deus ultionum Dominus. 88.](01-psalterium.md#psalmus-93)
+[Psalm.]{.psalm-ref} [Deus ultionum Dominus. 88.](01-psalterium.md#psalmus-93)
 
 ℣. Christus dilexit nos. \
 ℟. Et lavit nos a peccatis nostris in Sanguine suo.
@@ -20979,7 +20979,7 @@ Amen.
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Hi, qui amicti sunt \* stolis albis, qui sunt, et unde venerunt? [Ps.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Hi, qui amicti sunt \* stolis albis, qui sunt, et unde venerunt? [Ps.]{.psalm-ref} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 
 2. Hi sunt qui venerunt \* de tribulatione magna, et laverunt stolas suas in Sanguine Agni.
 
@@ -21069,7 +21069,7 @@ Erit sanguis agni vobis in signum, dicit dominus: Et videbo <!-- pdf 1388 = p. 1
 
 Hi sunt, qui venerunt.
 
-[Capit.]{.rubric} [Fratres, Christus, [ut supra.]{.rubric}](#pretiosissimi-sanguinis-capitulum-laudes) ℟. [br.]{.rubric} Redemisti nos, Domine, \* In sanguine tuo. Redemisti. ℣. Ex omni tribu, et lingua, et populo, et natione. In. Gloria Patri. Redemisti.
+[Capit.]{.capitulum-ref} [Fratres, Christus, [ut supra.]{.rubric}](#pretiosissimi-sanguinis-capitulum-laudes) ℟. [br.]{.responsory} Redemisti nos, Domine, \* In sanguine tuo. Redemisti. ℣. Ex omni tribu, et lingua, et populo, et natione. In. Gloria Patri. Redemisti.
 
 ℣. Sanguis Jesu Christi Filii Dei. \
 ℟. Emundat nos ab omni peccato.
@@ -21086,7 +21086,7 @@ Ideo sunt.
 
 [S]{.lettrine}[i]{.smallcaps} sanguis hircorum et taurorum, et cinis vitulæ aspersus inquinatos sanctificat ad emundationem carnis: quanto magis Sanguis Christi, qui per Spiritum sanctum semetipsum obtulit immaculatum Deo, emundabit conscientiam nostram ab operibus mortuis, ad serviendum Deo viventi?
 
-℟. [br.]{.rubric} Sanguis Jesu Christi Filii Dei \* Emundat nos. Sanguis. ℣. Ab omni peccato. Emundat nos. Gloria Patri. Sanguis. <!-- stop after final "Sanguis" faint -->
+℟. [br.]{.responsory} Sanguis Jesu Christi Filii Dei \* Emundat nos. Sanguis. ℣. Ab omni peccato. Emundat nos. Gloria Patri. Sanguis. <!-- stop after final "Sanguis" faint -->
 
 ℣. Christus dilexit nos. \
 ℟. Et lavit nos in Sanguine suo.
@@ -21103,7 +21103,7 @@ Beati.
 
 [A]{.lettrine}[ccipiens]{.smallcaps} Moyses sanguinem vitulorum et hircorum, cum aqua et lana coccinea et hyssopo, ipsum quoque librum et omnem populum aspersit, dicens: Hic sanguis testamenti, quod mandavit ad vos Deus.
 
-℟. [br.]{.rubric} Christus dilexit nos, et lavit nos \* In Sanguine suo. Christus. ℣. Et fecit nos regnum, et sacerdotes Deo et Patri. In. Gloria Patri. Christus.
+℟. [br.]{.responsory} Christus dilexit nos, et lavit nos \* In Sanguine suo. Christus. ℣. Et fecit nos regnum, et sacerdotes Deo et Patri. In. Gloria Patri. Christus.
 
 ℣. Justificati in Sanguine Christi. \
 ℟. Salvi erimus ab ira per ipsum.
@@ -21119,7 +21119,7 @@ Beati.
 
 Habebitis autem hunc diem in monumentum, et celebrabitis eum solemnem Domino in generationibus vestris cultu sempiterno.
 
-[Oratio,]{.rubric} [Omnipotens, [ut supra.]{.rubric}](#pretiosissimi-sanguinis-oratio)
+[Oratio]{.oration-ref}, [Omnipotens, [ut supra.]{.rubric}](#pretiosissimi-sanguinis-oratio)
 
 [Et fit com. Dominicæ.]{.rubric}
 
@@ -21215,7 +21215,7 @@ Habebitis autem hunc diem in monumentum, et celebrabitis eum solemnem Domino in 
 ℣. In omnem terram exivit sonus eorum. \
 ℟. Et in fines orbis terræ verba eorum.
 
-[Oratio,]{.rubric} [Deus, qui hodiernam, [ut supra.]{.rubric} 1283.](#octava-ss-apostolorum-oratio)
+[Oratio]{.oration-ref}, [Deus, qui hodiernam, [ut supra.]{.rubric} 1283.](#octava-ss-apostolorum-oratio)
 
 [Vesperæ de sequenti cum com. ut infra.]{.rubric}
 
@@ -21242,7 +21242,7 @@ Beata es, Maria, quæ credidisti: perficientur in te, quæ dicta sunt tibi a Dom
 [Oratio]{.oration-ref} [[ut ad Laudes.]{.ref}](#visitatio-bmv-oratio)
 :::
 
-[Et fit com. diei Oct. S. Joannis tantum, Antiph.]{.rubric} [Puer, qui.](#nativitas-s-joannis-baptistae-ad-magnificat-ii) ℣. Iste puer. [Oratio,]{.rubric} [Deus, qui præsentem diem, [ut supra.]{.rubric} 1262.](#nativitas-s-joannis-baptistae-oratio)
+[Et fit com. diei Oct. S. Joannis tantum, Antiph.]{.rubric} [Puer, qui.](#nativitas-s-joannis-baptistae-ad-magnificat-ii) ℣. Iste puer. [Oratio]{.oration-ref}, [Deus, qui præsentem diem, [ut supra.]{.rubric} 1262.](#nativitas-s-joannis-baptistae-oratio)
 
 [Ad Completorium, et Horas diei in fine Hymnorum dicitur:]{.rubric} Jesu, tibi sit gloria, Qui natus es de Virgine.
 
@@ -21250,7 +21250,7 @@ Beata es, Maria, quæ credidisti: perficientur in te, quæ dicta sunt tibi a Dom
 []{#visitatio-bmv-matutinum}[Ad Matutinum]{.hour}, [Invitatorium.]{.invitatory}
 :::
 
-Visitationem Virginis Mariæ celebremus, \* Christum ejus Filium adoremus Dominum. [Ps.]{.rubric} [Venite. 1.](01-psalterium.md#invitatorium-venite)
+Visitationem Virginis Mariæ celebremus, \* Christum ejus Filium adoremus Dominum. [Ps.]{.psalm-ref} [Venite. 1.](01-psalterium.md#invitatorium-venite)
 
 [Hymnus, Antiph. Psalmi et ℣℣. Nocturnorum]{.rubric} [[ut in Festis B. M. V.]{.rubric} cxxvi.](04-commune-sanctorum.md#festa-bmv-per-annum-matutinum)
 
@@ -21334,7 +21334,7 @@ Visitationem Virginis Mariæ celebremus, \* Christum ejus Filium adoremus Dominu
 
 []{#visitatio-bmv-r7}℟. Beatam me dicent omnes generationes: \* Quia fecit mihi Dominus magna, qui potens est, et sanctum nomen ejus. ℣. Et misericordia ejus a progenie in progenies timentibus eum. Quia.
 
-[Benedictio.]{.rubric} Cujus festum colimus, ipsa Virgo Virginum.
+[Benedictio.]{.blessing} Cujus festum colimus, ipsa Virgo Virginum.
 
 ::: heading
 [Lectio viii.]{.lesson}
@@ -21360,7 +21360,7 @@ Visitationem Virginis Mariæ celebremus, \* Christum ejus Filium adoremus Dominu
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Exurgens Maria, \* abiit in montana cum festinatione in civitatem Juda. [Psalm.]{.rubric} [Dominus <!-- pdf 1394 = p. 1289 -->[]{#pg-1289} regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Exurgens Maria, \* abiit in montana cum festinatione in civitatem Juda. [Psalm.]{.psalm-ref} [Dominus <!-- pdf 1394 = p. 1289 -->[]{#pg-1289} regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 
 2. Intravit Maria \* in domum Zachariæ, et salutavit Elisabeth.
 
@@ -21370,7 +21370,7 @@ Visitationem Virginis Mariæ celebremus, \* Christum ejus Filium adoremus Dominu
 
 5. Ex quo facta est \* vox salutationis tuæ in auribus meis, exultavit infans in utero meo, alleluja.
 
-[]{#visitatio-bmv-capitulum-laudes}[Capitulum.]{.rubric} [Ab initio,](04-commune-sanctorum.md#festa-bmv-per-annum-capitulum) [et Hymnus,]{.rubric} [O gloriosa. cxxxiv.](04-commune-sanctorum.md#hymnus-o-gloriosa-virginum)
+[]{#visitatio-bmv-capitulum-laudes}[Capitulum.]{.capitulum-ref} [Ab initio,](04-commune-sanctorum.md#festa-bmv-per-annum-capitulum) [et Hymnus,]{.rubric} [O gloriosa. cxxxiv.](04-commune-sanctorum.md#hymnus-o-gloriosa-virginum)
 
 ℣. Benedicta tu in mulieribus. \
 ℟. Et benedictus fructus ventris tui.
@@ -21408,9 +21408,9 @@ Cum audisset salutationem Mariæ Elisabeth, exclamavit voce magna, et dixit: Und
 
 Beatam me dicent omnes generationes, quia ancillam humilem respexit Deus, alleluja.
 
-[Oratio,]{.rubric} [Famulis tuis, [ut supra.]{.rubric}](#visitatio-bmv-oratio)
+[Oratio]{.oration-ref}, [Famulis tuis, [ut supra.]{.rubric}](#visitatio-bmv-oratio)
 
-[Deinde fit com. Oct. SS. Apostolorum, si de illa fit Officium die sequenti, Antiph.]{.rubric} [Petrus.](#p1284-com-ss-apostolorum) ℣. Constitues. [Oratio,]{.rubric} [Deus, qui hodiernam, [ut supra.]{.rubric} 1283.](#octava-ss-apostolorum-oratio)
+[Deinde fit com. Oct. SS. Apostolorum, si de illa fit Officium die sequenti, Antiph.]{.rubric} [Petrus.](#p1284-com-ss-apostolorum) ℣. Constitues. [Oratio]{.oration-ref}, [Deus, qui hodiernam, [ut supra.]{.rubric} 1283.](#octava-ss-apostolorum-oratio)
 
 ::: heading
 [DIE III. JULII.]{#p1289-de-octava-ss-apostolorum .date}
@@ -21532,7 +21532,7 @@ O quam speciosi pedes evangelizantium pacem, evangelizantium bona, dicentium Sio
 
 [O]{.lettrine}[mnipotens]{.smallcaps} sempiterne Deus, qui Slavoniæ gentes per beatos Confessores tuos atque Pontifices Cyrillum et Methodium ad agnitionem tui nominis venire tribuisti: præsta; ut quorum festivitate gloriamur, eorum consortio copulemur. Per Dominum.
 
-[]{#ss-cyrilli-et-methodii-matutinum}[Ad Matutinum, Hymnus]{.rubric} [[ut supra.]{.rubric}](#hymnus-sedibus-caeli-nitidis)
+[]{#ss-cyrilli-et-methodii-matutinum}[Ad Matutinum]{.hour}, [Hymnus]{.hymn-ref} [[ut supra.]{.rubric}](#hymnus-sedibus-caeli-nitidis)
 
 [In i. Nocturno Lectiones de Scriptura occurrente.]{.rubric}
 
@@ -21615,7 +21615,7 @@ Amen.
 
 In sanctitate et justitia servierunt Domino omnibus diebus suis: ideo stolam gloriæ induit illos Dominus Deus Israel.
 
-[Oratio,]{.rubric} [Omnipotens [ut supra.]{.rubric} 1291.](#ss-cyrilli-et-methodii-oratio)
+[Oratio]{.oration-ref}, [Omnipotens [ut supra.]{.rubric} 1291.](#ss-cyrilli-et-methodii-oratio)
 
 [Deinde fit com. Octavæ Dedicationis Ecclesiæ et SS. Petri et Pauli.]{.rubric}
 
@@ -21648,8 +21648,8 @@ Petrus Apostolus, et Paulus Doctor gentium, ipsi nos docuerunt legem tuam, Domin
 
 [Deinde fit com. SS. Cyrilli et Methodii.]{.rubric}
 
-[Antiph.]{.rubric} Isti sunt viri sancti, facti amici Dei, divinæ veritatis præconio gloriosi: linguæ eorum claves cœli factæ sunt. \
-℣. Sacerdotes. [Oratio,]{.rubric} [Omnipotens [ut supra.]{.rubric} 1291.](#ss-cyrilli-et-methodii-oratio)
+[Antiph.]{.antiphon} Isti sunt viri sancti, facti amici Dei, divinæ veritatis præconio gloriosi: linguæ eorum claves cœli factæ sunt. \
+℣. Sacerdotes. [Oratio]{.oration-ref}, [Omnipotens [ut supra.]{.rubric} 1291.](#ss-cyrilli-et-methodii-oratio)
 
 [Postea Oct. Dedicat. Eccles.]{.rubric}
 
@@ -21730,7 +21730,7 @@ Petrus Apostolus, et Paulus Doctor gentium, ipsi nos docuerunt legem tuam, Domin
 
 Gloriosi principes terræ, quomodo in vita sua dilexerunt se, ita et in morte non sunt separati.
 
-[Oratio.]{.rubric} [Deus, cujus, [ut supra.]{.rubric} 1293.](#in-octava-ss-apostolorum-oratio)
+[Oratio.]{.oration-ref} [Deus, cujus, [ut supra.]{.rubric} 1293.](#in-octava-ss-apostolorum-oratio)
 
 [Deinde fit com. Oct. Dedic. Ecclesiæ.]{.rubric}
 
@@ -21871,7 +21871,7 @@ Et nunc, reges, intelligite, erudimini, qui judicatis terram.
 [Oratio]{.oration-ref} [[ut ad Laudes.]{.ref}](#s-elisabeth-portugalliae-oratio)
 :::
 
-[Et fit com. S. Laurentii. Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio.]{.rubric} [Deus, qui ad ardua, [ut supra.]{.rubric} 1295.](#s-laurentii-a-brundusio-oratio)
+[Et fit com. S. Laurentii. Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio.]{.oration-ref} [Deus, qui ad ardua, [ut supra.]{.rubric} 1295.](#s-laurentii-a-brundusio-oratio)
 
 [Deinde Oct. Dedicat. Eccl.]{.rubric}
 
@@ -21879,21 +21879,21 @@ Et nunc, reges, intelligite, erudimini, qui judicatis terram.
 []{#s-elisabeth-portugalliae-matutinum}[Ad Matutinum]{.hour}, [Invitatorium.]{.invitatory}
 :::
 
-Laudemus Deum nostrum, \* In sanctis operibus beatæ Elisabeth. [Psalm.]{.rubric} [Venite. 1.](01-psalterium.md#invitatorium-venite)
+Laudemus Deum nostrum, \* In sanctis operibus beatæ Elisabeth. [Psalm.]{.psalm-ref} [Venite. 1.](01-psalterium.md#invitatorium-venite)
 
-[Hymnus.]{.rubric} [Domare cordis [ut supra.]{.rubric}](#hymnus-domare-cordis-impetus)
+[Hymnus.]{.hymn-ref} [Domare cordis [ut supra.]{.rubric}](#hymnus-domare-cordis-impetus)
 
 ::: heading
 [In primo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Elevata est magnificentia Elisabeth super cœlos. <!-- asterisk not visible in scan -->
+[Antiph.]{.antiphon} Elevata est magnificentia Elisabeth super cœlos. <!-- asterisk not visible in scan -->
 
-[Psal.]{.rubric} [[de Com. Virg.]{.rubric} lxxxvii.](04-commune-sanctorum.md#commune-virginum-i-nocturno)
+[Psal.]{.psalm-ref} [[de Com. Virg.]{.rubric} lxxxvii.](04-commune-sanctorum.md#commune-virginum-i-nocturno)
 
-[Antiph.]{.rubric} Veni, electa mea, et ponam in te thronum meum, quia concupivit Rex speciem tuam.
+[Antiph.]{.antiphon} Veni, electa mea, et ponam in te thronum meum, quia concupivit Rex speciem tuam.
 
-[Antiph.]{.rubric} Accepit benedictionem a Domino, et misericordiam a Deo salutari suo.
+[Antiph.]{.antiphon} Accepit benedictionem a Domino, et misericordiam a Deo salutari suo.
 
 ℣. Multæ filiæ congregaverunt divitias. \
 ℟. Tu supergressa es universas.
@@ -21910,11 +21910,11 @@ Laudemus Deum nostrum, \* In sanctis operibus beatæ Elisabeth. [Psalm.]{.rubric
 [In secundo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Propter veritatem, et mansuetudinem, et justitiam deducet te mirabiliter dextera tua.
+[Antiph.]{.antiphon} Propter veritatem, et mansuetudinem, et justitiam deducet te mirabiliter dextera tua.
 
-[Antiph.]{.rubric} Arcum conteret, et confringet arma, et scuta comburet igni.
+[Antiph.]{.antiphon} Arcum conteret, et confringet arma, et scuta comburet igni.
 
-[Antiph.]{.rubric} Justitia et misericordia plena est dextera tua.
+[Antiph.]{.antiphon} Justitia et misericordia plena est dextera tua.
 
 ℣. Virga tua, et baculus tuus. \
 ℟. Ipsa me consolata sunt.
@@ -21947,11 +21947,11 @@ Laudemus Deum nostrum, \* In sanctis operibus beatæ Elisabeth. [Psalm.]{.rubric
 [In tertio Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Confessio et pulchritudo in conspectu ejus, sanctitas, et magnificentia in sanctificatione ejus.
+[Antiph.]{.antiphon} Confessio et pulchritudo in conspectu ejus, sanctitas, et magnificentia in sanctificatione ejus.
 
-[Antiph.]{.rubric} Annuntiaverunt cœli justitiam ejus et viderunt omnes populi gloriam ejus.
+[Antiph.]{.antiphon} Annuntiaverunt cœli justitiam ejus et viderunt omnes populi gloriam ejus.
 
-[Antiph.]{.rubric} Judicavit in justitia et populos in æquitate.
+[Antiph.]{.antiphon} Judicavit in justitia et populos in æquitate.
 
 ℣. Ignis ante ipsam præcedet. \
 ℟. Et inflammabit in circuitu inimicos ejus.
@@ -21968,7 +21968,7 @@ Laudemus Deum nostrum, \* In sanctis operibus beatæ Elisabeth. [Psalm.]{.rubric
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Dum esset Rex \* in accubitu <!-- pdf 1406 = p. 1301 -->[]{#pg-1301} suo, nardus mea dedit odorem suavitatis. [Ps.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Dum esset Rex \* in accubitu <!-- pdf 1406 = p. 1301 -->[]{#pg-1301} suo, nardus mea dedit odorem suavitatis. [Ps.]{.psalm-ref} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 
 2. Et concupiscet Rex \* decorem tuum, quia ipse est Dominus Deus tuus <!-- stop not visible in scan -->
 
@@ -22046,7 +22046,7 @@ Tu gloria Jerusalem, tu lætitia Israel, tu honorificentia populi tui.
 ℣. Ora pro nobis beata Elisabeth. \
 ℟. Ut digni efficiamur promissionibus Christi.
 
-[Oratio.]{.rubric} [Clementissime Deus, [ut supra.]{.rubric}](#s-elisabeth-portugalliae-oratio)
+[Oratio.]{.oration-ref} [Clementissime Deus, [ut supra.]{.rubric}](#s-elisabeth-portugalliae-oratio)
 
 [In i. Noct. Lectiones,]{.rubric} [Fratres: Debitores, [de Comm.]{.rubric} xliii.](04-commune-sanctorum.md#commune-plurimorum-martyrum-i-nocturno)
 
@@ -22094,7 +22094,7 @@ Tu gloria Jerusalem, tu lætitia Israel, tu honorificentia populi tui.
 
 [Omnia]{.rubric} [[de Communi plur. Mart.]{.rubric} xlii.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} Istorum. ℣. Lætamini.
+[Antiph.]{.antiphon} Istorum. ℣. Lætamini.
 
 ::: heading
 []{#ss-septem-fratrum-oratio}[Oratio.]{.oration}
@@ -22188,7 +22188,7 @@ Tu gloria Jerusalem, tu lætitia Israel, tu honorificentia populi tui.
 
 [Ad Vesperas ut in i. Vesp. diei Dedicationis.]{.rubric}
 
-[Pro com. SS. VII. Fratrum, Mart. Antiph.]{.rubric} Gaudent. ℣. Exultabunt. [Oratio.]{.rubric} [Præsta, [ut supra.]{.rubric} 1303.](#ss-septem-fratrum-oratio)
+[Pro com. SS. VII. Fratrum, Mart. Antiph.]{.rubric} Gaudent. ℣. Exultabunt. [Oratio.]{.oration-ref} [Præsta, [ut supra.]{.rubric} 1303.](#ss-septem-fratrum-oratio)
 
 []{#festum-pius-i}[Deinde S. Pii, Papæ et Mart. Antiph.]{.rubric} Iste Sanctus. ℣. Gloria et.
 
@@ -22210,7 +22210,7 @@ Tu gloria Jerusalem, tu lætitia Israel, tu honorificentia populi tui.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-[In Laudibus fit com. S. Pii Papæ et Mart. Antiph.]{.rubric} Qui odit. ℣. Justus. [Oratio.]{.rubric} [Infirmitatem, [ut supra.]{.rubric}](#s-pii-i-oratio)
+[In Laudibus fit com. S. Pii Papæ et Mart. Antiph.]{.rubric} Qui odit. ℣. Justus. [Oratio.]{.oration-ref} [Infirmitatem, [ut supra.]{.rubric}](#s-pii-i-oratio)
 
 [Vesperæ a Capitulo de sequenti, com. præc. et SS. MM.]{.rubric}
 
@@ -22313,7 +22313,7 @@ Tu gloria Jerusalem, tu lætitia Israel, tu honorificentia populi tui.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-[In Laudibus fit com. SS. Naboris et Felicis, Mart. Antiph.]{.rubric} Vestri capilli. ℣. Exultabunt. [Oratio.]{.rubric} [Præsta, [ut supra]{.rubric} 1306.](#ss-naboris-et-felicis-oratio)
+[In Laudibus fit com. SS. Naboris et Felicis, Mart. Antiph.]{.rubric} Vestri capilli. ℣. Exultabunt. [Oratio.]{.oration-ref} [Præsta, [ut supra]{.rubric} 1306.](#ss-naboris-et-felicis-oratio)
 
 [In ii. Vesperis fit com. sequentis.]{.rubric}
 
@@ -22329,7 +22329,7 @@ Tu gloria Jerusalem, tu lætitia Israel, tu honorificentia populi tui.
 
 [Omnia]{.rubric} [[de Communi unius Mart.]{.rubric} xxii.](04-commune-sanctorum.md#commune-unius-martyris) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} Iste Sanctus. ℣. Gloria et honore.
+[Antiph.]{.antiphon} Iste Sanctus. ℣. Gloria et honore.
 
 ::: heading
 []{#s-anacleti-oratio}[Oratio.]{.oration}
@@ -22381,7 +22381,7 @@ Tu gloria Jerusalem, tu lætitia Israel, tu honorificentia populi tui.
 []{#s-bonaventurae-i-vesperae}[In i. Vesperis]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Ecce vir bonus et benignus, verecundus visu, modestus moribus, <!-- pdf 1414 = p. 1309 -->[]{#pg-1309} et eloquio decorus. [Ps.]{.rubric} [Dixit Dominus, [cum reliquis ut in i. Vesperis Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
+1. Ecce vir bonus et benignus, verecundus visu, modestus moribus, <!-- pdf 1414 = p. 1309 -->[]{#pg-1309} et eloquio decorus. [Ps.]{.psalm-ref} [Dixit Dominus, [cum reliquis ut in i. Vesperis Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
 
 2. In omnibus seipsum præbuit exemplum bonorum operum in doctrina, in integritate, in gravitate.
 
@@ -22441,7 +22441,7 @@ Laudis honores. Amen.
 []{#s-bonaventurae-matutinum}[Ad Matutinum]{.hour}, [Invitatorium.]{.invitatory}
 :::
 
-Deum, qui docet hominem scientiam, \* Venite, adoremus. [Ps.]{.rubric} [Venite. 1.](01-psalterium.md#invitatorium-venite)
+Deum, qui docet hominem scientiam, \* Venite, adoremus. [Ps.]{.psalm-ref} [Venite. 1.](01-psalterium.md#invitatorium-venite)
 
 ::: heading
 []{#hymnus-voce-laetanti-modulis-canoris}[Hymnus.]{.hymn}
@@ -22477,13 +22477,13 @@ Amen.
 [In primo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Natus est homo, firmamentum gentis; rector fratrum, stabilimentum populi.
+[Antiph.]{.antiphon} Natus est homo, firmamentum gentis; rector fratrum, stabilimentum populi.
 
-[Psalmi]{.rubric} [[de Comm. Conf. Pont.]{.rubric} lv.](04-commune-sanctorum.md#commune-confessoris-pontificis-matutinum)
+[Psalmi]{.psalm-ref} [[de Comm. Conf. Pont.]{.rubric} lv.](04-commune-sanctorum.md#commune-confessoris-pontificis-matutinum)
 
-[Antiph.]{.rubric} Surrexit quasi ignis, et verbum ipsius quasi facula ardens.
+[Antiph.]{.antiphon} Surrexit quasi ignis, et verbum ipsius quasi facula ardens.
 
-[Antiph.]{.rubric} Concrevit ut pluvia doctrina ejus, fluit ut ros eloquium <!-- pdf 1415 = p. 1310 -->[]{#pg-1310} ejus, quasi stillæ super gramina.
+[Antiph.]{.antiphon} Concrevit ut pluvia doctrina ejus, fluit ut ros eloquium <!-- pdf 1415 = p. 1310 -->[]{#pg-1310} ejus, quasi stillæ super gramina.
 
 ℣. Amavit eum Dominus, et ornavit eum. \
 ℟. Stolam gloriæ induit eum.
@@ -22520,11 +22520,11 @@ Amen.
 
  <!-- stop not visible in scan -->
 
-[Antiph.]{.rubric} Ubi est humilitas, ibi est sapientia, simplicitas justorum diriget eos.
+[Antiph.]{.antiphon} Ubi est humilitas, ibi est sapientia, simplicitas justorum diriget eos.
 
-[Antiph.]{.rubric} Mansueti hæreditabunt terram, et delectabuntur in multitudine pacis.
+[Antiph.]{.antiphon} Mansueti hæreditabunt terram, et delectabuntur in multitudine pacis.
 
-[Antiph.]{.rubric} Ostendit ex bona conversatione operationem suam in mansuetudine sapientiæ.
+[Antiph.]{.antiphon} Ostendit ex bona conversatione operationem suam in mansuetudine sapientiæ.
 
 <!-- pdf 1416 = p. 1311 -->
 []{#pg-1311}℣. Elegit eum Dominus Sacerdotem sibi. \
@@ -22558,12 +22558,12 @@ Amen.
 [In tertio Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Ecce vere Israelita, in quo dolus non est: beati qui te viderunt, et in amicitia tua decorati sunt.
+[Antiph.]{.antiphon} Ecce vere Israelita, in quo dolus non est: beati qui te viderunt, et in amicitia tua decorati sunt.
 
 <!-- pdf 1418 = p. 1313 -->
-[]{#pg-1313}[Antiph.]{.rubric} Erat lucerna ardens, et lucens: et multi exultaverunt in luce ejus.
+[]{#pg-1313}[Antiph.]{.antiphon} Erat lucerna ardens, et lucens: et multi exultaverunt in luce ejus.
 
-[Antiph.]{.rubric} Beati mites, quoniam ipsi possidebunt terram: beati pacifici, quoniam filii Dei vocabuntur.
+[Antiph.]{.antiphon} Beati mites, quoniam ipsi possidebunt terram: beati pacifici, quoniam filii Dei vocabuntur.
 
 ℣. Tu es Sacerdos in æternum. \
 ℟. Secundum ordinem Melchisedech.
@@ -22608,7 +22608,7 @@ Amen.
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Dabo vobis pastorem \* juxta cor meum, et pascet vos scientia et doctrina. [Ps.]{.rubric} [Dominus regnavit [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Dabo vobis pastorem \* juxta cor meum, et pascet vos scientia et doctrina. [Ps.]{.psalm-ref} [Dominus regnavit [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 
 2. Sapientia ejus \* pudica fuit et pacifica, modesta, suadibilis, bonis consentiens, plena misericordia, et fructibus bonis.
 
@@ -22674,7 +22674,7 @@ Qui docti fuerint, fulgebunt quasi splendor firmamenti, et qui ad justitiam erud
 
 Sapientia ejus.
 
-[Capitulum.]{.rubric} [Sapientiam amavi.](#s-bonaventurae-capitulum-laudes) ℟. [br.]{.rubric} [Amavit. ℣. Elegit. [de Communi.]{.rubric} lxii.](04-commune-sanctorum.md#commune-confessoris-pontificis-ad-tertiam)
+[Capitulum.]{.capitulum-ref} [Sapientiam amavi.](#s-bonaventurae-capitulum-laudes) ℟. [br.]{.responsory-ref} [Amavit. ℣. Elegit. [de Communi.]{.rubric} lxii.](04-commune-sanctorum.md#commune-confessoris-pontificis-ad-tertiam)
 
 ::: heading
 []{#s-bonaventurae-ad-sextam}[Ad Sextam]{.hour}, [Antiph.]{.antiphon}
@@ -22690,7 +22690,7 @@ Prævaluit.
 
 [L]{.lettrine}[abores]{.smallcaps} sapientiæ magnas habent virtutes: sobrietatem enim et prudentiam docet, et justitiam, et virtutem, quibus utilius nihil est in vita hominibus.
 
-℟. [br.]{.rubric} [Elegit. ℣. Tu es sacerdos. lxiii.](04-commune-sanctorum.md#commune-confessoris-pontificis-ad-sextam)
+℟. [br.]{.responsory-ref} [Elegit. ℣. Tu es sacerdos. lxiii.](04-commune-sanctorum.md#commune-confessoris-pontificis-ad-sextam)
 
 ::: heading
 []{#s-bonaventurae-ad-nonam}[Ad Nonam]{.hour}, [Antiph.]{.antiphon}
@@ -22704,7 +22704,7 @@ Sapientiam ejus.
 
 [I]{.lettrine}[ntrans]{.smallcaps} in domum meam, conquiescam cum sapientia: non enim habet amaritudinem conversatio illius, nec tædium convictus illius, sed lætitiam et gaudium.
 
-℟. [br.]{.rubric} [Tu es sacerdos. ℣. Justum. lxiii.](04-commune-sanctorum.md#commune-confessoris-pontificis-ad-nonam)
+℟. [br.]{.responsory-ref} [Tu es sacerdos. ℣. Justum. lxiii.](04-commune-sanctorum.md#commune-confessoris-pontificis-ad-nonam)
 
 []{#s-bonaventurae-ii-vesperae}[In ii. Vesperis, Antiph. Capitulum, Hymnus et ℣.]{.rubric} [[ut in Laudibus.]{.rubric}](#s-bonaventurae-laudes) [[Psalmi de Dominica]{.rubric} 105.](01-psalterium.md#psalterium-vesperae) [et loco ultimi, Psalm.]{.rubric} [Memento Domine David. 113.](01-psalterium.md#psalmus-131) [Antiph. ad Magnificat.]{.rubric} [O Doctor, [ut in i. Vesperis.]{.rubric}](#s-bonaventurae-ad-magnificat-i)
 
@@ -22724,7 +22724,7 @@ Sapientiam ejus.
 
 [Omnia]{.rubric} [[de Comm. nec Virg. nec Mart.]{.rubric} xcviii.](04-commune-sanctorum.md#commune-nec-virginum-nec-martyrum) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} Simile est. ℣. Specie.
+[Antiph.]{.antiphon} Simile est. ℣. Specie.
 
 ::: heading
 []{#b-angelinae-oratio}[Oratio.]{.oration}
@@ -22791,7 +22791,7 @@ Sancta Maria, succurre miseris, juva pusillanimes, refove flebiles, ora pro popu
 
 [D]{.lettrine}[eus]{.smallcaps}, qui beatissimæ semper Virginis et Genitricis tuæ Mariæ singulari titulo Carmeli Ordinem decorasti: concede propitius; ut cujus hodie Commemorationem solemni celebramus Officio, ejus muniti præsidiis, ad gaudia sempiterna pervenire mereamur. Qui vivis.
 
-[Et fit com. B. Angelinæ, Antiph.]{.rubric} Manum. ℣. Diffusa. [Oratio,]{.rubric} [Deus, qui beatam, [ut supra.]{.rubric} 1315.](#b-angelinae-oratio)
+[Et fit com. B. Angelinæ, Antiph.]{.rubric} Manum. ℣. Diffusa. [Oratio]{.oration-ref}, [Deus, qui beatam, [ut supra.]{.rubric} 1315.](#b-angelinae-oratio)
 
 [Deinde Octavæ S. Bonaventuræ.]{.rubric}
 
@@ -22939,7 +22939,7 @@ Sancta Maria, succurre miseris, juva pusillanimes, refove flebiles, ora pro popu
 
 [O]{.lettrine}[mnipotens]{.smallcaps} sempiterne Deus, qui beatum Simonem Confessorem tuum evangelicæ prædicationis gratia sublimasti: concede propitius; ut ejus doctrinæ pabulo nutriti, quæ tibi sunt placita exequentes, per semitas justitiæ ad cœlestem <!-- pdf 1425 = p. 1320 -->[]{#pg-1320} patriam feliciter pervenire valeamus. Per Dominum.
 
-[Pro com. S. Alexii Conf. Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum deduxit. [Oratio.]{.rubric} [Deus, qui beatum Alexium, [ut supra.]{.rubric} 1318.](#s-alexii-oratio)
+[Pro com. S. Alexii Conf. Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum deduxit. [Oratio.]{.oration-ref} [Deus, qui beatum Alexium, [ut supra.]{.rubric} 1318.](#s-alexii-oratio)
 
 [Deinde fit com. Oct. S. Bonaventuræ.]{.rubric}
 
@@ -22994,7 +22994,7 @@ Sancta Maria, succurre miseris, juva pusillanimes, refove flebiles, ora pro popu
 [In Laudibus fit com. Octavæ S. Bonaventuræ]{.rubric} <!-- stop not visible in scan -->
 
 [Deinde SS. Symphorosæ, etc. Mart. Antiph.]{.rubric} Vestri capilli. \
-℟. Exultabunt. <!-- sic: ℟ for ℣ --> [Oratio,]{.rubric} [Deus, qui nos, [ut supra.]{.rubric} 1320.](#ss-symphorosae-et-filiorum-oratio)
+℟. Exultabunt. <!-- sic: ℟ for ℣ --> [Oratio]{.oration-ref}, [Deus, qui nos, [ut supra.]{.rubric} 1320.](#ss-symphorosae-et-filiorum-oratio)
 
 [Vesperæ a Capitulo de sequenti, com. præc. et Octavæ.]{.rubric}
 
@@ -23016,7 +23016,7 @@ Sancta Maria, succurre miseris, juva pusillanimes, refove flebiles, ora pro popu
 
 [D]{.lettrine}[eus]{.smallcaps}, qui beatum Joannem Confessorem tuum eximiæ humilitatis, et patientiæ donis decorasti: concede propitius: ut ejusdem imitantes exempla, consequamur et præmia. Per Dominum.
 
-[Et fit com. B. Simonis, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio,]{.rubric} [Omnipotens, [ut supra.]{.rubric} 1319.](#b-simonis-a-lypnica-oratio)
+[Et fit com. B. Simonis, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio]{.oration-ref}, [Omnipotens, [ut supra.]{.rubric} 1319.](#b-simonis-a-lypnica-oratio)
 
 [Deinde Oct. S. Bonaventuræ.]{.rubric}
 
@@ -23106,7 +23106,7 @@ Sancta Maria, succurre miseris, juva pusillanimes, refove flebiles, ora pro popu
 
 [D]{.lettrine}[eus]{.smallcaps}, misericordiarum Pater, per merita et intercessionem beati Hieronymi, quem orphanis adjutorem, et patrem esse voluisti: concede; ut spiritum adoptionis, quo filii tui nominamur et sumus, fideliter custodiamus. Per Dominum.
 
-[Pro com. B. Joannis, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio,]{.rubric} [Deus, qui, [ut supra.]{.rubric} 1321.](#b-joannis-de-dukla-oratio)
+[Pro com. B. Joannis, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio]{.oration-ref}, [Deus, qui, [ut supra.]{.rubric} 1321.](#b-joannis-de-dukla-oratio)
 
 [Deinde fit com. Octavæ S. Bonaventuræ.]{.rubric}
 
@@ -23187,7 +23187,7 @@ Sancta Maria, succurre miseris, juva pusillanimes, refove flebiles, ora pro popu
 
 [In Laudibus fit com. Octavæ S. Bonaventuræ.]{.rubric}
 
-[Deinde S. Margaritæ, Virg. et Mart. Antiph.]{.rubric} [Simile.](04-commune-sanctorum.md#commune-virginum) ℣. Diffusa. [Oratio,]{.rubric} [Indulgentiam, [ut supra.]{.rubric} 1323.](#s-margaritae-oratio)
+[Deinde S. Margaritæ, Virg. et Mart. Antiph.]{.rubric} [Simile.](04-commune-sanctorum.md#commune-virginum) ℣. Diffusa. [Oratio]{.oration-ref}, [Indulgentiam, [ut supra.]{.rubric} 1323.](#s-margaritae-oratio)
 
 [Vesperæ a Capit. de die Oct. S. Bonaventuræ, cum com. præcedentis et S. Praxedis Virg. ut]{.rubric} [[infra.]{.rubric}](#s-praxedis-oratio)
 
@@ -23203,7 +23203,7 @@ Sancta Maria, succurre miseris, juva pusillanimes, refove flebiles, ora pro popu
 
 [Omnia ut in die]{.rubric} [1308.](#p1308-s-bonaventurae) [præter sequentia.]{.rubric}
 
-[Et fit com. S. Hieronymi, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio,]{.rubric} [Deus, [ut supra.]{.rubric} 1323.](#s-hieronymi-aemiliani-oratio)
+[Et fit com. S. Hieronymi, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio]{.oration-ref}, [Deus, [ut supra.]{.rubric} 1323.](#s-hieronymi-aemiliani-oratio)
 
 []{#festum-praxedes}[Deinde S. Praxedis, Virginis, Antiph.]{.rubric} [Veni, sponsa.](04-commune-sanctorum.md#commune-virginum) ℣. Specie.
 
@@ -23289,7 +23289,7 @@ Sancta Maria, succurre miseris, juva pusillanimes, refove flebiles, ora pro popu
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-[In Laudibus fit com. S. Praxedis, Virg. Antiph.]{.rubric} [Simile.](04-commune-sanctorum.md#commune-virginum) ℣. Diffusa. [Oratio,]{.rubric} [Exaudi nos, [ut supra.]{.rubric} 1326.](#s-praxedis-oratio)
+[In Laudibus fit com. S. Praxedis, Virg. Antiph.]{.rubric} [Simile.](04-commune-sanctorum.md#commune-virginum) ℣. Diffusa. [Oratio]{.oration-ref}, [Exaudi nos, [ut supra.]{.rubric} 1326.](#s-praxedis-oratio)
 
 [Vesperæ a Capitulo de seq. com. præc.]{.rubric}
 
@@ -23349,13 +23349,13 @@ Mulier, quæ erat in civitate peccatrix, ut cognovit, quod Jesus accubuit in dom
 
 []{#s-mariae-magdalenae-oratio}[B]{.lettrine}[eatæ]{.smallcaps} Mariæ Magdalenæ, quæsumus Domine, suffragiis adjuvemur: cujus precibus exoratus, quatriduanum fratrem Lazarum vivum ab inferis resuscitasti. Qui vivis.
 
-[Et fit com. Oct. S. Bonaventuræ, Antiph.]{.rubric} [O Doctor.](04-commune-sanctorum.md#commune-doctorum-ad-magnificat) ℣. Ora pro nobis. [Oratio,]{.rubric} [Deus, qui Ecclesiæ tuæ, [ut supra.]{.rubric} 1314.](#s-bonaventurae-oratio)
+[Et fit com. Oct. S. Bonaventuræ, Antiph.]{.rubric} [O Doctor.](04-commune-sanctorum.md#commune-doctorum-ad-magnificat) ℣. Ora pro nobis. [Oratio]{.oration-ref}, [Deus, qui Ecclesiæ tuæ, [ut supra.]{.rubric} 1314.](#s-bonaventurae-oratio)
 
 ::: heading
 []{#s-mariae-magdalenae-matutinum}[Ad Matutinum]{.hour}, [Invitatorium,]{.invitatory}
 :::
 
-Laudemus Deum nostrum, \* In conversione Mariæ Magdalenæ. [Psalm.]{.rubric} [Venite. 1.](01-psalterium.md#invitatorium-venite)
+Laudemus Deum nostrum, \* In conversione Mariæ Magdalenæ. [Psalm.]{.psalm-ref} [Venite. 1.](01-psalterium.md#invitatorium-venite)
 
 ::: heading
 []{#hymnus-maria-castis-osculis}[Hymnus.]{.hymn}
@@ -23511,7 +23511,7 @@ Remittit, et dat præmia. Amen.
 
 Maria unxit pedes Jesu, et extersit capillis suis: et domus impleta est ex odore unguenti.
 
-[Oratio,]{.rubric} [Beatæ Mariæ, [ut supra.]{.rubric} 1328.](#s-mariae-magdalenae-oratio)
+[Oratio]{.oration-ref}, [Beatæ Mariæ, [ut supra.]{.rubric} 1328.](#s-mariae-magdalenae-oratio)
 
 [Vesperæ a Capit. de S. Apollinari cum com. ut]{.rubric} [[infra.]{.rubric}](#s-mariae-magdalenae-commemoratio)
 
@@ -23537,7 +23537,7 @@ Maria unxit pedes Jesu, et extersit capillis suis: et domus impleta est ex odore
 ℣. Elegit eam Deus, et præelegit eam. \
 ℟. In tabernaculo suo habitare facit eam.
 
-[Oratio,]{.rubric} [Beatæ Mariæ, [ut supra.]{.rubric} 1328.](#s-mariae-magdalenae-oratio)
+[Oratio]{.oration-ref}, [Beatæ Mariæ, [ut supra.]{.rubric} 1328.](#s-mariae-magdalenae-oratio)
 
 []{#festum-liborius}[Deinde com. S. Liborii, Episc. et Conf. Antiph.]{.rubric} [Sacerdos.](04-commune-sanctorum.md#commune-confessoris-pontificis) ℣. Amavit eum.
 
@@ -23619,7 +23619,7 @@ Maria unxit pedes Jesu, et extersit capillis suis: et domus impleta est ex odore
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-[In Laudibus fit com. S. Liborii, Antiph.]{.rubric} [Euge.](04-commune-sanctorum.md#commune-confessoris-pontificis) ℣. Justum. [Oratio,]{.rubric} [Da quæsumus, [ut supra.]{.rubric} 1331.](#s-liborii-oratio)
+[In Laudibus fit com. S. Liborii, Antiph.]{.rubric} [Euge.](04-commune-sanctorum.md#commune-confessoris-pontificis) ℣. Justum. [Oratio]{.oration-ref}, [Da quæsumus, [ut supra.]{.rubric} 1331.](#s-liborii-oratio)
 
 [Vesperæ de sequenti, com. præc. tantum.]{.rubric}
 
@@ -23646,7 +23646,7 @@ Maria unxit pedes Jesu, et extersit capillis suis: et domus impleta est ex odore
 
 []{#s-francisci-solani-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui plurimas Americæ gentes per beatum Franciscum ad sinum Ecclesiæ perduxisti: ejus meritis et precibus indignationem tuam a peccatis nostris averte, et in gentes quæ te non cognoverunt, timorem nominis tui benignus immitte. Per Dominum.
 
-[Pro com. S. Apollinaris, Ant.]{.rubric} [Qui vult.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Justum. [Oratio,]{.rubric} [Deus, [ut supra.]{.rubric} 1331.](#s-apollinaris-oratio)
+[Pro com. S. Apollinaris, Ant.]{.rubric} [Qui vult.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Justum. [Oratio]{.oration-ref}, [Deus, [ut supra.]{.rubric} 1331.](#s-apollinaris-oratio)
 
 [In i. Nocturno Lectiones,]{.rubric} [Beatus vir. [de comm. ii. loco.]{.rubric}](04-commune-sanctorum.md#commune-confessoris-non-pontificis-i-nocturno-ii)
 
@@ -23752,7 +23752,7 @@ Maria unxit pedes Jesu, et extersit capillis suis: et domus impleta est ex odore
 
 []{#s-jacobi-oratio}[E]{.lettrine}[sto]{.smallcaps}, Domine, plebi tuæ sanctificator et custos: ut Apostoli tui Jacobi munita præsidiis, et conversatione tibi placeat, et secura mente deserviat. Per Dominum.
 
-[Et fit com. S. Francisci Solani, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Ora pro nobis. [Oratio,]{.rubric} [Deus, qui plurimas, [ut supra.]{.rubric} 1333.](#s-francisci-solani-oratio)
+[Et fit com. S. Francisci Solani, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Ora pro nobis. [Oratio]{.oration-ref}, [Deus, qui plurimas, [ut supra.]{.rubric} 1333.](#s-francisci-solani-oratio)
 
 [In i. Nocturno Lectiones]{.rubric} [Sic nos existimet, [de Comm.]{.rubric} vi.](04-commune-sanctorum.md#commune-apostolorum-i-nocturno)
 
@@ -23838,7 +23838,7 @@ Maria unxit pedes Jesu, et extersit capillis suis: et domus impleta est ex odore
 
 [Omnia de Comm. nec Virg. nec Mart.]{.rubric} [xcviii.](04-commune-sanctorum.md#commune-nec-virginum-nec-martyrum) [præter seq.]{.rubric}
 
-[Antiph.]{.rubric} [Simile.](04-commune-sanctorum.md#commune-nec-virginum-nec-martyrum) ℣. Specie.
+[Antiph.]{.antiphon-ref} [Simile.](04-commune-sanctorum.md#commune-nec-virginum-nec-martyrum) ℣. Specie.
 
 ::: heading
 [Oratio.]{.oration}
@@ -23892,7 +23892,7 @@ Maria unxit pedes Jesu, et extersit capillis suis: et domus impleta est ex odore
 
 [Omnia de Communi Virginum,]{.rubric} [lxxxvi,](04-commune-sanctorum.md#commune-virginum) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} [Veni sponsa.](04-commune-sanctorum.md#commune-virginum) ℣. Specie.
+[Antiph.]{.antiphon-ref} [Veni sponsa.](04-commune-sanctorum.md#commune-virginum) ℣. Specie.
 
 ::: heading
 [Oratio.]{.oration}
@@ -23948,7 +23948,7 @@ Maria unxit pedes Jesu, et extersit capillis suis: et domus impleta est ex odore
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-[In Laudibus fit com. S. Pantaleonis, Mart. Antiph.]{.rubric} [Qui](04-commune-sanctorum.md#commune-unius-martyris) <!-- pdf 1446 = p. 1341 -->[]{#pg-1341} [odit.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Justus. [Oratio,]{.rubric} [Præsta, [ut supra.]{.rubric} 1339.](#s-pantaleonis-oratio)
+[In Laudibus fit com. S. Pantaleonis, Mart. Antiph.]{.rubric} [Qui](04-commune-sanctorum.md#commune-unius-martyris) <!-- pdf 1446 = p. 1341 -->[]{#pg-1341} [odit.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Justus. [Oratio]{.oration-ref}, [Præsta, [ut supra.]{.rubric} 1339.](#s-pantaleonis-oratio)
 
 [In ii. Vesperis fit com. seq.]{.rubric}
 
@@ -23962,7 +23962,7 @@ Maria unxit pedes Jesu, et extersit capillis suis: et domus impleta est ex odore
 
 [Omnia de Communi plur. Mart.]{.rubric} [xli.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} [Istorum.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. Lætamini.
+[Antiph.]{.antiphon-ref} [Istorum.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. Lætamini.
 
 ::: heading
 [Oratio.]{.oration}
@@ -24018,7 +24018,7 @@ Maria unxit pedes Jesu, et extersit capillis suis: et domus impleta est ex odore
 
 []{#s-marthae-oratio}[E]{.lettrine}[xaudi]{.smallcaps}, nos, Deus salutaris noster: ut sicut de beatæ Marthæ Virginis tuæ festivitate gaudemus, ita piæ devotionis erudiamur affectu. Per Dominum.
 
-[]{#s-marthae-commemorationes}[Et fit com. SS. Nazarii, etc. Antiph.]{.rubric} [Gaudent.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. Exultabunt. [Oratio,]{.rubric} [Sanctorum, [ut supra.]{.rubric} 1341.](#ss-nazarii-et-celsi-oratio)
+[]{#s-marthae-commemorationes}[Et fit com. SS. Nazarii, etc. Antiph.]{.rubric} [Gaudent.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. Exultabunt. [Oratio]{.oration-ref}, [Sanctorum, [ut supra.]{.rubric} 1341.](#ss-nazarii-et-celsi-oratio)
 
 []{#festum-felix-et-soc}[Postea SS. Felicis, Simplicii, Faustini, et Beatricis, Mart. Antiph.]{.rubric} [Istorum.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. Lætamini.
 
@@ -24094,7 +24094,7 @@ Maria unxit pedes Jesu, et extersit capillis suis: et domus impleta est ex odore
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-[In Laudibus fit com. SS. Mart. Felicis, etc. Antiph.]{.rubric} [Vestri capilli.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. Exultabunt. [Oratio,]{.rubric} [Præsta, [ut supra.]{.rubric} 1342.](#ss-felicis-simplicii-oratio)
+[In Laudibus fit com. SS. Mart. Felicis, etc. Antiph.]{.rubric} [Vestri capilli.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. Exultabunt. [Oratio]{.oration-ref}, [Præsta, [ut supra.]{.rubric} 1342.](#ss-felicis-simplicii-oratio)
 
 [Vesperæ de sequenti, cum com. ut]{.rubric} [[infra.]{.rubric}](#s-camilli-commemorationes)
 
@@ -24118,7 +24118,7 @@ Maria unxit pedes Jesu, et extersit capillis suis: et domus impleta est ex odore
 
 []{#s-camilli-de-lellis-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui sanctum Camillum ad animarum in extremo agone luctantium subsidium, singulari charitatis prærogativa decorasti: ejus, quæsumus, meritis spiritum nobis tuæ dilectionis infunde; ut in hora exitus nostri hostem vincere, et ad cœlestem mereamur coronam pervenire. Per Dominum.
 
-[]{#s-camilli-commemorationes}[Deinde fit com. S. Marthæ Virg. Antiph.]{.rubric} [Veni, sponsa.](04-commune-sanctorum.md#commune-virginum) ℣. Diffusa. [Oratio,]{.rubric} [Exaudi nos, [ut supra.]{.rubric} 1342.](#s-marthae-oratio)
+[]{#s-camilli-commemorationes}[Deinde fit com. S. Marthæ Virg. Antiph.]{.rubric} [Veni, sponsa.](04-commune-sanctorum.md#commune-virginum) ℣. Diffusa. [Oratio]{.oration-ref}, [Exaudi nos, [ut supra.]{.rubric} 1342.](#s-marthae-oratio)
 
 [Postea SS. Abdon et Sennen, Mart. Antiph.]{.rubric} [Istorum.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. Lætamini.
 
@@ -24194,7 +24194,7 @@ Maria unxit pedes Jesu, et extersit capillis suis: et domus impleta est ex odore
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-[In Laud. fit com. SS. Abdon et Sennen, Mart. Antiph.]{.rubric} [Vestri capilli.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. Exultabunt. [Oratio,]{.rubric} [Deus, qui sanctis, [ut supra.]{.rubric} 1344.](#ss-abdon-et-sennen-oratio)
+[In Laud. fit com. SS. Abdon et Sennen, Mart. Antiph.]{.rubric} [Vestri capilli.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. Exultabunt. [Oratio]{.oration-ref}, [Deus, qui sanctis, [ut supra.]{.rubric} 1344.](#ss-abdon-et-sennen-oratio)
 
 [Vesperæ a Capitulo de sequenti, com. præc.]{.rubric}
 
@@ -24214,7 +24214,7 @@ Maria unxit pedes Jesu, et extersit capillis suis: et domus impleta est ex odore
 
 []{#s-ignatii-loyolae-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui ad majorem tui Nominis gloriam propagandam novo per beatum Ignatium subsidio militantem Ecclesiam roborasti: concede; ut ejus auxilio et imitatione certantes in terris, coronari cum ipso mereamur in cœlis. Per Dominum.
 
-[Pro com. S. Camilli, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio,]{.rubric} [Deus, qui sanctum, [ut supra.]{.rubric} 1344.](#s-camilli-de-lellis-oratio)
+[Pro com. S. Camilli, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio]{.oration-ref}, [Deus, qui sanctum, [ut supra.]{.rubric} 1344.](#s-camilli-de-lellis-oratio)
 
 [In i. Nocturno Lectiones de Scriptura occurrente.]{.rubric}
 
@@ -24260,7 +24260,7 @@ Maria unxit pedes Jesu, et extersit capillis suis: et domus impleta est ex odore
 [Duplex majus.]{.rank}
 :::
 
-[]{#s-petri-ad-vincula-i-vesperae}[Ad Vesperas Antiph. et Capitulum de]{.rubric} [[Laudibus,]{.rubric}](#s-petri-ad-vincula-laudes) [Psalm.]{.rubric} [Dixit Dominus, [cum reliquis, et alia hic non propria de Comm. Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
+[]{#s-petri-ad-vincula-i-vesperae}[Ad Vesperas Antiph. et Capitulum de]{.rubric} [[Laudibus,]{.rubric}](#s-petri-ad-vincula-laudes) [Psalm.]{.psalm-ref} [Dixit Dominus, [cum reliquis, et alia hic non propria de Comm. Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
 
 ::: heading
 []{#hymnus-miris-modis-repente-liber}[Hymnus.]{.hymn}
@@ -24301,7 +24301,7 @@ Tu es pastor ovium, princeps Apostolorum, tibi traditæ sunt claves regni cœlor
 
 []{#s-petri-ad-vincula-com-s-pauli-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui multitudinem gentium beati Pauli Apostoli prædicatione docuisti: da nobis quæsumus; ut cujus commemorationem colimus, ejus apud te patrocinia sentiamus. <!-- sic: conclusion omitted -->
 
-[Deinde S. Ignatii, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio,]{.rubric} [Deus qui, [ut supra.]{.rubric} 1346.](#s-ignatii-loyolae-oratio)
+[Deinde S. Ignatii, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio]{.oration-ref}, [Deus qui, [ut supra.]{.rubric} 1346.](#s-ignatii-loyolae-oratio)
 
 []{#festum-machabaei}[Postremo SS. Mart. Machabæorum, Antiph.]{.rubric} [Istorum.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. Lætamini.
 
@@ -24315,7 +24315,7 @@ Tu es pastor ovium, princeps Apostolorum, tibi traditæ sunt claves regni cœlor
 []{#s-petri-ad-vincula-matutinum}[Ad Matutinum]{.hour}, [Invitatorium.]{.invitatory}
 :::
 
-Regem Apostolorum Dominum, <!-- pdf 1454 = p. 1349 -->[]{#pg-1349} \* Venite, adoremus, [Ps.]{.rubric} [Venite. 1.](01-psalterium.md#invitatorium-venite)
+Regem Apostolorum Dominum, <!-- pdf 1454 = p. 1349 -->[]{#pg-1349} \* Venite, adoremus, [Ps.]{.psalm-ref} [Venite. 1.](01-psalterium.md#invitatorium-venite)
 
 ::: heading
 []{#hymnus-quodcumque-in-orbe-p1349}[Hymnus.]{.hymn}
@@ -24445,7 +24445,7 @@ Laudetur omne Trinitas per sæculum. Amen.
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Herodes rex \* apposuit, ut apprehenderet et Petrum: quem cum apprehendisset, misit in carcerem, volens post Pascha producere eum populo. [Ps.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Herodes rex \* apposuit, ut apprehenderet et Petrum: quem cum apprehendisset, misit in carcerem, volens post Pascha producere eum populo. [Ps.]{.psalm-ref} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 
 2. Petrus quidem \* servabatur in carcere; oratio autem fiebat sine intermissione ab Ecclesia ad Deum pro eo.
 
@@ -24492,7 +24492,7 @@ Quodcumque ligaveris super terram, erit ligatum et in cœlis: et quodcumque solv
 
 [Et fit com. S. Pauli ut]{.rubric} [[supra.]{.rubric}](#s-petri-ad-vincula-commemorationes)
 
-[Deinde SS. Machabæorum, Antiph.]{.rubric} [Vestri capilli.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. Exultabunt. [Oratio,]{.rubric} [Fraterna, [ut supra.]{.rubric} 1348.](#ss-machabaeorum-oratio)
+[Deinde SS. Machabæorum, Antiph.]{.rubric} [Vestri capilli.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. Exultabunt. [Oratio]{.oration-ref}, [Fraterna, [ut supra.]{.rubric} 1348.](#ss-machabaeorum-oratio)
 
 ::: heading
 []{#s-petri-ad-vincula-ad-tertiam}[Ad Tertiam]{.hour}, [Antiph.]{.antiphon}
@@ -24500,7 +24500,7 @@ Quodcumque ligaveris super terram, erit ligatum et in cœlis: et quodcumque solv
 
 Petrus quidem.
 
-[Capit.]{.rubric} [Misit Herodes, [ut supra.]{.rubric}](#s-petri-ad-vincula-capitulum-laudes) ℟. [br.]{.rubric} [In omnem. ℣. Constitues. xii.](04-commune-sanctorum.md#commune-apostolorum-ad-tertiam)
+[Capit.]{.capitulum-ref} [Misit Herodes, [ut supra.]{.rubric}](#s-petri-ad-vincula-capitulum-laudes) ℟. [br.]{.responsory-ref} [In omnem. ℣. Constitues. xii.](04-commune-sanctorum.md#commune-apostolorum-ad-tertiam)
 
 ::: heading
 []{#s-petri-ad-vincula-ad-sextam}[Ad Sextam]{.hour}, [Antiph.]{.antiphon}
@@ -24516,7 +24516,7 @@ Dixit Angelus.
 
 [P]{.lettrine}[etrus]{.smallcaps} quidem servabatur in carcere. Oratio autem fiebat sine intermissione ab Ecclesia ad Deum pro eo.
 
-℟. [br.]{.rubric} [Constitues. ℣. Nimis. xii.](04-commune-sanctorum.md#commune-apostolorum-ad-sextam)
+℟. [br.]{.responsory-ref} [Constitues. ℣. Nimis. xii.](04-commune-sanctorum.md#commune-apostolorum-ad-sextam)
 
 ::: heading
 []{#s-petri-ad-vincula-ad-nonam}[Ad Nonam]{.hour}, [Antiph.]{.antiphon}
@@ -24532,14 +24532,14 @@ Tu es Petrus.
 
 [E]{.lettrine}[t]{.smallcaps} Petrus ad se reversus, dixit: Nunc scio vere, quia misit Dominus Angelum suum, et eripuit me de manu Herodis, et de omni expectatione plebis Judæorum.
 
-℟. [br.]{.rubric} [Nimis. ℣. Annuntiaverunt. xii.](04-commune-sanctorum.md#commune-apostolorum-ad-nonam)
+℟. [br.]{.responsory-ref} [Nimis. ℣. Annuntiaverunt. xii.](04-commune-sanctorum.md#commune-apostolorum-ad-nonam)
 
 <!-- pdf 1458 = p. 1353 -->
 []{#pg-1353}[Vesperæ de sequenti, cum com. ut]{.rubric} [[infra.]{.rubric}](#portiuncula-commemoratio-s-petri)
 
 [Sed si contigerit dici ii. Vesperas de S. Petro, tunc Antiph. de]{.rubric} [[Laudibus,]{.rubric}](#s-petri-ad-vincula-laudes) [Psalmi ut in]{.rubric} [[ii. Vesperis de Comm. Apost.]{.rubric} xiii.](04-commune-sanctorum.md#commune-apostolorum-ii-vesperae) [Capitulum, Hymnus, et ℣. ut in]{.rubric} [[i. Vesperis hujus Festi.]{.rubric} 1348.](#s-petri-ad-vincula-i-vesperae)
 
-[Ad Magnificat, Antiph.]{.rubric} [Solve jubente, [ut infra.]{.rubric}](#portiuncula-commemoratio-s-petri)
+[Ad Magnificat, Antiph.]{.antiphon-ref} [Solve jubente, [ut infra.]{.rubric}](#portiuncula-commemoratio-s-petri)
 
 ::: heading
 [DIE II. AUGUSTI.]{#p1353-portiuncula .date}
@@ -24555,7 +24555,7 @@ Tu es Petrus.
 ℣. Tu es Petrus. \
 ℟. Et super hanc petram ædificabo Ecclesiam meam.
 
-[Oratio,]{.rubric} [Deus, qui beatum, [ut supra.]{.rubric} 1352.](#s-petri-ad-vincula-oratio)
+[Oratio]{.oration-ref}, [Deus, qui beatum, [ut supra.]{.rubric} 1352.](#s-petri-ad-vincula-oratio)
 
 [Deinde S. Pauli, ut]{.rubric} [[supra.]{.rubric}](#s-petri-ad-vincula-commemorationes)
 
@@ -24691,9 +24691,9 @@ Tu es Petrus.
 [Semiduplex.]{.rank}
 :::
 
-[]{#inventio-s-stephani-i-vesperae}[Si ob aliquam causam dici contigerit i. Vesperas integras de S. Stephano, tunc ad Vesperas Antiph. et Capitulum de]{.rubric} [[Laudibus,]{.rubric}](#inventio-s-stephani-laudes) [Psalm.]{.rubric} [Dixit Dominus, [cum reliquis ut in i. Vesperis Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
+[]{#inventio-s-stephani-i-vesperae}[Si ob aliquam causam dici contigerit i. Vesperas integras de S. Stephano, tunc ad Vesperas Antiph. et Capitulum de]{.rubric} [[Laudibus,]{.rubric}](#inventio-s-stephani-laudes) [Psalm.]{.psalm-ref} [Dixit Dominus, [cum reliquis ut in i. Vesperis Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
 
-[Hymnus et ℣.]{.rubric} [[de Communi unius Mart.]{.rubric} xxii.](04-commune-sanctorum.md#commune-unius-martyris) [Antiph.]{.rubric} Stephanus autem plenus gratia et fortitudine, faciebat signa magna in populo.
+[Hymnus et ℣.]{.rubric} [[de Communi unius Mart.]{.rubric} xxii.](04-commune-sanctorum.md#commune-unius-martyris) [Antiph.]{.antiphon} Stephanus autem plenus gratia et fortitudine, faciebat signa magna in populo.
 
 ::: heading
 [Oratio.]{.oration}
@@ -24806,7 +24806,7 @@ Tu es Petrus.
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Lapidaverunt Stephanum, \* et ipse invocabat Dominum, dicens: Ne statuas illis hoc peccatum. [Ps.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Lapidaverunt Stephanum, \* et ipse invocabat Dominum, dicens: Ne statuas illis hoc peccatum. [Ps.]{.psalm-ref} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 
 2. Lapides torrentis \* illi dulces fuerunt: ipsum sequuntur omnes animæ justæ.
 
@@ -24822,7 +24822,7 @@ Tu es Petrus.
 
 [S]{.lettrine}[tephanus]{.smallcaps} autem plenus gratia et fortitudine, faciebat prodigia et signa magna in populo.
 
-[Hymnus.]{.rubric} [Invicte Martyr unicum, [de Communi unius Martyris.]{.rubric} xxx.](04-commune-sanctorum.md#commune-unius-martyris-hymnus-laudes)
+[Hymnus.]{.hymn-ref} [Invicte Martyr unicum, [de Communi unius Martyris.]{.rubric} xxx.](04-commune-sanctorum.md#commune-unius-martyris-hymnus-laudes)
 
 ℣. Sepelierunt Stephanum viri timorati. \
 ℟. Et fecerunt planctum magnum super eum.
@@ -24845,7 +24845,7 @@ Stephanus autem plenus gratia et fortitudine, faciebat signa magna in populo.
 
 Lapides torrentis.
 
-[Capit.]{.rubric} [Stephanus autem, [ut supra.]{.rubric}](#inventio-s-stephani-capitulum-laudes) ℟. [br.]{.rubric} [Gloria et honore. ℣. Posuisti. xxxi.](04-commune-sanctorum.md#commune-unius-martyris-ad-tertiam)
+[Capit.]{.capitulum-ref} [Stephanus autem, [ut supra.]{.rubric}](#inventio-s-stephani-capitulum-laudes) ℟. [br.]{.responsory-ref} [Gloria et honore. ℣. Posuisti. xxxi.](04-commune-sanctorum.md#commune-unius-martyris-ad-tertiam)
 
 ::: heading
 []{#inventio-s-stephani-ad-sextam}[Ad Sextam]{.hour}, [Antiph.]{.antiphon}
@@ -24859,7 +24859,7 @@ Adhæsit anima mea.
 
 [S]{.lettrine}[urrexerunt]{.smallcaps} autem quidam de synagoga, quæ appellatur Libertinorum, et Cyrenensium, et Alexandrinorum, et eorum, qui erant a Cilicia et Asia, disputantes cum Stephano: et non poterant resistere <!-- pdf 1466 = p. 1361 -->[]{#pg-1361} sapientiæ et Spiritui qui loquebatur.
 
-℟. [br.]{.rubric} [Posuisti. ℣. Magna est. xxiv.](04-commune-sanctorum.md#commune-unius-martyris-ad-sextam)
+℟. [br.]{.responsory-ref} [Posuisti. ℣. Magna est. xxiv.](04-commune-sanctorum.md#commune-unius-martyris-ad-sextam)
 
 ::: heading
 []{#inventio-s-stephani-ad-nonam}[Ad Nonam]{.hour}, [Antiph.]{.antiphon}
@@ -24873,7 +24873,7 @@ Ecce video.
 
 [P]{.lettrine}[ositis]{.smallcaps} autem genibus, clamavit voce magna, dicens: Domine, ne statuas illis hoc peccatum. Et cum hoc dixisset, obdormivit in Domino.
 
-℟. [br.]{.rubric} [Magna est. ℣. Justus. xxiv.](04-commune-sanctorum.md#commune-unius-martyris-ad-nonam)
+℟. [br.]{.responsory-ref} [Magna est. ℣. Justus. xxiv.](04-commune-sanctorum.md#commune-unius-martyris-ad-nonam)
 
 [Vesperæ de S. P. N. Dominico, sine com.]{.rubric}
 
@@ -24888,7 +24888,7 @@ Ecce video.
 
 Sepelierunt Stephanum viri timorati, et fecerunt planctum magnum super eum.
 
-[Oratio,]{.rubric} [Da nobis, quæsumus, [ut supra.]{.rubric} 1360.](#inventio-s-stephani-oratio-laudes)
+[Oratio]{.oration-ref}, [Da nobis, quæsumus, [ut supra.]{.rubric} 1360.](#inventio-s-stephani-oratio-laudes)
 
 * * *
 
@@ -24900,7 +24900,7 @@ Sepelierunt Stephanum viri timorati, et fecerunt planctum magnum super eum.
 [DUPLEX I. CLASSIS CUM OCTAVA.]{.rank}
 :::
 
-[]{#s-dominici-i-vesperae}[In i. Vesperis, Antiph. et Capitulum de]{.rubric} [[Laudibus,]{.rubric}](#s-dominici-laudes) [Psalm.]{.rubric} [Dixit Dominus, [cum reliquis ut in i. Vesperis Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
+[]{#s-dominici-i-vesperae}[In i. Vesperis, Antiph. et Capitulum de]{.rubric} [[Laudibus,]{.rubric}](#s-dominici-laudes) [Psalm.]{.psalm-ref} [Dixit Dominus, [cum reliquis ut in i. Vesperis Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
 
 ::: heading
 []{#hymnus-gaude-mater-ecclesia}[Hymnus.]{.hymn}
@@ -24948,7 +24948,7 @@ Transit pauper ad regni solium, dux ad sceptrum, victor ad præmium, mors in vit
 []{#s-dominici-matutinum}[Ad Matutinum]{.hour}, [Invitatorium.]{.invitatory}
 :::
 
-Adsunt Dominici læta solemnia: \* Laude multiplici plaudat Ecclesia. [Ps.]{.rubric} [Venite. 1.](01-psalterium.md#invitatorium-venite)
+Adsunt Dominici læta solemnia: \* Laude multiplici plaudat Ecclesia. [Ps.]{.psalm-ref} [Venite. 1.](01-psalterium.md#invitatorium-venite)
 
 ::: heading
 []{#hymnus-novus-athleta-domini}[Hymnus.]{.hymn}
@@ -24982,11 +24982,11 @@ Ducat ad cœli gaudia. Amen.
 [In primo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Præco novus et cœlicus missus in fine sæculi, pauper fulsit Dominicus, forma prævisus catuli. [Psalmi ut in]{.rubric} [[Comm. Conf. non Pont.]{.rubric} lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-matutinum)
+[Antiph.]{.antiphon} Præco novus et cœlicus missus in fine sæculi, pauper fulsit Dominicus, forma prævisus catuli. [Psalmi ut in]{.rubric} [[Comm. Conf. non Pont.]{.rubric} lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-matutinum)
 
-[Antiph.]{.rubric} Florem pudicitiæ servans illibatum, attigit eximiæ vitæ cœlibatum.
+[Antiph.]{.antiphon} Florem pudicitiæ servans illibatum, attigit eximiæ vitæ cœlibatum.
 
-[Antiph.]{.rubric} Documentis artium eruditus satis, transiit ad studium summæ veritatis.
+[Antiph.]{.antiphon} Documentis artium eruditus satis, transiit ad studium summæ veritatis.
 
 ℣. Amavit eum Dominus, et ornavit eum. \
 ℟. Stolam gloriæ induit eum.
@@ -25023,11 +25023,11 @@ Ducat ad cœli gaudia. Amen.
 [In secundo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Sub Augustini regula mente profecit sedula, tandem virum Canonicum auget in Apostolicum.
+[Antiph.]{.antiphon} Sub Augustini regula mente profecit sedula, tandem virum Canonicum auget in Apostolicum.
 
-[Antiph.]{.rubric} Agonizans pro Christi nomine, mundum replet divino semine, paupertatis degens sub tegmine.
+[Antiph.]{.antiphon} Agonizans pro Christi nomine, mundum replet divino semine, paupertatis degens sub tegmine.
 
-[Antiph.]{.rubric} Pernox cum Christo proprium non possidebat lectulum: post lacrymarum fluvium, vix humi dans corpusculum.
+[Antiph.]{.antiphon} Pernox cum Christo proprium non possidebat lectulum: post lacrymarum fluvium, vix humi dans corpusculum.
 
 ℣. Justum deduxit Dominus per vias rectas. \
 ℟. Et ostendit illi regnum Dei.
@@ -25062,11 +25062,11 @@ Ducat ad cœli gaudia. Amen.
 []{#s-dominici-iii-nocturno}[In tertio Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Sitiebat servus Christi martyrium, sicut sitit cervus ad aquæ fluvium.
+[Antiph.]{.antiphon} Sitiebat servus Christi martyrium, sicut sitit cervus ad aquæ fluvium.
 
-[Antiph.]{.rubric} Migrans pater, filiis vitæ firmamentum, paupertatis humilis condit testamentum.
+[Antiph.]{.antiphon} Migrans pater, filiis vitæ firmamentum, paupertatis humilis condit testamentum.
 
-[Antiph.]{.rubric} Liber carnis vinculo cœlum introivit: ubi pleno poculo gustat, quod sitivit.
+[Antiph.]{.antiphon} Liber carnis vinculo cœlum introivit: ubi pleno poculo gustat, quod sitivit.
 
 ℣. Justus ut palma florebit in domo Domini. \
 ℟. Sicut cedrus Libani multiplicabitur.
@@ -25111,7 +25111,7 @@ Ducat ad cœli gaudia. Amen.
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Adest dies lætitiæ \* quo beatus Dominicus aulam cœlestis curiæ civis intrat magnificus. [Psalm.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Adest dies lætitiæ \* quo beatus Dominicus aulam cœlestis curiæ civis intrat magnificus. [Psalm.]{.psalm-ref} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 
 2. Pauper in peculio, \* dives vita pura, paupertatis prætio, cœli tenet jura. <!-- sic: "prætio" -->
 
@@ -25177,9 +25177,9 @@ Carnis viror, mentis martyrium, mundum replens linguæ præconium, pauper Christ
 
 Pauper in peculio.
 
-[Capit.]{.rubric} [Quasi stella, [ut supra.]{.rubric}](#s-dominici-capitulum-laudes)
+[Capit.]{.capitulum-ref} [Quasi stella, [ut supra.]{.rubric}](#s-dominici-capitulum-laudes)
 
-℟. [br.]{.rubric} Amavit eum Dominus: \* Et ornavit eum. Amavit. ℣. Stolam gloriæ induit eum. Et. Gloria Patri. Amavit. \
+℟. [br.]{.responsory} Amavit eum Dominus: \* Et ornavit eum. Amavit. ℣. Stolam gloriæ induit eum. Et. Gloria Patri. Amavit. \
 ℣. Justum deduxit Dominus per <!-- pdf 1471 = p. 1366 -->[]{#pg-1366} vias rectas. ℟. Et ostendit illi regnum Dei.
 
 ::: heading
@@ -25194,7 +25194,7 @@ Scala cœlo prominens.
 
 [S]{.lettrine}[piritus]{.smallcaps} meus, qui est in te, et verba mea, quæ posui in ore tuo, non recedent de ore tuo, et de ore seminis tui, dicit Dominus, amodo et usque in sempiternum.
 
-℟. [br.]{.rubric} Justum deduxit Dominus \* Per vias rectas. Justum. ℣. Et ostendit illi regnum Dei. Per. Gloria Patri. Justum. \
+℟. [br.]{.responsory} Justum deduxit Dominus \* Per vias rectas. Justum. ℣. Et ostendit illi regnum Dei. Per. Gloria Patri. Justum. \
 ℣. Justus ut palma florebit in domo Domini. \
 ℟. Sicut cedrus Libani multiplicabitur.
 
@@ -25210,7 +25210,7 @@ Fulget in choro.
 
 [L]{.lettrine}[ex]{.smallcaps} veritatis fuit in ore ejus, et iniquitas non est inventa in labiis ejus, in pace et æquitate ambulavit mecum, et multos avertit ab iniquitate.
 
-℟. [br.]{.rubric} Justus ut palma florebit \* In domo Domini. Justus. ℣. Sicut cedrus Libani multiplicabitur. In. Gloria Patri. Justus. \
+℟. [br.]{.responsory} Justus ut palma florebit \* In domo Domini. Justus. ℣. Sicut cedrus Libani multiplicabitur. In. Gloria Patri. Justus. \
 ℣. Justus germinabit sicut lilium. \
 ℟. Et florebit in æternum ante Dominum.
 
@@ -25318,7 +25318,7 @@ Magne Pater, sancte Dominice, mortis hora nos tecum suscipe, et hic semper nos p
 
 [(Romæ vero Duplex i. classis quia est Tit. Sacr. Cath. Rom. Eccl. Papal. Lateranens.)]{.rubric}
 
-[]{#transfiguratio-i-vesperae}[Ad Vesperas, Antiph. et Capitulum de]{.rubric} [[Laudibus,]{.rubric}](#transfiguratio-laudes) [Psalm.]{.rubric} [Dixit Dominus [cum reliquis ut in i. Vesperis Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
+[]{#transfiguratio-i-vesperae}[Ad Vesperas, Antiph. et Capitulum de]{.rubric} [[Laudibus,]{.rubric}](#transfiguratio-laudes) [Psalm.]{.psalm-ref} [Dixit Dominus [cum reliquis ut in i. Vesperis Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
 
 ::: heading
 []{#hymnus-quicumque-christum-quaeritis}[Hymnus.]{.hymn}
@@ -25364,7 +25364,7 @@ Christus Jesus, splendor Patris, et figura substantiæ ejus, portans omnia verbo
 [Oratio]{.oration-ref} [[ut ad Laudes.]{.ref}](#transfiguratio-oratio)
 :::
 
-[Et fit com. S. Mariæ ad Nives, Antiph.]{.rubric} [Beatam.](04-commune-sanctorum.md#festa-bmv-per-annum-ad-magnificat-i) ℣. Dignare. [Oratio,]{.rubric} [Concede. cxxvi.](04-commune-sanctorum.md#festa-bmv-per-annum-oratio)
+[Et fit com. S. Mariæ ad Nives, Antiph.]{.rubric} [Beatam.](04-commune-sanctorum.md#festa-bmv-per-annum-ad-magnificat-i) ℣. Dignare. [Oratio]{.oration-ref}, [Concede. cxxvi.](04-commune-sanctorum.md#festa-bmv-per-annum-oratio)
 
 [Deinde Octavæ S. P. N. Dominici, Antiph.]{.rubric} [Magne Pater.](#infra-octavam-s-dominici-ad-magnificat)
 
@@ -25380,19 +25380,19 @@ Christus Jesus, splendor Patris, et figura substantiæ ejus, portans omnia verbo
 []{#transfiguratio-matutinum}[Ad Matutinum]{.hour}, [Invitatorium.]{.invitatory}
 :::
 
-Summum Regem gloriæ, \* Christum adoremus. [Ps.]{.rubric} [Venite, exultemus. 1.](01-psalterium.md#invitatorium-venite)
+Summum Regem gloriæ, \* Christum adoremus. [Ps.]{.psalm-ref} [Venite, exultemus. 1.](01-psalterium.md#invitatorium-venite)
 
-[Hymnus,]{.rubric} [Quicumque Christum, [ut supra.]{.rubric} 1368.](#hymnus-quicumque-christum-quaeritis)
+[Hymnus]{.hymn-ref}, [Quicumque Christum, [ut supra.]{.rubric} 1368.](#hymnus-quicumque-christum-quaeritis)
 
 ::: heading
 [In primo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Paulo minus ab Angelis minoratus, gloria et honore coronatus est, et constitutus super opera manuum Dei. [Ps.]{.rubric} [Domine Dominus noster. 6.](01-psalterium.md#psalmus-8)
+[Antiph.]{.antiphon} Paulo minus ab Angelis minoratus, gloria et honore coronatus est, et constitutus super opera manuum Dei. [Ps.]{.psalm-ref} [Domine Dominus noster. 6.](01-psalterium.md#psalmus-8)
 
-[Antiph.]{.rubric} Revelavit Dominus condensa, et in templo ejus omnes dicent gloriam. [Ps.]{.rubric} [Afferte Domino, filii Dei. 41.](01-psalterium.md#psalmus-28)
+[Antiph.]{.antiphon} Revelavit Dominus condensa, et in templo ejus omnes dicent gloriam. [Ps.]{.psalm-ref} [Afferte Domino, filii Dei. 41.](01-psalterium.md#psalmus-28)
 
-[Antiph.]{.rubric} Speciosus forma præ filiis hominum: diffusa est gratia in labiis tuis. [Ps.]{.rubric} [Eructavit cor meum. 56.](01-psalterium.md#psalmus-44)
+[Antiph.]{.antiphon} Speciosus forma præ filiis hominum: diffusa est gratia in labiis tuis. [Ps.]{.psalm-ref} [Eructavit cor meum. 56.](01-psalterium.md#psalmus-44)
 
 ℣. Gloriosus apparuisti in conspectu Domini. \
 ℟. Propterea decorem induit te Dominus.
@@ -25429,11 +25429,11 @@ Summum Regem gloriæ, \* Christum adoremus. [Ps.]{.rubric} [Venite, exultemus. 1
 [In secundo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Illuminans tu mirabiliter a montibus æternis: turbati sunt omnes insipientes corde. [Ps.]{.rubric} [Notus in Judæa. 75.](01-psalterium.md#psalmus-75)
+[Antiph.]{.antiphon} Illuminans tu mirabiliter a montibus æternis: turbati sunt omnes insipientes corde. [Ps.]{.psalm-ref} [Notus in Judæa. 75.](01-psalterium.md#psalmus-75)
 
-[Antiph.]{.rubric} Melior est dies una in atriis tuis super millia. [Ps.]{.rubric} [Quam dilecta. 84.](01-psalterium.md#psalmus-83)
+[Antiph.]{.antiphon} Melior est dies una in atriis tuis super millia. [Ps.]{.psalm-ref} [Quam dilecta. 84.](01-psalterium.md#psalmus-83)
 
-[Antiph.]{.rubric} Gloriosa dicta sunt de te, civitas Dei. [Ps.]{.rubric} [Fundamenta. 85.](01-psalterium.md#psalmus-86)
+[Antiph.]{.antiphon} Gloriosa dicta sunt de te, civitas Dei. [Ps.]{.psalm-ref} [Fundamenta. 85.](01-psalterium.md#psalmus-86)
 
 ℣. Gloria et honore coronasti eum, Domine. \
 ℟. Et constituisti eum super opera manuum tuarum.
@@ -25470,11 +25470,11 @@ Summum Regem gloriæ, \* Christum adoremus. [Ps.]{.rubric} [Venite, exultemus. 1
 [In tertio Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Thabor et Hermon in nomine tuo exultabunt: tuum brachium cum potentia. [Ps.]{.rubric} [Misericordias Domini. 86.](01-psalterium.md#psalmus-88)
+[Antiph.]{.antiphon} Thabor et Hermon in nomine tuo exultabunt: tuum brachium cum potentia. [Ps.]{.psalm-ref} [Misericordias Domini. 86.](01-psalterium.md#psalmus-88)
 
-[Antiph.]{.rubric} Lux orta est justo, et rectis corde lætitia. [Ps.]{.rubric} [Dominus regnavit, exultet. 89.](01-psalterium.md#psalmus-96)
+[Antiph.]{.antiphon} Lux orta est justo, et rectis corde lætitia. [Ps.]{.psalm-ref} [Dominus regnavit, exultet. 89.](01-psalterium.md#psalmus-96)
 
-[Antiph.]{.rubric} Confessionem et decorem induit, amictus lumine sicut vestimento. [Ps.]{.rubric} [Benedic, anima mea, Domino: \* Domine. 95.](01-psalterium.md#psalmus-103)
+[Antiph.]{.antiphon} Confessionem et decorem induit, amictus lumine sicut vestimento. [Ps.]{.psalm-ref} [Benedic, anima mea, Domino: \* Domine. 95.](01-psalterium.md#psalmus-103)
 
 ℣. Magna est gloria ejus in salutari tuo. \
 ℟. Gloriam et magnum decorem impones super eum.
@@ -25531,7 +25531,7 @@ Summum Regem gloriæ, \* Christum adoremus. [Ps.]{.rubric} [Venite, exultemus. 1
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Assumpsit Jesus \* Petrum, et Jacobum, et Joannem fratrem ejus, et duxit eos in montem excelsum seorsum, et transfiguratus est ante eos. [Ps.]{.rubric} [Dominus regnavit, [cum reliquis]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Assumpsit Jesus \* Petrum, et Jacobum, et Joannem fratrem ejus, et duxit eos in montem excelsum seorsum, et transfiguratus est ante eos. [Ps.]{.psalm-ref} [Dominus regnavit, [cum reliquis]{.rubric} 16.](01-psalterium.md#psalmus-92)
 2. Resplenduit facies ejus \* sicut sol, vestimenta autem ejus facta sunt alba sicut nix, alleluja.
 3. Et ecce apparuerunt eis \* <!-- pdf 1478 = p. 1373 -->[]{#pg-1373} Moyses et Elias, loquentes cum Jesu.
 4. Respondens autem Petrus dixit ad Jesum: Domine, bonum est nos hic esse.
@@ -25584,7 +25584,7 @@ Et ecce vox de nube, dicens: Hic est Filius meus dilectus, in quo mihi complacui
 
 [Fit com. Oct. S. P. N. Dominici.]{.rubric}
 
-[Deinde fit com. SS. Mart. Xysti, etc. Antiph.]{.rubric} [Vestri capilli.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. Exultabunt. [Oratio,]{.rubric} [Deus, qui nos, [ut supra.]{.rubric} 1368.](#ss-xysti-felicissimi-agapiti-oratio)
+[Deinde fit com. SS. Mart. Xysti, etc. Antiph.]{.rubric} [Vestri capilli.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. Exultabunt. [Oratio]{.oration-ref}, [Deus, qui nos, [ut supra.]{.rubric} 1368.](#ss-xysti-felicissimi-agapiti-oratio)
 
 [Ad Primam in ℟. br. ℣.]{.rubric} Qui apparuisti hodie.
 
@@ -25594,9 +25594,9 @@ Et ecce vox de nube, dicens: Hic est Filius meus dilectus, in quo mihi complacui
 
 Resplenduit facies ejus.
 
-[Capit.]{.rubric} [Salvatorem, [ut supra.]{.rubric}](#transfiguratio-capitulum-laudes)
+[Capit.]{.capitulum-ref} [Salvatorem, [ut supra.]{.rubric}](#transfiguratio-capitulum-laudes)
 
-℟. [br.]{.rubric} Gloriosus apparuisti in conspectu Domini. \* Alleluja, alleluja. Gloriosus. ℣. Propterea decorem induit te Dominus. Alleluja, alleluja. Gloria Patri. Gloriosus. \
+℟. [br.]{.responsory} Gloriosus apparuisti in conspectu Domini. \* Alleluja, alleluja. Gloriosus. ℣. Propterea decorem induit te Dominus. Alleluja, alleluja. Gloria Patri. Gloriosus. \
 ℣. Gloria et honore coronasti eum, Domine, alleluja. \
 ℟. Et constituisti eum super opera manuum tuarum, alleluja.
 
@@ -25612,7 +25612,7 @@ Et ecce apparuerunt eis.
 
 [N]{.lettrine}[os]{.smallcaps} omnes revelata facie gloriam Domini speculantes, in eamdem imaginem transformamur a claritate in claritatem, tamquam a Domini Spiritu.
 
-℟. [br.]{.rubric} Gloria et honore coronasti eum, Domine. \* Alleluja, alleluja. Gloria et. ℣. Et constituisti eum super opera manuum tuarum. Alleluja, alleluja. Gloria Patri. Gloria et. \
+℟. [br.]{.responsory} Gloria et honore coronasti eum, Domine. \* Alleluja, alleluja. Gloria et. ℣. Et constituisti eum super opera manuum tuarum. Alleluja, alleluja. Gloria Patri. Gloria et. \
 ℣. Magna est gloria ejus in salutari tuo, alleluja. \
 ℟. Gloriam, et magnum decorem impones super eum, alleluja.
 
@@ -25628,7 +25628,7 @@ Adhuc eo loquente.
 
 [S]{.lettrine}[ustulit]{.smallcaps} me in spiritu in montem magnum et altum, et ostendit mihi civitatem sanctam Jerusalem, descendentem <!-- pdf 1479 = p. 1374 -->[]{#pg-1374} de cœlo a Deo, habentem claritatem Dei: et ejus lucerna est Agnus.
 
-℟. [br.]{.rubric} Magna est gloria ejus in salutari tuo. \* Alleluja, alleluja. Magna. ℣. Gloriam et magnum decorem impones super eum. Alleluja, alleluja. Gloria Patri. Magna. \
+℟. [br.]{.responsory} Magna est gloria ejus in salutari tuo. \* Alleluja, alleluja. Magna. ℣. Gloriam et magnum decorem impones super eum. Alleluja, alleluja. Gloria Patri. Magna. \
 ℣. Corona aurea super caput ejus, alleluja. \
 ℟. Expressa signo sanctitatis, gloriæ, et honoris, alleluja.
 
@@ -25643,7 +25643,7 @@ Adhuc eo loquente.
 
 Et audientes discipuli ceciderunt in faciem suam, et timuerunt valde; et accessit Jesus, et tetigit eos, dixitque eis: Surgite, et nolite timere, alleluja.
 
-[Oratio,]{.rubric} [Deus, qui fidei, [ut sup.]{.rubric}](#transfiguratio-oratio)
+[Oratio]{.oration-ref}, [Deus, qui fidei, [ut sup.]{.rubric}](#transfiguratio-oratio)
 
 []{#festum-donatus}[Deinde fit com. seq. et Oct. S. P. N. Dominici, ac S. Donati Episc. et Mart. ut infra. (Romæ vero fit com. seq. tantum.)]{.rubric}
 
@@ -25743,7 +25743,7 @@ Et audientes discipuli ceciderunt in faciem suam, et timuerunt valde; et accessi
 
 [Et fit com. Octavæ S. P. N. Dominici.]{.rubric}
 
-[Postea S. Donati, Episc. et Mart. Antiph.]{.rubric} [Qui odit.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Justus. [Oratio,]{.rubric} [Deus, tuorum, [ut supra.]{.rubric} 1374.](#s-donati-oratio)
+[Postea S. Donati, Episc. et Mart. Antiph.]{.rubric} [Qui odit.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Justus. [Oratio]{.oration-ref}, [Deus, tuorum, [ut supra.]{.rubric} 1374.](#s-donati-oratio)
 
 [In ii. Vesperis fit com. sequentis, et Octavæ S. P. N. Dominici.]{.rubric}
 
@@ -25757,7 +25757,7 @@ Et audientes discipuli ceciderunt in faciem suam, et timuerunt valde; et accessi
 
 [Omnia]{.rubric} [[de Comm. plur. Mart.]{.rubric} xxxii.](04-commune-sanctorum.md#commune-plurimorum-martyrum)<!-- sic: p. xxxii is in the Commune unius Martyris; Commune plur. Mart. is cited elsewhere as xli --> [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} [Istorum](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. Lætamini.
+[Antiph.]{.antiphon-ref} [Istorum](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. Lætamini.
 
 ::: heading
 [Oratio.]{.oration}
@@ -25855,7 +25855,7 @@ Et audientes discipuli ceciderunt in faciem suam, et timuerunt valde; et accessi
 
 []{#b-joannis-de-alverna-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui Beatum Joannem Confessorem tuum pœnitentiæ virtute, ac cœlestibus donis insignem effecisti: ejus meritis et precibus concede; ita nos vivere in hoc sæculo, ut præmia mereamur æterna. Per Dominum.
 
-[Et fit com. SS. Cyriaci, etc. Mart. Antiph.]{.rubric} [Gaudent.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. Exultabunt. [Oratio,]{.rubric} [Deus, qui nos annua, [ut supra.]{.rubric} 1376.](#ss-cyriaci-oratio)
+[Et fit com. SS. Cyriaci, etc. Mart. Antiph.]{.rubric} [Gaudent.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. Exultabunt. [Oratio]{.oration-ref}, [Deus, qui nos annua, [ut supra.]{.rubric} 1376.](#ss-cyriaci-oratio)
 
 [Deinde Octavæ S. P. N. Dominici.]{.rubric}
 
@@ -25909,7 +25909,7 @@ Et audientes discipuli ceciderunt in faciem suam, et timuerunt valde; et accessi
 
 []{#vigilia-s-laurentii-oratio}[A]{.lettrine}[desto]{.smallcaps}, Domine, supplicationibus nostris: et intercessione beati Laurentii, Martyris tui, cujus prævenimus festivitatem, perpetuam nobis misericordiam benignus impende.
 
-[Postremo S. Romani, M. Ant.]{.rubric} [Qui odit.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Justus. [Oratio,]{.rubric} [Præsta, quæsumus, [ut supra.]{.rubric} 1378.](#s-romani-oratio)
+[Postremo S. Romani, M. Ant.]{.rubric} [Qui odit.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Justus. [Oratio]{.oration-ref}, [Præsta, quæsumus, [ut supra.]{.rubric} 1378.](#s-romani-oratio)
 
 [Vesperæ de seq., cum com. præc. tantum.]{.rubric}
 
@@ -25921,7 +25921,7 @@ Et audientes discipuli ceciderunt in faciem suam, et timuerunt valde; et accessi
 [Duplex ii. classis cum Oct.]{.rank}
 :::
 
-[]{#s-laurentii-i-vesperae}[Ad Vesp. Ant. et Cap. de]{.rubric} [[Laud.]{.rubric}](#s-laurentii-laudes) [Psalm.]{.rubric} [Dixit Dominus, [cum reliquis, ut in i. Vesp. Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
+[]{#s-laurentii-i-vesperae}[Ad Vesp. Ant. et Cap. de]{.rubric} [[Laud.]{.rubric}](#s-laurentii-laudes) [Psalm.]{.psalm-ref} [Dixit Dominus, [cum reliquis, ut in i. Vesp. Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
 
 [Hymnus, ℣. et reliqua hic non propria, de Comm. unius Mart.]{.rubric} [xxii.](04-commune-sanctorum.md#commune-unius-martyris)
 
@@ -25935,23 +25935,23 @@ Levita Laurentius bonum opus operatus est, qui per signum Crucis cæcos illumina
 [Oratio]{.oration-ref} [[ut ad Laudes.]{.ref}](#s-laurentii-oratio)
 :::
 
-[Et fit com. B. Joannis, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio,]{.rubric} [Deus, qui [ut supra.]{.rubric} 1378.](#b-joannis-de-alverna-oratio)
+[Et fit com. B. Joannis, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio]{.oration-ref}, [Deus, qui [ut supra.]{.rubric} 1378.](#b-joannis-de-alverna-oratio)
 
 ::: heading
 []{#s-laurentii-matutinum}[Ad Matutinum]{.hour}, [Invitatorium.]{.invitatory}
 :::
 
-Beatus Laurentius Christi Martyr triumphat coronatus in cœlis: \* Venite adoremus Dominum. [Ps.]{.rubric} [Venite. 1.](01-psalterium.md#invitatorium-venite)
+Beatus Laurentius Christi Martyr triumphat coronatus in cœlis: \* Venite adoremus Dominum. [Ps.]{.psalm-ref} [Venite. 1.](01-psalterium.md#invitatorium-venite)
 
 ::: heading
 [In primo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Quo progrederis sine filio, pater? quo, Sacerdos sancte sine ministro properas? [Psalmi in i. et ii. Nocturno de]{.rubric} [[Communi unius Mart.]{.rubric} xxiii.](04-commune-sanctorum.md#commune-unius-martyris-matutinum)
+[Antiph.]{.antiphon} Quo progrederis sine filio, pater? quo, Sacerdos sancte sine ministro properas? [Psalmi in i. et ii. Nocturno de]{.rubric} [[Communi unius Mart.]{.rubric} xxiii.](04-commune-sanctorum.md#commune-unius-martyris-matutinum)
 
-[Antiph.]{.rubric} Noli me derelinquere, pater sancte, quia thesauros tuos jam expendi, quos tradidisti mihi.
+[Antiph.]{.antiphon} Noli me derelinquere, pater sancte, quia thesauros tuos jam expendi, quos tradidisti mihi.
 
-[Antiph.]{.rubric} Non ego te desero, fili, neque derelinquo: sed majora tibi debentur pro Christi fide certamina.
+[Antiph.]{.antiphon} Non ego te desero, fili, neque derelinquo: sed majora tibi debentur pro Christi fide certamina.
 
 ℣. Gloria et honore coronasti eum, Domine. \
 ℟. Et constituisti eum super opera manuum tuarum.
@@ -25986,11 +25986,11 @@ Beatus Laurentius Christi Martyr triumphat coronatus in cœlis: \* Venite adorem
 [In secundo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Beatus Laurentius orabat, dicens: Domine Jesu Christe, Deus de Deo, miserere mihi, servo tuo.
+[Antiph.]{.antiphon} Beatus Laurentius orabat, dicens: Domine Jesu Christe, Deus de Deo, miserere mihi, servo tuo.
 
-[Antiph.]{.rubric} Dixit Romanus ad beatum Laurentium: Video ante te juvenem pulcherrimum, festina me baptizare.
+[Antiph.]{.antiphon} Dixit Romanus ad beatum Laurentium: Video ante te juvenem pulcherrimum, festina me baptizare.
 
-[Antiph.]{.rubric} Beatus Laurentius dixit: Mea nox obscurum non habet, sed omnia in luce clarescunt.
+[Antiph.]{.antiphon} Beatus Laurentius dixit: Mea nox obscurum non habet, sed omnia in luce clarescunt.
 
 ℣. Posuisti, Domine, super caput ejus. \
 ℟. Coronam de lapide pretioso.
@@ -26027,11 +26027,11 @@ Beatus Laurentius Christi Martyr triumphat coronatus in cœlis: \* Venite adorem
 [In tertio Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Strinxerunt corporis membra posita super craticulam subjicientibus prunas insultat Levita Christi. [Ps.]{.rubric} [Domine, quis habitabit. 9.](01-psalterium.md#psalmus-14)
+[Antiph.]{.antiphon} Strinxerunt corporis membra posita super craticulam subjicientibus prunas insultat Levita Christi. [Ps.]{.psalm-ref} [Domine, quis habitabit. 9.](01-psalterium.md#psalmus-14)
 
-[Antiph.]{.rubric} Igne me examinasti, et non est inventa in me iniquitas. [Ps.]{.rubric} [Exaudi, Domine. 10.](01-psalterium.md#psalmus-16)
+[Antiph.]{.antiphon} Igne me examinasti, et non est inventa in me iniquitas. [Ps.]{.psalm-ref} [Exaudi, Domine. 10.](01-psalterium.md#psalmus-16)
 
-[Antiph.]{.rubric} Interrogatus, te Dominum confessus sum; assatus gratias ago. [Ps.]{.rubric} [Domine, in virtute tua. 14.](01-psalterium.md#psalmus-20)
+[Antiph.]{.antiphon} Interrogatus, te Dominum confessus sum; assatus gratias ago. [Ps.]{.psalm-ref} [Domine, in virtute tua. 14.](01-psalterium.md#psalmus-20)
 
 ℣. Magna est gloria ejus in salutari tuo. \
 ℟. Gloriam et magnum decorem impones super eum.
@@ -26076,7 +26076,7 @@ Beatus Laurentius Christi Martyr triumphat coronatus in cœlis: \* Venite adorem
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Laurentius ingressus est \* Martyr, et confessus est nomen Domini Jesu Christi. [Ps.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Laurentius ingressus est \* Martyr, et confessus est nomen Domini Jesu Christi. [Ps.]{.psalm-ref} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 2. Laurentius \* bonum opus operatus est, qui per signum crucis cæcos illuminavit.
 3. Adhæsit anima mea \* post te, quia caro mea igne cremata est pro te, Deus meus.
 4. Misit Dominus Angelum suum, et liberavit me de medio ignis, et non sum æstuatus.
@@ -26110,7 +26110,7 @@ In craticula te Deum non negavi, et ad ignem applicatus, te Christum confessus s
 Laurentius.
 
 <!-- pdf 1489 = p. 1384 -->
-[]{#pg-1384}[Capit.]{.rubric} [Fratres: Qui parce, [ut supra.]{.rubric}](#s-laurentii-capitulum-laudes) ℟. [br.]{.rubric} [Gloria et. ℣. Posuisti. xxxi.](04-commune-sanctorum.md#commune-unius-martyris-ad-tertiam)
+[]{#pg-1384}[Capit.]{.capitulum-ref} [Fratres: Qui parce, [ut supra.]{.rubric}](#s-laurentii-capitulum-laudes) ℟. [br.]{.responsory-ref} [Gloria et. ℣. Posuisti. xxxi.](04-commune-sanctorum.md#commune-unius-martyris-ad-tertiam)
 
 ::: heading
 []{#s-laurentii-ad-sextam}[Ad Sextam]{.hour}, [Antiph.]{.antiphon}
@@ -26124,7 +26124,7 @@ Adhæsit anima mea.
 
 [U]{.lettrine}[nusquisque]{.smallcaps} prout destinavit in corde suo, non ex tristitia, aut ex necessitate: hilarem enim datorem diligit Deus.
 
-℟. [br.]{.rubric} [Posuisti. ℣. Magna est. xxxi.](04-commune-sanctorum.md#commune-unius-martyris-ad-sextam)
+℟. [br.]{.responsory-ref} [Posuisti. ℣. Magna est. xxxi.](04-commune-sanctorum.md#commune-unius-martyris-ad-sextam)
 
 ::: heading
 []{#s-laurentii-ad-nonam}[Ad Nonam]{.hour}, [Antiph.]{.antiphon}
@@ -26138,9 +26138,9 @@ Beatus Laurentius.
 
 [P]{.lettrine}[otens]{.smallcaps} est autem Deus omnem gratiam abundare facere in vobis: ut in omnibus semper omnem sufficientiam habentes, abundetis in omne opus bonum, sicut scriptum est: Dispersit, dedit pauperibus: justitia ejus manet in sæculum sæculi.
 
-℟. [br.]{.rubric} [Magna est. ℣. Justus. xxxi.](04-commune-sanctorum.md#commune-unius-martyris-ad-nonam)
+℟. [br.]{.responsory-ref} [Magna est. ℣. Justus. xxxi.](04-commune-sanctorum.md#commune-unius-martyris-ad-nonam)
 
-[]{#s-laurentii-ii-vesperae}[In ii. Vesp. Ant. et Capit. de]{.rubric} [[Laud.]{.rubric}](#s-laurentii-laudes) [Ps.]{.rubric} [[de Dom.]{.rubric} 105.](01-psalterium.md#psalterium-vesperae) [et loco ultimi, Ps.]{.rubric} [Credidi. 109.](01-psalterium.md#psalmus-115)
+[]{#s-laurentii-ii-vesperae}[In ii. Vesp. Ant. et Capit. de]{.rubric} [[Laud.]{.rubric}](#s-laurentii-laudes) [Ps.]{.psalm-ref} [[de Dom.]{.rubric} 105.](01-psalterium.md#psalterium-vesperae) [et loco ultimi, Ps.]{.rubric} [Credidi. 109.](01-psalterium.md#psalmus-115)
 
 ℣. Levita Laurentius bonum opus operatus est. \
 ℟. Qui per signum crucis cæcos illuminavit.
@@ -26151,7 +26151,7 @@ Beatus Laurentius.
 
 Beatus Laurentius dum in craticula superpositus ureretur, ad impiissimum tyrannum dixit: Assatum est jam, versa et manduca: nam facultates Ecclesiæ, quas requiris, in cœlestes thesauros manus pauperum deportaverunt.
 
-[Oratio,]{.rubric} [Da nobis, quæsumus, [ut supra.]{.rubric} 1383.](#s-laurentii-oratio)
+[Oratio]{.oration-ref}, [Da nobis, quæsumus, [ut supra.]{.rubric} 1383.](#s-laurentii-oratio)
 
 [Deinde fit com. diei Oct. S. P. N. Dom. et SS. Mart. ut infra.]{.rubric}
 
@@ -26213,7 +26213,7 @@ Beatus Laurentius dum in craticula superpositus ureretur, ad impiissimum tyrannu
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-[In Laudibus fit com. Octavæ S. Laurentii Mart. Deinde SS. Tiburtii et Susannæ, Mart. Antiph.]{.rubric} [Vestri capilli.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. Exultabunt. [Oratio,]{.rubric} [Sanctorum Martyrum, [ut supra.]{.rubric} 1384.](#ss-tiburtii-et-susannae-oratio)
+[In Laudibus fit com. Octavæ S. Laurentii Mart. Deinde SS. Tiburtii et Susannæ, Mart. Antiph.]{.rubric} [Vestri capilli.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. Exultabunt. [Oratio]{.oration-ref}, [Sanctorum Martyrum, [ut supra.]{.rubric} 1384.](#ss-tiburtii-et-susannae-oratio)
 
 [Vesp. de S. Clara, sine ulla com.]{.rubric}
 
@@ -26229,7 +26229,7 @@ Beatus Laurentius dum in craticula superpositus ureretur, ad impiissimum tyrannu
 []{#s-clarae-i-vesperae}[In i. Vesperis]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Jam sanctæ Claræ claritas splendore mundi cardines mirifice complevit: cujus perfecta sanctitas in devotas propagines velocius excrevit. [Ps.]{.rubric} [[de Comm. Virg.]{.rubric} lxxxiv.](04-commune-sanctorum.md#commune-virginum)
+1. Jam sanctæ Claræ claritas splendore mundi cardines mirifice complevit: cujus perfecta sanctitas in devotas propagines velocius excrevit. [Ps.]{.psalm-ref} [[de Comm. Virg.]{.rubric} lxxxiv.](04-commune-sanctorum.md#commune-virginum)
 2. Mundi totius gloriam, ut Christum lucrifaceret, vile quid arbitrata, instabilem lætitiam, ne infinitam perderet, semper est aspernata.
 3. Hæc in paternis laribus puella, sacris moribus agebat cœlibatum, <!-- pdf 1491 = p. 1386 -->[]{#pg-1386} quam prædocebat unctio sine magistro medio, cor Christo dare gratum.
 4. Sacra spirat infantia magni Regis connubia virtute promereri: moxque Francisci studia sectatur, et in gratia conatur exerceri.
@@ -26310,7 +26310,7 @@ Duce cœlesti numine, Matre favente virgine, Clara re, Clara nomine, spreto pate
 []{#s-clarae-matutinum}[Ad Matutinum]{.hour}, [Invitator.]{.invitatory}
 :::
 
-Regi, qui carnem induit, sit laus cordis et oris: \* Cujus in Clara claruit perfecti vis amoris. [Ps.]{.rubric} [Venite. 1.](01-psalterium.md#invitatorium-venite)
+Regi, qui carnem induit, sit laus cordis et oris: \* Cujus in Clara claruit perfecti vis amoris. [Ps.]{.psalm-ref} [Venite. 1.](01-psalterium.md#invitatorium-venite)
 
 ::: heading
 []{#hymnus-generat-virgo-filias}[Hymnus.]{.hymn}
@@ -26354,11 +26354,11 @@ Virtus summa Paraclito. Amen.
 [In primo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Hæc una de prudentibus præfulsit virgo prudens, in annis puellaribus Christo placere studens. [Psalmi]{.rubric} [[de Comm. Virginum.]{.rubric} lxxxvii.](04-commune-sanctorum.md#commune-virginum-i-nocturno)
+[Antiph.]{.antiphon} Hæc una de prudentibus præfulsit virgo prudens, in annis puellaribus Christo placere studens. [Psalmi]{.psalm-ref} [[de Comm. Virginum.]{.rubric} lxxxvii.](04-commune-sanctorum.md#commune-virginum-i-nocturno)
 
-[Antiph.]{.rubric} Excelsi servus virginem Franciscus incitavit, amare Deum hominem, quem amor humanavit.
+[Antiph.]{.antiphon} Excelsi servus virginem Franciscus incitavit, amare Deum hominem, quem amor humanavit.
 
-[Antiph.]{.rubric} Cuncta pro Christi nomine contemnens, crine tonso, coram altari Dominæ nubit æterno Sponso.
+[Antiph.]{.antiphon} Cuncta pro Christi nomine contemnens, crine tonso, coram altari Dominæ nubit æterno Sponso.
 
 ℣. Specie tua, et pulchritudine tua. \
 ℟. Intende, prospere procede, et regna.
@@ -26375,11 +26375,11 @@ Virtus summa Paraclito. Amen.
 [In secundo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Oblata per Gregorium refutat possidere: nihilque transitorium cum Christo vult habere.
+[Antiph.]{.antiphon} Oblata per Gregorium refutat possidere: nihilque transitorium cum Christo vult habere.
 
-[Antiph.]{.rubric} Parat magistra vasculum, ut oleum quæratur: mox vero per miraculum vas plenum cœlo datur.
+[Antiph.]{.antiphon} Parat magistra vasculum, ut oleum quæratur: mox vero per miraculum vas plenum cœlo datur.
 
-[Antiph.]{.rubric} Hortatur hæc, ut pauperes pauperis matris natæ, nequaquam sint degeneres a matris paupertate.
+[Antiph.]{.antiphon} Hortatur hæc, ut pauperes pauperis matris natæ, nequaquam sint degeneres a matris paupertate.
 
 ℣. Adjuvabit eam Deus vultu suo. \
 ℟. Deus in medio ejus, non commovebitur.
@@ -26413,11 +26413,11 @@ Virtus summa Paraclito. Amen.
 [In tertio Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Cor verbis sapientiæ medullitus apponit, cum Prædicator gratiæ verba vitæ proponit.
+[Antiph.]{.antiphon} Cor verbis sapientiæ medullitus apponit, cum Prædicator gratiæ verba vitæ proponit.
 
-[Antiph.]{.rubric} Trahit de testa nucleum, de littera saporem, de petra sugens oleum, de spina legens florem.
+[Antiph.]{.antiphon} Trahit de testa nucleum, de littera saporem, de petra sugens oleum, de spina legens florem.
 
-[Antiph.]{.rubric} Format Clara discipulas cœlesti disciplina: cujus est ad juvenculas convictus pro doctrina.
+[Antiph.]{.antiphon} Format Clara discipulas cœlesti disciplina: cujus est ad juvenculas convictus pro doctrina.
 
 ℣. Elegit eam Deus, et præelegit eam. \
 ℟. In tabernaculo suo habitare facit eam.
@@ -26462,7 +26462,7 @@ Virtus summa Paraclito. Amen.
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Post vitæ Claræ terminum, \* Clara cum turba virginum ad cœlos evolavit: suum complexa Dominum, regnat in regno luminum, quo Dominus regnavit. [Ps.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Post vitæ Claræ terminum, \* Clara cum turba virginum ad cœlos evolavit: suum complexa Dominum, regnat in regno luminum, quo Dominus regnavit. [Ps.]{.psalm-ref} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 2. Agnes ad Agni nuptias, \* et æternas delicias, post Claram evocatur: ubi per Sion filias, post transitas miserias, æterne jubilatur.
 3. Sicut sorore prævia \* Christi passi vestigia sectatur, gaudens cruce: sic dum hæc signis rutilat, Agnes post ipsam vigilat, Deus, ad te de luce.
 4. Honorat Christi dextera, per sanitatum munera, virginis mausoleum: sanat morbos, et vulnera, ut benedicant opera, quæ fecit Deus, Deum.
@@ -26537,7 +26537,7 @@ Novum sidus emicuit, candor lucis apparuit, lux claritatis adfuit, cœli splendo
 
 Salve sponsa Dei, virgo sacra, planta Minorum: tu vas munditiæ, tu prævia forma Sororum, Clara, tuis precibus duc nos ad regna polorum.
 
-[Oratio,]{.rubric} [Famulos tuos, [ut supra.]{.rubric}](#s-clarae-oratio)
+[Oratio]{.oration-ref}, [Famulos tuos, [ut supra.]{.rubric}](#s-clarae-oratio)
 
 [Et fit com. sequentis tantum.]{.rubric}
 
@@ -26627,7 +26627,7 @@ Salve sponsa Dei, virgo sacra, planta Minorum: tu vas munditiæ, tu prævia form
 
 []{#b-sanctes-oratio}[S]{.lettrine}[alutis]{.smallcaps} nostræ auctor omnipotens Deus, qui beatum Sanctem Confessorem tuum admirabili providentia a sæculi periculis ereptum in tui sequelam <!-- pdf 1498 = p. 1393 -->[]{#pg-1393} venire fecisti: da nobis quæsumus; ut ejus precibus et meritis in tuo sancto servitio ferventes ab omnibus inimicorum nostrorum liberemur insidiis. Per Dominum.
 
-[Et fit com. B. Petri, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio,]{.rubric} [Deus, charitatis, [ut supra.]{.rubric} 1391.](#b-petri-a-molleano-oratio)
+[Et fit com. B. Petri, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio]{.oration-ref}, [Deus, charitatis, [ut supra.]{.rubric} 1391.](#b-petri-a-molleano-oratio)
 
 [Deinde Octavæ S. Claræ, et S. Laurentii.]{.rubric}
 
@@ -26699,7 +26699,7 @@ Salve sponsa Dei, virgo sacra, planta Minorum: tu vas munditiæ, tu prævia form
 
 []{#vigilia-assumptionis-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui virginalem aulam beatæ Mariæ, in qua habitares, eligere dignatus es: da quæsumus; ut sua nos defensione munitos, jucundos facias suæ interesse festivitati.
 
-[Postea S. Eusebii, Conf. Antiph.]{.rubric} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Amavit. [Oratio,]{.rubric} [Deus, qui, [ut supra.]{.rubric} 1393.](#s-eusebii-oratio-p1393)
+[Postea S. Eusebii, Conf. Antiph.]{.rubric} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Amavit. [Oratio]{.oration-ref}, [Deus, qui, [ut supra.]{.rubric} 1393.](#s-eusebii-oratio-p1393)
 
 [Vesperæ de Assumptione B. M. V. sine ulla comm.]{.rubric}
 
@@ -26718,9 +26718,9 @@ Salve sponsa Dei, virgo sacra, planta Minorum: tu vas munditiæ, tu prævia form
 
 * * *
 
-[]{#assumptio-bmv-i-vesperae}[Ad Vesperas, Antiph. et Capitulum de]{.rubric} [[Laudibus,]{.rubric}](#assumptio-bmv-laudes) [Psalmi]{.rubric} [[ut in Festis B. M. V.]{.rubric} cxxiv.](04-commune-sanctorum.md#festa-bmv-per-annum)
+[]{#assumptio-bmv-i-vesperae}[Ad Vesperas, Antiph. et Capitulum de]{.rubric} [[Laudibus,]{.rubric}](#assumptio-bmv-laudes) [Psalmi]{.psalm-ref} [[ut in Festis B. M. V.]{.rubric} cxxiv.](04-commune-sanctorum.md#festa-bmv-per-annum)
 
-[Hymnus,]{.rubric} [Ave maris stella. cxxv.](04-commune-sanctorum.md#hymnus-ave-maris-stella)
+[Hymnus]{.hymn-ref}, [Ave maris stella. cxxv.](04-commune-sanctorum.md#hymnus-ave-maris-stella)
 
 ℣. Exaltata est sancta Dei Genitrix. \
 ℟. Super choros Angelorum ad cœlestia regna.
@@ -26741,19 +26741,19 @@ Virgo prudentissima, quo progrederis, quasi aurora valde rutilans? Filia Sion, t
 []{#assumptio-bmv-matutinum}[Ad Matutinum]{.hour}, [Invitatorium.]{.invitatory}
 :::
 
-Venite, adoremus Regem regum: \* Cujus hodie ad æthereum Virgo Mater assumpta est cœlum. [Ps.]{.rubric} [Venite 1.](01-psalterium.md#invitatorium-venite)
+Venite, adoremus Regem regum: \* Cujus hodie ad æthereum Virgo Mater assumpta est cœlum. [Ps.]{.psalm-ref} [Venite 1.](01-psalterium.md#invitatorium-venite)
 
-[Hymnus,]{.rubric} [Quem terra. cxxvi.](04-commune-sanctorum.md#hymnus-quem-terra-pontus)
+[Hymnus]{.hymn-ref}, [Quem terra. cxxvi.](04-commune-sanctorum.md#hymnus-quem-terra-pontus)
 
 ::: heading
 [In primo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Exaltata est sancta Dei Genitrix super choros Angelorum ad cœlestia regna. [Psalmi]{.rubric} [[ut in Festis B. M. V.]{.rubric} cxxvi.](04-commune-sanctorum.md#festa-bmv-per-annum-matutinum)
+[Antiph.]{.antiphon} Exaltata est sancta Dei Genitrix super choros Angelorum ad cœlestia regna. [Psalmi]{.psalm-ref} [[ut in Festis B. M. V.]{.rubric} cxxvi.](04-commune-sanctorum.md#festa-bmv-per-annum-matutinum)
 
-[Antiph.]{.rubric} Paradisi portæ per te nobis apertæ sunt, quæ hodie gloriosa cum Angelis triumphas.
+[Antiph.]{.antiphon} Paradisi portæ per te nobis apertæ sunt, quæ hodie gloriosa cum Angelis triumphas.
 
-[Antiph.]{.rubric} Benedicta tu in mulieribus, et benedictus fructus ventris tui.
+[Antiph.]{.antiphon} Benedicta tu in mulieribus, et benedictus fructus ventris tui.
 
 ℣. Exaltata est sancta Dei Genitrix. \
 ℟. Super choros Angelorum ad cœlestia regna.
@@ -26848,7 +26848,7 @@ Venite, adoremus Regem regum: \* Cujus hodie ad æthereum Virgo Mater assumpta e
 
 []{#assumptio-bmv-r7}℟. Diffusa est gratia in labiis tuis: \* Propterea benedixit te Deus in æternum. ℣. Myrrha, et gutta, et casia a vestimentis tuis, a domibus eburneis, ex quibus delectaverunt te filiæ regum in honore tuo. Propterea.
 
-[Benedictio.]{.rubric} Cujus festum colimus, ipsa Virgo virginum.
+[Benedictio.]{.blessing} Cujus festum colimus, ipsa Virgo virginum.
 
 ::: heading
 [Lectio viii.]{.lesson}
@@ -26872,7 +26872,7 @@ Venite, adoremus Regem regum: \* Cujus hodie ad æthereum Virgo Mater assumpta e
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Assumpta est \* Maria in cœlum, gaudent Angeli, laudantes benedicunt Dominum. [Psalm.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Assumpta est \* Maria in cœlum, gaudent Angeli, laudantes benedicunt Dominum. [Psalm.]{.psalm-ref} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 2. Maria Virgo \* assumpta est ad æthereum thalamum, in quo Rex regum stellato sedet solio.
 3. In odorem \* unguentorum tuorum currimus: adolescentulæ dilexerunt te nimis.
 4. Benedicta filia tu a Domino, quia per te fructum vitæ communicavimus.
@@ -26884,7 +26884,7 @@ Venite, adoremus Regem regum: \* Cujus hodie ad æthereum Virgo Mater assumpta e
 
 [I]{.lettrine}[n]{.smallcaps} omnibus requiem quæsivi, et in hæreditate Domini morabor. Tunc præcepit, et dixit mihi Creator omnium: et qui creavit me, requievit in tabernaculo meo.
 
-[Hymnus,]{.rubric} [O gloriosa Virginum. cxxxiv.](04-commune-sanctorum.md#hymnus-o-gloriosa-virginum)
+[Hymnus]{.hymn-ref}, [O gloriosa Virginum. cxxxiv.](04-commune-sanctorum.md#hymnus-o-gloriosa-virginum)
 
 ℣. Exaltata est sancta Dei Genitrix. \
 ℟. Super choros Angelorum ad cœlestia regna.
@@ -26915,9 +26915,9 @@ Assumpta est.
 
 Maria Virgo.
 
-[Capitulum.]{.rubric} [In omnibus, [ut supra.]{.rubric}](#assumptio-bmv-capitulum-laudes)
+[Capitulum.]{.capitulum-ref} [In omnibus, [ut supra.]{.rubric}](#assumptio-bmv-capitulum-laudes)
 
-℟. [br.]{.rubric} Exaltata est \* Sancta Dei Genitrix. Exaltata. ℣. Super choros Angelorum ad cœlestia regna. Sancta. Gloria Patri<!-- stop not visible in scan --> Exaltata. \
+℟. [br.]{.responsory} Exaltata est \* Sancta Dei Genitrix. Exaltata. ℣. Super choros Angelorum ad cœlestia regna. Sancta. Gloria Patri<!-- stop not visible in scan --> Exaltata. \
 ℣. Assumpta est Maria in cœlum, gaudent Angeli. \
 ℟. Laudantes benedicunt Dominum.
 
@@ -26933,7 +26933,7 @@ In odorem.
 
 [E]{.lettrine}[t]{.smallcaps} sic in Sion firmata sum, et in civitate sanctificata similiter requievi, et in Jerusalem <!-- pdf 1504 = p. 1399 -->[]{#pg-1399} potestas mea. Et radicavi in populo honorificato, et in parte Dei mei hæreditas illius, et in plenitudine sanctorum detentio mea.
 
-℟. [br.]{.rubric} Assumpta est Maria in cœlum, \* Gaudent Angeli. Assumpta. ℣. Laudantes benedicunt Dominum. Gaudent. Gloria Patri. Assumpta<!-- stop not visible in scan --> \
+℟. [br.]{.responsory} Assumpta est Maria in cœlum, \* Gaudent Angeli. Assumpta. ℣. Laudantes benedicunt Dominum. Gaudent. Gloria Patri. Assumpta<!-- stop not visible in scan --> \
 ℣. Maria Virgo assumpta est ad æthereum thalamum. \
 ℟. In quo Rex regum stellato sedet solio.
 
@@ -26949,7 +26949,7 @@ Pulchra es.
 
 [I]{.lettrine}[n]{.smallcaps} plateis sicut cinnamomum et balsamum aromatizans odorem dedi, quasi myrrha electa dedi suavitatem odoris.
 
-℟. [br.]{.rubric} Maria Virgo assumpta est \* Ad æthereum thalamum. Maria. ℣. In quo Rex regum stellato sedet solio. Ad. Gloria Patri. Maria. \
+℟. [br.]{.responsory} Maria Virgo assumpta est \* Ad æthereum thalamum. Maria. ℣. In quo Rex regum stellato sedet solio. Ad. Gloria Patri. Maria. \
 ℣. Dignare me laudare te, Virgo sacrata. \
 ℟. Da mihi virtutem contra hostes tuos.
 
@@ -26964,7 +26964,7 @@ Pulchra es.
 
 Hodie Maria Virgo \* cœlos ascendit: gaudete, quia cum Christo regnat in æternum.
 
-[Oratio,]{.rubric} [Famulorum tuorum [ut supra.]{.rubric} 1398.](#assumptio-bmv-oratio)
+[Oratio]{.oration-ref}, [Famulorum tuorum [ut supra.]{.rubric} 1398.](#assumptio-bmv-oratio)
 
 [Deinde fit com. S. Rochi tantum.]{.rubric}
 
@@ -27080,7 +27080,7 @@ Hodie Maria Virgo \* cœlos ascendit: gaudete, quia cum Christo regnat in ætern
 
 [Omnia de Communi Conf. non Pont.]{.rubric} [lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Amavit.
+[Antiph.]{.antiphon-ref} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Amavit.
 
 ::: heading
 [Oratio.]{.oration}
@@ -27229,7 +27229,7 @@ Hodie Maria Virgo \* cœlos ascendit: gaudete, quia cum Christo regnat in ætern
 
 []{#s-helenae-oratio}[D]{.lettrine}[omine]{.smallcaps} Jesu Christe, qui locum, ubi Crux tua latebat, beatæ Helenæ revelasti, ut per eam Ecclesiam tuam hoc pretioso thesauro ditares: ejus nobis intercessione concede: ut vitalis ligni pretio, æternæ vitæ præmia consequamur. Qui vivis.
 
-[Et fit com. Oct. S. Laurentii, Ant.]{.rubric} [Beatus Laurentius.](#s-laurentii-ad-magnificat-ii) ℣. Levita. [Oratio,]{.rubric} [Excita, Domine, [ut supra.]{.rubric} 1403.](#octava-s-laurentii-oratio)
+[Et fit com. Oct. S. Laurentii, Ant.]{.rubric} [Beatus Laurentius.](#s-laurentii-ad-magnificat-ii) ℣. Levita. [Oratio]{.oration-ref}, [Excita, Domine, [ut supra.]{.rubric} 1403.](#octava-s-laurentii-oratio)
 
 [Deinde Oct. Assumpt., et S. Claræ.]{.rubric}
 
@@ -27287,7 +27287,7 @@ Hodie Maria Virgo \* cœlos ascendit: gaudete, quia cum Christo regnat in ætern
 
 [In Laudibus fit com. Oct. Assumpt. et S. Claræ.]{.rubric}
 
-[Postea S. Agapiti, Mart. Antiph.]{.rubric} [Qui odit.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Justus. [Oratio,]{.rubric} [Lætetur, [ut supra.]{.rubric} 1404.](#s-agapiti-oratio)
+[Postea S. Agapiti, Mart. Antiph.]{.rubric} [Qui odit.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Justus. [Oratio]{.oration-ref}, [Lætetur, [ut supra.]{.rubric} 1404.](#s-agapiti-oratio)
 
 [Vesperæ de sequenti cum comm. diei Octavæ S. Claræ, et præcedentis tantum ut infra.]{.rubric}
 
@@ -27311,9 +27311,9 @@ Hodie Maria Virgo \* cœlos ascendit: gaudete, quia cum Christo regnat in ætern
 
 []{#s-ludovici-episcopi-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui beatum Ludovicum Confessorem tuum atque Pontificem cœleste regnum terreno præponere docuisti, ac puritate illibata, et eximia in pauperes charitate mirabiliter decorasti: concede, ut ejusdem virtutes æmulantes in terris, coronari cum ipso mereamur in cœlis. Per Dominum.
 
-[Pro com. diei Oct. S. Claræ, Antiph.]{.rubric} [Duce cœlesti numine, [ut in i. Vesperis Festi, xii. hujus.]{.rubric} 1386.](#s-clarae-ad-magnificat-i) ℣. Specie. [Oratio.]{.rubric} [Famulos tuos, [ut supra.]{.rubric} 1391.](#s-clarae-oratio)
+[Pro com. diei Oct. S. Claræ, Antiph.]{.rubric} [Duce cœlesti numine, [ut in i. Vesperis Festi, xii. hujus.]{.rubric} 1386.](#s-clarae-ad-magnificat-i) ℣. Specie. [Oratio.]{.oration-ref} [Famulos tuos, [ut supra.]{.rubric} 1391.](#s-clarae-oratio)
 
-[Deinde fit com. S. Helenæ, Antiph.]{.rubric} [Manum suam.](04-commune-sanctorum.md#commune-nec-virginum-nec-martyrum) ℣. Diffusa. [Oratio,]{.rubric} [Domine Jesu Christe, [ut supra.]{.rubric} 1404.](#s-helenae-oratio)
+[Deinde fit com. S. Helenæ, Antiph.]{.rubric} [Manum suam.](04-commune-sanctorum.md#commune-nec-virginum-nec-martyrum) ℣. Diffusa. [Oratio]{.oration-ref}, [Domine Jesu Christe, [ut supra.]{.rubric} 1404.](#s-helenae-oratio)
 
 [In i. Nocturno Lectiones,]{.rubric} [Fidelis sermo. lvi.](04-commune-sanctorum.md#commune-confessoris-pontificis-i-nocturno)
 
@@ -27379,7 +27379,7 @@ Hodie Maria Virgo \* cœlos ascendit: gaudete, quia cum Christo regnat in ætern
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-[In Laudibus fit com. diei Octavæ S. Claræ, Antiph.]{.rubric} [Novum sidus.](#s-clarae-ad-benedictus) ℣. Diffusa. [Oratio,]{.rubric} [Famulos. 1391.](#s-clarae-oratio)
+[In Laudibus fit com. diei Octavæ S. Claræ, Antiph.]{.rubric} [Novum sidus.](#s-clarae-ad-benedictus) ℣. Diffusa. [Oratio]{.oration-ref}, [Famulos. 1391.](#s-clarae-oratio)
 
 [In ii. Vesperis fit com. sequentis et diei Oct. S. Claræ tantum ut infra.]{.rubric}
 
@@ -27393,7 +27393,7 @@ Hodie Maria Virgo \* cœlos ascendit: gaudete, quia cum Christo regnat in ætern
 
 [Omnia de Comm. Conf. non Pont.]{.rubric} [lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [præter sequentia.]{.rubric}
 
-[Ad Magnificat, Antiph.]{.rubric} [O Doctor optime... beate Bernarde.](04-commune-sanctorum.md#commune-doctorum-ad-magnificat) ℣. Amavit.
+[Ad Magnificat, Antiph.]{.antiphon-ref} [O Doctor optime... beate Bernarde.](04-commune-sanctorum.md#commune-doctorum-ad-magnificat) ℣. Amavit.
 
 ::: heading
 [Oratio.]{.oration}
@@ -27401,7 +27401,7 @@ Hodie Maria Virgo \* cœlos ascendit: gaudete, quia cum Christo regnat in ætern
 
 []{#s-bernardi-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui populo tuo æternæ salutis beatum Bernardum ministrum tribuisti: præsta, quæsumus: ut, quem Doctorem vitæ habuimus in terris, intercessorem habere mereamur in cœlis. Per Dominum.
 
-[Pro com. diei Oct. S. Claræ, Ant.]{.rubric} [Salve sponsa Dei.](#s-clarae-ad-magnificat-ii) ℣. Diffusa. [Oratio,]{.rubric} [Famulos, [ut supra.]{.rubric} 1391.](#s-clarae-oratio)
+[Pro com. diei Oct. S. Claræ, Ant.]{.rubric} [Salve sponsa Dei.](#s-clarae-ad-magnificat-ii) ℣. Diffusa. [Oratio]{.oration-ref}, [Famulos, [ut supra.]{.rubric} 1391.](#s-clarae-oratio)
 
 [In i. Nocturno Lectiones de Scriptura occurrente.]{.rubric}
 
@@ -27437,7 +27437,7 @@ Hodie Maria Virgo \* cœlos ascendit: gaudete, quia cum Christo regnat in ætern
 
 [In iii. Nocturno Homilia in Evang.]{.rubric} [Vos estis sal terræ, [de Communi Doct. i. loco.]{.rubric} lxvii.](04-commune-sanctorum.md#commune-doctorum-iii-nocturno)
 
-[In Laudibus fit com. Octavæ Assumptionis Antiph.]{.rubric} [Quæ est ista.](#assumptio-bmv-ad-benedictus) ℣. Exaltata. [Oratio,]{.rubric} [Famulorum tuorum. 1398.](#assumptio-bmv-oratio)
+[In Laudibus fit com. Octavæ Assumptionis Antiph.]{.rubric} [Quæ est ista.](#assumptio-bmv-ad-benedictus) ℣. Exaltata. [Oratio]{.oration-ref}, [Famulorum tuorum. 1398.](#assumptio-bmv-oratio)
 
 <!-- pdf 1515 = p. 1410 -->
 []{#pg-1410}[Vesp. a Capit. de seq. com. præc. et Octavæ Assumptionis.]{.rubric}
@@ -27458,9 +27458,9 @@ Hodie Maria Virgo \* cœlos ascendit: gaudete, quia cum Christo regnat in ætern
 
 []{#s-joannae-franciscae-oratio}[O]{.lettrine}[mnipotens]{.smallcaps} et misericors Deus, qui beatam Joannam Franciscam tuo amore succensam, admirabili Spiritus fortitudine per omnes vitæ semitas in via perfectionis donasti, quique per illam illustrare Ecclesiam tuam nova prole voluisti: ejus meritis et precibus concede; ut, qui infirmitatis nostræ conscii de tua virtute confidimus, cœlestis gratiæ auxilio cuncta nobis adversantia vincamus. Per Dominum nostrum.
 
-[Et fit com. S. Bernardi, Antiph.]{.rubric} [O Doctor.](04-commune-sanctorum.md#commune-doctorum-ad-magnificat) ℣. Justum. [Oratio,]{.rubric} [Deus, qui, [ut supra,]{.rubric} 1408.](#s-bernardi-oratio)
+[Et fit com. S. Bernardi, Antiph.]{.rubric} [O Doctor.](04-commune-sanctorum.md#commune-doctorum-ad-magnificat) ℣. Justum. [Oratio]{.oration-ref}, [Deus, qui, [ut supra,]{.rubric} 1408.](#s-bernardi-oratio)
 
-[Deinde Oct. Assumpt. Antiph.]{.rubric} [Hodie.](#assumptio-bmv-ad-magnificat-ii) ℣. Exaltata. [Oratio,]{.rubric} [Famulorum tuorum. 1398.](#assumptio-bmv-oratio)
+[Deinde Oct. Assumpt. Antiph.]{.rubric} [Hodie.](#assumptio-bmv-ad-magnificat-ii) ℣. Exaltata. [Oratio]{.oration-ref}, [Famulorum tuorum. 1398.](#assumptio-bmv-oratio)
 
 [In i. Nocturno Lectiones de Scriptura occurrente.]{.rubric}
 
@@ -27492,7 +27492,7 @@ Hodie Maria Virgo \* cœlos ascendit: gaudete, quia cum Christo regnat in ætern
 
 [In iii. Nocturno Homilia in Evang.]{.rubric} [Simile est regnum cœlorum thesauro. ci.](04-commune-sanctorum.md#commune-nec-virginum-nec-martyrum-iii-nocturno)
 
-[In Laudibus fit com. Oct. Assumpt. Antiph.]{.rubric} [Quæ est ista.](#assumptio-bmv-ad-benedictus) ℣. Exaltata est. [Oratio,]{.rubric} [Famulorum tuorum, [ut supra.]{.rubric} 1398.](#assumptio-bmv-oratio)
+[In Laudibus fit com. Oct. Assumpt. Antiph.]{.rubric} [Quæ est ista.](#assumptio-bmv-ad-benedictus) ℣. Exaltata est. [Oratio]{.oration-ref}, [Famulorum tuorum, [ut supra.]{.rubric} 1398.](#assumptio-bmv-oratio)
 
 [Vesp. de sequenti cum com. ut infra.]{.rubric}
 
@@ -27506,7 +27506,7 @@ Hodie Maria Virgo \* cœlos ascendit: gaudete, quia cum Christo regnat in ætern
 
 [Omnia ut in die]{.rubric} [[Festo.]{.rubric} 1395.](#p1395-assumptio-bmv) [præter sequentia.]{.rubric}
 
-[Et fit com. S. Joannæ Franciscæ, Antiph.]{.rubric} [Manum.](04-commune-sanctorum.md#commune-nec-virginum-nec-martyrum) ℣. Diffusa. [Oratio,]{.rubric} [Omnipotens, [ut supra.]{.rubric} 1410.](#s-joannae-franciscae-oratio)
+[Et fit com. S. Joannæ Franciscæ, Antiph.]{.rubric} [Manum.](04-commune-sanctorum.md#commune-nec-virginum-nec-martyrum) ℣. Diffusa. [Oratio]{.oration-ref}, [Omnipotens, [ut supra.]{.rubric} 1410.](#s-joannae-franciscae-oratio)
 
 []{#festum-timotheus-et-soc}[Postea SS. Timothei, Hippolyti, et Symphoriani, Mart. Antiph.]{.rubric} [Istorum.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. Lætamini.
 
@@ -27610,7 +27610,7 @@ Hodie Maria Virgo \* cœlos ascendit: gaudete, quia cum Christo regnat in ætern
 
 []{#ss-timothei-hippolyti-symphoriani-lectio-ix}[T]{.lettrine}[imotheus]{.smallcaps} Antiochenus, Romam veniens, Melchiade Summo Pontifice, cum per annum ibi Christi fidem prædicasset, a Tarquinio Urbis præfecto conjicitur in vincula, et post diuturnas carceris ærumnas ad idola perducitur, ut eis sacrificet. Quam impietatem summa libertate detestatus, acerbissime cæditur, et excarnificatum corpus viva calce perfunditur. In quibus aliisque suppliciis constans martyr capite plectitur. Corpus via Ostiensi prope sepulchrum beati Pauli Apostoli sepelitur. Quo die etiam Alexandro Imperatore, apud Ostia Tiberina Hippolytus Episcopus Portuensis, ob præclaram fidei confessionem, manibus pedibusque ligatis, in altam foveam <!-- pdf 1519 = p. 1414 -->[]{#pg-1414} aquis plenam præcipitatus martyrio coronatus est, et ibidem a Christianis sepultus. Quo item die, Aureliano Imperatore propter eamdem fidem Augustoduni Symphorianus adolescens varie tortus est. Qui dum ad ultimum supplicium duceretur, matrem ita clamantem audiens: Nate, nate, memento æternæ vitæ, cœlum suspice, et ibi regnantem intuere: tibi enim vita non eripitur, sed mutatur in melius: fortiter Jesu Christi causa carnifici collum præbuit. [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-[In Laudibus fit com. SS. Timothei, et Soc. Mart. Antiph.]{.rubric} [Vestri capilli.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. Exultabunt. [Oratio,]{.rubric} [Auxilium, [ut sup.]{.rubric} 1411.](#ss-timothei-hippolyti-symphoriani-oratio)
+[In Laudibus fit com. SS. Timothei, et Soc. Mart. Antiph.]{.rubric} [Vestri capilli.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. Exultabunt. [Oratio]{.oration-ref}, [Auxilium, [ut sup.]{.rubric} 1411.](#ss-timothei-hippolyti-symphoriani-oratio)
 
 [In ii. Vesperis fit com. sequentis.]{.rubric}
 
@@ -27645,17 +27645,17 @@ Exultavit cor meum in Domino, et exaltatum est cornu meum in Deo meo, quia læta
 []{#purissimi-cordis-bmv-matutinum}[Ad Matutinum]{.hour}, [Invitatorium.]{.invitatory}
 :::
 
-[A]{.lettrine}ve Maria gratia plena, \* Dominus tecum. [Ps.]{.rubric} [Venite. 1.](01-psalterium.md#invitatorium-venite)
+[A]{.lettrine}ve Maria gratia plena, \* Dominus tecum. [Ps.]{.psalm-ref} [Venite. 1.](01-psalterium.md#invitatorium-venite)
 
 ::: heading
 [In primo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Benedicta tu inter mulieres, et benedictus fructus ventris tui.
+[Antiph.]{.antiphon} Benedicta tu inter mulieres, et benedictus fructus ventris tui.
 
-[Antiph.]{.rubric} Et ait Maria: Magnificat anima mea Dominum, et exultavit spiritus meus in Deo salutari meo.
+[Antiph.]{.antiphon} Et ait Maria: Magnificat anima mea Dominum, et exultavit spiritus meus in Deo salutari meo.
 
-[Antiph.]{.rubric} Quia respexit humilitatem ancillæ suæ; ecce enim ex hoc beatam me dicent omnes generationes.
+[Antiph.]{.antiphon} Quia respexit humilitatem ancillæ suæ; ecce enim ex hoc beatam me dicent omnes generationes.
 
 ℣. Anima mea liquefacta est. \
 ℟. Ut locutus est dilectus.
@@ -27690,11 +27690,11 @@ Exultavit cor meum in Domino, et exaltatum est cornu meum in Deo meo, quia læta
 [In secundo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Beata, quæ credidisti, quoniam perficientur ea, quæ dicta sunt tibi a Domino.
+[Antiph.]{.antiphon} Beata, quæ credidisti, quoniam perficientur ea, quæ dicta sunt tibi a Domino.
 
-[Antiph.]{.rubric} Fecit mihi magna qui potens est, et sanctum nomen ejus.
+[Antiph.]{.antiphon} Fecit mihi magna qui potens est, et sanctum nomen ejus.
 
-[Antiph.]{.rubric} Fecit potentiam in brachio suo, dispersit superbos mente cordis sui.
+[Antiph.]{.antiphon} Fecit potentiam in brachio suo, dispersit superbos mente cordis sui.
 
 ℣. Fortis est ut mors dilectio. \
 ℟. Dura sicut infernus æmulatio.
@@ -27731,11 +27731,11 @@ Exultavit cor meum in Domino, et exaltatum est cornu meum in Deo meo, quia læta
 [In tertio Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Unde hoc mihi, ut veniat Mater Domini mei ad me?
+[Antiph.]{.antiphon} Unde hoc mihi, ut veniat Mater Domini mei ad me?
 
-[Antiph.]{.rubric} Misericordia ejus a progenie in progenies timentibus eum.
+[Antiph.]{.antiphon} Misericordia ejus a progenie in progenies timentibus eum.
 
-[Antiph.]{.rubric} Suscepit Israel puerum suum, recordatus misericordiæ suæ.
+[Antiph.]{.antiphon} Suscepit Israel puerum suum, recordatus misericordiæ suæ.
 
 ℣. Ego dilecto meo. \
 ℟. Et ad me conversio ejus.
@@ -27774,7 +27774,7 @@ Exultavit cor meum in Domino, et exaltatum est cornu meum in Deo meo, quia læta
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Trahe me \* post te: curremus in odorem unguentorum tuorum. [Psalm.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Trahe me \* post te: curremus in odorem unguentorum tuorum. [Psalm.]{.psalm-ref} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 2. Dilectus meus \* loquitur mihi: Surge, propera, amica mea.
 3. Fulcite \* me floribus, stipate me malis; quia amore langueo.
 4. Adjuro vos, filiæ Jerusalem, ne suscitetis dilectam, quoadusque ipsa velit.
@@ -27810,9 +27810,9 @@ Extollens vocem quædam mulier de turba dixit illi: Beatus venter qui te portavi
 Dilectus meus.
 
 <!-- pdf 1523 = p. 1418 -->
-[]{#pg-1418}[Capitulum,]{.rubric} [Pone me ut signaculum, [ut supra.]{.rubric} 1417.](#purissimi-cordis-bmv-capitulum-laudes)
+[]{#pg-1418}[Capitulum]{.capitulum-ref}, [Pone me ut signaculum, [ut supra.]{.rubric} 1417.](#purissimi-cordis-bmv-capitulum-laudes)
 
-℟. [br.]{.rubric} Anima mea \* Liquefacta est. Anima. ℣. Ut locutus est dilectus. Liquefacta est. Gloria Patri. Anima. \
+℟. [br.]{.responsory} Anima mea \* Liquefacta est. Anima. ℣. Ut locutus est dilectus. Liquefacta est. Gloria Patri. Anima. \
 ℣. Fortis est ut mors dilectio. \
 ℟. Dura sicut infernus æmulatio.
 
@@ -27826,7 +27826,7 @@ Fulcite me.
 
 [E]{.lettrine}[go]{.smallcaps} ex ore Altissimi prodivi primogenita ante omnem creaturam: ego feci in cœlis, ut oriretur lumen indeficiens, et sicut nebula texi omnem terram.
 
-℟. [br.]{.rubric} Fortis est \* Ut mors dilectio. Fortis. ℣. Dura sicut infernus æmulatio. Ut mors. Gloria Patri. Fortis. \
+℟. [br.]{.responsory} Fortis est \* Ut mors dilectio. Fortis. ℣. Dura sicut infernus æmulatio. Ut mors. Gloria Patri. Fortis. \
 ℣. Ego dilecto meo. \
 ℟. Et ad me conversio ejus.
 
@@ -27840,7 +27840,7 @@ Ego dormio.
 
 [I]{.lettrine}[n]{.smallcaps} omni terra steti, et in omni populo, et in omnibus requiem quæsivi, et in hæreditate Domini morabor.
 
-℟. [br.]{.rubric} Ego \* Dilecto meo. Ego. ℣. Et ad me conversio ejus. Dilecto. Gloria Patri. Ego. \
+℟. [br.]{.responsory} Ego \* Dilecto meo. Ego. ℣. Et ad me conversio ejus. Dilecto. Gloria Patri. Ego. \
 ℣. Qui me invenerit, inveniet vitam. \
 ℟. Et hauriet salutem a Domino.
 
@@ -27867,7 +27867,7 @@ Exultavit cor meum in Deo salutari meo: quia fecit mihi magna qui potens est.
 
 [Omnia de Comm. Conf. non Pont.]{.rubric} [lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Amavit.
+[Antiph.]{.antiphon-ref} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Amavit.
 
 ::: heading
 [Oratio.]{.oration}
@@ -27913,7 +27913,7 @@ Exultavit cor meum in Deo salutari meo: quia fecit mihi magna qui potens est.
 
 []{#vigilia-s-bartholomaei-oratio}[D]{.lettrine}[a]{.smallcaps}, quæsumus omnipotens Deus; ut beati Bartholomæi, Apostoli tui, quam prævenimus, veneranda solemnitas et devotionem nobis augeat, et salutem. Per Dominum.
 
-[Vesperæ de S. Bartholomæo Apost. cum com. S. Philippi, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio,]{.rubric} [Deus qui per beatum, [ut supra.]{.rubric} 1418.](#s-philippi-benitii-oratio)
+[Vesperæ de S. Bartholomæo Apost. cum com. S. Philippi, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio]{.oration-ref}, [Deus qui per beatum, [ut supra.]{.rubric} 1418.](#s-philippi-benitii-oratio)
 
 [Romæ vero, et ubi Festum S. Bartholomæi celebratur die xxv, die xxiv. fit de S. Hyacintho,]{.rubric} [[ut infra sub die xxvi.,]{.rubric}](#p1423-s-hyacinthi) [et ideo in ii. Vesperis S. Philippi a Capitulo fit de eodem S. Hyacintho, cum com. præc.]{.rubric}
 
@@ -27937,7 +27937,7 @@ Exultavit cor meum in Deo salutari meo: quia fecit mihi magna qui potens est.
 
 [Et fit com. S. Philippi,]{.rubric} [[ut supra.]{.rubric}](#s-philippi-benitii-oratio)
 
-[Romæ vero, et alibi de S. Hyacintho, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio,]{.rubric} [Deus, qui nos, [ut infra.]{.rubric} 1423.](#s-hyacinthi-oratio)
+[Romæ vero, et alibi de S. Hyacintho, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio]{.oration-ref}, [Deus, qui nos, [ut infra.]{.rubric} 1423.](#s-hyacinthi-oratio)
 
 [In i. Nocturno Lectiones,]{.rubric} [Sic nos existimet. vi.](04-commune-sanctorum.md#commune-apostolorum-i-nocturno)
 
@@ -28031,7 +28031,7 @@ Exultavit cor meum in Deo salutari meo: quia fecit mihi magna qui potens est.
 [Ad Matutinum]{.hour}, [Invitatorium.]{.invitatory}
 :::
 
-Regem regum Dominum, \* Venite adoremus. [Ps.]{.rubric} [Venite, 1.](01-psalterium.md#invitatorium-venite)
+Regem regum Dominum, \* Venite adoremus. [Ps.]{.psalm-ref} [Venite, 1.](01-psalterium.md#invitatorium-venite)
 
 [In i. Nocturno Lectiones,]{.rubric} [Beatus vir. [de com. ii. loco.]{.rubric}](04-commune-sanctorum.md#commune-confessoris-non-pontificis-i-nocturno-ii)
 
@@ -28101,13 +28101,13 @@ Regem regum Dominum, \* Venite adoremus. [Ps.]{.rubric} [Venite, 1.](01-psalteri
 []{#s-ludovici-regis-ad-benedictus}[Ad Benedictus, Antiph.]{.antiphon}
 :::
 
-In lege Domini congregationem judicavit, et cognitus est in verbis suis fidelis. [Oratio]{.rubric} [[ut supra.]{.rubric}](#s-ludovici-regis-oratio)
+In lege Domini congregationem judicavit, et cognitus est in verbis suis fidelis. [Oratio]{.oration-ref} [[ut supra.]{.rubric}](#s-ludovici-regis-oratio)
 
 [Romæ, et ubi celebratur die xxvi fit com. S. Zephyrini Papæ et Mart.]{.rubric} [[ut infra.]{.rubric}](#s-zephyrini-oratio)
 
-[]{#s-ludovici-regis-ad-magnificat-ii}[In ii. Vesperis ad Magnificat, Antiph.]{.rubric} Cogitatio illius apud Altissimum; ideo accepit regnum decoris, et diadema speciei de manu Domini. [Oratio,]{.rubric} [[ut supra.]{.rubric}](#s-ludovici-regis-oratio)
+[]{#s-ludovici-regis-ad-magnificat-ii}[In ii. Vesperis ad Magnificat, Antiph.]{.rubric} Cogitatio illius apud Altissimum; ideo accepit regnum decoris, et diadema speciei de manu Domini. [Oratio]{.oration-ref}, [[ut supra.]{.rubric}](#s-ludovici-regis-oratio)
 
-[Ubi celebratur die xxv., fit com. S. Hyacinthi, Antiph.]{.rubric} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Amavit. [Oratio,]{.rubric} [Deus, qui nos, [ut infra.]{.rubric}](#s-hyacinthi-oratio)
+[Ubi celebratur die xxv., fit com. S. Hyacinthi, Antiph.]{.rubric} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Amavit. [Oratio]{.oration-ref}, [Deus, qui nos, [ut infra.]{.rubric}](#s-hyacinthi-oratio)
 
 []{#festum-zephirinus}[Et S. Zephyrini, Papæ et Mart. Ant.]{.rubric} [Iste sanctus.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Gloria et.
 
@@ -28181,7 +28181,7 @@ In lege Domini congregationem judicavit, et cognitus est in verbis suis fidelis.
 
 []{#s-zephyrini-lectio-ix}[Z]{.lettrine}[ephyrinus]{.smallcaps} Romanus, Severo Imperatore, ad regendam Ecclesiam assumptus, sancivit, ut, qui ordinandi essent, opportuno tempore, et multis præsentibus Clericis et Laicis, de more Sacris initiarentur: doctique ac spectatæ vitæ homines ad id officii munus deligerentur. Decrevit præterea, ut rem divinam facienti Episcopo Sacerdotes omnes adstarent. Idem instituit, ut Patriarcha, Primas, Metropolitanus adversus Episcopum non ferant sententiam, nisi Apostolica auctoritate fulti. Vixit in Pontificatu annos decem et octo, dies decem et octo. Habuit Ordinationes quatuor mense Decembri, quibus creavit Presbyteros tredecim, Diaconos septem, Episcopos per diversa loca tredecim. Antonino Imperatore, martyrio coronatus est, et sepultus via Appia prope cœmeterium Callisti, septimo Kalendas Septembris. [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-[In Laudibus fit com. S. Zephirini, Antiph.]{.rubric} [Qui odit.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Justus. [Oratio,]{.rubric} [Præsta quæsumus, [ut supra.]{.rubric} 1423.](#s-zephyrini-oratio)
+[In Laudibus fit com. S. Zephirini, Antiph.]{.rubric} [Qui odit.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Justus. [Oratio]{.oration-ref}, [Præsta quæsumus, [ut supra.]{.rubric} 1423.](#s-zephyrini-oratio)
 
 [In ii. Vesperis a Capitulo fit de sequenti, cum com. præc. et B. Timothei a Monticulo Conf.]{.rubric}
 
@@ -28203,7 +28203,7 @@ In lege Domini congregationem judicavit, et cognitus est in verbis suis fidelis.
 
 []{#s-josephi-calasanctii-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui per sanctum Josephum Confessorem tuum ad erudiendam spiritu intelligentiæ ac pietatis juventutem, novum Ecclesiæ tuæ subsidium providere dignatus es: præsta, quæsumus; nos, ejus exemplo et intercessione, ita facere et docere, ut præmia consequamur. Per Dominum.
 
-[Extra Romam, etc. pro com. S. Hyacinthi, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio,]{.rubric} [Deus, qui nos, [ut supra.]{.rubric} 1423.](#s-hyacinthi-oratio)
+[Extra Romam, etc. pro com. S. Hyacinthi, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio]{.oration-ref}, [Deus, qui nos, [ut supra.]{.rubric} 1423.](#s-hyacinthi-oratio)
 
 []{#festum-timotheus-a-monticulo}[Deinde fit com. B. Timothei a Monticulo, Conf. Antiph.]{.rubric} [Euge, [ex Laudibus.]{.rubric}](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Os justi.
 
@@ -28287,7 +28287,7 @@ In lege Domini congregationem judicavit, et cognitus est in verbis suis fidelis.
 
 []{#s-josephi-calasanctii-lectio-ix}[S]{.lettrine}[i]{.smallcaps} non est nobis satis ad salutem, quod virtuose ipsi vivamus, sed oportet aliorum salutem re ipsa desiderare cum neque nos recte vivamus, neque alios hortemur, quid respondebimus? quæ nobis spes salutis reliqua erit? Quid majus, quam animis moderari, quam adolescentulorum fingere mores? Omni certe pictore, omni certe statuario, ceterisque hujusmodi omnibus excellentiorem hunc duco, qui juvenum animos fingere non ignoret.
 
-[In Laudibus fit commemoratio B. Timothei a Monticulo. Antiph.]{.rubric} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Amavit. [Oratio,]{.rubric} [Deus, qui nos, [ut supra.]{.rubric} 1424.](#b-timothei-a-monticulo-oratio)
+[In Laudibus fit commemoratio B. Timothei a Monticulo. Antiph.]{.rubric} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Amavit. [Oratio]{.oration-ref}, [Deus, qui nos, [ut supra.]{.rubric} 1424.](#b-timothei-a-monticulo-oratio)
 
 [Vesperæ a Capitulo de sequenti cum commemoratione præcedentis et S. Hermetis Martyris.]{.rubric}
 
@@ -28301,7 +28301,7 @@ In lege Domini congregationem judicavit, et cognitus est in verbis suis fidelis.
 
 [Omnia de Communi Conf. Pont.]{.rubric} [liv.](04-commune-sanctorum.md#commune-confessoris-pontificis) [præter sequentia.]{.rubric}
 
-[Ad Magnificat, Antiph.]{.rubric} [O Doctor... beate Augustine.](04-commune-sanctorum.md#commune-doctorum-ad-magnificat) ℣. Amavit.
+[Ad Magnificat, Antiph.]{.antiphon-ref} [O Doctor... beate Augustine.](04-commune-sanctorum.md#commune-doctorum-ad-magnificat) ℣. Amavit.
 
 ::: heading
 [Oratio.]{.oration}
@@ -28309,7 +28309,7 @@ In lege Domini congregationem judicavit, et cognitus est in verbis suis fidelis.
 
 []{#s-augustini-oratio}[A]{.lettrine}[desto]{.smallcaps} supplicationibus nostris omnipotens Deus: et quibus fiduciam sperandæ pietatis indulges, intercedente beato Augustino, Confessore tuo atque Pontifice, consuetæ misericordiæ tribue benignus effectum. Per Dominum nostrum.
 
-[Et fit com. S. Josephi, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio,]{.rubric} [Deus, qui, [ut supra.]{.rubric} 1424.](#s-josephi-calasanctii-oratio)
+[Et fit com. S. Josephi, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio]{.oration-ref}, [Deus, qui, [ut supra.]{.rubric} 1424.](#s-josephi-calasanctii-oratio)
 
 []{#festum-hermes}[Deinde S. Hermetis, Mart. Antiph.]{.rubric} [Iste Sanctus.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Gloria et.
 
@@ -28349,7 +28349,7 @@ In lege Domini congregationem judicavit, et cognitus est in verbis suis fidelis.
 
 [In iii. Nocturno Homilia in Evang.]{.rubric} [Vos estis sal terræ [de Communi Doct. i. loco.]{.rubric} lxvii.](04-commune-sanctorum.md#commune-doctorum-iii-nocturno)
 
-[In Laudibus fit com. S. Hermetis, Mart. Antiph.]{.rubric} [Qui odit.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Justus. [Oratio,]{.rubric} [Deus, qui, [ut supra.]{.rubric} 1427.](#s-hermetis-oratio)
+[In Laudibus fit com. S. Hermetis, Mart. Antiph.]{.rubric} [Qui odit.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Justus. [Oratio]{.oration-ref}, [Deus, qui, [ut supra.]{.rubric} 1427.](#s-hermetis-oratio)
 
 [Vesperæ de sequenti, com. præc. et S. Sabinæ.]{.rubric}
 
@@ -28361,7 +28361,7 @@ In lege Domini congregationem judicavit, et cognitus est in verbis suis fidelis.
 [Duplex majus.]{.rank}
 :::
 
-[]{#decollatio-s-joannis-i-vesperae}[Ad Vesp. Ant.]{.rubric} [[de Laud.]{.rubric}](#decollatio-s-joannis-laudes) [Ps.]{.rubric} [Dixit Dominus, [cum reliquis ut in i. Vesperis Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
+[]{#decollatio-s-joannis-i-vesperae}[Ad Vesp. Ant.]{.rubric} [[de Laud.]{.rubric}](#decollatio-s-joannis-laudes) [Ps.]{.psalm-ref} [Dixit Dominus, [cum reliquis ut in i. Vesperis Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
 
 <!-- pdf 1534 = p. 1429 -->
 []{#pg-1429}[Capitulum, Hymnus et alia hic non propria de]{.rubric} [[Comm. unius Mart.]{.rubric} xxii.](04-commune-sanctorum.md#commune-unius-martyris)
@@ -28376,7 +28376,7 @@ Misso Herodes spiculatore, præcepit amputari caput Joannis in carcere: quo audi
 [Oratio]{.oration-ref} [[ut ad Laudes.]{.ref}](#decollatio-s-joannis-oratio)
 :::
 
-[Et fit com. S. Augustini, Antiph.]{.rubric} [O Doctor](04-commune-sanctorum.md#commune-doctorum-ad-magnificat) ℣. Justum. [Oratio,]{.rubric} [Adesto, [ut supra.]{.rubric} 1427.](#s-augustini-oratio)
+[Et fit com. S. Augustini, Antiph.]{.rubric} [O Doctor](04-commune-sanctorum.md#commune-doctorum-ad-magnificat) ℣. Justum. [Oratio]{.oration-ref}, [Adesto, [ut supra.]{.rubric} 1427.](#s-augustini-oratio)
 
 []{#festum-sabina}[Postea S. Sabinæ, Mart. Antiph.]{.rubric} [Simile.](04-commune-sanctorum.md#commune-nec-virginum-nec-martyrum) ℣. Specie.
 
@@ -28484,7 +28484,7 @@ Misso Herodes spiculatore, præcepit amputari caput Joannis in carcere: quo audi
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Herodes enim \* tenuit et ligavit Joannem, et posuit in carcerem propter Herodiadem. [Ps.]{.rubric} [Dominus regnavit, [cum reliquis,]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Herodes enim \* tenuit et ligavit Joannem, et posuit in carcerem propter Herodiadem. [Ps.]{.psalm-ref} [Dominus regnavit, [cum reliquis,]{.rubric} 16.](01-psalterium.md#psalmus-92)
 2. Domine mi rex, \* da mihi in disco caput Joannis Baptistæ.
 3. Puellæ saltanti \* imperavit <!-- pdf 1537 = p. 1432 -->[]{#pg-1432} mater: Nihil aliud petas nisi, caput Joannis.
 4. Arguebat Herodem Joannes propter Herodiadem, quam tulerat fratri suo Philippo uxorem.
@@ -28502,9 +28502,9 @@ Misso Herodes spiculatore, præcepit amputari caput Joannis in carcere: quo audi
 
 [S]{.lettrine}[ancti]{.smallcaps} Joannis Baptistæ, Præcursoris et Martyris tui, quæsumus Domine, veneranda festivitas salutaris auxilii nobis præstet effectum. Qui vivis.
 
-[Et fit com. S. Sabinæ. Antiph.]{.rubric} [Date.](04-commune-sanctorum.md#commune-nec-virginum-nec-martyrum-laudes) ℣. Diffusa. [Oratio,]{.rubric} [Deus, qui inter cetera, [ut supra.]{.rubric} 1429.](#s-sabinae-oratio)
+[Et fit com. S. Sabinæ. Antiph.]{.rubric} [Date.](04-commune-sanctorum.md#commune-nec-virginum-nec-martyrum-laudes) ℣. Diffusa. [Oratio]{.oration-ref}, [Deus, qui inter cetera, [ut supra.]{.rubric} 1429.](#s-sabinae-oratio)
 
-[]{#decollatio-s-joannis-ii-vesperae}[Ad Vesperas Antiph.]{.rubric} [[de Laudibus,]{.rubric}](#decollatio-s-joannis-laudes) [[Psalmi de Dominica.]{.rubric} 105.](01-psalterium.md#psalterium-vesperae) [et loco ultimi, Ps.]{.rubric} [Credidi. 109.](01-psalterium.md#psalmus-115)
+[]{#decollatio-s-joannis-ii-vesperae}[Ad Vesperas]{.hour} [Antiph.]{.antiphon-ref} [[de Laudibus,]{.rubric}](#decollatio-s-joannis-laudes) [[Psalmi de Dominica.]{.rubric} 105.](01-psalterium.md#psalterium-vesperae) [et loco ultimi, Ps.]{.rubric} [Credidi. 109.](01-psalterium.md#psalmus-115)
 
 ::: heading
 []{#decollatio-s-joannis-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.antiphon}
@@ -28512,7 +28512,7 @@ Misso Herodes spiculatore, præcepit amputari caput Joannis in carcere: quo audi
 
 Misit rex incredulus ministros detestabiles, et amputari jussit caput Joannis Baptistæ.
 
-[Oratio,]{.rubric} [Sancti Joannis, [ut supra.]{.rubric}](#decollatio-s-joannis-oratio)
+[Oratio]{.oration-ref}, [Sancti Joannis, [ut supra.]{.rubric}](#decollatio-s-joannis-oratio)
 
 [Et fit com. seq., etc.]{.rubric} [[ut infra.]{.rubric}](#p1432-s-rosae-limanae)
 
@@ -28526,7 +28526,7 @@ Misit rex incredulus ministros detestabiles, et amputari jussit caput Joannis Ba
 
 [Omnia de Communi Virginum.]{.rubric} [lxxxvi.](04-commune-sanctorum.md#commune-virginum) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} [Veni, sponsa.](04-commune-sanctorum.md#commune-virginum) ℣. Specie.
+[Antiph.]{.antiphon-ref} [Veni, sponsa.](04-commune-sanctorum.md#commune-virginum) ℣. Specie.
 
 ::: heading
 [Oratio.]{.oration}
@@ -28580,7 +28580,7 @@ Misit rex incredulus ministros detestabiles, et amputari jussit caput Joannis Ba
 
 []{#ss-felicis-et-adaucti-lectio-ix}[F]{.lettrine}[elix]{.smallcaps}, Diocletiano et Maximiano Imperatoribus, propter susceptam Christi religionem comprehensus, in Serapidis templum adductus est. Cui sacrificare cum juberetur, os simulacri conspuit. Quo facto, statim ærea statua corruit. Quod cum iterum ac tertio in æde Mercurii, Dianæque factum esset, impietatis et magicæ artis accusatus, equuleo torquetur. Mox ad secundum ab Urbe lapidem via Ostiensi ducitur, ut securi feriretur. Cui inter viam oblatus quidam christianus, cum Felicem agnoscens ad martyrium duci videret: Ego quoque, clara voce inquit, eadem, qua iste, lege vivo: ego eumdem Jesum Christum colo. Itaque Felicem osculatus, cum eo securi percutitur, tertio Kalendas Septembris: cujus nomen cum ignotum esset Christianis, is Adaucti nomine nobilitatus est, quod sancto Martyri Felici adauctus sit ad coronam. [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-[In Laudibus fit com. SS. Felicis et Adaucti, Mart. Antiph.]{.rubric} [Vestri capilli.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. Exultabunt. [Oratio,]{.rubric} [Majestatem, [ut supra.]{.rubric} 1432.](#ss-felicis-et-adaucti-oratio)
+[In Laudibus fit com. SS. Felicis et Adaucti, Mart. Antiph.]{.rubric} [Vestri capilli.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. Exultabunt. [Oratio]{.oration-ref}, [Majestatem, [ut supra.]{.rubric} 1432.](#ss-felicis-et-adaucti-oratio)
 
 [Vesperæ a Capitulo de sequenti, com. præcedentis.]{.rubric}
 
@@ -28602,7 +28602,7 @@ Misit rex incredulus ministros detestabiles, et amputari jussit caput Joannis Ba
 
 []{#s-raymundi-nonnati-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui in liberandis fidelibus tuis ab impiorum <!-- pdf 1539 = p. 1434 -->[]{#pg-1434} captivitate beatum Raymundum Confessorem tuum mirabilem effecisti: ejus nobis intercessione concede; ut a peccatorum vinculis absoluti, quæ tibi sunt placita, liberis mentibus exequamur<!-- stop not visible in scan --> Per Dominum.
 
-[Et fit com. S. Rosæ, Antiph.]{.rubric} [Veni, Sponsa.](04-commune-sanctorum.md#commune-virginum) ℣. Diffusa. [Oratio,]{.rubric} [Bonorum, [ut supra.]{.rubric} 1432.](#s-rosae-limanae-oratio)
+[Et fit com. S. Rosæ, Antiph.]{.rubric} [Veni, Sponsa.](04-commune-sanctorum.md#commune-virginum) ℣. Diffusa. [Oratio]{.oration-ref}, [Bonorum, [ut supra.]{.rubric} 1432.](#s-rosae-limanae-oratio)
 
 [In i. Nocturno Lectiones de Scriptura occurrente.]{.rubric}
 
@@ -28656,7 +28656,7 @@ Misit rex incredulus ministros detestabiles, et amputari jussit caput Joannis Ba
 
 []{#b-isabellae-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui beatam Isabellam Virginem tuam regales delicias, et mundi gloriam crucis mortificationi, et humilitati postponere docuisti: ipsius meritis, precibusque concede, mundi hujus blandimenta superare, et in amplexu tuæ crucis gloriam invenire. Qui vivis et regnas.
 
-[Et fit com. S. Raymundi, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio,]{.rubric} [Deus, qui, [ut supra.]{.rubric} 1433.](#s-raymundi-nonnati-oratio)
+[Et fit com. S. Raymundi, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio]{.oration-ref}, [Deus, qui, [ut supra.]{.rubric} 1433.](#s-raymundi-nonnati-oratio)
 
 []{#festum-aegidius}[Deinde S. Ægidii Abbatis, Antiph.]{.rubric} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Amavit.
 
@@ -28714,9 +28714,9 @@ Misit rex incredulus ministros detestabiles, et amputari jussit caput Joannis Ba
 
 []{#s-aegidii-lectio-ix}[Æ]{.lettrine}[gidius]{.smallcaps} Atheniensis, regiæ stirpis, a prima ætate divinis Litteris, et charitatis officiis ita deditus fuit, ut nihil præterea curare videretur. Itaque parentibus mortuis, totum patrimonium in pauperes erogavit: quin etiam tunicam exuit, ut ægrotum egentem tegeret: qua ille indutus statim convaluit. Sed multis deinceps clarior miraculis, timens sui nominis celebritatem, Arelatem ad beatum Cæsarium contendit: a quo post biennium discedens, secessit in eremum: ubi diutius herbarum radicibus, et cervæ lacte, quæ statis ad eum horis veniebat, admirabili sanctitate vixit. Quæ cerva, insequentibus quodam die canibus regiis, cum in antrum Ægidii refugisset, Galliæ regem impulit, ut ab eo summis precibus peteret, ut in loco speluncæ monasterium extrui pateretur. Cujus administrationem, flagitante rege, invitus suscepit: eoque munere aliquot annis prudenter pieque gesto, migravit in cœlum. [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-[In Laudibus fit com. S. Ægidii, Abb. Antiph.]{.rubric} [Euge serve.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio.]{.rubric} [Intercessio, [ut supra.]{.rubric} 1435.](#s-aegidii-oratio)
+[In Laudibus fit com. S. Ægidii, Abb. Antiph.]{.rubric} [Euge serve.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio.]{.oration-ref} [Intercessio, [ut supra.]{.rubric} 1435.](#s-aegidii-oratio)
 
-[Deinde SS. Duodecim Fratrum, Mart. Antiph.]{.rubric} [Vestri capilli.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. Exultabunt. [Oratio,]{.rubric} [Fraterna nos, [ut supra.]{.rubric} 1435.](#ss-xii-fratrum-oratio)
+[Deinde SS. Duodecim Fratrum, Mart. Antiph.]{.rubric} [Vestri capilli.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. Exultabunt. [Oratio]{.oration-ref}, [Fraterna nos, [ut supra.]{.rubric} 1435.](#ss-xii-fratrum-oratio)
 
 [In ii. Vesp. fit com. seq.]{.rubric}
 
@@ -28730,7 +28730,7 @@ Misit rex incredulus ministros detestabiles, et amputari jussit caput Joannis Ba
 
 [Omnia de Comm. Conf. non Pont.]{.rubric} [lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Amavit.
+[Antiph.]{.antiphon-ref} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Amavit.
 
 ::: heading
 [Oratio.]{.oration}
@@ -28820,7 +28820,7 @@ Misit rex incredulus ministros detestabiles, et amputari jussit caput Joannis Ba
 
 []{#bb-joannis-et-petri-oratio}[C]{.lettrine}[oncede]{.smallcaps}, quæsumus, omnipotens Deus, infirmitati nostræ præsidium, ut, sicut beatorum Martyrum tuorum Joannis et Petri gloriamur triumphis, ita eorum constantiam imitari non pigeat, quam celebrare delectat. Per Dominum.
 
-[Pro com. S. Stephani, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio,]{.rubric} [Concede quæsumus, [ut supra.]{.rubric} 1437.](#s-stephani-regis-oratio)
+[Pro com. S. Stephani, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio]{.oration-ref}, [Concede quæsumus, [ut supra.]{.rubric} 1437.](#s-stephani-regis-oratio)
 
 [In i. Nocturno Lectiones de Scriptura occurrente.]{.rubric}
 
@@ -28856,7 +28856,7 @@ Misit rex incredulus ministros detestabiles, et amputari jussit caput Joannis Ba
 
 [In iii. Nocturno Homilia in Evang.]{.rubric} [Cum audieritis, [de Comm.]{.rubric} xlix.](04-commune-sanctorum.md#commune-plurimorum-martyrum-iii-nocturno)
 
-℟. [br.]{.rubric} [Hæc est vera fraternitas. xlix.](04-commune-sanctorum.md#commune-plurimorum-martyrum) <!-- sic: "br." printed before this (eighth) responsory -->
+℟. [br.]{.responsory-ref} [Hæc est vera fraternitas. xlix.](04-commune-sanctorum.md#commune-plurimorum-martyrum) <!-- sic: "br." printed before this (eighth) responsory -->
 
 [Vesperæ de sequenti, com. præcedentis.]{.rubric}
 
@@ -28875,7 +28875,7 @@ Misit rex incredulus ministros detestabiles, et amputari jussit caput Joannis Ba
 [In i. Vesperis, ad Magnificat,]{.rubric}
 
 <!-- pdf 1546 = p. 1441 -->
-[]{#pg-1441}[]{#s-rosae-viterbiensis-ad-magnificat-i}[Antiph.]{.rubric} Suscipiat anima vestra disciplinam: videte oculis vestris, quia modicum laboravi, et inveni mihi multam requiem.
+[]{#pg-1441}[]{#s-rosae-viterbiensis-ad-magnificat-i}[Antiph.]{.antiphon} Suscipiat anima vestra disciplinam: videte oculis vestris, quia modicum laboravi, et inveni mihi multam requiem.
 
 ::: heading
 [Oratio.]{.oration}
@@ -28883,7 +28883,7 @@ Misit rex incredulus ministros detestabiles, et amputari jussit caput Joannis Ba
 
 []{#s-rosae-viterbiensis-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui beatam Rosam sanctarum tuarum Virginum collegio aggregare dignatus es: tribue nobis, quæsumus; ut ejus precibus et meritis a culpis omnibus expiemur, et tuæ majestatis consortio perfruamur æterno. Per Dominum.
 
-[Et fit com. BB. Mart. Antiph.]{.rubric} [Gaudent in cœlis.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. Exultabunt. [Oratio,]{.rubric} [Concede, quæsumus, [ut supra.]{.rubric} 1439.](#bb-joannis-et-petri-oratio)
+[Et fit com. BB. Mart. Antiph.]{.rubric} [Gaudent in cœlis.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. Exultabunt. [Oratio]{.oration-ref}, [Concede, quæsumus, [ut supra.]{.rubric} 1439.](#bb-joannis-et-petri-oratio)
 
 [In i. Nocturno Lectiones,]{.rubric} [De virginibus. lxviii.](04-commune-sanctorum.md#commune-virginum-i-nocturno) <!-- sic: for lxxxviii. -->
 
@@ -28935,7 +28935,7 @@ Liberasti corpus meum a perditione, a pressura flammæ, quæ circumdedit me, et 
 
 [Omnia de Comm. unius Mart.]{.rubric} [xxii.](04-commune-sanctorum.md#commune-unius-martyris) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} [Iste sanctus.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Gloria et.
+[Antiph.]{.antiphon-ref} [Iste sanctus.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Gloria et.
 
 ::: heading
 [Oratio.]{.oration}
@@ -28985,7 +28985,7 @@ Liberasti corpus meum a perditione, a pressura flammæ, quæ circumdedit me, et 
 
 [Omnia de Comm. Conf. non Pont.]{.rubric} [lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Amavit.
+[Antiph.]{.antiphon-ref} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Amavit.
 
 ::: heading
 [Oratio.]{.oration}
@@ -29045,7 +29045,7 @@ Liberasti corpus meum a perditione, a pressura flammæ, quæ circumdedit me, et 
 
 []{#s-laurentii-justiniani-oratio}[D]{.lettrine}[a]{.smallcaps} quæsumus, omnipotens Deus: ut beati Laurentii, Confessoris tui atque Pontificis, veneranda solemnitas et devotionem nobis augeat, et salutem. Per Dominum.
 
-[Et fit com. præc. Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio,]{.rubric} [Deus qui, [ut sup.]{.rubric} 1443.](#b-vincentii-ab-aquila-oratio)
+[Et fit com. præc. Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio]{.oration-ref}, [Deus qui, [ut sup.]{.rubric} 1443.](#b-vincentii-ab-aquila-oratio)
 
 [In i. Nocturno Lectiones de Scriptura occurrente.]{.rubric}
 
@@ -29109,7 +29109,7 @@ Qui natus es de Virgine.
 []{#nativitas-bmv-matutinum}[Ad Matutinum]{.hour}, [Invitatorium.]{.invitatory}
 :::
 
-Nativitatem Virginis Mariæ celebremus: \* Christum ejus Filium adoremus Dominum. [Ps.]{.rubric} [Venite. 1.](01-psalterium.md#invitatorium-venite)
+Nativitatem Virginis Mariæ celebremus: \* Christum ejus Filium adoremus Dominum. [Ps.]{.psalm-ref} [Venite. 1.](01-psalterium.md#invitatorium-venite)
 
 ::: heading
 [In primo Nocturno.]{.nocturn}
@@ -29189,7 +29189,7 @@ Nativitatem Virginis Mariæ celebremus: \* Christum ejus Filium adoremus Dominum
 
 []{#nativitas-bmv-r7}℟. Beatam me dicent omnes generationes: \* Quia fecit mihi Dominus magna, qui potens est, et sanctum nomen ejus. ℣. Et misericordia ejus a progenie in progenies timentibus eum. Quia.
 
-[Benedictio.]{.rubric} Cujus festum colimus, ipsa Virgo virginum.
+[Benedictio.]{.blessing} Cujus festum colimus, ipsa Virgo virginum.
 
 ::: heading
 [Lectio viii.]{.lesson}
@@ -29213,7 +29213,7 @@ Nativitatem Virginis Mariæ celebremus: \* Christum ejus Filium adoremus Dominum
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Nativitas gloriosæ Virginis \* Mariæ ex semine Abrahæ, ortæ de tribu Juda, clara ex stirpe David. [Ps.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Nativitas gloriosæ Virginis \* Mariæ ex semine Abrahæ, ortæ de tribu Juda, clara ex stirpe David. [Ps.]{.psalm-ref} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 2. Nativitas est hodie \* sanctæ Mariæ Virginis: cujus vita inclyta cunctas illustrat Ecclesias.
 3. Regali ex progenie \* Maria exorta refulget: cujus precibus nos adjuvari mente et spiritu devotissime poscimus.
 4. Corde et animo Christo canamus gloriam, in hac sacra solemnitate præcelsæ Genitricis Dei Mariæ.
@@ -29252,7 +29252,7 @@ Nativitatem hodiernam perpetuæ Virginis Genitricis Dei Mariæ solemniter celebr
 
 Nativitas tua, Dei Genitrix Virgo, gaudium annuntiavit universo mundo: ex te enim ortus est sol justitiæ, Christus Deus noster: qui solvens maledictionem, dedit benedictionem: et <!-- pdf 1555 = p. 1450 -->[]{#pg-1450} confundens mortem, donavit nobis vitam sempiternam.
 
-[Oratio]{.rubric} [[ut supra.]{.rubric} 1449.](#nativitas-bmv-oratio)
+[Oratio]{.oration-ref} [[ut supra.]{.rubric} 1449.](#nativitas-bmv-oratio)
 
 [Postea fit com. B. Seraphinæ Viduæ, et S. Gorgonii Mart.]{.rubric} [[ut infra.]{.rubric}](#p1452-b-seraphinae-sfortiae)
 
@@ -29330,7 +29330,7 @@ Nativitas tua, Dei Genitrix Virgo, gaudium annuntiavit universo mundo: ex te eni
 
 ℟. [Felix namque es.](04-commune-sanctorum.md#festa-bmv-per-annum-iii-nocturno) [Et in fine:]{.rubric} quicumque celebrant tui sancti Nominis commemorationem.
 
-[Benedictio.]{.rubric} Cujus festum colimus, ipsa Virgo virginum.
+[Benedictio.]{.blessing} Cujus festum colimus, ipsa Virgo virginum.
 
 ::: heading
 [Lectio viii.]{.lesson}
@@ -29368,7 +29368,7 @@ Nativitas tua, Dei Genitrix Virgo, gaudium annuntiavit universo mundo: ex te eni
 
 [Omnia de Comm. nec Virg. nec Mart.]{.rubric} [xcviii.](04-commune-sanctorum.md#commune-nec-virginum-nec-martyrum) [præter seq.]{.rubric}
 
-[Antiph.]{.rubric} [Simile est.](04-commune-sanctorum.md#commune-nec-virginum-nec-martyrum) ℣. Specie tua.
+[Antiph.]{.antiphon-ref} [Simile est.](04-commune-sanctorum.md#commune-nec-virginum-nec-martyrum) ℣. Specie tua.
 
 ::: heading
 [Oratio.]{.oration}
@@ -29424,7 +29424,7 @@ Nativitas tua, Dei Genitrix Virgo, gaudium annuntiavit universo mundo: ex te eni
 
 [In Laudibus fit com. Oct. Nativit. B. M. V.]{.rubric}
 
-[Et S. Gorgonii, Mart. Antiph. <!-- pdf 1559 = p. 1454 -->[]{#pg-1454} ]{.rubric} [Qui odit.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Justus. [Oratio,]{.rubric} [Sanctus tuus, [ut sup.]{.rubric} 1452.](#s-gorgonii-oratio)
+[Et S. Gorgonii, Mart. Antiph. <!-- pdf 1559 = p. 1454 -->[]{#pg-1454} ]{.rubric} [Qui odit.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Justus. [Oratio]{.oration-ref}, [Sanctus tuus, [ut sup.]{.rubric} 1452.](#s-gorgonii-oratio)
 
 [Vesperæ a Capitulo de sequenti, com. præc. et Oct.]{.rubric}
 
@@ -29444,7 +29444,7 @@ Nativitas tua, Dei Genitrix Virgo, gaudium annuntiavit universo mundo: ex te eni
 
 []{#s-nicolai-de-tolentino-oratio}[A]{.lettrine}[desto]{.smallcaps}, Domine, supplicationibus nostris, quas in beati Nicolai, Confessoris tui solemnitate deferimus: ut qui nostræ justitiæ fiduciam non habemus, ejus qui tibi placuit, precibus adjuvemur. Per Dominum.
 
-[Pro com. B. Seraphinæ, Antiph.]{.rubric} [Manum.](04-commune-sanctorum.md#commune-nec-virginum-nec-martyrum) ℣. Diffusa. [Oratio,]{.rubric} [Deus, qui per, [ut sup.]{.rubric} 1452.](#b-seraphinae-sfortiae-oratio)
+[Pro com. B. Seraphinæ, Antiph.]{.rubric} [Manum.](04-commune-sanctorum.md#commune-nec-virginum-nec-martyrum) ℣. Diffusa. [Oratio]{.oration-ref}, [Deus, qui per, [ut sup.]{.rubric} 1452.](#b-seraphinae-sfortiae-oratio)
 
 [Deinde com. Octavæ Nativitatis B. M. V.]{.rubric}
 
@@ -29503,7 +29503,7 @@ Nativitas tua, Dei Genitrix Virgo, gaudium annuntiavit universo mundo: ex te eni
 
 []{#s-alphonsi-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui per beatum Alphonsum Mariam, Confessorem tuum atque Pontificem, animarum zelo succensum, Ecclesiam tuam nova prole fœcundasti: quæsumus; ut ejus salutaribus monitis edocti, et exemplis roborati, ad te pervenire feliciter valeamus. Per Dominum.
 
-[Deinde fit com. S. Nicolai, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio,]{.rubric} [Adesto, Domine, [ut supra.]{.rubric} 1454.](#s-nicolai-de-tolentino-oratio)
+[Deinde fit com. S. Nicolai, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Justum. [Oratio]{.oration-ref}, [Adesto, Domine, [ut supra.]{.rubric} 1454.](#s-nicolai-de-tolentino-oratio)
 
 [Postea Oct. Nativ. B. M. V.]{.rubric}
 
@@ -29555,7 +29555,7 @@ Nativitas tua, Dei Genitrix Virgo, gaudium annuntiavit universo mundo: ex te eni
 
 [In Laudibus fit com. Oct. Nativitatis B. M. V.]{.rubric}
 
-[Deinde SS. MM. Proti et Hyacinthi, Ant.]{.rubric} [Vestri capilli.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. Exultabunt. [Oratio,]{.rubric} [Beatorum, [ut supra.]{.rubric} 1455.](#ss-proti-et-hyacinthi-oratio)
+[Deinde SS. MM. Proti et Hyacinthi, Ant.]{.rubric} [Vestri capilli.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. Exultabunt. [Oratio]{.oration-ref}, [Beatorum, [ut supra.]{.rubric} 1455.](#ss-proti-et-hyacinthi-oratio)
 
 [Vesperæ de sequenti, com. præc. et Octavæ.]{.rubric}
 
@@ -29575,7 +29575,7 @@ Nativitas tua, Dei Genitrix Virgo, gaudium annuntiavit universo mundo: ex te eni
 
 []{#bb-apollinaris-et-soc-oratio}[P]{.lettrine}[ræsta]{.smallcaps}, quæsumus omnipotens Deus, ut beatorum Martyrum tuorum Apollinaris et Sociorum exemplo excitati, omnia potius mala in hoc sæculo, quam animæ detrimentum patiamur. Per Dominum.
 
-[Deinde fit com. S. Alphonsi, Antiph.]{.rubric} [O Doctor.](04-commune-sanctorum.md#commune-doctorum-ad-magnificat) ℣. Justum. [Oratio,]{.rubric} [Deus, qui per, [ut supra.]{.rubric} 1455.](#s-alphonsi-oratio)
+[Deinde fit com. S. Alphonsi, Antiph.]{.rubric} [O Doctor.](04-commune-sanctorum.md#commune-doctorum-ad-magnificat) ℣. Justum. [Oratio]{.oration-ref}, [Deus, qui per, [ut supra.]{.rubric} 1455.](#s-alphonsi-oratio)
 
 [Postea Oct. Nativit. B. M. V.]{.rubric}
 
@@ -29708,7 +29708,7 @@ Nativitas tua, Dei Genitrix Virgo, gaudium annuntiavit universo mundo: ex te eni
 [Duplex majus.]{.rank}
 :::
 
-[]{#exaltatio-s-crucis-i-vesperae}[Ad Vesperas Antiph. et Capitulum]{.rubric} [[de Laudibus,]{.rubric}](#exaltatio-s-crucis-laudes) [Psalm.]{.rubric} [Dixit Dominus, [cum reliquis ut in i. Vesp. Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
+[]{#exaltatio-s-crucis-i-vesperae}[Ad Vesperas Antiph. et Capitulum]{.rubric} [[de Laudibus,]{.rubric}](#exaltatio-s-crucis-laudes) [Psalm.]{.psalm-ref} [Dixit Dominus, [cum reliquis ut in i. Vesp. Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
 
 ::: heading
 [Hymnus.]{.hymn}
@@ -29754,17 +29754,17 @@ Largiris, adde præmium. Amen.
 ℣. Hoc signum Crucis erit in cœlo. \
 ℟. Cum Dominus ad judicandum venerit.
 
-[]{#exaltatio-s-crucis-ad-magnificat-i}[Ad Magnificat, Antiph.]{.rubric} O Crux, splendidior cunctis astris, mundo celebris, hominibus multum amabilis, sanctior universis, quæ sola fuisti digna portare talentum mundi: dulce lignum, dulces clavos, dulcia ferens pondera: salva præsentem catervam in tuis hodie laudibus congregatam.
+[]{#exaltatio-s-crucis-ad-magnificat-i}[Ad Magnificat, Antiph.]{.antiphon} O Crux, splendidior cunctis astris, mundo celebris, hominibus multum amabilis, sanctior universis, quæ sola fuisti digna portare talentum mundi: dulce lignum, dulces clavos, dulcia ferens pondera: salva præsentem catervam in tuis hodie laudibus congregatam.
 
 ::: heading
 [Oratio]{.oration-ref} [[ut ad Laudes.]{.ref}](#exaltatio-s-crucis-oratio)
 :::
 
-[Et fit com. S. Veronicæ, Antiph.]{.rubric} [Veni sponsa.](04-commune-sanctorum.md#commune-virginum) [℣.]{.rubric} [Diffusa.](04-commune-sanctorum.md#commune-virginum) [Oratio,]{.rubric} [Domine Jesu, [ut supra.]{.rubric} 1459.](#s-veronicae-de-julianis-oratio)
+[Et fit com. S. Veronicæ, Antiph.]{.rubric} [Veni sponsa.](04-commune-sanctorum.md#commune-virginum) [℣.]{.versicle-ref} [Diffusa.](04-commune-sanctorum.md#commune-virginum) [Oratio]{.oration-ref}, [Domine Jesu, [ut supra.]{.rubric} 1459.](#s-veronicae-de-julianis-oratio)
 
 [Deinde Oct. Nativit. B. M. V.]{.rubric}
 
-[]{#exaltatio-s-crucis-matutinum}[Ad Matutinum, Invitatorium.]{.rubric} Christum Regem pro nobis in cruce exaltatum, \* Venite, adoremus. [Psalm.]{.rubric} [Venite. 1.](01-psalterium.md#invitatorium-venite)
+[]{#exaltatio-s-crucis-matutinum}[Ad Matutinum]{.hour}, [Invitatorium.]{.invitatory} Christum Regem pro nobis in cruce exaltatum, \* Venite, adoremus. [Psalm.]{.psalm-ref} [Venite. 1.](01-psalterium.md#invitatorium-venite)
 
 ::: heading
 [Hymnus.]{.hymn}
@@ -29817,11 +29817,11 @@ Laudet universitas. Amen.
 [In primo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Nobile lignum exaltatur, Christi fides rutilat, dum Crux ab omnibus veneratur. [Psalmi]{.rubric} [[de Communi unius Mart.]{.rubric} xxiii.](04-commune-sanctorum.md#commune-unius-martyris-matutinum)
+[Antiph.]{.antiphon} Nobile lignum exaltatur, Christi fides rutilat, dum Crux ab omnibus veneratur. [Psalmi]{.psalm-ref} [[de Communi unius Mart.]{.rubric} xxiii.](04-commune-sanctorum.md#commune-unius-martyris-matutinum)
 
-[Antiph.]{.rubric} Sancta Crux extollitur a cunctis regibus, virga regia erigitur, in qua Salvator triumphavit.
+[Antiph.]{.antiphon} Sancta Crux extollitur a cunctis regibus, virga regia erigitur, in qua Salvator triumphavit.
 
-[Antiph.]{.rubric} O Crux venerabilis, quæ salutem attulisti miseris, quibus te efferam præconiis, quoniam vitam nobis cœlitem præparasti!
+[Antiph.]{.antiphon} O Crux venerabilis, quæ salutem attulisti miseris, quibus te efferam præconiis, quoniam vitam nobis cœlitem præparasti!
 
 ℣. Hoc signum Crucis erit in cœlo. \
 ℟. Cum Dominus ad judicandum venerit.
@@ -29856,11 +29856,11 @@ Laudet universitas. Amen.
 [In secundo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} O Crucis victoria, et admirabile signum, in cœlesti <!-- pdf 1568 = p. 1463 -->[]{#pg-1463} curia fac nos captare triumphum. [Ps.]{.rubric} [Cum invocarem. xxv.](04-commune-sanctorum.md#commune-psalmus-4)
+[Antiph.]{.antiphon} O Crucis victoria, et admirabile signum, in cœlesti <!-- pdf 1568 = p. 1463 -->[]{#pg-1463} curia fac nos captare triumphum. [Ps.]{.psalm-ref} [Cum invocarem. xxv.](04-commune-sanctorum.md#commune-psalmus-4)
 
-[Antiph.]{.rubric} Funestæ mortis damnatur supplicium, dum Christus in Cruce nostra destruxit vincula criminum. [Ps.]{.rubric} [In Domino confido. xxvii.](04-commune-sanctorum.md#commune-psalmus-10)
+[Antiph.]{.antiphon} Funestæ mortis damnatur supplicium, dum Christus in Cruce nostra destruxit vincula criminum. [Ps.]{.psalm-ref} [In Domino confido. xxvii.](04-commune-sanctorum.md#commune-psalmus-10)
 
-[Antiph.]{.rubric} Rex exaltatur in æthera, cum nobile trophæum Crucis ab universis Christicolis adoratur per sæcula. [Ps.]{.rubric} [Domine in virtute tua. xxviii.](04-commune-sanctorum.md#commune-psalmus-20)
+[Antiph.]{.antiphon} Rex exaltatur in æthera, cum nobile trophæum Crucis ab universis Christicolis adoratur per sæcula. [Ps.]{.psalm-ref} [Domine in virtute tua. xxviii.](04-commune-sanctorum.md#commune-psalmus-20)
 
 ℣. Adoramus te, Christe, et benedicimus tibi. \
 ℟. Quia per Crucem tuam redemisti mundum.
@@ -29893,11 +29893,11 @@ Laudet universitas. Amen.
 [In tertio Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Adoramus te, Christe, et benedicimus tibi, quia per Crucem tuam redemisti mundum. [Psalmi ut in iii. Nocturno]{.rubric} [[de Communi Virg.]{.rubric} xcii.](04-commune-sanctorum.md#commune-virginum-iii-nocturno)
+[Antiph.]{.antiphon} Adoramus te, Christe, et benedicimus tibi, quia per Crucem tuam redemisti mundum. [Psalmi ut in iii. Nocturno]{.rubric} [[de Communi Virg.]{.rubric} xcii.](04-commune-sanctorum.md#commune-virginum-iii-nocturno)
 
-[Antiph.]{.rubric} Per lignum servi facti sumus et per sanctam Crucem liberati sumus: fructus arboris seduxit nos, filius Dei redemit nos, alleluja.
+[Antiph.]{.antiphon} Per lignum servi facti sumus et per sanctam Crucem liberati sumus: fructus arboris seduxit nos, filius Dei redemit nos, alleluja.
 
-[Antiph.]{.rubric} Salvator mundi, salva nos, qui per Crucem et Sanguinem tuum redemisti nos: auxiliare nobis, te deprecamur, Deus noster.
+[Antiph.]{.antiphon} Salvator mundi, salva nos, qui per Crucem et Sanguinem tuum redemisti nos: auxiliare nobis, te deprecamur, Deus noster.
 
 ℣. Omnis terra adoret te, et psallat tibi. \
 ℟. Psalmum dicat nomini tuo, Domine.
@@ -29942,7 +29942,7 @@ Laudet universitas. Amen.
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. O magnum pietatis opus! mors mortua tunc est, in ligno quando mortua vita fuit. [Ps.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. O magnum pietatis opus! mors mortua tunc est, in ligno quando mortua vita fuit. [Ps.]{.psalm-ref} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 2. Salva nos, Christe Salvator, per virtutem Crucis, qui salvasti Petrum in mari, miserere nobis.
 3. Ecce Crucem Domini, fugite partes adversæ, vicit leo de tribu Juda, radix David, alleluja.
 4. Nos autem gloriari oportet in Cruce Domini nostri Jesu Christi.
@@ -30004,7 +30004,7 @@ Laudet universitas. Amen.
 ℣. Adoramus te, Christe, et benedicimus tibi. \
 ℟. Quia per Crucem tuam redemisti mundum.
 
-[]{#exaltatio-s-crucis-ad-benedictus}[Ad Benedictus, Antiph.]{.rubric} Super omnia ligna cedrorum tu sola excelsior, in qua vita mundi pependit, in qua Christus triumphavit, et mors mortem superavit in æternum.
+[]{#exaltatio-s-crucis-ad-benedictus}[Ad Benedictus, Antiph.]{.antiphon} Super omnia ligna cedrorum tu sola excelsior, in qua vita mundi pependit, in qua Christus triumphavit, et mors mortem superavit in æternum.
 
 ::: heading
 [Oratio.]{.oration}
@@ -30020,9 +30020,9 @@ Laudet universitas. Amen.
 
 Salva nos.
 
-[Capit.]{.rubric} [Fratres: Hoc enim, [ut supra.]{.rubric} 1465.](#exaltatio-s-crucis-capitulum)
+[Capit.]{.capitulum-ref} [Fratres: Hoc enim, [ut supra.]{.rubric} 1465.](#exaltatio-s-crucis-capitulum)
 
-℟. [br.]{.rubric} Hoc signum Crucis \* Erit in cœlo. Hoc. ℣. Cum Dominus ad judicandum venerit. Erit. Gloria Patri. Hoc. \
+℟. [br.]{.responsory} Hoc signum Crucis \* Erit in cœlo. Hoc. ℣. Cum Dominus ad judicandum venerit. Erit. Gloria Patri. Hoc. \
 ℣. Adoramus te, Christe, et benedicimus tibi. \
 ℟. Quia per Crucem tuam redemisti mundum.
 
@@ -30038,7 +30038,7 @@ Ecce Crucem Domini.
 
 [M]{.lettrine}[ihi]{.smallcaps} autem absit gloriari, nisi in Cruce Domini nostri Jesu Christi, per quem mihi mundus crucifixus est, et ego mundo.
 
-℟. [br.]{.rubric} Adoramus te, Christe, \* Et benedicimus tibi. Adoramus. ℣. Quia per crucem tuam redemisti mundum. Et. Gloria Patri. Adoramus. \
+℟. [br.]{.responsory} Adoramus te, Christe, \* Et benedicimus tibi. Adoramus. ℣. Quia per crucem tuam redemisti mundum. Et. Gloria Patri. Adoramus. \
 ℣. Omnis terra adoret te, et psallat tibi. \
 ℟. Psalmum dicat nomini tuo, Domine.
 
@@ -30054,13 +30054,13 @@ Per signum Crucis.
 
 [H]{.lettrine}[umiliavit]{.smallcaps} semetipsum, factus obediens usque ad mortem, mortem autem Crucis: propter quod et Deus exaltavit illum, et donavit illi nomen, quod est super omne nomen.
 
-℟. [br.]{.rubric} Omnis terra adoret te, \* Et psallat tibi. Omnis. ℣. Psalmum dicat nomini tuo, Domine. Et. Gloria Patri. Omnis. \
+℟. [br.]{.responsory} Omnis terra adoret te, \* Et psallat tibi. Omnis. ℣. Psalmum dicat nomini tuo, Domine. Et. Gloria Patri. Omnis. \
 ℣. Hoc signum Crucis erit in cœlo. \
 ℟. Cum Dominus ad judicandum venerit.
 
 []{#exaltatio-s-crucis-ii-vesperae}[In ii. Vesperis omnia ut in]{.rubric} [[i.]{.rubric}](#exaltatio-s-crucis-i-vesperae) [præter]{.rubric}
 
-[]{#exaltatio-s-crucis-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.rubric} O Crux benedicta, quæ sola fuisti digna portare Regem cœlorum, et Dominum, alleluja.
+[]{#exaltatio-s-crucis-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.antiphon} O Crux benedicta, quæ sola fuisti digna portare Regem cœlorum, et Dominum, alleluja.
 
 ::: heading
 [Oratio]{.oration-ref} [[ut supra.]{.ref}](#exaltatio-s-crucis-oratio)
@@ -30068,7 +30068,7 @@ Per signum Crucis.
 
 [Et fit com. diei Oct. Nativit. B. V. M. Antiph.]{.rubric} [Gloriosæ Virginis. [℣. et Oratio ut in i. Vesperis Festi.]{.rubric} 1446.](#nativitas-bmv-ad-magnificat-i)
 
-[]{#festum-nicomedes}[Postea S. Nicomedis, Mart. Antiph.]{.rubric} [Iste Sanctus.](04-commune-sanctorum.md#commune-unius-martyris) [℣.]{.rubric} [Gloria et.](04-commune-sanctorum.md#commune-unius-martyris)
+[]{#festum-nicomedes}[Postea S. Nicomedis, Mart. Antiph.]{.rubric} [Iste Sanctus.](04-commune-sanctorum.md#commune-unius-martyris) [℣.]{.versicle-ref} [Gloria et.](04-commune-sanctorum.md#commune-unius-martyris)
 
 <!-- pdf 1572 = p. 1467 -->
 
@@ -30180,7 +30180,7 @@ Per signum Crucis.
 
 []{#s-nicomedis-lectio-ix}[N]{.lettrine}[icomedes]{.smallcaps} Presbyter, persequente Christianos Domitiano Imperatore, quod corpus Feliculæ virginis propter confessionem christianæ fidei a Flacco Comite interfectæ sepelisset, comprehendi jussus est: ductusque ad statuas deorum, cum eis sacrificare velle (quod facere jubebatur) constanter negavisset, propterea quod sacrificium uni Deo vero, qui regnat in cœlis, deberetur; plumbatis cæsus, in eo martyrio animam Deo reddidit. Cujus corpus cum idem Comes in profluentem Tiberim projici imperasset, Justus Nicomedis <!-- pdf 1574 = p. 1469 -->[]{#pg-1469} Clericus diligenter conquisitum, ad muros Urbis, via Nomentana honorifice in sepulchro condidit. [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-[In Laudibus fit com. S. Nicomedis, Mart. Antiph.]{.rubric} [Qui odit.](04-commune-sanctorum.md#commune-unius-martyris) [℣.]{.rubric} [Justus.](04-commune-sanctorum.md#commune-unius-martyris) [Oratio,]{.rubric} [Adesto, Domine, [ut supra.]{.rubric} 1467.](#s-nicomedis-oratio)
+[In Laudibus fit com. S. Nicomedis, Mart. Antiph.]{.rubric} [Qui odit.](04-commune-sanctorum.md#commune-unius-martyris) [℣.]{.versicle-ref} [Justus.](04-commune-sanctorum.md#commune-unius-martyris) [Oratio]{.oration-ref}, [Adesto, Domine, [ut supra.]{.rubric} 1467.](#s-nicomedis-oratio)
 
 [In ii. Vesperis fit com. SS. Cornelii et Cypriani, etc.,]{.rubric} [[ut infra.]{.rubric}](#p1474-ss-cornelii-et-cypriani)
 
@@ -30239,7 +30239,7 @@ Amen.
 ℣. Regina Martyrum, ora pro nobis. \
 ℟. Quæ juxta crucem Jesu constitisti.
 
-[]{#septem-dolorum-bmv-ad-magnificat-i-p1469}[Ad Magnificat, Antiph.]{.rubric} Nolite me considerare, quod fusca sim, quia decoloravit me sol: filii matris meæ pugnaverunt contra me.
+[]{#septem-dolorum-bmv-ad-magnificat-i-p1469}[Ad Magnificat, Antiph.]{.antiphon} Nolite me considerare, quod fusca sim, quia decoloravit me sol: filii matris meæ pugnaverunt contra me.
 
 ::: heading
 [Oratio]{.oration-ref} [[ut ad Laudes.]{.ref}](#septem-dolorum-bmv-oratio-p1473)
@@ -30254,7 +30254,7 @@ Qui passus es pro servulis, \
 Cum Patre et almo Spiritu, \
 In sempiterna sæcula. Amen.
 
-[]{#septem-dolorum-bmv-matutinum-p1469}[Ad Matutinum, Invitatorium.]{.rubric} Stemus juxta Crucem cum Maria Matre Jesu, \* Cujus animam doloris gladius pertransivit. [Ps.]{.rubric} [Venite. 1.](01-psalterium.md#invitatorium-venite)
+[]{#septem-dolorum-bmv-matutinum-p1469}[Ad Matutinum]{.hour}, [Invitatorium.]{.invitatory} Stemus juxta Crucem cum Maria Matre Jesu, \* Cujus animam doloris gladius pertransivit. [Ps.]{.psalm-ref} [Venite. 1.](01-psalterium.md#invitatorium-venite)
 
 ::: heading
 []{#hymnus-jam-toto-subitus}[Hymnus.]{.hymn}
@@ -30294,11 +30294,11 @@ Amen.
 [In primo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Multiplicati sunt qui tribulant me, multi insurgunt adversum me. [Psalm.]{.rubric} [Domine, quid multiplicati sunt. 5.](01-psalterium.md#psalmus-3)
+[Antiph.]{.antiphon} Multiplicati sunt qui tribulant me, multi insurgunt adversum me. [Psalm.]{.psalm-ref} [Domine, quid multiplicati sunt. 5.](01-psalterium.md#psalmus-3)
 
-[Antiph.]{.rubric} Paraverunt sagittas suas in pharetra, ut sagittent in obscuro rectos corde. [Ps.]{.rubric} [In Domino confido. 8.](01-psalterium.md#psalmus-10)
+[Antiph.]{.antiphon} Paraverunt sagittas suas in pharetra, ut sagittent in obscuro rectos corde. [Ps.]{.psalm-ref} [In Domino confido. 8.](01-psalterium.md#psalmus-10)
 
-[Antiph.]{.rubric} Defecit in dolore vita mea, et anni mei in gemitibus. [Ps.]{.rubric} [In te, Domine, speravi. 42.](01-psalterium.md#psalmus-30)
+[Antiph.]{.antiphon} Defecit in dolore vita mea, et anni mei in gemitibus. [Ps.]{.psalm-ref} [In te, Domine, speravi. 42.](01-psalterium.md#psalmus-30)
 
 ℣. Regina Martyrum, ora pro nobis. \
 ℟. Quæ juxta Crucem Jesu constitisti.
@@ -30333,11 +30333,11 @@ Amen.
 [In secundo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Factum est cor meum tamquam cera liquescens in medio ventris mei. [Ps.]{.rubric} [Deus, Deus meus, respice. 29.](01-psalterium.md#psalmus-21)
+[Antiph.]{.antiphon} Factum est cor meum tamquam cera liquescens in medio ventris mei. [Ps.]{.psalm-ref} [Deus, Deus meus, respice. 29.](01-psalterium.md#psalmus-21)
 
-[Antiph.]{.rubric} Deus vitam meam annuntiavi tibi, posuisti lacrymas meas in conspectu tuo. [Ps.]{.rubric} [Miserere mei, Deus, quoniam. 62.](01-psalterium.md#psalmus-56)
+[Antiph.]{.antiphon} Deus vitam meam annuntiavi tibi, posuisti lacrymas meas in conspectu tuo. [Ps.]{.psalm-ref} [Miserere mei, Deus, quoniam. 62.](01-psalterium.md#psalmus-56)
 
-[Antiph.]{.rubric} Fuerunt mihi lacrymæ meæ panes die ac nocte. [Ps.]{.rubric} [Quemadmodum desiderat. 54.](01-psalterium.md#psalmus-41)
+[Antiph.]{.antiphon} Fuerunt mihi lacrymæ meæ panes die ac nocte. [Ps.]{.psalm-ref} [Quemadmodum desiderat. 54.](01-psalterium.md#psalmus-41)
 
 ℣. Fasciculus myrrhæ dilectus meus mihi. \
 ℟. Inter ubera mea commorabitur.
@@ -30374,11 +30374,11 @@ Amen.
 [In tertio Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Intenderunt arcum rem amaram: ut sagittent in occultis immaculatum. [Psalm.]{.rubric} [Exaudi, Deus..... cum deprecor. 65.](01-psalterium.md#psalmus-63)
+[Antiph.]{.antiphon} Intenderunt arcum rem amaram: ut sagittent in occultis immaculatum. [Psalm.]{.psalm-ref} [Exaudi, Deus..... cum deprecor. 65.](01-psalterium.md#psalmus-63)
 
-[Antiph.]{.rubric} Anima mea turbata est valde, sed tu, Domine, usquequo. [Ps.]{.rubric} [Domine, ne in furore. 5.](01-psalterium.md#psalmus-6)
+[Antiph.]{.antiphon} Anima mea turbata est valde, sed tu, Domine, usquequo. [Ps.]{.psalm-ref} [Domine, ne in furore. 5.](01-psalterium.md#psalmus-6)
 
-[Antiph.]{.rubric} Deus adjutor in tribulationibus, quæ invenerunt nos nimis. [Ps.]{.rubric} [Deus noster refugium. 56.](01-psalterium.md#psalmus-45)
+[Antiph.]{.antiphon} Deus adjutor in tribulationibus, quæ invenerunt nos nimis. [Ps.]{.psalm-ref} [Deus noster refugium. 56.](01-psalterium.md#psalmus-45)
 
 ℣. Per te salutem hauriamus, Virgo Maria. \
 ℟. Ex vulneribus Christi.
@@ -30401,7 +30401,7 @@ Amen.
 
 []{#septem-dolorum-bmv-r7-p1472}℟. Quis tibi sensus fuit, o Mater dolorum, \* Dum Joseph sindone Filium tuum involvit, et posuit eum in monumento? ℣. Considerate, et videte, si est dolor sicut dolor meus. Dum.
 
-[Benedictio.]{.rubric} Cujus festum colimus, ipsa Virgo Virginum.
+[Benedictio.]{.blessing} Cujus festum colimus, ipsa Virgo Virginum.
 
 ::: heading
 [Lectio viii.]{.lesson}
@@ -30421,7 +30421,7 @@ Amen.
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Quo abiit \* dilectus tuus, o pulcherrima mulierum? quo declinavit dilectus tuus, et quæremus eum tecum? [Ps.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Quo abiit \* dilectus tuus, o pulcherrima mulierum? quo declinavit dilectus tuus, et quæremus eum tecum? [Ps.]{.psalm-ref} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 2. Recedite a me, \* amare flebo: nolite incumbere, ut consolemini me.
 3. Non est ei species, \* neque decor, et vidimus eum, et non erat aspectus.
 4. A planta pedis usque ad verticem capitis non est in eo sanitas.
@@ -30460,7 +30460,7 @@ In sempiterna sæcula. Amen.
 ℣. Maria Virgo, per virtutem tot dolorum. \
 ℟. Fac nos gaudere in regnum cœlorum.
 
-[]{#septem-dolorum-bmv-ad-benedictus-p1473}[Ad Benedictus, Antiph.]{.rubric} Venite, ascendamus ad montem Domini: et videte, si est dolor sicut dolor meus.
+[]{#septem-dolorum-bmv-ad-benedictus-p1473}[Ad Benedictus, Antiph.]{.antiphon} Venite, ascendamus ad montem Domini: et videte, si est dolor sicut dolor meus.
 
 ::: heading
 [Oratio.]{.oration}
@@ -30478,9 +30478,9 @@ In sempiterna sæcula. Amen.
 
 Recedite a me.
 
-[Capitulum.]{.rubric} [Cui comparabo, [ut supra.]{.rubric}](#septem-dolorum-bmv-capitulum-laudes)
+[Capitulum.]{.capitulum-ref} [Cui comparabo, [ut supra.]{.rubric}](#septem-dolorum-bmv-capitulum-laudes)
 
-℟. [br.]{.rubric} O vos omnes, \* Qui transitis per viam. O vos. ℣. Attendite, et videte, si est dolor sicut dolor meus. Qui. Gloria Patri. O vos. \
+℟. [br.]{.responsory} O vos omnes, \* Qui transitis per viam. O vos. ℣. Attendite, et videte, si est dolor sicut dolor meus. Qui. Gloria Patri. O vos. \
 ℣. Defecerunt præ lacrymis oculi mei. \
 ℟. Conturbata sunt omnia viscera mea.
 
@@ -30496,7 +30496,7 @@ Non est ei species.
 
 [P]{.lettrine}[lorans]{.smallcaps} ploravit in nocte, et lacrymæ ejus in maxillis ejus: non est qui consoletur eam ex omnibus charis ejus.
 
-℟. [br.]{.rubric} Defecerunt præ lacrymis \* Oculi mei. Defecerunt. ℣. Conturbata sunt omnia viscera mea. Præ lacrymis.<!-- sic --> Gloria Patri. Defecerunt. \
+℟. [br.]{.responsory} Defecerunt præ lacrymis \* Oculi mei. Defecerunt. ℣. Conturbata sunt omnia viscera mea. Præ lacrymis.<!-- sic --> Gloria Patri. Defecerunt. \
 ℣. Fasciculus myrrhæ dilectus meus mihi. \
 ℟. Inter ubera mea commorabitur.
 
@@ -30515,13 +30515,13 @@ Fulcite me floribus.
 
 [D]{.lettrine}[educ]{.smallcaps} quasi torrentem lacrymas per diem et noctem: non des requiem tibi, neque taceat pupilla oculi tui.
 
-℟. [br.]{.rubric} Fasciculus myrrhæ \* Dilectus meus mihi. Fasciculus. ℣. Inter ubera mea commorabitur. Dilectus. Gloria Patri. Fasciculus. \
+℟. [br.]{.responsory} Fasciculus myrrhæ \* Dilectus meus mihi. Fasciculus. ℣. Inter ubera mea commorabitur. Dilectus. Gloria Patri. Fasciculus. \
 ℣. Anima mea liquefacta est. \
 ℟. Ut dilectus locutus est.
 
 []{#septem-dolorum-bmv-ii-vesperae-p1474}[In ii. Vesperis omnia ut in]{.rubric} [[i.]{.rubric}](#septem-dolorum-bmv-i-vesperae-p1469)
 
-[]{#septem-dolorum-bmv-ad-magnificat-ii-p1474}[Ad Magnificat, Antiph.]{.rubric} Oppressit me dolor, et facies mea intumuit a fletu, et palpebræ meæ caligaverunt.
+[]{#septem-dolorum-bmv-ad-magnificat-ii-p1474}[Ad Magnificat, Antiph.]{.antiphon} Oppressit me dolor, et facies mea intumuit a fletu, et palpebræ meæ caligaverunt.
 
 [Et fit com. Dominicæ occurrentis.]{.rubric}
 
@@ -30535,7 +30535,7 @@ Fulcite me floribus.
 
 [Omnia de Communi plur. Mart.]{.rubric} [xlii.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} [Istorum.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [℣.]{.rubric} [Lætamini.](04-commune-sanctorum.md#commune-plurimorum-martyrum)
+[Antiph.]{.antiphon-ref} [Istorum.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [℣.]{.versicle-ref} [Lætamini.](04-commune-sanctorum.md#commune-plurimorum-martyrum)
 
 ::: heading
 [Oratio.]{.oration}
@@ -30543,7 +30543,7 @@ Fulcite me floribus.
 
 []{#ss-cornelii-et-cypriani-oratio}[B]{.lettrine}[eatorum]{.smallcaps} Martyrum pariterque Pontificum Cornelii et Cypriani nos, quæsumus Domine, festa tueantur, et eorum commendet oratio veneranda. Per Dominum.
 
-[]{#festum-euphemia-et-soc}[Deinde fit com. SS. Euphemiæ, Luciæ, et Geminiani, Mart. Antiph.]{.rubric} [Gaudent.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [℣.]{.rubric} [Exultabunt.](04-commune-sanctorum.md#commune-plurimorum-martyrum)
+[]{#festum-euphemia-et-soc}[Deinde fit com. SS. Euphemiæ, Luciæ, et Geminiani, Mart. Antiph.]{.rubric} [Gaudent.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [℣.]{.versicle-ref} [Exultabunt.](04-commune-sanctorum.md#commune-plurimorum-martyrum)
 
 ::: heading
 [Oratio.]{.oration}
@@ -30589,7 +30589,7 @@ Fulcite me floribus.
 
 []{#ss-cornelii-et-cypriani-lectio-ix}[E]{.lettrine}[uphemia]{.smallcaps}, Lucia et Geminianus, in persecutione Diocletiani, non eodem loco, sed eodem die, martyrio coronati sunt. Euphemia virgo apud Chalcedonam, Prisco Proconsule varia tormentorum genera, virgarum, equulei, rotarum, ignis constanter passa: demum bestiis objecta, una ex iis morsum sancto corpori infigente, ceteris pedes ejus lambentibus, immaculatum spiritum Deo reddidit. Lucia, vidua Romana, a filio Eutropio, quod Christum multos annos coluisset, accusata, in ollam pice ac plumbo ferventem demittitur: unde incolumis evadens, cum ferro plumboque onerata per Urbem duceretur, Geminianum, nobilem virum, constantia fidei, et martyrii ad Christum convertit: quem etiam cum multis aliis ad fidem perductis, varie tortum, gloriosi martyrii abscisso capite socium habuit. Quorum corpora Maxima, mulier christiana, honorifice sepelivit. [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-[In Laudibus fit com. SS. Euphemiæ, etc. Antiph.]{.rubric} [Istorum.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [℣.]{.rubric} [Lætamini.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [Oratio,]{.rubric} [Præsta, Domine, [ut supra.]{.rubric} 1474.](#ss-euphemiae-et-soc-oratio)
+[In Laudibus fit com. SS. Euphemiæ, etc. Antiph.]{.rubric} [Istorum.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [℣.]{.versicle-ref} [Lætamini.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [Oratio]{.oration-ref}, [Præsta, Domine, [ut supra.]{.rubric} 1474.](#ss-euphemiae-et-soc-oratio)
 
 [Vesperæ de]{.rubric} [[sequenti]{.rubric}](#p1475-impressio-stigmatum) [sine ulla com.]{.rubric}
 
@@ -30601,7 +30601,7 @@ Fulcite me floribus.
 [Duplex ii. classis.]{.rank}
 :::
 
-[]{#impressio-stigmatum-i-vesperae}[In i. Vesperis Antiph. et Capit.]{.rubric} [[de Laudibus]{.rubric}](#impressio-stigmatum-laudes) [Psalm.]{.rubric} [Dixit Dominus, [cum reliquis ut in i. Vesperis Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
+[]{#impressio-stigmatum-i-vesperae}[In i. Vesperis Antiph. et Capit.]{.rubric} [[de Laudibus]{.rubric}](#impressio-stigmatum-laudes) [Psalm.]{.psalm-ref} [Dixit Dominus, [cum reliquis ut in i. Vesperis Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
 
 ::: heading
 []{#hymnus-crucis-christi-mons-alvernae}[Hymnus.]{.hymn}
@@ -30661,13 +30661,13 @@ Super mundi fœdera. Amen.
 ℣. Signasti, Domine, servum tuum Franciscum. \
 ℟. Signis redemptionis nostræ.
 
-[]{#impressio-stigmatum-ad-magnificat-i}[Ad Magnificat Antiph.]{.rubric} Cœlorum candor splenduit, novum sidus emicuit: sacer Franciscus claruit, cui Seraph apparuit, obsignans eum vulnere in volis, plantis, latere, dum formam crucis gerere vult corde, ore, opere.
+[]{#impressio-stigmatum-ad-magnificat-i}[Ad Magnificat Antiph.]{.antiphon} Cœlorum candor splenduit, novum sidus emicuit: sacer Franciscus claruit, cui Seraph apparuit, obsignans eum vulnere in volis, plantis, latere, dum formam crucis gerere vult corde, ore, opere.
 
 ::: heading
 [Oratio]{.oration-ref} [[ut ad Laudes.]{.ref}](#impressio-stigmatum-oratio)
 :::
 
-[]{#impressio-stigmatum-matutinum}[Ad Matutinum, Invitatorium.]{.rubric} Regi, quæ fecit opera, Christo confiteantur: \* Cujus in sancto vulnera Francisco renovantur. [Psalm.]{.rubric} [Venite 1.](01-psalterium.md#invitatorium-venite)
+[]{#impressio-stigmatum-matutinum}[Ad Matutinum]{.hour}, [Invitatorium.]{.invitatory} Regi, quæ fecit opera, Christo confiteantur: \* Cujus in sancto vulnera Francisco renovantur. [Psalm.]{.psalm-ref} [Venite 1.](01-psalterium.md#invitatorium-venite)
 
 ::: heading
 []{#hymnus-crucis-arma-fulgentia}[Hymnus.]{.hymn}
@@ -30712,11 +30712,11 @@ Pro perenni custodia. Amen.
 [In primo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Hic vir de vanitatibus dum cogitat frequenter, divinis charismatibus præventus est clementer. [Psalmi]{.rubric} [[de Comm. Conf. non Pont.]{.rubric} lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-matutinum)
+[Antiph.]{.antiphon} Hic vir de vanitatibus dum cogitat frequenter, divinis charismatibus præventus est clementer. [Psalmi]{.psalm-ref} [[de Comm. Conf. non Pont.]{.rubric} lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-matutinum)
 
-[Antiph.]{.rubric} Excelsi dextræ gratia in dies confortatus, cœli suspirat præmia, quæ tenet nunc beatus.
+[Antiph.]{.antiphon} Excelsi dextræ gratia in dies confortatus, cœli suspirat præmia, quæ tenet nunc beatus.
 
-[Antiph.]{.rubric} Edoctus autem cœlitus per visum, per languores, mundi contemnit penitus thesauros et honores.
+[Antiph.]{.antiphon} Edoctus autem cœlitus per visum, per languores, mundi contemnit penitus thesauros et honores.
 
 ℣. Posuit me sibi quasi in signum. \
 ℟. Circumdedit me lanceis suis.
@@ -30751,11 +30751,11 @@ Pro perenni custodia. Amen.
 [In secundo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Pertractum domi verberat plus cunctis furens pater: objurgans vincit, carcerat, quem furtim solvit mater.
+[Antiph.]{.antiphon} Pertractum domi verberat plus cunctis furens pater: objurgans vincit, carcerat, quem furtim solvit mater.
 
-[Antiph.]{.rubric} Jam liber patris furiæ non cedit effrænati, clamans se voluntarie pro Christo mala pati.
+[Antiph.]{.antiphon} Jam liber patris furiæ non cedit effrænati, clamans se voluntarie pro Christo mala pati.
 
-[Antiph.]{.rubric} Ductus ad loci Præsulem sua patri resignat: nudusque manens, exulem in mundo se designat.
+[Antiph.]{.antiphon} Ductus ad loci Præsulem sua patri resignat: nudusque manens, exulem in mundo se designat.
 
 ℣. Sagittæ tuæ infixæ sunt mihi. \
 ℟. Et confirmasti super me manum tuam.
@@ -30792,11 +30792,11 @@ Pro perenni custodia. Amen.
 [In tertio Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Cor verbis novæ gratiæ sollicitus apponit, verbumque pœnitentiæ simpliciter proponit.
+[Antiph.]{.antiphon} Cor verbis novæ gratiæ sollicitus apponit, verbumque pœnitentiæ simpliciter proponit.
 
-[Antiph.]{.rubric} Pacem, salutem nuntiat in spiritus virtute, veræque paci sociat longinquos a salute.
+[Antiph.]{.antiphon} Pacem, salutem nuntiat in spiritus virtute, veræque paci sociat longinquos a salute.
 
-[Antiph.]{.rubric} Ut novis sancti merita remunerantur natis: his nova tradit monita, viam simplicitatis.
+[Antiph.]{.antiphon} Ut novis sancti merita remunerantur natis: his nova tradit monita, viam simplicitatis.
 
 ℣. Manus meæ stillaverunt myrrham. \
 ℟. Et digiti mei pleni myrrha probatissima.
@@ -30819,7 +30819,7 @@ Pro perenni custodia. Amen.
 
 []{#impressio-stigmatum-r7}℟. Carnis spicam contemptus <!-- pdf 1585 = p. 1480 -->[]{#pg-1480} area Franciscus terens, calcans terrea: \* Granum purum, excussa palea, summi regis intrat in horrea. ℣. Vivo pani morte junctus, vita vivit, vita functus. Granum.
 
-[Benedictio,]{.rubric} Cujus festum colimus, [etiam quando fit Offic. per Annum.]{.rubric}
+[Benedictio]{.blessing}, Cujus festum colimus, [etiam quando fit Offic. per Annum.]{.rubric}
 
 ::: heading
 [Lectio viii.]{.lesson}
@@ -30845,7 +30845,7 @@ Pro perenni custodia. Amen.
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Crucis vox \* hunc alloquitur, ter dicens: Tu te præpara, vade, Francisce, repara domum meam, quæ labitur. [Psalm.]{.rubric} [Dominus regnavit, [cum reliq.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Crucis vox \* hunc alloquitur, ter dicens: Tu te præpara, vade, Francisce, repara domum meam, quæ labitur. [Psalm.]{.psalm-ref} [Dominus regnavit, [cum reliq.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 2. Crucis verbum \* proponitur Fratribus per Antonium, et Franciscus ad ostium in crucis modum cernitur.
 3. Crucis arbor eximia, \* per os Francisci surgere apparens, cogit fugere draconem et dæmonia.
 4. Crucis signum Tau littera fronti Francisci scribitur: quæ varie distinguitur miranda lucis opera.
@@ -30897,7 +30897,7 @@ Sancti sint hujus merito \
 Nobis æterna gaudia. \
 Amen.
 
-[]{#impressio-stigmatum-ad-benedictus}[Ad Benedictus, Antiph.]{.rubric} O martyr desiderio, Francisce, quanto studio compatiens hunc sequeris, quem passum libro reperis, quem aperuisti! Tu contuens in aere Seraph in Cruce positum, ex tunc in palmis, latere, et pedibus effigiem fers plagarum Christi. Tu gregi tuo provide, qui post felicem transitum, diræ prius et lividæ, glorificatæ speciem carnis prætendisti.
+[]{#impressio-stigmatum-ad-benedictus}[Ad Benedictus, Antiph.]{.antiphon} O martyr desiderio, Francisce, quanto studio compatiens hunc sequeris, quem passum libro reperis, quem aperuisti! Tu contuens in aere Seraph in Cruce positum, ex tunc in palmis, latere, et pedibus effigiem fers plagarum Christi. Tu gregi tuo provide, qui post felicem transitum, diræ prius et lividæ, glorificatæ speciem carnis prætendisti.
 
 ::: heading
 [Oratio.]{.oration}
@@ -30909,9 +30909,9 @@ Amen.
 []{#impressio-stigmatum-ad-tertiam}[Ad Tertiam]{.hour}, [Antiph.]{.antiphon}
 :::
 
-Crucis verbum proponitur. [Capit.]{.rubric} [Fratres: Mihi. [ut supra.]{.rubric}](#impressio-stigmatum-capitulum-laudes)
+Crucis verbum proponitur. [Capit.]{.capitulum-ref} [Fratres: Mihi. [ut supra.]{.rubric}](#impressio-stigmatum-capitulum-laudes)
 
-℟. [br.]{.rubric} Posuit me sibi \* Quasi in signum. Posuit. ℣. Circumdedit me lanceis suis. Quasi. Gloria Patri. Posuit. \
+℟. [br.]{.responsory} Posuit me sibi \* Quasi in signum. Posuit. ℣. Circumdedit me lanceis suis. Quasi. Gloria Patri. Posuit. \
 ℣. Sagittæ tuæ infixæ sunt mihi. \
 ℟. Et confirmasti super me manum tuam.
 
@@ -30927,7 +30927,7 @@ Crucis arbor eximia.
 
 [E]{.lettrine}[t]{.smallcaps} quicumque hanc regulam secuti fuerint, pax super illos, et misericordia et super Israel Dei.
 
-℟. [br.]{.rubric} Sagittæ tuæ \* Infixæ sunt mihi. Sagittæ. ℣. Et confirmasti super me manum tuam. Infixæ. Gloria Patri. Sagittæ. \
+℟. [br.]{.responsory} Sagittæ tuæ \* Infixæ sunt mihi. Sagittæ. ℣. Et confirmasti super me manum tuam. Infixæ. Gloria Patri. Sagittæ. \
 ℣. Manus meæ stillaverunt myrrham. \
 ℟. Et digiti mei pleni myrrha probatissima.
 
@@ -30943,7 +30943,7 @@ Crucis magnum mysterium.
 
 [D]{.lettrine}[e]{.smallcaps} cetero nemo mihi molestus sit: ego enim stigmata Domini Jesu in corpore meo porto. Gratia Domini nostri Jesu Christi cum spiritu vestro, fratres. Amen.
 
-℟. [br.]{.rubric} Manus meæ \* Stillaverunt myrrham. Manus. ℣. Et digiti mei pleni myrrha probatissima.
+℟. [br.]{.responsory} Manus meæ \* Stillaverunt myrrham. Manus. ℣. Et digiti mei pleni myrrha probatissima.
 
 <!-- pdf 1587 = p. 1482 -->
 []{#pg-1482}Stillaverunt. Gloria Patri. Manus. \
@@ -30997,9 +30997,9 @@ Nos conducas, et inducas \
 Ad cœnam Agni providi. \
 Amen.
 
-[]{#impressio-stigmatum-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.rubric} Crucis apparet hostia tensis in Cruce brachiis, sex alis tecta variis cum vultus elegantia: quæ Francisci cor attrahit, augens ei charismata, suaque sacra Stigmata in ejus carnem protrahit.
+[]{#impressio-stigmatum-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.antiphon} Crucis apparet hostia tensis in Cruce brachiis, sex alis tecta variis cum vultus elegantia: quæ Francisci cor attrahit, augens ei charismata, suaque sacra Stigmata in ejus carnem protrahit.
 
-[Oratio,]{.rubric} [Domine Jesu [ut supra.]{.rubric} 1481.](#impressio-stigmatum-oratio)
+[Oratio]{.oration-ref}, [Domine Jesu [ut supra.]{.rubric} 1481.](#impressio-stigmatum-oratio)
 
 [Deinde fit com.]{.rubric} [[seq.]{.rubric}](#p1482-s-josephi-a-cupertino)
 
@@ -31013,7 +31013,7 @@ Amen.
 
 [Omnia de Comm. Conf. non Pont.]{.rubric} [lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [præter sequentia.]{.rubric}
 
-[]{#s-josephi-a-cupertino-ad-magnificat-i}[Ad Magnificat, Antiph.]{.rubric} Mortuus sum, et vita mea est abscondita cum Christo in Deo.
+[]{#s-josephi-a-cupertino-ad-magnificat-i}[Ad Magnificat, Antiph.]{.antiphon} Mortuus sum, et vita mea est abscondita cum Christo in Deo.
 
 ℣. Amavit eum Dominus, et ornavit eum. \
 ℟. Stolam gloriæ induit eum.
@@ -31138,7 +31138,7 @@ Amen.
 
 []{#ss-januarii-et-soc-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui nos annua sanctorum Martyrum tuorum Januarii et Sociorum ejus solemnitate lætificas: concede propitius: ut quorum gaudemus meritis, accendamur exemplis. Per Dominum.
 
-[Et fit com. S. Josephi, Antiph.]{.rubric} Existimo omnia detrimentum esse propter eminentem scientiam Jesu Christi Domini mei. [℣.]{.rubric} [Justum.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [Oratio,]{.rubric} [Deus, qui ad unigenitum, [ut supra.]{.rubric} 1482.](#s-josephi-a-cupertino-oratio)
+[Et fit com. S. Josephi, Antiph.]{.rubric} Existimo omnia detrimentum esse propter eminentem scientiam Jesu Christi Domini mei. [℣.]{.versicle-ref} [Justum.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [Oratio]{.oration-ref}, [Deus, qui ad unigenitum, [ut supra.]{.rubric} 1482.](#s-josephi-a-cupertino-oratio)
 
 [In i. Nocturno Lectiones de Scriptura occurrente. In Quatuor Temporibus,]{.rubric} [Fratres, Debitores. lxiii.](04-commune-sanctorum.md#commune-plurimorum-martyrum-i-nocturno)<!-- sic: "lxiii" for xliii -->
 
@@ -31224,7 +31224,7 @@ Amen.
 
 []{#ss-eustachii-et-soc-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui nos concedis sanctorum Martyrum tuorum Eustachii et Sociorum ejus natalitia colere: da nobis, in æterna beatitudine de eorum societate gaudere. Per Dominum.
 
-[Et fit com. SS. Januarii et Soc. Mart. Antiph.]{.rubric} [Gaudent.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [℣.]{.rubric} [Exultabunt.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [Oratio,]{.rubric} [Deus, qui nos, [ut supra.]{.rubric} 1486.](#ss-januarii-et-soc-oratio)
+[Et fit com. SS. Januarii et Soc. Mart. Antiph.]{.rubric} [Gaudent.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [℣.]{.versicle-ref} [Exultabunt.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [Oratio]{.oration-ref}, [Deus, qui nos, [ut supra.]{.rubric} 1486.](#ss-januarii-et-soc-oratio)
 
 [In i. Nocturno Lectiones de Scriptura occurrente. In Quatuor Temporibus,]{.rubric} [Fratres, Debitores. lxiii.](04-commune-sanctorum.md#commune-plurimorum-martyrum-i-nocturno)<!-- sic: "lxiii" for xliii --> [et tunc legitur Lectio ix. de Homilia Feriæ occurrentis, ac de ea fit com. in Laudibus, nihil vero de Vigilia, de qua legitur Lectio ix. et fit in Laudibus com. si non venerit in Quatuor Temporibus.]{.rubric}
 
@@ -31302,7 +31302,7 @@ Amen.
 
 []{#s-matthaei-oratio}[B]{.lettrine}[eati]{.smallcaps} Apostoli et Evangelistæ Matthæi, Domine, precibus adjuvemur: ut, quod possibilitas nostra non obtinet, ejus nobis intercessione donetur. Per Dominum.
 
-[Et fit com. SS. Eustachii et Soc. Mart. Antiph.]{.rubric} [Gaudent.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [℣.]{.rubric} [Exultabunt.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [Oratio,]{.rubric} [Deus, qui, [ut supra.]{.rubric} 1488.](#ss-eustachii-et-soc-oratio)
+[Et fit com. SS. Eustachii et Soc. Mart. Antiph.]{.rubric} [Gaudent.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [℣.]{.versicle-ref} [Exultabunt.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [Oratio]{.oration-ref}, [Deus, qui, [ut supra.]{.rubric} 1488.](#ss-eustachii-et-soc-oratio)
 
 [In i. Nocturno Lectiones,]{.rubric} [Et factum est, [de Comm. Evang.]{.rubric} xvi.](04-commune-sanctorum.md#commune-evangelistarum-i-nocturno)
 
@@ -31388,7 +31388,7 @@ Amen.
 
 []{#s-thomae-de-villanova-ad-magnificat}[In utrisque Vesperis, ad Magnificat, Antiph.]{.rubric} Dispersit, dedit pauperibus: justitia ejus manet in sæculum sæculi.
 
-[In i. Vesperis, ℣.]{.rubric} [Amavit.](04-commune-sanctorum.md#commune-confessoris-pontificis)
+[In i. Vesperis]{.hour}, [℣.]{.versicle-ref} [Amavit.](04-commune-sanctorum.md#commune-confessoris-pontificis)
 
 ::: heading
 [Oratio.]{.oration}
@@ -31396,7 +31396,7 @@ Amen.
 
 []{#s-thomae-de-villanova-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui beatum Thomam Pontificem insignis in pauperes misericordiæ virtute decorasti: quæsumus: ut ejus intercessione, in omnes, qui te deprecantur, divitias misericordiæ tuæ benignus effundas. Per Dominum.
 
-[]{#festum-mauritius-et-soc}[Deinde fit com. SS. Mauritii et Soc. Mart. Antiph.]{.rubric} [Istorum.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [℣.]{.rubric} [Lætamini.](04-commune-sanctorum.md#commune-plurimorum-martyrum)
+[]{#festum-mauritius-et-soc}[Deinde fit com. SS. Mauritii et Soc. Mart. Antiph.]{.rubric} [Istorum.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [℣.]{.versicle-ref} [Lætamini.](04-commune-sanctorum.md#commune-plurimorum-martyrum)
 
 ::: heading
 [Oratio.]{.oration}
@@ -31448,7 +31448,7 @@ Amen.
 
 []{#s-thomae-de-villanova-ad-benedictus}[In Laudibus, ad Benedictus Ant.]{.rubric} Eleemosynas illius enarrabit omnis Ecclesia sanctorum.
 
-[Et fit com. SS. Mauritii, et Soc. Antiph.]{.rubric} [Vestri capilli.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [℣.]{.rubric} [Exultabunt.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [Oratio,]{.rubric} [Annue, quæsumus, [ut supra.]{.rubric} 1491.](#ss-mauritii-et-soc-oratio)
+[Et fit com. SS. Mauritii, et Soc. Antiph.]{.rubric} [Vestri capilli.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [℣.]{.versicle-ref} [Exultabunt.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [Oratio]{.oration-ref}, [Annue, quæsumus, [ut supra.]{.rubric} 1491.](#ss-mauritii-et-soc-oratio)
 
 [Vesperæ a Capitulo de]{.rubric} [[sequenti,]{.rubric}](#p1493-inventio-corporis-s-clarae) [com. præc. et S. Theclæ Virg. et Mart.]{.rubric}
 
@@ -31462,9 +31462,9 @@ Amen.
 
 [Si ob hujus Festi translationem vel alia de causa contigerit habere i. Vesperas integras tunc]{.rubric}
 
-[]{#inventio-corporis-s-clarae-i-vesperae}[In i. Vesperis, Antiphonæ.]{.rubric}
+[]{#inventio-corporis-s-clarae-i-vesperae}[In i. Vesperis]{.hour}, [Antiphonæ.]{.antiphon}
 
-1. Ecce candelabrum aureum totum, et lampas ejus super caput ipsius. [Psalmi]{.rubric} [[de Communi Virginum.]{.rubric} lxxxiv.](04-commune-sanctorum.md#commune-virginum)
+1. Ecce candelabrum aureum totum, et lampas ejus super caput ipsius. [Psalmi]{.psalm-ref} [[de Communi Virginum.]{.rubric} lxxxiv.](04-commune-sanctorum.md#commune-virginum)
 2. Reliquit civitatem, et habitavit in petra, quasi columba nidificans in summo ore foraminis.
 3. Accinxit se cilicio, et conspersa est cinere, luctum unigeniti fecit sibi.
 4. Dedit ei pennas sicut columbæ, et volavit, et requievit, et mansit in solitudine.
@@ -31512,15 +31512,15 @@ Amen.
 ℣. Ora pro nobis, beata Clara. \
 ℟. Ut digni efficiamur.
 
-[]{#inventio-corporis-s-clarae-ad-magnificat-i}[Ad Magnificat, Antiph.]{.rubric} Sponsabo te mihi in sempiternum, et sponsabo te in misericordia et in miserationibus, et sponsabo te mihi in fide.
+[]{#inventio-corporis-s-clarae-ad-magnificat-i}[Ad Magnificat, Antiph.]{.antiphon} Sponsabo te mihi in sempiternum, et sponsabo te in misericordia et in miserationibus, et sponsabo te mihi in fide.
 
 ::: heading
 [Oratio]{.oration-ref} [[ut ad Laudes.]{.ref}](#inventio-corporis-s-clarae-oratio)
 :::
 
-[Et fit com. S. Thomæ Episc. Antiph.]{.rubric} [Dispersit, [ut in i. Vesperis,]{.rubric}](#s-thomae-de-villanova-ad-magnificat) [℣.]{.rubric} [Justum.](04-commune-sanctorum.md#commune-confessoris-pontificis) [Oratio,]{.rubric} [Deus qui, [ut supra.]{.rubric} 1491.](#s-thomae-de-villanova-oratio)
+[Et fit com. S. Thomæ Episc. Antiph.]{.rubric} [Dispersit, [ut in i. Vesperis,]{.rubric}](#s-thomae-de-villanova-ad-magnificat) [℣.]{.versicle-ref} [Justum.](04-commune-sanctorum.md#commune-confessoris-pontificis) [Oratio]{.oration-ref}, [Deus qui, [ut supra.]{.rubric} 1491.](#s-thomae-de-villanova-oratio)
 
-[]{#festum-thecla}[Postea S. Theclæ Virg. et Mart. Antiph.]{.rubric} [Veni, sponsa.](04-commune-sanctorum.md#commune-virginum) [℣.]{.rubric} [Specie tua.](04-commune-sanctorum.md#commune-virginum)
+[]{#festum-thecla}[Postea S. Theclæ Virg. et Mart. Antiph.]{.rubric} [Veni, sponsa.](04-commune-sanctorum.md#commune-virginum) [℣.]{.versicle-ref} [Specie tua.](04-commune-sanctorum.md#commune-virginum)
 
 ::: heading
 [Oratio.]{.oration}
@@ -31528,7 +31528,7 @@ Amen.
 
 []{#s-theclae-oratio}[D]{.lettrine}[a]{.smallcaps}, quæsumus omnipotens Deus: ut, qui beatæ Theclæ, Virginis et Martyris tuæ, <!-- pdf 1599 = p. 1494 -->[]{#pg-1494} natalitia colimus, et annua solemnitate lætemur, et tantæ fidei proficiamus exemplo. Per Dominum.
 
-[]{#inventio-corporis-s-clarae-matutinum}[Ad Matutinum Invitatorium.]{.rubric} Christum Jesum coronantem Sponsam, \* Venite, adoremus. [Psalm.]{.rubric} [Venite. 1.](01-psalterium.md#invitatorium-venite)
+[]{#inventio-corporis-s-clarae-matutinum}[Ad Matutinum]{.hour} [Invitatorium.]{.invitatory} Christum Jesum coronantem Sponsam, \* Venite, adoremus. [Psalm.]{.psalm-ref} [Venite. 1.](01-psalterium.md#invitatorium-venite)
 
 ::: heading
 []{#hymnus-o-sponsa-christi-amabilis}[Hymnus.]{.hymn}
@@ -31569,11 +31569,11 @@ Amen.
 [In primo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Ego lactabo eam, et ducam eam in solitudinem, dicit Dominus, et loquar ad cor ejus. [Psalmi]{.rubric} [[de Comm. Virg.]{.rubric} lxxxvii.](04-commune-sanctorum.md#commune-virginum-matutinum)
+[Antiph.]{.antiphon} Ego lactabo eam, et ducam eam in solitudinem, dicit Dominus, et loquar ad cor ejus. [Psalmi]{.psalm-ref} [[de Comm. Virg.]{.rubric} lxxxvii.](04-commune-sanctorum.md#commune-virginum-matutinum)
 
-[Antiph.]{.rubric} Quasi aquila ascendit, et avolavit, expandit alas suas, et fugit in solitudinem, ubi habebat locum paratum a Deo.
+[Antiph.]{.antiphon} Quasi aquila ascendit, et avolavit, expandit alas suas, et fugit in solitudinem, ubi habebat locum paratum a Deo.
 
-[Antiph.]{.rubric} Operuit cilicio carnem suam, jejunavit et dormivit in sacco et ambulavit demisso capite.
+[Antiph.]{.antiphon} Operuit cilicio carnem suam, jejunavit et dormivit in sacco et ambulavit demisso capite.
 
 ℣. Afferentur regi virgines post eam. \
 ℟. Proximæ ejus afferentur tibi.
@@ -31590,11 +31590,11 @@ Amen.
 [In secundo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Sicut lux auroræ oriente sole, mane absque nubibus rutilat, et sicut pluviis germinat herba de terra.
+[Antiph.]{.antiphon} Sicut lux auroræ oriente sole, mane absque nubibus rutilat, et sicut pluviis germinat herba de terra.
 
-[Antiph.]{.rubric} Ascensiones in corde suo disposuit in valle lacrymarum, in loco, quem posuit.
+[Antiph.]{.antiphon} Ascensiones in corde suo disposuit in valle lacrymarum, in loco, quem posuit.
 
-[Antiph.]{.rubric} Fuit illi pro zona funiculus, pro crispanti crine calvitium, pro fascia pectorali cilicium.
+[Antiph.]{.antiphon} Fuit illi pro zona funiculus, pro crispanti crine calvitium, pro fascia pectorali cilicium.
 
 ℣. Veni electa mea, et ponam in te thronum meum. \
 ℟. Quia concupivit rex speciem tuam.
@@ -31631,11 +31631,11 @@ Amen.
 [In tertio Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Fecit sibi secretum cubiculum, in quo clausa morabatur, et habens super lumbos suos cilicium, jejunabat omnibus diebus vitæ suæ.
+[Antiph.]{.antiphon} Fecit sibi secretum cubiculum, in quo clausa morabatur, et habens super lumbos suos cilicium, jejunabat omnibus diebus vitæ suæ.
 
-[Antiph.]{.rubric} Die ac nocte cogitabat quæ Domini sunt, ut esset sancta corpore et spiritu.
+[Antiph.]{.antiphon} Die ac nocte cogitabat quæ Domini sunt, ut esset sancta corpore et spiritu.
 
-[Antiph.]{.rubric} Fons parvus crevit in fluvium, et conversus est in lucem et solem, et in aquas plurimas redundavit.
+[Antiph.]{.antiphon} Fons parvus crevit in fluvium, et conversus est in lucem et solem, et in aquas plurimas redundavit.
 
 ℣. O quam pulchra est casta generatio cum claritate. \
 ℟. Immortalis est enim memoria illius.
@@ -31692,7 +31692,7 @@ Amen.
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Aquila grandis, \* plena plumis et varietate, venit ad Libanum, et tulit medullam cedri. [Psalm.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Aquila grandis, \* plena plumis et varietate, venit ad Libanum, et tulit medullam cedri. [Psalm.]{.psalm-ref} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 2. Non speravit \* in incerto divitiarum, sed in Deo vivo: thesaurizavit sibi fundamentum bonum, ut apprehenderet vitam æternam.
 3. Erumpet quasi mane \* lumen tuum, et anteibit faciem tuam justitia tua, et gloria Domini colliget te.
 
@@ -31743,7 +31743,7 @@ Amen.
 
 ℣. [Ora pro nobis, [etc.]{.rubric}](#inventio-corporis-s-clarae-i-vesperae)
 
-[]{#inventio-corporis-s-clarae-ad-benedictus}[Ad Benedictus, Antiph.]{.rubric} Dedit ei coronam pro cinere, oleum gaudii pro luctu, et pallium laudis pro spiritu mœroris.
+[]{#inventio-corporis-s-clarae-ad-benedictus}[Ad Benedictus, Antiph.]{.antiphon} Dedit ei coronam pro cinere, oleum gaudii pro luctu, et pallium laudis pro spiritu mœroris.
 
 ::: heading
 [Oratio.]{.oration}
@@ -31751,7 +31751,7 @@ Amen.
 
 []{#inventio-corporis-s-clarae-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui splendore virtutum beatam Claram innumeris virginibus prælucere voluisti: ejus meritis et intercessione concede; ut hic in luce semper ambulemus, et in cœlesti regno perpetua vultus tui hilaritate perfrui mereamur. Per Dominum.
 
-[Et fit com. S. Theclæ, Antiph.]{.rubric} [Simile est.](04-commune-sanctorum.md#commune-virginum) [℣.]{.rubric} [Diffusa.](04-commune-sanctorum.md#commune-virginum) [Oratio,]{.rubric} [Da, quæsumus, [ut supra.]{.rubric} 1493.](#s-theclae-oratio)
+[Et fit com. S. Theclæ, Antiph.]{.rubric} [Simile est.](04-commune-sanctorum.md#commune-virginum) [℣.]{.versicle-ref} [Diffusa.](04-commune-sanctorum.md#commune-virginum) [Oratio]{.oration-ref}, [Da, quæsumus, [ut supra.]{.rubric} 1493.](#s-theclae-oratio)
 
 ::: heading
 []{#inventio-corporis-s-clarae-ad-tertiam}[Ad Tertiam]{.hour}, [Antiph.]{.antiphon}
@@ -31759,9 +31759,9 @@ Amen.
 
 Non speravit.
 
-[Capitulum.]{.rubric} [En dilectus, [ut supra.]{.rubric}](#inventio-corporis-s-clarae-capitulum-laudes)
+[Capitulum.]{.capitulum-ref} [En dilectus, [ut supra.]{.rubric}](#inventio-corporis-s-clarae-capitulum-laudes)
 
-℟. [br.]{.rubric} Afferentur regi \* Virgines post eam. Afferentur. ℣. Proximæ ejus afferentur tibi. Virgines. Gloria Patri. Afferentur. \
+℟. [br.]{.responsory} Afferentur regi \* Virgines post eam. Afferentur. ℣. Proximæ ejus afferentur tibi. Virgines. Gloria Patri. Afferentur. \
 ℣. Veni, electa mea, et ponam in te thronum meum. \
 ℟. Quia concupivit rex speciem tuam.
 
@@ -31777,7 +31777,7 @@ Erumpet quasi mane.
 
 [F]{.lettrine}[lores]{.smallcaps} apparuerunt in terra nostra, tempus putationis advenit: vox turturis audita est in terra nostra. Surge, amica mea, speciosa mea, et veni.
 
-℟. [br.]{.rubric} Veni, electa mea, \* Et ponam in te thronum meum. Veni. ℣. Quia concupivit rex speciem tuam. Et. Gloria Patri. Veni. \
+℟. [br.]{.responsory} Veni, electa mea, \* Et ponam in te thronum meum. Veni. ℣. Quia concupivit rex speciem tuam. Et. Gloria Patri. Veni. \
 ℣. O quam pulchra est casta generatio cum claritate. \
 ℟. Immortalis est enim memoria illius.
 
@@ -31793,7 +31793,7 @@ Veni de Libano.
 
 [C]{.lettrine}[olumba]{.smallcaps} mea in foraminibus petræ, in caverna maceriæ ostende mihi faciem tuam, sonet vox tua in auribus meis: vox enim tua dulcis, et facies tua decora.
 
-℟. [br.]{.rubric} O quam pulchra est \* Casta generatio cum claritate. O quam. ℣. Immortalis est <!-- pdf 1604 = p. 1499 -->[]{#pg-1499} enim memoria illius. Casta. Gloria Patri. O quam. \
+℟. [br.]{.responsory} O quam pulchra est \* Casta generatio cum claritate. O quam. ℣. Immortalis est <!-- pdf 1604 = p. 1499 -->[]{#pg-1499} enim memoria illius. Casta. Gloria Patri. O quam. \
 ℣. Veni, sponsa Christi, accipe coronam. \
 ℟. Quam tibi Dominus præparavit in æternum.
 
@@ -31821,7 +31821,7 @@ Veni de Libano.
 
 []{#s-pacifici-oratio}[L]{.lettrine}[argitor]{.smallcaps} omnium bonorum Deus, qui beatum Pacificum Confessorem tuum eximiæ patientiæ virtute et solitudinis amore decorasti, ejus nobis intercessione concede; ut per eadem vestigia gradientes, eadem assequamur et præmia. Per Dominum.
 
-[Deinde fit com. Invent. Corporis S. Claræ, Antiph.]{.rubric} []{#inventio-corporis-s-clarae-ad-magnificat-ii}Risum convertit in luctum, et gaudium in mœrorem; humiliavit se in conspectu Domini, et exaltavit illam. [℣.]{.rubric} [Diffusa.](04-commune-sanctorum.md#commune-virginum) [Oratio,]{.rubric} [Deus qui, [ut supra.]{.rubric} 1498.](#inventio-corporis-s-clarae-oratio)
+[Deinde fit com. Invent. Corporis S. Claræ, Antiph.]{.rubric} []{#inventio-corporis-s-clarae-ad-magnificat-ii}Risum convertit in luctum, et gaudium in mœrorem; humiliavit se in conspectu Domini, et exaltavit illam. [℣.]{.versicle-ref} [Diffusa.](04-commune-sanctorum.md#commune-virginum) [Oratio]{.oration-ref}, [Deus qui, [ut supra.]{.rubric} 1498.](#inventio-corporis-s-clarae-oratio)
 
 [In i. Nocturno Lectiones,]{.rubric} [Beatus vir. [de comm. ii. loco.]{.rubric}](04-commune-sanctorum.md#commune-confessoris-non-pontificis-i-nocturno-ii)
 
@@ -31911,7 +31911,7 @@ Veni de Libano.
 
 [Omnia de Comm. Virginum,]{.rubric} [lxxxvi.](04-commune-sanctorum.md#commune-virginum) [præter sequentia.]{.rubric}
 
-[Ant.]{.rubric} [Veni Sponsa.](04-commune-sanctorum.md#commune-virginum) [℣.]{.rubric} [Specie.](04-commune-sanctorum.md#commune-virginum)
+[Ant.]{.antiphon-ref} [Veni Sponsa.](04-commune-sanctorum.md#commune-virginum) [℣.]{.versicle-ref} [Specie.](04-commune-sanctorum.md#commune-virginum)
 
 ::: heading
 [Oratio.]{.oration}
@@ -31919,7 +31919,7 @@ Veni de Libano.
 
 []{#b-luciae-a-calatajerone-oratio}[C]{.lettrine}[oncede]{.smallcaps}, quæsumus, omnipotens Deus, intercedente beata Lucia Virgine tua: ut, ejus exemplo et imitatione tibi casto corpore servire, et mundo corde placere studeamus. Per Dominum.
 
-[]{#festum-cyprianus-et-justina-martyrum}[Deinde fit com. SS. Cypriani et Justinæ Mart. Antiph.]{.rubric} [Istorum.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [℣.]{.rubric} [Lætamini.](04-commune-sanctorum.md#commune-plurimorum-martyrum)
+[]{#festum-cyprianus-et-justina-martyrum}[Deinde fit com. SS. Cypriani et Justinæ Mart. Antiph.]{.rubric} [Istorum.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [℣.]{.versicle-ref} [Lætamini.](04-commune-sanctorum.md#commune-plurimorum-martyrum)
 
 ::: heading
 [Oratio.]{.oration}
@@ -31968,7 +31968,7 @@ Veni de Libano.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-[In Laud. fit com. SS. Mart. Antiph.]{.rubric} [Vestri capilli.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [℣.]{.rubric} [Exultabunt.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [Oratio,]{.rubric} [Beatorum Martyrum, [ut supra.]{.rubric} 1501.](#ss-cypriani-et-justinae-oratio)
+[In Laud. fit com. SS. Mart. Antiph.]{.rubric} [Vestri capilli.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [℣.]{.versicle-ref} [Exultabunt.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [Oratio]{.oration-ref}, [Beatorum Martyrum, [ut supra.]{.rubric} 1501.](#ss-cypriani-et-justinae-oratio)
 
 [Vesperæ de]{.rubric} [[sequenti]{.rubric}](#p1503-s-elzearii) [com. præcedentis.]{.rubric}
 
@@ -31988,7 +31988,7 @@ Veni de Libano.
 
 []{#s-elzearii-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui beatum Elzearium Confessorem tuum, inter cetera virtutum insignia, virginali pudicitia in conjugio decorasti: concede propitius; ut, cujus sacra solemnia celebriter veneramur in terris, ejus beata consortia feliciter consequamur in cœlis. Per Dominum.
 
-[Et fit com. B. Luciæ, Antiph.]{.rubric} [Veni, sponsa.](04-commune-sanctorum.md#commune-virginum) [℣.]{.rubric} [Diffusa.](04-commune-sanctorum.md#commune-virginum) [Oratio,]{.rubric} [Concede quæsumus, omnipotens Deus, [ut supra.]{.rubric} 1501.](#b-luciae-a-calatajerone-oratio)
+[Et fit com. B. Luciæ, Antiph.]{.rubric} [Veni, sponsa.](04-commune-sanctorum.md#commune-virginum) [℣.]{.versicle-ref} [Diffusa.](04-commune-sanctorum.md#commune-virginum) [Oratio]{.oration-ref}, [Concede quæsumus, omnipotens Deus, [ut supra.]{.rubric} 1501.](#b-luciae-a-calatajerone-oratio)
 
 [In i. Nocturno Lectiones,]{.rubric} [Beatus vir. [de comm. ii. loco.]{.rubric}](04-commune-sanctorum.md#commune-confessoris-non-pontificis-i-nocturno-ii)
 
@@ -32066,7 +32066,7 @@ Veni de Libano.
 
 [Omnia de Communi Conf. non Pont.]{.rubric} [lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [℣.]{.rubric} [Amavit.](04-commune-sanctorum.md#commune-confessoris-non-pontificis)
+[Antiph.]{.antiphon-ref} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [℣.]{.versicle-ref} [Amavit.](04-commune-sanctorum.md#commune-confessoris-non-pontificis)
 
 ::: heading
 [Oratio.]{.oration}
@@ -32152,7 +32152,7 @@ Veni de Libano.
 [In Provincia Romana Duplex i. classis cum Octava.]{.rank}
 :::
 
-[]{#dedicatio-s-michaelis-i-vesperae}[Ad Vesp. Antiph. et Cap.]{.rubric} [[de Laud.]{.rubric}](#dedicatio-s-michaelis-laudes) [Psal.]{.rubric} [Dixit Dominus, [cum reliquis ut in 1. Vesp. Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
+[]{#dedicatio-s-michaelis-i-vesperae}[Ad Vesp. Antiph. et Cap.]{.rubric} [[de Laud.]{.rubric}](#dedicatio-s-michaelis-laudes) [Psal.]{.psalm-ref} [Dixit Dominus, [cum reliquis ut in 1. Vesp. Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
 
 ::: heading
 [Hymnus.]{.hymn}
@@ -32186,27 +32186,27 @@ Sæclum per omne gloria. Amen.
 ℣. Stetit Angelus juxta aram templi. \
 ℟. Habens thuribulum aureum in manu sua.
 
-[]{#dedicatio-s-michaelis-ad-magnificat-i}[Ad Magnificat, Antiph.]{.rubric} Dum sacrum mysterium cerneret Joannes, Archangelus Michael <!-- pdf 1613 = p. 1508 -->[]{#pg-1508} tuba cecinit: Ignosce, Domine Deus noster, qui aperis librum, et solvis signacula ejus, alleluja.
+[]{#dedicatio-s-michaelis-ad-magnificat-i}[Ad Magnificat, Antiph.]{.antiphon} Dum sacrum mysterium cerneret Joannes, Archangelus Michael <!-- pdf 1613 = p. 1508 -->[]{#pg-1508} tuba cecinit: Ignosce, Domine Deus noster, qui aperis librum, et solvis signacula ejus, alleluja.
 
 ::: heading
 [Oratio]{.oration-ref} [[ut ad Laudes.]{.ref}](#dedicatio-s-michaelis-oratio) <!-- stop not visible in scan -->
 :::
 
-[Et fit com. B. Bernardini, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [℣.]{.rubric} [Justum.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [Oratio,]{.rubric} [Deus, qui ad fideles, [ut supra.]{.rubric} 1505.](#b-bernardini-de-feltria-oratio)
+[Et fit com. B. Bernardini, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [℣.]{.versicle-ref} [Justum.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [Oratio]{.oration-ref}, [Deus, qui ad fideles, [ut supra.]{.rubric} 1505.](#b-bernardini-de-feltria-oratio)
 
-[]{#dedicatio-s-michaelis-matutinum}[Ad Matutinum Invitatorium.]{.rubric} Regem Archangelorum Dominum, \* Venite, adoremus. [Ps.]{.rubric} [Venite. 1.](01-psalterium.md#invitatorium-venite)
+[]{#dedicatio-s-michaelis-matutinum}[Ad Matutinum]{.hour} [Invitatorium.]{.invitatory} Regem Archangelorum Dominum, \* Venite, adoremus. [Ps.]{.psalm-ref} [Venite. 1.](01-psalterium.md#invitatorium-venite)
 
-[Hymnus,]{.rubric} [Te splendor, [ut supra.]{.rubric} 1507.](#hymnus-te-splendor)
+[Hymnus]{.hymn-ref}, [Te splendor, [ut supra.]{.rubric} 1507.](#hymnus-te-splendor)
 
 ::: heading
 [In primo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Concussum est mare, et contremuit terra, ubi Archangelus Michael descendebat de cœlo. [Ps.]{.rubric} [Domine Dominus noster. 6.](01-psalterium.md#psalmus-8)
+[Antiph.]{.antiphon} Concussum est mare, et contremuit terra, ubi Archangelus Michael descendebat de cœlo. [Ps.]{.psalm-ref} [Domine Dominus noster. 6.](01-psalterium.md#psalmus-8)
 
-[Antiph.]{.rubric} Laudemus Dominum, quem laudant Angeli, quem Cherubim et Seraphim, Sanctus, Sanctus, Sanctus proclamant. [Ps.]{.rubric} [In Domino confido. 8.](01-psalterium.md#psalmus-10)
+[Antiph.]{.antiphon} Laudemus Dominum, quem laudant Angeli, quem Cherubim et Seraphim, Sanctus, Sanctus, Sanctus proclamant. [Ps.]{.psalm-ref} [In Domino confido. 8.](01-psalterium.md#psalmus-10)
 
-[Antiph.]{.rubric} Ascendit fumus aromatum in conspectu Domini de manu Angeli. [Ps.]{.rubric} [Domine quis habitabit. 9.](01-psalterium.md#psalmus-14)
+[Antiph.]{.antiphon} Ascendit fumus aromatum in conspectu Domini de manu Angeli. [Ps.]{.psalm-ref} [Domine quis habitabit. 9.](01-psalterium.md#psalmus-14)
 
 ℣. Stetit Angelus juxta aram templi. \
 ℟. Habens thuribulum aureum in manu sua.
@@ -32243,11 +32243,11 @@ Sæclum per omne gloria. Amen.
 [In secundo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Michael Archangele, veni in adjutorium populo Dei. [Psalm.]{.rubric} [Cœli enarrant. 13.](01-psalterium.md#psalmus-18)
+[Antiph.]{.antiphon} Michael Archangele, veni in adjutorium populo Dei. [Psalm.]{.psalm-ref} [Cœli enarrant. 13.](01-psalterium.md#psalmus-18)
 
-[Antiph.]{.rubric} Michael præpositus paradisi, quem honorificant Angelorum cives. [Psalm.]{.rubric} [Domini est terra. 27.](01-psalterium.md#psalmus-23)
+[Antiph.]{.antiphon} Michael præpositus paradisi, quem honorificant Angelorum cives. [Psalm.]{.psalm-ref} [Domini est terra. 27.](01-psalterium.md#psalmus-23)
 
-[Antiph.]{.rubric} Gloriosus apparuisti in conspectu Domini, propterea decorem induit te Dominus. [Ps.]{.rubric} [Benedicam Dominum. 44.](01-psalterium.md#psalmus-33)
+[Antiph.]{.antiphon} Gloriosus apparuisti in conspectu Domini, propterea decorem induit te Dominus. [Ps.]{.psalm-ref} [Benedicam Dominum. 44.](01-psalterium.md#psalmus-33)
 
 ℣. Ascendit fumus aromatum in conspectu Domini. \
 ℟. De manu Angeli.
@@ -32286,11 +32286,11 @@ Sæclum per omne gloria. Amen.
 [In tertio Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Angelus Archangelus Michael, Dei nuntius pro animabus justis, alleluja, alleluja. [Psalm.]{.rubric} [Cantate Domino.. cantate. 88.](01-psalterium.md#psalmus-95)
+[Antiph.]{.antiphon} Angelus Archangelus Michael, Dei nuntius pro animabus justis, alleluja, alleluja. [Psalm.]{.psalm-ref} [Cantate Domino.. cantate. 88.](01-psalterium.md#psalmus-95)
 
-[Antiph.]{.rubric} Data sunt ei incensa multa, ut adoleret ea ante altare aureum, quod est ante oculos Domini. [Psalm.]{.rubric} [Dominus regnavit. 89.](01-psalterium.md#psalmus-96)
+[Antiph.]{.antiphon} Data sunt ei incensa multa, ut adoleret ea ante altare aureum, quod est ante oculos Domini. [Psalm.]{.psalm-ref} [Dominus regnavit. 89.](01-psalterium.md#psalmus-96)
 
-[Antiph.]{.rubric} Multa magnalia de Michaele Archangelo, qui fortis in prælio fecit victoriam. [Psalm.]{.rubric} [Benedic, anima mea Domino. 95.](01-psalterium.md#psalmus-102)
+[Antiph.]{.antiphon} Multa magnalia de Michaele Archangelo, qui fortis in prælio fecit victoriam. [Psalm.]{.psalm-ref} [Benedic, anima mea Domino. 95.](01-psalterium.md#psalmus-102)
 
 ℣. In conspectu Angelorum psallam tibi, Deus meus. \
 ℟. Adorabo ad templum sanctum <!-- pdf 1616 = p. 1511 -->[]{#pg-1511} tuum; et confitebor nomini tuo.
@@ -32313,7 +32313,7 @@ Sæclum per omne gloria. Amen.
 
 []{#dedicatio-s-michaelis-r7}℟. In conspectu gentium nolite timere: vos enim in cordibus vestris adorate, et timete Dominum: \* Angelus enim ejus vobiscum est. ℣. Stetit Angelus juxta aram templi, habens thuribulum aureum in manu sua. Angelus.
 
-[Benedictio.]{.rubric} Quorum festum.
+[Benedictio.]{.blessing} Quorum festum.
 
 [Si hoc Festum incidat in Domin. ex viii. et ix. Lect. fit una.]{.rubric}
 
@@ -32341,7 +32341,7 @@ Sæclum per omne gloria. Amen.
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Stetit Angelus \* juxta aram templi, habens thuribulum aureum in manu sua. [Ps.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Stetit Angelus \* juxta aram templi, habens thuribulum aureum in manu sua. [Ps.]{.psalm-ref} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 2. Dum præliaretur \* Michael Archangelus cum dracone, audita est vox dicentium: Salus Deo nostro, alleluja.
 3. Archangele Michael, \* constitui te principem super omnes animas suscipiendas.
 4. Angeli Domini, \* Dominum benedicite in æternum.
@@ -32390,7 +32390,7 @@ Gloria mundum. Amen.
 ℣. Stetit Angelus juxta aram templi. \
 ℟. Habens thuribulum aureum in manu sua.
 
-[]{#dedicatio-s-michaelis-ad-benedictus}[Ad Benedictus, Antiph.]{.rubric} Factum est silentium in cœlo, dum draco committeret bellum: et Michael pugnavit cum eo, et fecit victoriam, alleluja.
+[]{#dedicatio-s-michaelis-ad-benedictus}[Ad Benedictus, Antiph.]{.antiphon} Factum est silentium in cœlo, dum draco committeret bellum: et Michael pugnavit cum eo, et fecit victoriam, alleluja.
 
 ::: heading
 [Oratio.]{.oration}
@@ -32404,9 +32404,9 @@ Gloria mundum. Amen.
 
 Dum præliaretur.
 
-[Capit.]{.rubric} [Significavit Deus, [ut supra.]{.rubric}](#dedicatio-s-michaelis-capitulum-laudes)
+[Capit.]{.capitulum-ref} [Significavit Deus, [ut supra.]{.rubric}](#dedicatio-s-michaelis-capitulum-laudes)
 
-℟. [br.]{.rubric} Stetit Angelus \* Juxta aram templi. Stetit. ℣. Habens thuribulum aureum in manu sua. Juxta. Gloria Patri. Stetit. \
+℟. [br.]{.responsory} Stetit Angelus \* Juxta aram templi. Stetit. ℣. Habens thuribulum aureum in manu sua. Juxta. Gloria Patri. Stetit. \
 ℣. Ascendit fumus aromatum in conspectu Domini. \
 ℟. De manu Angeli.
 
@@ -32422,7 +32422,7 @@ Archangele Michael.
 
 [A]{.lettrine}[udivi]{.smallcaps} vocem Angelorum multorum in circuitu throni, et animalium, et seniorum: et erat numerus eorum millia millium, voce magna dicentium: Salus Deo nostro.
 
-℟. [br.]{.rubric} Ascendit fumus aromatum <!-- pdf 1618 = p. 1513 -->[]{#pg-1513} \* In conspectu Domini. Ascendit. ℣. De manu Angeli. In. Gloria Patri. Ascendit. \
+℟. [br.]{.responsory} Ascendit fumus aromatum <!-- pdf 1618 = p. 1513 -->[]{#pg-1513} \* In conspectu Domini. Ascendit. ℣. De manu Angeli. In. Gloria Patri. Ascendit. \
 ℣. In conspectu Angelorum psallam tibi, Deus meus. \
 ℟. Adorabo ad templum sanctum tuum, et confitebor nomini tuo.
 
@@ -32438,20 +32438,20 @@ Angeli, Archangeli.
 
 [F]{.lettrine}[actum]{.smallcaps} est prælium magnum in cœlo: Michael et Angeli ejus præliabantur cum dracone, et draco pugnabat, et Angeli ejus: et non prævaluerunt, neque locus inventus est eorum amplius in cœlo.
 
-℟. [br.]{.rubric} In conspectu Angelorum \* Psallam tibi, Deus meus. In. ℣. Adorabo ad templum sanctum tuum, et confitebor nomini tuo. Psallam. Gloria Patri. In. \
+℟. [br.]{.responsory} In conspectu Angelorum \* Psallam tibi, Deus meus. In. ℣. Adorabo ad templum sanctum tuum, et confitebor nomini tuo. Psallam. Gloria Patri. In. \
 ℣. Adorate Deum. \
 ℟. Omnes Angeli ejus.
 
 []{#dedicatio-s-michaelis-ii-vesperae}[In ii. Vesp. Ant. et Cap.]{.rubric} [[de Laud.]{.rubric}](#dedicatio-s-michaelis-laudes) [Psal. de]{.rubric} [Dom. 105.](01-psalterium.md#psalterium-vesperae) [et loco ult. Ps.]{.rubric} [Confitebor tibi. 116.](01-psalterium.md#psalmus-137)
 
-[Hymnus.]{.rubric} [Te splendor, [ut supra.]{.rubric} 1507.](#hymnus-te-splendor)
+[Hymnus.]{.hymn-ref} [Te splendor, [ut supra.]{.rubric} 1507.](#hymnus-te-splendor)
 
 ℣. In conspectu Angelorum psallam tibi, Deus meus. \
 ℟. Adorabo ad templum sanctum tuum, et confitebor nomini tuo.
 
-[]{#dedicatio-s-michaelis-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.rubric} Princeps gloriosissime, Michael Archangele, esto memor nostri: hic et ubique semper precare pro nobis Filium Dei, alleluja, alleluja.
+[]{#dedicatio-s-michaelis-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.antiphon} Princeps gloriosissime, Michael Archangele, esto memor nostri: hic et ubique semper precare pro nobis Filium Dei, alleluja, alleluja.
 
-[Oratio,]{.rubric} [Deus, qui miro, [ut supra.]{.rubric} 1512.](#dedicatio-s-michaelis-oratio)
+[Oratio]{.oration-ref}, [Deus, qui miro, [ut supra.]{.rubric} 1512.](#dedicatio-s-michaelis-oratio)
 
 [Deinde fit com.]{.rubric} [[sequentis.]{.rubric}](#p1513-s-hieronymi)
 
@@ -32465,7 +32465,7 @@ Angeli, Archangeli.
 
 [Omnia de Communi Conf. non Pont.]{.rubric} [liv.](04-commune-sanctorum.md#commune-confessoris-non-pontificis)<!-- sic: liv. (Commune Conf. non Pont. is at lxx) --> [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} [O Doctor... beate Hieronyme.](04-commune-sanctorum.md#commune-doctorum-ad-magnificat) [℣.]{.rubric} [Amavit.](04-commune-sanctorum.md#commune-confessoris-non-pontificis)
+[Antiph.]{.antiphon-ref} [O Doctor... beate Hieronyme.](04-commune-sanctorum.md#commune-doctorum-ad-magnificat) [℣.]{.versicle-ref} [Amavit.](04-commune-sanctorum.md#commune-confessoris-non-pontificis)
 
 ::: heading
 [Oratio.]{.oration}
@@ -32607,9 +32607,9 @@ Angeli, Archangeli.
 
 []{#b-ludovicae-a-sabaudia-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui in beata Ludovica per omnes vitæ semitas traducta, singulare virtutis exemplum proposuisti: concede; ut in via, qua nos vocasti, ejusdem vestigia sequamur, et cum ipsa ad te pervenire mereamur. Per Dominum.
 
-[Et fit com. S. Hieronymi, Antiph.]{.rubric} [O Doctor.](04-commune-sanctorum.md#commune-doctorum-ad-magnificat) [℣.]{.rubric} [Justum.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [Oratio,]{.rubric} [Deus qui Ecclesiæ, [ut supra.]{.rubric} 1513.](#s-hieronymi-oratio)
+[Et fit com. S. Hieronymi, Antiph.]{.rubric} [O Doctor.](04-commune-sanctorum.md#commune-doctorum-ad-magnificat) [℣.]{.versicle-ref} [Justum.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [Oratio]{.oration-ref}, [Deus qui Ecclesiæ, [ut supra.]{.rubric} 1513.](#s-hieronymi-oratio)
 
-[]{#festum-remigius}[Deinde S. Remigii Episc. et Conf. Antiph.]{.rubric} [Sacerdos.](04-commune-sanctorum.md#commune-confessoris-pontificis) [℣.]{.rubric} [Amavit.](04-commune-sanctorum.md#commune-confessoris-pontificis)
+[]{#festum-remigius}[Deinde S. Remigii Episc. et Conf. Antiph.]{.rubric} [Sacerdos.](04-commune-sanctorum.md#commune-confessoris-pontificis) [℣.]{.versicle-ref} [Amavit.](04-commune-sanctorum.md#commune-confessoris-pontificis)
 
 <!-- pdf 1622 = p. 1517 -->
 
@@ -32657,7 +32657,7 @@ Angeli, Archangeli.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-[In Laud. fit com. S. Remigii, Ant.]{.rubric} [Euge.](04-commune-sanctorum.md#commune-confessoris-pontificis) [℣.]{.rubric} [Justum.](04-commune-sanctorum.md#commune-confessoris-pontificis) [Oratio,]{.rubric} [Da quæsumus, [ut supra.]{.rubric} 1517.](#s-remigii-oratio)
+[In Laud. fit com. S. Remigii, Ant.]{.rubric} [Euge.](04-commune-sanctorum.md#commune-confessoris-pontificis) [℣.]{.versicle-ref} [Justum.](04-commune-sanctorum.md#commune-confessoris-pontificis) [Oratio]{.oration-ref}, [Da quæsumus, [ut supra.]{.rubric} 1517.](#s-remigii-oratio)
 
 ::: center
 [Vesperæ de]{.rubric} [[seq.]{.rubric}](#p1518-ss-angelorum-custodum) [com. præc.]{.rubric}
@@ -32671,7 +32671,7 @@ Angeli, Archangeli.
 [Duplex minus.]{.rank}
 :::
 
-[]{#ss-angelorum-custodum-i-vesperae}[Ad Vesperas Ant. et Cap.]{.rubric} [[de Laud.]{.rubric}](#ss-angelorum-custodum-laudes) [Ps.]{.rubric} [Dixit Dominus, [cum reliq. ut in i. Vesp. Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
+[]{#ss-angelorum-custodum-i-vesperae}[Ad Vesperas Ant. et Cap.]{.rubric} [[de Laud.]{.rubric}](#ss-angelorum-custodum-laudes) [Ps.]{.psalm-ref} [Dixit Dominus, [cum reliq. ut in i. Vesp. Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
 
 ::: heading
 [Hymnus.]{.hymn}
@@ -32700,27 +32700,27 @@ Regnat gloria sæcula. Amen.
 ℣. In conspectu Angelorum psallam tibi, Deus meus. \
 ℟. Adorabo ad templum sanctum tuum, et confitebor nomini tuo.
 
-[]{#ss-angelorum-custodum-ad-magnificat-i}[Ad Magnificat, Antiph.]{.rubric} Omnes sunt administratorii spiritus in ministerium missi propter eos, qui hæreditatem capiunt salutis.
+[]{#ss-angelorum-custodum-ad-magnificat-i}[Ad Magnificat, Antiph.]{.antiphon} Omnes sunt administratorii spiritus in ministerium missi propter eos, qui hæreditatem capiunt salutis.
 
 ::: heading
 [Oratio]{.oration-ref} [[ut ad Laudes.]{.ref}](#ss-angelorum-custodum-oratio)
 :::
 
-[Et fit com. B. Ludovicæ, Antiph.]{.rubric} [Manum.](04-commune-sanctorum.md#commune-nec-virginum-nec-martyrum) [℣.]{.rubric} [Diffusa.](04-commune-sanctorum.md#commune-nec-virginum-nec-martyrum) [Oratio,]{.rubric} [Deus, qui, [ut supra.]{.rubric} 1516.](#b-ludovicae-a-sabaudia-oratio)
+[Et fit com. B. Ludovicæ, Antiph.]{.rubric} [Manum.](04-commune-sanctorum.md#commune-nec-virginum-nec-martyrum) [℣.]{.versicle-ref} [Diffusa.](04-commune-sanctorum.md#commune-nec-virginum-nec-martyrum) [Oratio]{.oration-ref}, [Deus, qui, [ut supra.]{.rubric} 1516.](#b-ludovicae-a-sabaudia-oratio)
 
-[]{#ss-angelorum-custodum-matutinum}[Ad Matutinum, Invitatorium.]{.rubric} Regem Angelorum Dominum \* Venite, adoremus. [Psalm.]{.rubric} [Venite. 1.](01-psalterium.md#invitatorium-venite)
+[]{#ss-angelorum-custodum-matutinum}[Ad Matutinum]{.hour}, [Invitatorium.]{.invitatory} Regem Angelorum Dominum \* Venite, adoremus. [Psalm.]{.psalm-ref} [Venite. 1.](01-psalterium.md#invitatorium-venite)
 
-[Hymnus.]{.rubric} [Custodes hominum, [ut supra.]{.rubric}](#hymnus-custodes-hominum)
+[Hymnus.]{.hymn-ref} [Custodes hominum, [ut supra.]{.rubric}](#hymnus-custodes-hominum)
 
 ::: heading
 [In primo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Dominus Deus cœli et terræ ipse mittet Angelum suum coram te. [Psalm.]{.rubric} [Domine, Dominus noster. 6.](01-psalterium.md#psalmus-8)
+[Antiph.]{.antiphon} Dominus Deus cœli et terræ ipse mittet Angelum suum coram te. [Psalm.]{.psalm-ref} [Domine, Dominus noster. 6.](01-psalterium.md#psalmus-8)
 
-[Antiph.]{.rubric} Deus meus misit Angelum suum, et conclusit ora leonum, et non nocuerunt mihi. [Psalm.]{.rubric} [In Domino confido. 8.](01-psalterium.md#psalmus-10)
+[Antiph.]{.antiphon} Deus meus misit Angelum suum, et conclusit ora leonum, et non nocuerunt mihi. [Psalm.]{.psalm-ref} [In Domino confido. 8.](01-psalterium.md#psalmus-10)
 
-[Antiph.]{.rubric} Bene ambuletis, et Dominus sit in itinere vestro, et Angelus ejus comitetur vobiscum. [Psalm.]{.rubric} [Domine, quis habitabit. 9.](01-psalterium.md#psalmus-14)
+[Antiph.]{.antiphon} Bene ambuletis, et Dominus sit in itinere vestro, et Angelus ejus comitetur vobiscum. [Psalm.]{.psalm-ref} [Domine, quis habitabit. 9.](01-psalterium.md#psalmus-14)
 
 <!-- pdf 1624 = p. 1519 -->
 []{#pg-1519}℣. Stetit Angelus juxta aram templi. \
@@ -32758,11 +32758,11 @@ Regnat gloria sæcula. Amen.
 [In secundo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Cum essem vobiscum, per voluntatem Dei eram: ipsum benedicite, et cantate ei. [Psalm.]{.rubric} [Cœli enarrant. 13.](01-psalterium.md#psalmus-18)
+[Antiph.]{.antiphon} Cum essem vobiscum, per voluntatem Dei eram: ipsum benedicite, et cantate ei. [Psalm.]{.psalm-ref} [Cœli enarrant. 13.](01-psalterium.md#psalmus-18)
 
-[Antiph.]{.rubric} Tollens se Angelus Domini, qui præcedebat castra Israel, abiit post eos. [Psalm.]{.rubric} [Domini est terra. 27.](01-psalterium.md#psalmus-23)
+[Antiph.]{.antiphon} Tollens se Angelus Domini, qui præcedebat castra Israel, abiit post eos. [Psalm.]{.psalm-ref} [Domini est terra. 27.](01-psalterium.md#psalmus-23)
 
-[Antiph.]{.rubric} Immittet Angelus Domini in circuitu timentium eum, et eripiet eos. [Psalm.]{.rubric} [Benedicam Dominum. 44.](01-psalterium.md#psalmus-33)
+[Antiph.]{.antiphon} Immittet Angelus Domini in circuitu timentium eum, et eripiet eos. [Psalm.]{.psalm-ref} [Benedicam Dominum. 44.](01-psalterium.md#psalmus-33)
 
 ℣. Ascendit fumus aromatum in conspectu Domini. \
 ℟. De manu Angeli.
@@ -32803,11 +32803,11 @@ Regnat gloria sæcula. Amen.
 []{#pg-1521}[In tertio Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Misit Dominus Angelum suum, qui percussit omnem virum robustum, et bellatorem, et principem exercitus regis Assyriorum. [Psalm.]{.rubric} [Cantate Domino... cantate. 88.](01-psalterium.md#psalmus-95)
+[Antiph.]{.antiphon} Misit Dominus Angelum suum, qui percussit omnem virum robustum, et bellatorem, et principem exercitus regis Assyriorum. [Psalm.]{.psalm-ref} [Cantate Domino... cantate. 88.](01-psalterium.md#psalmus-95)
 
-[Antiph.]{.rubric} Adorate Dominum, omnes Angeli ejus: audivit, et lætata est Sion. [Psalm.]{.rubric} [Dominus regnavit. 89.](01-psalterium.md#psalmus-96)
+[Antiph.]{.antiphon} Adorate Dominum, omnes Angeli ejus: audivit, et lætata est Sion. [Psalm.]{.psalm-ref} [Dominus regnavit. 89.](01-psalterium.md#psalmus-96)
 
-[Antiph.]{.rubric} Benedicite Domino, omnes Angeli ejus, potentes virtute, facientes verbum illius, ad audiendam vocem sermonum ejus. [Psalm.]{.rubric} [Benedic anima mea Domino. 95.](01-psalterium.md#psalmus-102)
+[Antiph.]{.antiphon} Benedicite Domino, omnes Angeli ejus, potentes virtute, facientes verbum illius, ad audiendam vocem sermonum ejus. [Psalm.]{.psalm-ref} [Benedic anima mea Domino. 95.](01-psalterium.md#psalmus-102)
 
 ℣. In conspectu Angelorum psallam tibi, Deus meus. \
 ℟. Adorabo ad templum sanctum tuum, et confitebor nomini tuo.
@@ -32830,7 +32830,7 @@ Regnat gloria sæcula. Amen.
 
 []{#ss-angelorum-custodum-r7}℟. Machabæus, et qui cum eo erant, cognoverunt expugnari præsidia: \* Cum fletu et lacrymis rogabant Dominum, et omnis turba simul, ut bonum Angelum mitteret ad salutem Israel. ℣. Cum pariter prompto animo procederent Jerosolymis, apparuit præcedens eos eques in veste candida. Cum.
 
-[Benedictio.]{.rubric} Quorum festum.
+[Benedictio.]{.blessing} Quorum festum.
 
 ::: heading
 [Lectio viii.]{.lesson}
@@ -32854,7 +32854,7 @@ Regnat gloria sæcula. Amen.
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Angelis suis \* Deus mandavit de te, ut custodiant te in omnibus viis tuis. [Ps.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Angelis suis \* Deus mandavit de te, ut custodiant te in omnibus viis tuis. [Ps.]{.psalm-ref} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 2. Laudemus Dominum, \* quem laudant Angeli, quem Cherubim et Seraphim, Sanctus, Sanctus, Sanctus, proclamant.
 3. Angeli eorum semper vident faciem Patris mei, qui est in cœlis.<!-- sic: asterisk omitted -->
 4. Benedictus Deus, qui misit Angelum suum, et eruit servos suos, qui crediderunt in eum.<!-- sic: asterisk omitted -->
@@ -32903,7 +32903,7 @@ Per Angelos custodiat. Amen.
 ℣. In conspectu Angelorum psallam tibi, Deus meus. \
 ℟. Adorabo ad templum sanctum tuum, et confitebor nomini tuo.
 
-[]{#ss-angelorum-custodum-ad-benedictus}[Ad Benedictus, Antiph.]{.rubric} Reversus est Angelus, \* qui loquebatur in me, et suscitavit me, quasi virum qui suscitatur a somno suo.
+[]{#ss-angelorum-custodum-ad-benedictus}[Ad Benedictus, Antiph.]{.antiphon} Reversus est Angelus, \* qui loquebatur in me, et suscitavit me, quasi virum qui suscitatur a somno suo.
 
 ::: heading
 [Oratio.]{.oration}
@@ -32917,9 +32917,9 @@ Per Angelos custodiat. Amen.
 
 Laudemus Dominum.
 
-[Capitulum.]{.rubric} [Ecce ego mittam, [ut supra.]{.rubric}](#ss-angelorum-custodum-capitulum-laudes)
+[Capitulum.]{.capitulum-ref} [Ecce ego mittam, [ut supra.]{.rubric}](#ss-angelorum-custodum-capitulum-laudes)
 
-℟. [br.]{.rubric} Stetit Angelus \* Juxta aram templi. Stetit. ℣. Habens thuribulum aureum in manu sua. Juxta. Gloria Patri. Stetit. \
+℟. [br.]{.responsory} Stetit Angelus \* Juxta aram templi. Stetit. ℣. Habens thuribulum aureum in manu sua. Juxta. Gloria Patri. Stetit. \
 ℣. Ascendit fumus aromatum in conspectu Domini. \
 ℟. De manu Angeli.
 
@@ -32936,7 +32936,7 @@ Angeli eorum.
 [N]{.lettrine}[ec]{.smallcaps} contemnendum putes, quia non dimittet cum peccaveris: et est nomen meum in illo.
 
 <!-- pdf 1628 = p. 1523 -->
-[]{#pg-1523}℟. [br.]{.rubric} Ascendit fumus aromatum \* In conspectu Domini. Ascendit. ℣. De manu Angeli. In. Gloria Patri. Ascendit. \
+[]{#pg-1523}℟. [br.]{.responsory} Ascendit fumus aromatum \* In conspectu Domini. Ascendit. ℣. De manu Angeli. In. Gloria Patri. Ascendit. \
 ℣. In conspectu Angelorum psallam tibi, Deus meus. \
 ℟. Adorabo ad templum sanctum tuum, et confitebor nomini tuo.
 
@@ -32952,15 +32952,15 @@ Laudate Deum.
 
 [Q]{.lettrine}[uod]{.smallcaps} si audieris vocem ejus, et feceris omnia quæ loquor, inimicus ero inimicis tuis, et affligam affligentes te: præcedetque te Angelus meus.
 
-℟. [br.]{.rubric} In conspectu Angelorum \* Psallam tibi, Deus meus. In. ℣. Adorabo ad templum sanctum tuum, et confitebor nomini tuo. Psallam. Gloria Patri. In. \
+℟. [br.]{.responsory} In conspectu Angelorum \* Psallam tibi, Deus meus. In. ℣. Adorabo ad templum sanctum tuum, et confitebor nomini tuo. Psallam. Gloria Patri. In. \
 ℣. Adorate Deum. \
 ℟. Omnes Angeli ejus.
 
 []{#ss-angelorum-custodum-ii-vesperae}[In ii. Vesperis omnia ut in]{.rubric} [[primis;]{.rubric}](#ss-angelorum-custodum-i-vesperae) [sed loco ultimi, Ps.]{.rubric} [Confitebor,.. quoniam audisti. 116.](01-psalterium.md#psalmus-137)
 
-[]{#ss-angelorum-custodum-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.rubric} Sancti Angeli \* Custodes nostri, defendite nos in prælio, ut non pereamus in tremendo judicio.
+[]{#ss-angelorum-custodum-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.antiphon} Sancti Angeli \* Custodes nostri, defendite nos in prælio, ut non pereamus in tremendo judicio.
 
-[Oratio,]{.rubric} [Deus, qui [ut supra.]{.rubric} 1522.](#ss-angelorum-custodum-oratio)
+[Oratio]{.oration-ref}, [Deus, qui [ut supra.]{.rubric} 1522.](#ss-angelorum-custodum-oratio)
 
 [Deinde fit com.]{.rubric} [[sequentis]{.rubric}](#p1523-ss-cosmae-et-damiani) [ac Translat. S. Claræ]{.rubric} [[ut infra.]{.rubric}](#translatio-s-clarae-commemoratio)
 
@@ -32974,7 +32974,7 @@ Laudate Deum.
 
 [Omnia de Communi plur. Mart.]{.rubric} [xlii.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} [Istorum.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [℣.]{.rubric} [Lætamini.](04-commune-sanctorum.md#commune-plurimorum-martyrum)
+[Antiph.]{.antiphon-ref} [Istorum.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [℣.]{.versicle-ref} [Lætamini.](04-commune-sanctorum.md#commune-plurimorum-martyrum)
 
 ::: heading
 [Oratio.]{.oration}
@@ -33048,7 +33048,7 @@ Laudate Deum.
 
 []{#vigilia-s-p-n-francisci-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui superbis resistis, et gratiam præstas humilibus: da nobis quæsumus, intercedente beato Patre nostro Francisco, cujus solemnia prævenimus, superbe non sapere: sed tibi placita humilitate proficere, ut per ejus vestigia gradientes, dona tuæ gratiæ consequamur.
 
-[Deinde Translat. S. Claræ: Antiph.]{.rubric} Novum sidus emicuit, candor lucis apparuit, lux claritatis adfuit, cœli splendor enituit: nam lux, quæ lucem influit, Claram clarere voluit. [℣.]{.rubric} Ora pro nobis. [Oratio,]{.rubric} [Deus, qui [ut supra]{.rubric} 1523.](#translatio-s-clarae-oratio)
+[Deinde Translat. S. Claræ: Antiph.]{.rubric} Novum sidus emicuit, candor lucis apparuit, lux claritatis adfuit, cœli splendor enituit: nam lux, quæ lucem influit, Claram clarere voluit. [℣.]{.versicle} Ora pro nobis. [Oratio]{.oration-ref}, [Deus, qui [ut supra]{.rubric} 1523.](#translatio-s-clarae-oratio)
 
 [Vesperæ de]{.rubric} [[Seraphico P. N. Francisco]{.rubric}](#p1525-s-p-n-francisci) [sine ulla commemoratione.]{.rubric}
 
@@ -33076,7 +33076,7 @@ Laudate Deum.
 [Antiphonæ.]{.antiphon}
 :::
 
-1. Franciscus vir Catholicus, et totus Apostolicus, Ecclesiæ teneri fidem Romanæ docuit, Presbyterosque monuit præ cunctis revereri. [Psalm.]{.rubric} [Dixit Dominus, [cum reliquis ut in i. Vesperis Apostolorum.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
+1. Franciscus vir Catholicus, et totus Apostolicus, Ecclesiæ teneri fidem Romanæ docuit, Presbyterosque monuit præ cunctis revereri. [Psalm.]{.psalm-ref} [Dixit Dominus, [cum reliquis ut in i. Vesperis Apostolorum.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
 2. Cœpit sub Innocentio, cursumque sub Honorio perfecit gloriosum: succedens his Gregorius magnificavit amplius miraculis famosum.
 3. Hunc Sanctus præelegerat in patrem, quando præerat Ecclesiæ Minori: hunc spiritu prophetico prævisum, Apostolico prædixerat honori.
 4. Franciscus Evangelicum nec apicem vel unicum transgreditur, nec jota: nil jugo Christi suavius, huic onere nil levius, in hujus vitæ rota.
@@ -33129,13 +33129,13 @@ Amen.
 ℣. Ora pro nobis, beate Pater noster Francisce. \
 ℟. Ut digni efficiamur, [etc.]{.rubric}
 
-[]{#s-p-n-francisci-ad-magnificat-i}[Ad Magnificat, Antiph.]{.rubric} O stupor, et gaudium, o judex homo mentium, tu nostræ militiæ currus et auriga. Ignea præsentibus transfiguratum Fratribus, in solari specie vexit te <!-- pdf 1631 = p. 1526 -->[]{#pg-1526} quadriga. In te signis radians, in te ventura nuntians, requievit spiritus duplex Prophetarum. Tuis adsta posteris, Pater Francisce, miseris: nam increscunt gemitus ovium tuarum.
+[]{#s-p-n-francisci-ad-magnificat-i}[Ad Magnificat, Antiph.]{.antiphon} O stupor, et gaudium, o judex homo mentium, tu nostræ militiæ currus et auriga. Ignea præsentibus transfiguratum Fratribus, in solari specie vexit te <!-- pdf 1631 = p. 1526 -->[]{#pg-1526} quadriga. In te signis radians, in te ventura nuntians, requievit spiritus duplex Prophetarum. Tuis adsta posteris, Pater Francisce, miseris: nam increscunt gemitus ovium tuarum.
 
 ::: heading
 [Oratio]{.oration-ref} [[ut ad Laudes.]{.ref}](#s-p-n-francisci-oratio)
 :::
 
-[]{#s-p-n-francisci-matutinum}[Ad Matutinum, Invitatorium.]{.rubric} Regi, quæ fecit opera, Christo confiteantur: \* Cujus in sancto vulnera Francisco renovantur. [Psalm.]{.rubric} [Venite 1.](01-psalterium.md#invitatorium-venite)
+[]{#s-p-n-francisci-matutinum}[Ad Matutinum]{.hour}, [Invitatorium.]{.invitatory} Regi, quæ fecit opera, Christo confiteantur: \* Cujus in sancto vulnera Francisco renovantur. [Psalm.]{.psalm-ref} [Venite 1.](01-psalterium.md#invitatorium-venite)
 
 ::: heading
 [Hymnus.]{.hymn}
@@ -33196,11 +33196,11 @@ Amen.
 [In primo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Hic vir de vanitatibus dum cogitat frequenter, divinis charismatibus præventus est clementer. [Psalmi]{.rubric} [[de Comm. Conf. non Pont.]{.rubric} lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-matutinum)
+[Antiph.]{.antiphon} Hic vir de vanitatibus dum cogitat frequenter, divinis charismatibus præventus est clementer. [Psalmi]{.psalm-ref} [[de Comm. Conf. non Pont.]{.rubric} lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-matutinum)
 
-[Antiph.]{.rubric} Excelsi dextræ gratia in dies confortatus, cœli suspirat præmia, quæ tenet nunc beatus.
+[Antiph.]{.antiphon} Excelsi dextræ gratia in dies confortatus, cœli suspirat præmia, quæ tenet nunc beatus.
 
-[Antiph.]{.rubric} Edoctus autem cœlitus per visum, per languores, mundi contemnit penitus thesauros et honores.
+[Antiph.]{.antiphon} Edoctus autem cœlitus per visum, per languores, mundi contemnit penitus thesauros et honores.
 
 ℣. Posuit me sibi quasi in signum. \
 ℟. Circumdedit me lanceis suis.
@@ -33235,11 +33235,11 @@ Amen.
 [In secundo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Pertractum domi verberat plus cunctis furens pater: objurgans vincit, carcerat, quem furtim solvit mater.
+[Antiph.]{.antiphon} Pertractum domi verberat plus cunctis furens pater: objurgans vincit, carcerat, quem furtim solvit mater.
 
-[Antiph.]{.rubric} Jam liber patris furiæ non cedit effrænati, clamans se voluntarie pro Christo mala pati.
+[Antiph.]{.antiphon} Jam liber patris furiæ non cedit effrænati, clamans se voluntarie pro Christo mala pati.
 
-[Antiph.]{.rubric} Ductus ad loci Præsulem sua patri resignat: nudusque manens, exulem in mundo se designat.
+[Antiph.]{.antiphon} Ductus ad loci Præsulem sua patri resignat: nudusque manens, exulem in mundo se designat.
 
 ℣. Sagittæ tuæ infixæ sunt mihi. \
 ℟. Et confirmasti super me manum tuam.
@@ -33276,11 +33276,11 @@ Amen.
 [In tertio Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Cor verbis novæ gratiæ sollicitus apponit, verbumque pœnitentiæ simpliciter proponit.
+[Antiph.]{.antiphon} Cor verbis novæ gratiæ sollicitus apponit, verbumque pœnitentiæ simpliciter proponit.
 
-[Antiph.]{.rubric} Pacem, salutem nuntiat in spiritus virtute, veræque paci sociat longinquos a salute.
+[Antiph.]{.antiphon} Pacem, salutem nuntiat in spiritus virtute, veræque paci sociat longinquos a salute.
 
-[Antiph.]{.rubric} Ut novis sancti merita remunerantur natis: his nova tradit monita, viam simplicitatis.
+[Antiph.]{.antiphon} Ut novis sancti merita remunerantur natis: his nova tradit monita, viam simplicitatis.
 
 ℣. Manus meæ stillaverunt myrrham. \
 ℟. Et digiti mei pleni myrrha probatissima.
@@ -33303,7 +33303,7 @@ Amen.
 
 []{#s-p-n-francisci-r7}℟. Carnis spicam contemptus area Franciscus terens, calcans terrea: \* Granum purum, excussa palea, summi regis intrat in horrea. ℣. Vivo pani morte junctus, vita vivit, vita functus. Granum.
 
-[Benedictio,]{.rubric} Cujus festum colimus, [etiam quando fit Officium per Annum.]{.rubric}
+[Benedictio]{.blessing}, Cujus festum colimus, [etiam quando fit Officium per Annum.]{.rubric}
 
 ::: heading
 [Lectio viii.]{.lesson}
@@ -33327,7 +33327,7 @@ Amen.
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Sanctus Franciscus \* præviis orationum studiis, quid faciat instructus, non sibi soli vivere, sed aliis proficere vult Dei zelo ductus. [Psalm.]{.rubric} [Dominus regnavit, [cum reliq.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Sanctus Franciscus \* præviis orationum studiis, quid faciat instructus, non sibi soli vivere, sed aliis proficere vult Dei zelo ductus. [Psalm.]{.psalm-ref} [Dominus regnavit, [cum reliq.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 2. Hic prædicando circuit, \* et quem non homo docuit, fit doctis in stuporem: virtutum verba loquitur, novumque nova sequitur militia ductorem.
 3. Tres ordines hic ordinat: \* primumque Fratrum nominat Minorum: pauperumque fit Dominarum medius: sed Pœnitentum tertius sexum capit utrumque.
 4. Doctus doctrice gratia, doctus experientia, quæ sunt perfectionis; hæc Fratres docet omnia, tam factis, quam frequentia melliflui sermonis.<!-- sic: asterisk omitted -->
@@ -33383,7 +33383,7 @@ Amen.
 ℣. Ora pro nobis, beate Pater noster Francisce. \
 ℟. Ut digni efficiamur, [etc.]{.rubric}
 
-[]{#s-p-n-francisci-ad-benedictus}[Ad Benedictus, Antiph.]{.rubric} O martyr desiderio, Francisce, quanto studio compatiens hunc sequeris, quem passum libro reperis, quem aperuisti! Tu contuens in aere Seraph in Cruce positum, ex tunc in palmis, latere, et pedibus effigiem fers plagarum Christi. Tu gregi tuo provide, qui post felicem transitum, diræ prius et lividæ, glorificatæ speciem carnis prætendisti.
+[]{#s-p-n-francisci-ad-benedictus}[Ad Benedictus, Antiph.]{.antiphon} O martyr desiderio, Francisce, quanto studio compatiens hunc sequeris, quem passum libro reperis, quem aperuisti! Tu contuens in aere Seraph in Cruce positum, ex tunc in palmis, latere, et pedibus effigiem fers plagarum Christi. Tu gregi tuo provide, qui post felicem transitum, diræ prius et lividæ, glorificatæ speciem carnis prætendisti.
 
 ::: heading
 [Oratio.]{.oration}
@@ -33397,9 +33397,9 @@ Amen.
 
 Hic prædicando circuit.
 
-[Capit.]{.rubric} [Fratres: Mihi, [ut supra.]{.rubric}](#s-p-n-francisci-capitulum-laudes)
+[Capit.]{.capitulum-ref} [Fratres: Mihi, [ut supra.]{.rubric}](#s-p-n-francisci-capitulum-laudes)
 
-℟. [br.]{.rubric} Posuit me sibi \* Quasi in signum. Posuit. ℣. Circumdedit me lanceis suis. Quasi. Gloria Patri. Posuit. \
+℟. [br.]{.responsory} Posuit me sibi \* Quasi in signum. Posuit. ℣. Circumdedit me lanceis suis. Quasi. Gloria Patri. Posuit. \
 ℣. Sagittæ tuæ infixæ sunt mihi. \
 ℟. Et confirmasti super me manum tuam.
 
@@ -33415,7 +33415,7 @@ Tres ordines hic ordinat.
 
 [E]{.lettrine}[t]{.smallcaps} quicumque hanc regulam secuti fuerint, pax super illos, et misericordia et super Israel Dei.
 
-℟. [br.]{.rubric} Sagittæ tuæ \* Infixæ sunt mihi. Sagittæ. ℣. Et confirmasti super me manum tuam. Infixæ. Gloria Patri. Sagittæ. \
+℟. [br.]{.responsory} Sagittæ tuæ \* Infixæ sunt mihi. Sagittæ. ℣. Et confirmasti super me manum tuam. Infixæ. Gloria Patri. Sagittæ. \
 ℣. Manus meæ stillaverunt myrrham. \
 ℟. Et digiti mei pleni myrrha probatissima.
 
@@ -33431,7 +33431,7 @@ Laudans laudare monuit.
 
 [D]{.lettrine}[e]{.smallcaps} cetero nemo mihi molestus sit: ego enim stigmata Domini Jesu in corpore meo porto. Gratia Domini nostri Jesu Christi cum spiritu vestro, fratres. Amen.
 
-℟. [br.]{.rubric} Manus meæ \* Stillaverunt myrrham. Manus. ℣. Et digiti mei pleni myrrha probatissima. Stillaverunt. Gloria Patri. Manus. \
+℟. [br.]{.responsory} Manus meæ \* Stillaverunt myrrham. Manus. ℣. Et digiti mei pleni myrrha probatissima. Stillaverunt. Gloria Patri. Manus. \
 ℣. Cor meum, et caro mea. \
 ℟. Exultaverunt in Deum vivum.
 
@@ -33485,9 +33485,9 @@ Ad cœnam Agni providi. Amen.
 ℣. Ora pro nobis, beate Pater noster Francisce. \
 ℟. Ut digni efficiamur, [etc.]{.rubric}
 
-[]{#s-p-n-francisci-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.rubric} O virum mirabilem in signis et prodigiis, languores cum dæmoniis quoslibet pellentem: dat aurem suis avium prædicans silvestrium verbis intendentem. O vitam laudabilem, qua fidem sic magnificat: sed et multos vivificat mortuos defunctus. Francisce, nos cœlestium fac consortes civium, quibus es conjunctus.
+[]{#s-p-n-francisci-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.antiphon} O virum mirabilem in signis et prodigiis, languores cum dæmoniis quoslibet pellentem: dat aurem suis avium prædicans silvestrium verbis intendentem. O vitam laudabilem, qua fidem sic magnificat: sed et multos vivificat mortuos defunctus. Francisce, nos cœlestium fac consortes civium, quibus es conjunctus.
 
-[Oratio]{.rubric} [[ut supra.]{.rubric} 1531.](#s-p-n-francisci-oratio)
+[Oratio]{.oration-ref} [[ut supra.]{.rubric} 1531.](#s-p-n-francisci-oratio)
 
 [Et fit com.]{.rubric} [[sequentis]{.rubric}](#p1532-b-joannis-a-pinna) [tantum.]{.rubric}
 
@@ -33497,9 +33497,9 @@ Ad cœnam Agni providi. Amen.
 
 [Ad Benedictus, et ad Magnificat dicuntur Ant. sequentes.]{.rubric}
 
-[]{#infra-octavam-s-p-n-francisci-ad-benedictus}[Ad Benedictus, Antiph.]{.rubric} Sancte Francisce propera, veni Pater, accelera ad populum qui premitur, et teritur sub onere, palea, luto, latere: et sepulto Ægyptio sub sabulo, nos libera, carnis extincto vitio.
+[]{#infra-octavam-s-p-n-francisci-ad-benedictus}[Ad Benedictus, Antiph.]{.antiphon} Sancte Francisce propera, veni Pater, accelera ad populum qui premitur, et teritur sub onere, palea, luto, latere: et sepulto Ægyptio sub sabulo, nos libera, carnis extincto vitio.
 
-[]{#infra-octavam-s-p-n-francisci-ad-magnificat}[Ad Magnificat, Antiph.]{.rubric} Salve sancte Pater, patriæ lux, forma Minorum, virtutis speculum, recti via, regula morum: carnis ab exilio duc nos ad regna polorum.
+[]{#infra-octavam-s-p-n-francisci-ad-magnificat}[Ad Magnificat, Antiph.]{.antiphon} Salve sancte Pater, patriæ lux, forma Minorum, virtutis speculum, recti via, regula morum: carnis ab exilio duc nos ad regna polorum.
 
 [℣. et Oratio]{.rubric} [[ut supra.]{.rubric} 1531.](#s-p-n-francisci-oratio)
 
@@ -33513,7 +33513,7 @@ Ad cœnam Agni providi. Amen.
 
 [Omnia de Comm. Conf. non Pont.]{.rubric} [lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [℣.]{.rubric} [Amavit.](04-commune-sanctorum.md#commune-confessoris-non-pontificis)
+[Antiph.]{.antiphon-ref} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [℣.]{.versicle-ref} [Amavit.](04-commune-sanctorum.md#commune-confessoris-non-pontificis)
 
 ::: heading
 [Oratio.]{.oration}
@@ -33565,7 +33565,7 @@ Ad cœnam Agni providi. Amen.
 
 [In Laudibus fit com. Oct. S. P. N. Francisci, Antiph.]{.rubric} [Sancte Francisce, [ut supra.]{.rubric} 1532.](#infra-octavam-s-p-n-francisci-ad-benedictus)
 
-[Postea SS. Placidi et Soc. Mart. Antiph.]{.rubric} [Vestri capilli.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [℣.]{.rubric} [Exultabunt.](04-commune-sanctorum.md#commune-plurimorum-martyrum)
+[Postea SS. Placidi et Soc. Mart. Antiph.]{.rubric} [Vestri capilli.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [℣.]{.versicle-ref} [Exultabunt.](04-commune-sanctorum.md#commune-plurimorum-martyrum)
 
 ::: heading
 [Oratio.]{.oration}
@@ -33595,7 +33595,7 @@ Ad cœnam Agni providi. Amen.
 
 []{#s-mariae-franciscae-oratio}[D]{.lettrine}[omine]{.smallcaps} Jesu, qui beatam Mariam Franciscam Virginem inter ceteras dotes, in mundi contemptu mirabilem effecisti; ejus quæsumus meritis et intercessione, concede nobis terrena despicere, et cœlestia semper inquirere. Qui vivis et regnas.
 
-[Deinde fit com. B. Joannis. Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [℣.]{.rubric} [Justum.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [Oratio,]{.rubric} [Deus, qui, [ut supra.]{.rubric} 1532.](#b-joannis-a-pinna-oratio)
+[Deinde fit com. B. Joannis. Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [℣.]{.versicle-ref} [Justum.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [Oratio]{.oration-ref}, [Deus, qui, [ut supra.]{.rubric} 1532.](#b-joannis-a-pinna-oratio)
 
 [In i. Nocturno Lectiones,]{.rubric} [De virginibus, [de Communi Virginum.]{.rubric} lxxxviii.](04-commune-sanctorum.md#commune-virginum-i-nocturno)
 
@@ -33639,7 +33639,7 @@ Ad cœnam Agni providi. Amen.
 
 [Omnia de Comm. Conf. non Pont.]{.rubric} [lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [℣.]{.rubric} [Amavit.](04-commune-sanctorum.md#commune-confessoris-non-pontificis)
+[Antiph.]{.antiphon-ref} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [℣.]{.versicle-ref} [Amavit.](04-commune-sanctorum.md#commune-confessoris-non-pontificis)
 
 ::: heading
 [Oratio.]{.oration}
@@ -33647,7 +33647,7 @@ Ad cœnam Agni providi. Amen.
 
 []{#s-henrici-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui hodierna die beatum Henricum Confessorem tuum, e terreni culmine imperii ad regnum æternum transtulisti: te supplices exoramus; ut, sicut illum gratiæ tuæ ubertate præventum, illecebras sæculi superare fecisti, ita nos facias, ejus imitatione, mundi hujus blandimenta vitare, et ad te puris mentibus pervenire. Per Dominum.
 
-[]{#festum-marcus}[Deinde S. Marci, Papæ et Conf. Antiph.]{.rubric} [Sacerdos.](04-commune-sanctorum.md#commune-confessoris-pontificis) [℣.]{.rubric} [Justum.](04-commune-sanctorum.md#commune-confessoris-pontificis)
+[]{#festum-marcus}[Deinde S. Marci, Papæ et Conf. Antiph.]{.rubric} [Sacerdos.](04-commune-sanctorum.md#commune-confessoris-pontificis) [℣.]{.versicle-ref} [Justum.](04-commune-sanctorum.md#commune-confessoris-pontificis)
 
 ::: heading
 [Oratio.]{.oration}
@@ -33655,7 +33655,7 @@ Ad cœnam Agni providi. Amen.
 
 []{#s-marci-papae-oratio}[E]{.lettrine}[xaudi]{.smallcaps}, Domine, preces nostras: et interveniente beato Marco, Confessore tuo atque Pontifice, indulgentiam nobis tribue placatus et pacem.
 
-[]{#festum-sergius-et-soc}[Postremo SS. Mart. Sergii, Bacchi, etc. Antiph.]{.rubric} [Istorum.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [℣.]{.rubric} [Lætamini.](04-commune-sanctorum.md#commune-plurimorum-martyrum)
+[]{#festum-sergius-et-soc}[Postremo SS. Mart. Sergii, Bacchi, etc. Antiph.]{.rubric} [Istorum.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [℣.]{.versicle-ref} [Lætamini.](04-commune-sanctorum.md#commune-plurimorum-martyrum)
 
 ::: heading
 [Oratio.]{.oration}
@@ -33707,9 +33707,9 @@ Ad cœnam Agni providi. Amen.
 
 [In Laudibus fit com.]{.rubric} [[S. P. N. Francisci.]{.rubric}](#infra-octavam-s-p-n-francisci)
 
-[Deinde S. Marci Papæ, Antiph.]{.rubric} [Euge.](04-commune-sanctorum.md#commune-confessoris-pontificis) [℣.]{.rubric} [Amavit.](04-commune-sanctorum.md#commune-confessoris-pontificis) [Oratio,]{.rubric} [Exaudi, Domine, [ut sup.]{.rubric} 1535.](#s-marci-papae-oratio)
+[Deinde S. Marci Papæ, Antiph.]{.rubric} [Euge.](04-commune-sanctorum.md#commune-confessoris-pontificis) [℣.]{.versicle-ref} [Amavit.](04-commune-sanctorum.md#commune-confessoris-pontificis) [Oratio]{.oration-ref}, [Exaudi, Domine, [ut sup.]{.rubric} 1535.](#s-marci-papae-oratio)
 
-[Postea SS. Sergii, et Soc. Mart. Antiph.]{.rubric} [Vestri capilli.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [℣.]{.rubric} [Exultabunt.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [Oratio,]{.rubric} [Sanctorum Martyrum, [ut supra.]{.rubric} 1535.](#ss-sergii-et-soc-oratio)
+[Postea SS. Sergii, et Soc. Mart. Antiph.]{.rubric} [Vestri capilli.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [℣.]{.versicle-ref} [Exultabunt.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [Oratio]{.oration-ref}, [Sanctorum Martyrum, [ut supra.]{.rubric} 1535.](#ss-sergii-et-soc-oratio)
 
 <!-- pdf 1642 = p. 1537 -->
 []{#pg-1537}[Vesperæ de]{.rubric} [[sequenti]{.rubric}](#p1537-s-birgittae) [commemoratio præcedentis et]{.rubric} [[Octavæ S. P. N. Francisci.]{.rubric}](#infra-octavam-s-p-n-francisci)
@@ -33730,7 +33730,7 @@ Ad cœnam Agni providi. Amen.
 
 []{#s-birgittae-oratio}[D]{.lettrine}[omine]{.smallcaps} Deus noster, qui beatæ Birgittæ per Filium tuum unigenitum secreta cœlestia revelasti: ipsius pia intercessione da nobis famulis tuis, in revelatione sempiternæ gloriæ tuæ gaudere lætantes. Per eumdem Dominum.
 
-[Et fit com. S. Henrici, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [℣.]{.rubric} [Justum.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [Oratio,]{.rubric} [Deus qui hodierna, [ut supra.]{.rubric} 1535.](#s-henrici-oratio)
+[Et fit com. S. Henrici, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [℣.]{.versicle-ref} [Justum.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [Oratio]{.oration-ref}, [Deus qui hodierna, [ut supra.]{.rubric} 1535.](#s-henrici-oratio)
 
 [Deinde]{.rubric} [[Oct. S. P. N. Francisci.]{.rubric}](#infra-octavam-s-p-n-francisci)
 
@@ -33789,7 +33789,7 @@ Ad cœnam Agni providi. Amen.
 ℣. Benedicta tu in mulieribus. \
 ℟. Et benedictus fructus ventris tui.
 
-[]{#maternitas-bmv-ad-magnificat-i}[Ad Magnificat, Antiph.]{.rubric} Cum jucunditate Maternitatem beatæ Mariæ semper Virginis celebremus.
+[]{#maternitas-bmv-ad-magnificat-i}[Ad Magnificat, Antiph.]{.antiphon} Cum jucunditate Maternitatem beatæ Mariæ semper Virginis celebremus.
 
 ::: heading
 [Oratio]{.oration-ref} [[ut ad Laudes.]{.ref}](#maternitas-bmv-oratio)
@@ -33801,7 +33801,7 @@ Ad cœnam Agni providi. Amen.
 
 [In fine Hymnorum,]{.rubric} Jesu tibi sit gloria, Qui natus es de Virgine.
 
-[]{#maternitas-bmv-matutinum}[Ad Matutinum Invitatorium.]{.rubric} Maternitatem beatæ Mariæ Virginis celebremus: \* Christum ejus Filium adoremus Dominum. [Ps.]{.rubric} [Venite. 1.](01-psalterium.md#invitatorium-venite)
+[]{#maternitas-bmv-matutinum}[Ad Matutinum]{.hour} [Invitatorium.]{.invitatory} Maternitatem beatæ Mariæ Virginis celebremus: \* Christum ejus Filium adoremus Dominum. [Ps.]{.psalm-ref} [Venite. 1.](01-psalterium.md#invitatorium-venite)
 
 ::: heading
 [Hymnus.]{.hymn}
@@ -33928,7 +33928,7 @@ Amen.
 
 []{#maternitas-bmv-r7}℟. Beata es, virgo Maria, Dei Genitrix, quæ credidisti Domino; perfecta sunt in te, quæ dicta sunt tibi: \* Propterea benedixit te Deus in æternum. ℣. Diffusa est gratia in labiis tuis: intercede pro nobis ad Dominum Deum nostrum. Propterea.
 
-[Benedictio.]{.rubric} Cujus festum colimus ipsa Virgo virginum.
+[Benedictio.]{.blessing} Cujus festum colimus ipsa Virgo virginum.
 
 ::: heading
 [Lectio viii.]{.lesson}
@@ -33946,7 +33946,7 @@ Amen.
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Beata es virgo Maria, \* quæ omnium portasti Creatorem. [Ps.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Beata es virgo Maria, \* quæ omnium portasti Creatorem. [Ps.]{.psalm-ref} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 2. Genuisti, \* qui te fecit, et in æternum permanes virgo.
 3. Beatam me dicent \* omnes <!-- pdf 1647 = p. 1542 -->[]{#pg-1542} generationes, quia ancillam humilem respexit Dominus.
 4. Fecit mihi magna, qui potens est, et sanctum nomen ejus.<!-- sic: asterisk omitted -->
@@ -33985,7 +33985,7 @@ In sempiterna sæcula. Amen.
 ℣. Germinavit radix Jesse, orta est stella ex Jacob. \
 ℟. Virgo peperit Salvatorem, te laudamus Deus noster.
 
-[]{#maternitas-bmv-ad-benedictus}[Ad Benedictus, Antiph.]{.rubric} Sancta Maria succurre miseris, juva pusillanimes, refove flebiles, ora pro populo; interveni pro clero, intercede pro devoto femineo sexu: sentiant omnes tuum juvamen, quicumque celebrant tuam admirabilem Maternitatem.
+[]{#maternitas-bmv-ad-benedictus}[Ad Benedictus, Antiph.]{.antiphon} Sancta Maria succurre miseris, juva pusillanimes, refove flebiles, ora pro populo; interveni pro clero, intercede pro devoto femineo sexu: sentiant omnes tuum juvamen, quicumque celebrant tuam admirabilem Maternitatem.
 
 ::: heading
 [Oratio.]{.oration}
@@ -33995,15 +33995,15 @@ In sempiterna sæcula. Amen.
 
 [Et fit com. Dominicæ occurrentis.]{.rubric}
 
-[Ad Horas Antiph.]{.rubric} [[de Laudibus.]{.rubric}](#maternitas-bmv-laudes)
+[Ad Horas]{.hour} [Antiph.]{.antiphon-ref} [[de Laudibus.]{.rubric}](#maternitas-bmv-laudes)
 
-[Ad Primam, in]{.rubric} [℟. br.](01-psalterium.md#responsorium-breve-primae) [℣.]{.rubric} Qui natus es de Maria Virgine.
+[Ad Primam, in]{.rubric} [℟. br.](01-psalterium.md#responsorium-breve-primae) [℣.]{.versicle} Qui natus es de Maria Virgine.
 
-[Ad Tertiam, Capit.]{.rubric} [Qui creavit, [ut supra.]{.rubric}](#maternitas-bmv-capitulum-laudes) [Reliqua ut in Festis B. M. V. per annum.]{.rubric} [cxxxiv.](04-commune-sanctorum.md#festa-bmv-per-annum-ad-tertiam)
+[Ad Tertiam]{.hour}, [Capit.]{.capitulum-ref} [Qui creavit, [ut supra.]{.rubric}](#maternitas-bmv-capitulum-laudes) [Reliqua ut in Festis B. M. V. per annum.]{.rubric} [cxxxiv.](04-commune-sanctorum.md#festa-bmv-per-annum-ad-tertiam)
 
 []{#maternitas-bmv-ii-vesperae}[In ii. Vesperis omnia ut in]{.rubric} [[i.]{.rubric}](#maternitas-bmv-i-vesperae)
 
-[]{#maternitas-bmv-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.rubric} Maternitas tua, Dei Genitrix Virgo, gaudium annuntiavit universo mundo; ex te enim ortus est sol justitiæ, Christus Deus noster.
+[]{#maternitas-bmv-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.antiphon} Maternitas tua, Dei Genitrix Virgo, gaudium annuntiavit universo mundo; ex te enim ortus est sol justitiæ, Christus Deus noster.
 
 [Et fit com. Dominicæ occurrentis.]{.rubric}
 
@@ -34017,7 +34017,7 @@ In sempiterna sæcula. Amen.
 
 [Omnia de Communi plur. Mart.]{.rubric} [xlii.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} [Istorum.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [℣.]{.rubric} [Lætamini.](04-commune-sanctorum.md#commune-plurimorum-martyrum)
+[Antiph.]{.antiphon-ref} [Istorum.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [℣.]{.versicle-ref} [Lætamini.](04-commune-sanctorum.md#commune-plurimorum-martyrum)
 
 ::: heading
 [Oratio.]{.oration}
@@ -34079,7 +34079,7 @@ In sempiterna sæcula. Amen.
 
 []{#s-francisci-borgiae-oratio}[D]{.lettrine}[omine]{.smallcaps} Jesu Christe, veræ humilitatis et exemplar et præmium: quæsumus; ut sicut beatum Franciscum in terreni honoris contemptu imitatorem tui gloriosum effecisti; ita nos ejusdem imitationis et gloriæ tribuas esse consortes. Qui vivis et regnas.
 
-[Deinde fit com. SS. Dionysii, et Soc. Antiph.]{.rubric} [Gaudent.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [℣.]{.rubric} [Exultabunt.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [Oratio,]{.rubric} [Deus, qui, [ut supra.]{.rubric} 1542.](#ss-dionysii-et-soc-oratio)
+[Deinde fit com. SS. Dionysii, et Soc. Antiph.]{.rubric} [Gaudent.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [℣.]{.versicle-ref} [Exultabunt.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [Oratio]{.oration-ref}, [Deus, qui, [ut supra.]{.rubric} 1542.](#ss-dionysii-et-soc-oratio)
 
 [Postea]{.rubric} [[Oct. S. P. N. Francisci.]{.rubric}](#infra-octavam-s-p-n-francisci)
 
@@ -34127,7 +34127,7 @@ In sempiterna sæcula. Amen.
 
 [Omnia ut in die]{.rubric} [1525.](#p1525-s-p-n-francisci) [præter sequentia.]{.rubric}
 
-[Et fit com. S. Francisci Borgiæ, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [℣.]{.rubric} [Justum.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [Oratio,]{.rubric} [Domine Jesu Christe, [ut supra.]{.rubric} 1543.](#s-francisci-borgiae-oratio)
+[Et fit com. S. Francisci Borgiæ, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [℣.]{.versicle-ref} [Justum.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [Oratio]{.oration-ref}, [Domine Jesu Christe, [ut supra.]{.rubric} 1543.](#s-francisci-borgiae-oratio)
 
 [In i. Nocturno Lectiones de Scriptura occurrente.]{.rubric}
 
@@ -34218,7 +34218,7 @@ In sempiterna sæcula. Amen.
 
 []{#s-seraphini-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui in corde beati Seraphini amoris tui flammas excitasti; ejus, quæsumus, nobis intercessione concede; ut illius vestigia sectantes, iisdem ardoribus accendamur. Per Dominum.
 
-[Et fit com. diei Oct. S. P. N. Francisci, Antiph.]{.rubric} [O virum mirabilem.](#s-p-n-francisci-ad-magnificat-ii) [℣.]{.rubric} Ora pro nobis. [Oratio,]{.rubric} [Deus, qui Ecclesiam.](#s-p-n-francisci-oratio)
+[Et fit com. diei Oct. S. P. N. Francisci, Antiph.]{.rubric} [O virum mirabilem.](#s-p-n-francisci-ad-magnificat-ii) [℣.]{.versicle} Ora pro nobis. [Oratio]{.oration-ref}, [Deus, qui Ecclesiam.](#s-p-n-francisci-oratio)
 
 [In i. Nocturno Lectiones de Scriptura occurrente.]{.rubric}
 
@@ -34268,7 +34268,7 @@ In sempiterna sæcula. Amen.
 
 []{#ss-danielis-et-soc-oratio}[F]{.lettrine}[raterna]{.smallcaps} nos, Domine, Martyrum tuorum corona lætificet: quæ et fidei nostræ præbeat incrementa virtutum, et multiplici nos suffragio consoletur. Per Dominum.
 
-[Et fit com. S. Seraphini, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [℣.]{.rubric} [Justum.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [Oratio,]{.rubric} [Deus, qui in corde, [ut supra.]{.rubric} 1547.](#s-seraphini-oratio)
+[Et fit com. S. Seraphini, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [℣.]{.versicle-ref} [Justum.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [Oratio]{.oration-ref}, [Deus, qui in corde, [ut supra.]{.rubric} 1547.](#s-seraphini-oratio)
 
 [In i. Nocturno Lectiones,]{.rubric} [Fratres, Debitores. xliii.](04-commune-sanctorum.md#commune-plurimorum-martyrum-i-nocturno)
 
@@ -34312,7 +34312,7 @@ In sempiterna sæcula. Amen.
 
 [Omnia de Comm. unius Mart.]{.rubric} [xxii.](04-commune-sanctorum.md#commune-unius-martyris) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} [Iste sanctus.](04-commune-sanctorum.md#commune-unius-martyris) [℣.]{.rubric} [Gloria et.](04-commune-sanctorum.md#commune-unius-martyris)
+[Antiph.]{.antiphon-ref} [Iste sanctus.](04-commune-sanctorum.md#commune-unius-martyris) [℣.]{.versicle-ref} [Gloria et.](04-commune-sanctorum.md#commune-unius-martyris)
 
 ::: heading
 [Oratio]{.oration}
@@ -34400,7 +34400,7 @@ Amen.
 
 [E]{.lettrine}[xaudi]{.smallcaps} nos, Deus salutaris noster; ut, sicut de beatæ Teresiæ Virginis tuæ festivitate gaudemus; ita cœlestis ejus doctrinæ pabulo nutriamur, et piæ devotionis erudiamur affectu. Per Dominum.
 
-[Et fit com. S. Callisti, Papæ et Mart. Antiph.]{.rubric} [Qui vult.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Justus. [Oratio,]{.rubric} Deus, qui nos, [ut supra.]{.rubric} [1549.](#s-callisti-oratio)
+[Et fit com. S. Callisti, Papæ et Mart. Antiph.]{.rubric} [Qui vult.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Justus. [Oratio]{.oration}, Deus, qui nos, [ut supra.]{.rubric} [1549.](#s-callisti-oratio)
 
 ::: heading
 []{#s-teresiae-matutinum}[Ad Matutinum]{.hour}, [Hymnus.]{.hymn}
@@ -34506,7 +34506,7 @@ Amen.
 []{#pg-1553}℣. Cum jucunditate Virginitatem beatæ Mariæ semper Virginis celebremus. \
 ℟. Ut ipsa pro nobis intercedat ad Dominum Jesum Christum.
 
-[]{#puritas-bmv-ad-magnificat-i}[Ad Magnificat, Antiph.]{.rubric} Nihil inquinatum in eam incurrit: candor est lucis æternæ, et speculum sine macula.
+[]{#puritas-bmv-ad-magnificat-i}[Ad Magnificat, Antiph.]{.antiphon} Nihil inquinatum in eam incurrit: candor est lucis æternæ, et speculum sine macula.
 
 [Oratio ut ad]{.rubric} [[Laudes.]{.rubric}](#puritas-bmv-oratio)
 
@@ -34514,7 +34514,7 @@ Amen.
 
 [In fine Hymnorum,]{.rubric} Jesu, tibi sit gloria, Qui natus es de Virgine.
 
-[]{#puritas-bmv-matutinum}[Ad Matutinum, Invitatorium.]{.rubric} Virginitatem Deiparæ celebremus: \* Christum ejus Filium adoremus Dominum. [Ps.]{.rubric} [Venite. 1.](01-psalterium.md#invitatorium-venite)
+[]{#puritas-bmv-matutinum}[Ad Matutinum]{.hour}, [Invitatorium.]{.invitatory} Virginitatem Deiparæ celebremus: \* Christum ejus Filium adoremus Dominum. [Ps.]{.psalm-ref} [Venite. 1.](01-psalterium.md#invitatorium-venite)
 
 ::: heading
 [Hymnus.]{.hymn}
@@ -34645,7 +34645,7 @@ In sempiterna sæcula. Amen.
 []{#puritas-bmv-r7}℟. Egredietur virga de radice Jesse, et flos de radice ejus ascendet: \* Ecce Virgo concipiet, et pariet filium, et vocabitur nomen ejus Emmanuel. \
 ℣. Joseph, fili David, noli timere accipere Mariam conjugem tuam, quod enim in ea natum est, de Spiritu sancto est. Ecce.
 
-[Benedictio.]{.rubric} Cujus Festum colimus, ipsa Virgo Virginum.
+[Benedictio.]{.blessing} Cujus Festum colimus, ipsa Virgo Virginum.
 
 ::: heading
 [Lectio viii.]{.lesson}
@@ -34664,7 +34664,7 @@ In sempiterna sæcula. Amen.
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Sicut lilium \* inter spinas, sic amica mea inter filias. [Ps.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Sicut lilium \* inter spinas, sic amica mea inter filias. [Ps.]{.psalm-ref} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 2. Dilectus meus \* mihi, et ego illi, qui pascitur inter lilia.
 3. Quam pulchra es, \* amica mea, quam pulchra es!
 4. Una est columba mea, perfecta mea.<!-- sic: asterisk omitted -->
@@ -34679,7 +34679,7 @@ In sempiterna sæcula. Amen.
 ℣. Specie tua, et pulchritudine tua. \
 ℟. Intende, prospere procede, et regna.
 
-[]{#puritas-bmv-ad-benedictus}[Ad Benedictus, Antiph.]{.rubric} Sancta et immaculata Mariæ Virginitas, quibus te laudibus efferam nescio, quia per te Redemptorem nostrum suscepimus Dominum nostrum Jesum Christum.
+[]{#puritas-bmv-ad-benedictus}[Ad Benedictus, Antiph.]{.antiphon} Sancta et immaculata Mariæ Virginitas, quibus te laudibus efferam nescio, quia per te Redemptorem nostrum suscepimus Dominum nostrum Jesum Christum.
 
 ::: heading
 [Oratio.]{.oration}
@@ -34693,14 +34693,14 @@ In sempiterna sæcula. Amen.
 
 [Ad Primam, in]{.rubric} [℟. br.](01-psalterium.md#responsorium-breve-primae) Qui natus es de Maria Virgine.
 
-[Ad Tertiam, Capit.]{.rubric} [O quam [ut supra.]{.rubric}](#puritas-bmv-capitulum-laudes)
+[Ad Tertiam]{.hour}, [Capit.]{.capitulum-ref} [O quam [ut supra.]{.rubric}](#puritas-bmv-capitulum-laudes)
 
 [Reliqua ut in]{.rubric} [[Festis B. M. V.]{.rubric}](04-commune-sanctorum.md#festa-bmv-per-annum)
 
 []{#puritas-bmv-ii-vesperae}[In ii. Vesperis omnia ut in i.]{.rubric}
 
 <!-- pdf 1662 = p. 1557 -->
-[]{#pg-1557}[]{#puritas-bmv-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.rubric} Beata Dei Genitrix Maria, Virgo perpetua, Sacrarium Spiritus sancti, sola sine exemplo placuisti Domino nostro Jesu Christo.
+[]{#pg-1557}[]{#puritas-bmv-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.antiphon} Beata Dei Genitrix Maria, Virgo perpetua, Sacrarium Spiritus sancti, sola sine exemplo placuisti Domino nostro Jesu Christo.
 
 [Deinde fit com. Dom. occurr.]{.rubric}
 
@@ -34714,7 +34714,7 @@ In sempiterna sæcula. Amen.
 
 [Omnia de Communi unius Martyris.]{.rubric} [xxii.](04-commune-sanctorum.md#commune-unius-martyris) [præter seq.]{.rubric}
 
-[Antiph.]{.rubric} [Iste sanctus.](04-commune-sanctorum.md#commune-unius-martyris) ℣. [Gloria et.](04-commune-sanctorum.md#commune-unius-martyris)
+[Antiph.]{.antiphon-ref} [Iste sanctus.](04-commune-sanctorum.md#commune-unius-martyris) ℣. [Gloria et.](04-commune-sanctorum.md#commune-unius-martyris)
 
 ::: heading
 [Oratio.]{.oration}
@@ -34770,7 +34770,7 @@ In sempiterna sæcula. Amen.
 
 []{#s-hedwigis-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui beatam Hedwigem a sæculi pompa ad humilem tuæ crucis sequelam toto corde transire docuisti: concede; ut ejus meritis et exemplo, discamus perituras mundi calcare delicias, et in amplexu tuæ crucis omnia nobis adversantia superare. Qui vivis et regnas.
 
-[Et fit com. S. Wenceslai, Mart. Antiph.]{.rubric} [Qui vult.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Justus. [Oratio,]{.rubric} Deus, qui beatum, [ut supra.]{.rubric} [1557.](#s-wenceslai-oratio)
+[Et fit com. S. Wenceslai, Mart. Antiph.]{.rubric} [Qui vult.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Justus. [Oratio]{.oration}, Deus, qui beatum, [ut supra.]{.rubric} [1557.](#s-wenceslai-oratio)
 
 [In i. Nocturno Lectiones de Scriptura occurrente.]{.rubric}
 
@@ -34866,7 +34866,7 @@ In sempiterna sæcula. Amen.
 
 [Si ob aliquam causam dici contigerit primas Vesperas integras hujus Festi, dicuntur sequentes Antiph.]{.rubric}
 
-1. Sanctus Petrus de torrente mortificationis in via bibit, propterea exaltavit caput in gloria. [Psalmus,]{.rubric} [Dixit Dominus, [cum reliquis ut in i. Vesperis Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
+1. Sanctus Petrus de torrente mortificationis in via bibit, propterea exaltavit caput in gloria. [Psalmus]{.psalm-ref}, [Dixit Dominus, [cum reliquis ut in i. Vesperis Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
 2. Memor fuit testamenti Patris sui Francisci, Ecclesias et domos pauperes ædificavit.
 3. In omni angustia et pressura paratum cor ejus sperare in Domino.
 4. A solis ortu usque ad occasum laudabile nomen Domini magnificavit.
@@ -34918,11 +34918,11 @@ Tempore sæcli. Amen.
 ℣. Ora pro nobis, beate Petre. \
 ℟. Ut digni efficiamur.
 
-[]{#s-petri-de-alcantara-ad-magnificat-i}[Ad Magnificat, Antiph.]{.rubric} O virum ineffabilem, qui vivens in carne, spiritu ambulavit, et nihil in terris desiderans, conversationem suam semper in cœlis habebat.
+[]{#s-petri-de-alcantara-ad-magnificat-i}[Ad Magnificat, Antiph.]{.antiphon} O virum ineffabilem, qui vivens in carne, spiritu ambulavit, et nihil in terris desiderans, conversationem suam semper in cœlis habebat.
 
 [Oratio ut ad]{.rubric} [[Laudes.]{.rubric}](#s-petri-de-alcantara-oratio)
 
-[]{#s-petri-de-alcantara-matutinum}[Ad Matutinum, Invitatorium.]{.rubric} Regem gloriæ, qui humilem exaltavit Petrum, \* Venite adoremus. [Ps.]{.rubric} [Venite. 1.](01-psalterium.md#invitatorium-venite)
+[]{#s-petri-de-alcantara-matutinum}[Ad Matutinum]{.hour}, [Invitatorium.]{.invitatory} Regem gloriæ, qui humilem exaltavit Petrum, \* Venite adoremus. [Ps.]{.psalm-ref} [Venite. 1.](01-psalterium.md#invitatorium-venite)
 
 ::: heading
 [Hymnus.]{.hymn}
@@ -34966,11 +34966,11 @@ Nos ad superna gaudia. Amen.
 [In primo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Petrus ob pœnitentiam aridæ radici similis, secus decursus aquarum gratiæ plantatus, fructus dedit in tempore suo. [Psalmi]{.rubric} [[de Comm. Conf. non Pont.]{.rubric} lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-matutinum)
+[Antiph.]{.antiphon} Petrus ob pœnitentiam aridæ radici similis, secus decursus aquarum gratiæ plantatus, fructus dedit in tempore suo. [Psalmi]{.psalm-ref} [[de Comm. Conf. non Pont.]{.rubric} lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-matutinum)
 
-[Antiph.]{.rubric} Servivit Domino in timore, et exultavit ei cum tremore.
+[Antiph.]{.antiphon} Servivit Domino in timore, et exultavit ei cum tremore.
 
-[Antiph.]{.rubric} Dormivit, et soporatus est, quia Dominus suscepit eum in oratione.
+[Antiph.]{.antiphon} Dormivit, et soporatus est, quia Dominus suscepit eum in oratione.
 
 ℣. Amavit eum Dominus, et ornavit eum. \
 ℟. Stolam gloriæ induit eum.
@@ -35009,11 +35009,11 @@ Nos ad superna gaudia. Amen.
 [In secundo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Mirificavit Dominus sanctum suum, et exaudivit eum clamantem ad se.
+[Antiph.]{.antiphon} Mirificavit Dominus sanctum suum, et exaudivit eum clamantem ad se.
 
-[Antiph.]{.rubric} Exultabat in Deo spiritus ejus, et ipse habitabat in eo.
+[Antiph.]{.antiphon} Exultabat in Deo spiritus ejus, et ipse habitabat in eo.
 
-[Antiph.]{.rubric} Admirabile reddidit nomen tuum, Domine, in universa terra, et ideo constituisti eum super opera manuum tuarum.
+[Antiph.]{.antiphon} Admirabile reddidit nomen tuum, Domine, in universa terra, et ideo constituisti eum super opera manuum tuarum.
 
 ℣. Os justi meditabitur sapientiam. \
 ℟. Et lingua ejus loquetur judicium.
@@ -35049,11 +35049,11 @@ Nos ad superna gaudia. Amen.
 [In tertio Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Nullam concessit requiem corpori suo, ideo requiescit in monte sancto tuo.
+[Antiph.]{.antiphon} Nullam concessit requiem corpori suo, ideo requiescit in monte sancto tuo.
 
-[Antiph.]{.rubric} Præventus est in benedictionibus dulcedinis, et lætificavit eum Dominus in gaudio cum vultu suo.
+[Antiph.]{.antiphon} Præventus est in benedictionibus dulcedinis, et lætificavit eum Dominus in gaudio cum vultu suo.
 
-[Antiph.]{.rubric} Innocens manibus, et mundo corde misericordiam accepit a Deo salutari suo.
+[Antiph.]{.antiphon} Innocens manibus, et mundo corde misericordiam accepit a Deo salutari suo.
 
 ℣. Lex Dei ejus in corde ipsius. \
 ℟. Et non supplantabuntur gressus ejus.
@@ -35104,7 +35104,7 @@ Nos ad superna gaudia. Amen.
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Mirabilis in Petro \* Dominus, cujus testimonia credibilia facta sunt nimis. [Psalmus,]{.rubric} [Dominus regnavit, [cum reliq.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Mirabilis in Petro \* Dominus, cujus testimonia credibilia facta sunt nimis. [Psalmus]{.psalm-ref}, [Dominus regnavit, [cum reliq.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 2. Potens opere, \* et sermone, multiplicavit populum Dei, et oves pascuæ ejus.
 3. Adhæsit anima mea \* post te, quia caro mea flagellata est pro te, Deus meus.
 4. Charitate vulneratus, creaturas omnes cœli et terræ ad benedicendum Dominum provocabat.<!-- sic: asterisk omitted -->
@@ -35159,7 +35159,7 @@ Amen.
 ℣. Ora pro nobis, beate Petre. \
 ℟. Ut digni efficiamur.
 
-[]{#s-petri-de-alcantara-ad-benedictus}[Ad Benedictus, Antiph.]{.rubric} Beatus Petrus quasi vas auri solidum, ornatum omni lapide pretioso, fluenta gratiæ propinavit in populo, et accepit stolam gloriæ in consummatione virtutis.
+[]{#s-petri-de-alcantara-ad-benedictus}[Ad Benedictus, Antiph.]{.antiphon} Beatus Petrus quasi vas auri solidum, ornatum omni lapide pretioso, fluenta gratiæ propinavit in populo, et accepit stolam gloriæ in consummatione virtutis.
 
 ::: heading
 [Oratio.]{.oration}
@@ -35173,7 +35173,7 @@ Amen.
 
 Potens opere.
 
-[Capitulum,]{.rubric} [Fratres, Imitatores mei.](#s-petri-de-alcantara-capitulum-laudes) [℟. [br.]{.rubric} Amavit. ℣. Os justi. lxxviii.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-ad-tertiam)
+[Capitulum]{.capitulum-ref}, [Fratres, Imitatores mei.](#s-petri-de-alcantara-capitulum-laudes) [℟. [br.]{.responsory} Amavit. ℣. Os justi. lxxviii.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-ad-tertiam)
 
 ::: heading
 []{#s-petri-de-alcantara-ad-sextam}[Ad Sextam]{.hour}, [Antiph.]{.antiphon}
@@ -35187,7 +35187,7 @@ Adhæsit anima mea.
 
 [Q]{.lettrine}[uæ]{.smallcaps} et didicistis, et accepistis, et audistis, et vidistis in me, hæc agite: et Deus pacis erit vobiscum.
 
-[℟. [br.]{.rubric} Os justi. ℣. Lex Dei. lxxix.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-ad-sextam)
+[℟. [br.]{.responsory} Os justi. ℣. Lex Dei. lxxix.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-ad-sextam)
 
 ::: heading
 []{#s-petri-de-alcantara-ad-nonam}[Ad Nonam]{.hour}, [Antiph.]{.antiphon}
@@ -35201,14 +35201,14 @@ Ignis, grando.
 
 [S]{.lettrine}[cio]{.smallcaps} et humiliari, scio et abundare: (ubique, et in omnibus institutus sum) et satiari, et esurire, et abundare, et penuriam pati. Omnia possum in eo, qui me confortat.
 
-[℟. [br.]{.rubric} Lex Dei. ℣. Justum. lxxix.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-ad-nonam)
+[℟. [br.]{.responsory} Lex Dei. ℣. Justum. lxxix.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-ad-nonam)
 
 []{#s-petri-de-alcantara-ii-vesperae}[In ii. Vesperis omnia ut in]{.rubric} [[primis.]{.rubric}](#s-petri-de-alcantara-i-vesperae)
 
 <!-- pdf 1671 = p. 1566 -->
-[]{#pg-1566}[]{#s-petri-de-alcantara-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.rubric} O sanctissima anima, in cujus transitu cœli cives occurrunt, Angelorum chorus exultat, et gloriosa Trinitas invitat, dicens: Mane nobiscum in æternum.
+[]{#pg-1566}[]{#s-petri-de-alcantara-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.antiphon} O sanctissima anima, in cujus transitu cœli cives occurrunt, Angelorum chorus exultat, et gloriosa Trinitas invitat, dicens: Mane nobiscum in æternum.
 
-[Oratio,]{.rubric} Deus qui [ut sup.]{.rubric} [1565.](#s-petri-de-alcantara-oratio)
+[Oratio]{.oration}, Deus qui [ut sup.]{.rubric} [1565.](#s-petri-de-alcantara-oratio)
 
 [Deinde fit com.]{.rubric} [[sequentis.]{.rubric}](#p1566-s-joannis-cantii)
 
@@ -35222,7 +35222,7 @@ Ignis, grando.
 
 [Omnia de Comm. Conf. non Pont.]{.rubric} [lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. [Amavit.](04-commune-sanctorum.md#commune-confessoris-non-pontificis)
+[Antiph.]{.antiphon-ref} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. [Amavit.](04-commune-sanctorum.md#commune-confessoris-non-pontificis)
 
 ::: heading
 [Oratio.]{.oration}
@@ -35371,7 +35371,7 @@ Da, supplicante Cantio, \
 
 [Omnia de Communi Virg. et Mart.]{.rubric} [lxxxvi.](04-commune-sanctorum.md#commune-virginum) [præter seq.]{.rubric}
 
-[In utrisque Vesperis et Laudibus,]{.rubric} ℣. [Adducentur.](04-commune-sanctorum.md#commune-virginum) [Antiph.]{.rubric} [Prudentes virgines.](04-commune-sanctorum.md#commune-virginum)
+[In utrisque Vesperis et Laudibus,]{.rubric} ℣. [Adducentur.](04-commune-sanctorum.md#commune-virginum) [Antiph.]{.antiphon-ref} [Prudentes virgines.](04-commune-sanctorum.md#commune-virginum)
 
 ::: heading
 [Oratio.]{.oration}
@@ -35379,7 +35379,7 @@ Da, supplicante Cantio, \
 
 []{#ss-ursulae-et-soc-oratio}[D]{.lettrine}[a]{.smallcaps} nobis, quæsumus Domine Deus noster, sanctarum Virginum et Martyrum tuarum Ursulæ et Sociarum ejus palmas incessabili devotione venerari: ut quas digna mente non possumus celebrare, humilibus saltem frequentemus obsequiis. Per Dominum.
 
-[Et fit com. S. Joannis Cantii. Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. [Justum.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [Oratio,]{.rubric} Da quæsumus, [ut supra.]{.rubric} [1566.](#s-joannis-cantii-oratio)
+[Et fit com. S. Joannis Cantii. Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. [Justum.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [Oratio]{.oration}, Da quæsumus, [ut supra.]{.rubric} [1566.](#s-joannis-cantii-oratio)
 
 [Deinde S. Hilarionis Abbatis. Antiph.]{.rubric} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. [Amavit.](04-commune-sanctorum.md#commune-confessoris-non-pontificis)
 
@@ -35431,7 +35431,7 @@ Da, supplicante Cantio, \
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-[In Laudibus fit com. S. Hilarionis Abbatis, Antiph.]{.rubric} [Euge.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. [Justum.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [Oratio,]{.rubric} Intercessio, [ut supra.]{.rubric} [1568.](#s-hilarionis-oratio)
+[In Laudibus fit com. S. Hilarionis Abbatis, Antiph.]{.rubric} [Euge.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. [Justum.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [Oratio]{.oration}, Intercessio, [ut supra.]{.rubric} [1568.](#s-hilarionis-oratio)
 
 [Vesperæ a Capitulo de]{.rubric} [[sequenti,]{.rubric}](#p1570-b-ladislai-de-gielniow) [com. præc.]{.rubric}
 
@@ -35538,7 +35538,7 @@ Da, supplicante Cantio, \
 ℣. Ora pro nobis, beate Joannes. \
 ℟. Ut digni efficiamur.
 
-[]{#s-joannis-a-capistrano-ad-magnificat}[Antiph.]{.rubric} O zelator fidei, persecutor hæreticorum, lumen virtutum, exterminator Turcarum, prædicator egregie, doctor populorum, Joannes fidelissime Ordinis Minorum, esto nobis præsidium e regno Beatorum.
+[]{#s-joannis-a-capistrano-ad-magnificat}[Antiph.]{.antiphon} O zelator fidei, persecutor hæreticorum, lumen virtutum, exterminator Turcarum, prædicator egregie, doctor populorum, Joannes fidelissime Ordinis Minorum, esto nobis præsidium e regno Beatorum.
 
 ::: heading
 [Oratio.]{.oration}
@@ -35546,7 +35546,7 @@ Da, supplicante Cantio, \
 
 []{#s-joannis-a-capistrano-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui Ecclesiam tuam beati Joannis meritis et doctrinis mirabiliter sublimasti, et per eum de perfidis tyrannis in virtute sanctissimi nominis Jesu fideles tuos triumphare fecisti: præsta quæsumus; ut de inimicis nostris ejus intercessione prævalentes in terris, præmiari cum ipso mereamur in cœlis. Per eumdem Dominum.
 
-[Pro com. B. Ladislai Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. [Justum.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [Oratio,]{.rubric} Deus qui beatum, [ut supra.]{.rubric} [1570.](#b-ladislai-de-gielniow-oratio)
+[Pro com. B. Ladislai Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. [Justum.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [Oratio]{.oration}, Deus qui beatum, [ut supra.]{.rubric} [1570.](#b-ladislai-de-gielniow-oratio)
 
 [In i. Nocturno Lectiones,]{.rubric} [Beatus vir. [de comm. ii. loco.]{.rubric}](04-commune-sanctorum.md#commune-confessoris-non-pontificis-i-nocturno-ii)
 
@@ -35624,7 +35624,7 @@ Da, supplicante Cantio, \
 
 [Omnia de Comm. Conf. non Pont.]{.rubric} [lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. [Amavit.](04-commune-sanctorum.md#commune-confessoris-non-pontificis)
+[Antiph.]{.antiphon-ref} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. [Amavit.](04-commune-sanctorum.md#commune-confessoris-non-pontificis)
 
 <!-- pdf 1680 = p. 1575 -->
 
@@ -35686,7 +35686,7 @@ Da, supplicante Cantio, \
 
 []{#b-francisci-a-calderola-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui beatum Franciscum Confessorem Ecclesiæ tuæ dignum ministrum præbuisti, ac mirifica dissidentes componendi gratia decorasti: ejus meritis et intercessione concede; ut in tua charitate firmati, nullis a te tentationibus separemur. Per Dominum.
 
-[Et fit com. S. Eduardi, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. [Justum.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [Oratio,]{.rubric} Deus, qui beatum, [ut supra.]{.rubric} [1575.](#s-eduardi-oratio)
+[Et fit com. S. Eduardi, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. [Justum.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [Oratio]{.oration}, Deus, qui beatum, [ut supra.]{.rubric} [1575.](#s-eduardi-oratio)
 
 []{#festum-chrysanthus-et-daria}[Deinde SS. Chrysanthi et Dariæ Mart. Ant.]{.rubric} [Istorum.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. [Lætamini.](04-commune-sanctorum.md#commune-plurimorum-martyrum)
 
@@ -35738,7 +35738,7 @@ Da, supplicante Cantio, \
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-[In Laudibus fit com. SS. Chrysanthi et Dariæ, Antiph.]{.rubric} [Vestri capilli.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. [Exultabunt.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [Oratio,]{.rubric} Beatorum, [ut supra.]{.rubric} [1576.](#ss-chrysanthi-et-dariae-oratio)
+[In Laudibus fit com. SS. Chrysanthi et Dariæ, Antiph.]{.rubric} [Vestri capilli.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. [Exultabunt.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [Oratio]{.oration}, Beatorum, [ut supra.]{.rubric} [1576.](#ss-chrysanthi-et-dariae-oratio)
 
 [In Vesp. com.]{.rubric} [[sequentis]{.rubric}](#p1577-s-lini) [et S. Evaristi Papæ et Mart.]{.rubric}
 
@@ -35752,7 +35752,7 @@ Da, supplicante Cantio, \
 
 [Omnia de Communi unius Mart.]{.rubric} [xxii.](04-commune-sanctorum.md#commune-unius-martyris) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} [Iste Sanctus.](04-commune-sanctorum.md#commune-unius-martyris) ℣. [Gloria et.](04-commune-sanctorum.md#commune-unius-martyris)
+[Antiph.]{.antiphon-ref} [Iste Sanctus.](04-commune-sanctorum.md#commune-unius-martyris) ℣. [Gloria et.](04-commune-sanctorum.md#commune-unius-martyris)
 
 ::: heading
 [Oratio.]{.oration}
@@ -35810,7 +35810,7 @@ Da, supplicante Cantio, \
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-[In Laudibus fit com. S. Evaristi. Antiph.]{.rubric} [Iste sanctus.](04-commune-sanctorum.md#commune-unius-martyris) ℣. [Gloria et.](04-commune-sanctorum.md#commune-unius-martyris) [Oratio,]{.rubric} Infirmitatem, [ut supra.]{.rubric} [1577.](#s-evaristi-oratio)
+[In Laudibus fit com. S. Evaristi. Antiph.]{.rubric} [Iste sanctus.](04-commune-sanctorum.md#commune-unius-martyris) ℣. [Gloria et.](04-commune-sanctorum.md#commune-unius-martyris) [Oratio]{.oration}, Infirmitatem, [ut supra.]{.rubric} [1577.](#s-evaristi-oratio)
 
 [Vesperæ de]{.rubric} [[sequenti,]{.rubric}](#p1579-s-brunonis) [com. præcedentis.]{.rubric}
 
@@ -35832,7 +35832,7 @@ Da, supplicante Cantio, \
 
 []{#s-brunonis-oratio}[S]{.lettrine}[ancti]{.smallcaps} Brunonis, Confessoris tui, quæsumus Domine, intercessionibus adjuvemur; ut, qui majestatem tuam graviter delinquendo offendimus, ejus meritis et precibus, nostrorum delictorum veniam consequamur. Per Dominum.
 
-[Et fit com. S. Lini, Antiph.]{.rubric} [Qui vult.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Justus. [Oratio,]{.rubric} Deus, qui nos, [ut supra.]{.rubric} [1577.](#s-lini-oratio)
+[Et fit com. S. Lini, Antiph.]{.rubric} [Qui vult.](04-commune-sanctorum.md#commune-unius-martyris) ℣. Justus. [Oratio]{.oration}, Deus, qui nos, [ut supra.]{.rubric} [1577.](#s-lini-oratio)
 
 [In i. Nocturno Lectiones de Scriptura occurrente.]{.rubric}
 
@@ -35892,7 +35892,7 @@ Da, supplicante Cantio, \
 
 []{#ss-simonis-et-judae-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui nos per beatos Apostolos tuos Simonem et Judam ad agnitionem tui nominis venire tribuisti: da nobis, eorum gloriam sempiternam et proficiendo celebrare, et celebrando proficere. Per Dominum.
 
-[Deinde fit com. S. Brunonis. Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. [Justum.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [Oratio,]{.rubric} Sancti Brunonis, [ut supra.]{.rubric} [1579.](#s-brunonis-oratio)
+[Deinde fit com. S. Brunonis. Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. [Justum.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [Oratio]{.oration}, Sancti Brunonis, [ut supra.]{.rubric} [1579.](#s-brunonis-oratio)
 
 ::: heading
 [In primo Nocturno.]{.nocturn}
@@ -36000,7 +36000,7 @@ Da, supplicante Cantio, \
 
 [Omnia de Communi Virginum.]{.rubric} [lxxxvi.](04-commune-sanctorum.md#commune-virginum) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} [Veni sponsa.](04-commune-sanctorum.md#commune-virginum) ℣. [Specie.](04-commune-sanctorum.md#commune-virginum)
+[Antiph.]{.antiphon-ref} [Veni sponsa.](04-commune-sanctorum.md#commune-virginum) ℣. [Specie.](04-commune-sanctorum.md#commune-virginum)
 
 ::: heading
 [Oratio.]{.oration}
@@ -36058,7 +36058,7 @@ Da, supplicante Cantio, \
 
 []{#b-liberati-a-lauro-oratio}[D]{.lettrine}[omine]{.smallcaps} Jesu Christe, qui Beatum Liberatum Confessorem tuum a sæculi pompa ad suam tollendam crucem ac te sequendum vocasti: concede propitius; ut ejus exemplo, caduca despicere, ac te pura mente diligere valeamus. Qui vivis.
 
-[Et fit com. B. Paulæ. Antiph.]{.rubric} [Veni.](04-commune-sanctorum.md#commune-virginum) ℣. [Diffusa.](04-commune-sanctorum.md#commune-virginum) [Oratio,]{.rubric} Deus qui, [ut supra.]{.rubric} [1582.](#b-paulae-mantuanae-oratio)
+[Et fit com. B. Paulæ. Antiph.]{.rubric} [Veni.](04-commune-sanctorum.md#commune-virginum) ℣. [Diffusa.](04-commune-sanctorum.md#commune-virginum) [Oratio]{.oration}, Deus qui, [ut supra.]{.rubric} [1582.](#b-paulae-mantuanae-oratio)
 
 [In i,<!-- sic --> Nocturno Lectiones de Scriptura occurrente.]{.rubric}
 
@@ -36170,7 +36170,7 @@ Da, supplicante Cantio, \
 
 * * *
 
-[]{#omnium-sanctorum-i-vesperae}[Ad Vesperas, Antiph. et Capit. de]{.rubric} [[Laudibus.]{.rubric}](#omnium-sanctorum-laudes) [Psalm.]{.rubric} [Dixit Dominus, [cum reliquis ut in i. Vesperis Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
+[]{#omnium-sanctorum-i-vesperae}[Ad Vesperas, Antiph. et Capit. de]{.rubric} [[Laudibus.]{.rubric}](#omnium-sanctorum-laudes) [Psalm.]{.psalm-ref} [Dixit Dominus, [cum reliquis ut in i. Vesperis Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
 
 ::: heading
 [Hymnus.]{.hymn}
@@ -36214,23 +36214,23 @@ In sempiterna sæcula. Amen.
 ℣. Lætamini in Domino, et exultate, justi. \
 ℟. Et gloriamini, omnes recti corde.
 
-[]{#omnium-sanctorum-ad-magnificat-i}[Ad Magnificat, Antiph.]{.rubric} Angeli, Archangeli, Throni, et Dominationes, Principatus, et Potestates, Virtutes cœlorum, Cherubim, atque Seraphim, Patriarchæ et Prophetæ, sancti legis Doctores, Apostoli, omnes Christi Martyres, sancti Confessores, Virgines Domini, Anachoritæ, Sanctique omnes, intercedite pro nobis.
+[]{#omnium-sanctorum-ad-magnificat-i}[Ad Magnificat, Antiph.]{.antiphon} Angeli, Archangeli, Throni, et Dominationes, Principatus, et Potestates, Virtutes cœlorum, Cherubim, atque Seraphim, Patriarchæ et Prophetæ, sancti legis Doctores, Apostoli, omnes Christi Martyres, sancti Confessores, Virgines Domini, Anachoritæ, Sanctique omnes, intercedite pro nobis.
 
 [Oratio ut ad]{.rubric} [[Laudes.]{.rubric}](#omnium-sanctorum-oratio)
 
-[]{#omnium-sanctorum-matutinum}[Ad Matutinum, Invitatorium,]{.rubric} Regem regum Dominum venite, adoremus: \* Quia ipse est corona Sanctorum omnium. [Ps.]{.rubric} [Venite, exultemus. 1.](01-psalterium.md#invitatorium-venite)
+[]{#omnium-sanctorum-matutinum}[Ad Matutinum]{.hour}, [Invitatorium]{.invitatory}, Regem regum Dominum venite, adoremus: \* Quia ipse est corona Sanctorum omnium. [Ps.]{.psalm-ref} [Venite, exultemus. 1.](01-psalterium.md#invitatorium-venite)
 
-[Hymnus,]{.rubric} [Placare, Christe, [ut supra.]{.rubric}](#hymnus-placare-christe-servulis-p1587)
+[Hymnus]{.hymn-ref}, [Placare, Christe, [ut supra.]{.rubric}](#hymnus-placare-christe-servulis-p1587)
 
 ::: heading
 [In primo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Novit Dominus \* viam justorum, qui in lege ejus meditantur die ac nocte. [Ps.]{.rubric} [Beatus vir. 4.](01-psalterium.md#psalmus-1)
+[Antiph.]{.antiphon} Novit Dominus \* viam justorum, qui in lege ejus meditantur die ac nocte. [Ps.]{.psalm-ref} [Beatus vir. 4.](01-psalterium.md#psalmus-1)
 
-[Antiph.]{.rubric} Mirificavit \* Dominus Sanctos suos, et exaudivit eos clamantes ad se. [Ps.]{.rubric} [Cum invocarem. 125.](01-psalterium.md#psalmus-4)
+[Antiph.]{.antiphon} Mirificavit \* Dominus Sanctos suos, et exaudivit eos clamantes ad se. [Ps.]{.psalm-ref} [Cum invocarem. 125.](01-psalterium.md#psalmus-4)
 
-[Antiph.]{.rubric} Admirabile \* est nomen tuum, Domine, quia gloria et honore coronasti Sanctos tuos, et constituisti eos super opera manuum tuarum. [Ps.]{.rubric} [Domine Dominus noster. 6.](01-psalterium.md#psalmus-8)
+[Antiph.]{.antiphon} Admirabile \* est nomen tuum, Domine, quia gloria et honore coronasti Sanctos tuos, et constituisti eos super opera manuum tuarum. [Ps.]{.psalm-ref} [Domine Dominus noster. 6.](01-psalterium.md#psalmus-8)
 
 ℣. Lætamini in Domino, et exultate justi. \
 ℟. Et gloriamini, omnes recti corde.
@@ -36270,11 +36270,11 @@ In sempiterna sæcula. Amen.
 [In secundo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Domine, \* qui operati sunt justitiam, habitabunt in tabernaculo tuo, et requiescent in monte sancto tuo. [Ps.]{.rubric} [Domine, quis habitabit. 9.](01-psalterium.md#psalmus-14)
+[Antiph.]{.antiphon} Domine, \* qui operati sunt justitiam, habitabunt in tabernaculo tuo, et requiescent in monte sancto tuo. [Ps.]{.psalm-ref} [Domine, quis habitabit. 9.](01-psalterium.md#psalmus-14)
 
-[Antiph.]{.rubric} Hæc est \* generatio quærentium Dominum, quærentium faciem Dei Jacob. [Ps.]{.rubric} [Domini est terra. 27.](01-psalterium.md#psalmus-23)
+[Antiph.]{.antiphon} Hæc est \* generatio quærentium Dominum, quærentium faciem Dei Jacob. [Ps.]{.psalm-ref} [Domini est terra. 27.](01-psalterium.md#psalmus-23)
 
-[Antiph.]{.rubric} Lætamini \* in Domino, et exultate, justi, et gloriamini, omnes recti corde. [Ps.]{.rubric} [Beati, quorum. 43.](01-psalterium.md#psalmus-31)
+[Antiph.]{.antiphon} Lætamini \* in Domino, et exultate, justi, et gloriamini, omnes recti corde. [Ps.]{.psalm-ref} [Beati, quorum. 43.](01-psalterium.md#psalmus-31)
 
 ℣. Exultent justi in conspectu Dei. \
 ℟. Et delectentur in lætitia.
@@ -36312,11 +36312,11 @@ In sempiterna sæcula. Amen.
 [In tertio Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Timete Dominum, \* omnes sancti ejus, quoniam nihil deest timentibus eum: ecce oculi Domini super justos, et aures ejus ad preces eorum. [Ps.]{.rubric} [Benedicam Dominum. 44.](01-psalterium.md#psalmus-33)
+[Antiph.]{.antiphon} Timete Dominum, \* omnes sancti ejus, quoniam nihil deest timentibus eum: ecce oculi Domini super justos, et aures ejus ad preces eorum. [Ps.]{.psalm-ref} [Benedicam Dominum. 44.](01-psalterium.md#psalmus-33)
 
-[Antiph.]{.rubric} Domine, \* spes Sanctorum, et turris fortitudinis eorum, dedisti hæreditatem timentibus nomen tuum, et habitabunt in tabernaculo tuo in sæcula. [Ps.]{.rubric} [Exaudi Deus, deprecationem. 65.](01-psalterium.md#psalmus-60)
+[Antiph.]{.antiphon} Domine, \* spes Sanctorum, et turris fortitudinis eorum, dedisti hæreditatem timentibus nomen tuum, et habitabunt in tabernaculo tuo in sæcula. [Ps.]{.psalm-ref} [Exaudi Deus, deprecationem. 65.](01-psalterium.md#psalmus-60)
 
-[Antiph.]{.rubric} Qui diligitis Dominum, \* lætamini in Domino: et confitemini memoriæ sanctitatis ejus. [Ps.]{.rubric} [Dominus regnavit, exultet terra. 89.](01-psalterium.md#psalmus-96)
+[Antiph.]{.antiphon} Qui diligitis Dominum, \* lætamini in Domino: et confitemini memoriæ sanctitatis ejus. [Ps.]{.psalm-ref} [Dominus regnavit, exultet terra. 89.](01-psalterium.md#psalmus-96)
 
 ℣. Justi autem in perpetuum vivent. \
 ℟. Et apud Dominum est merces eorum.
@@ -36340,7 +36340,7 @@ In sempiterna sæcula. Amen.
 []{#omnium-sanctorum-r7}℟. Sint lumbi vestri præcincti <!-- pdf 1696 = p. 1591 -->[]{#pg-1591} et lucernæ ardentes in manibus vestris: \* Et vos similes hominibus expectantibus dominum suum, quando revertatur a nuptiis. \
 ℣. Vigilate ergo, quia nescitis qua hora Dominus vester venturus sit. Et.
 
-[Benedictio.]{.rubric} Quorum festum colimus.
+[Benedictio.]{.blessing} Quorum festum colimus.
 
 ::: heading
 [Lectio viii.]{.lesson}
@@ -36365,7 +36365,7 @@ In sempiterna sæcula. Amen.
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Vidi turbam magnam, \* quam dinumerare nemo poterat, ex omnibus gentibus, stantes ante thronum. [Ps.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Vidi turbam magnam, \* quam dinumerare nemo poterat, ex omnibus gentibus, stantes ante thronum. [Ps.]{.psalm-ref} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 2. Et omnes Angeli \* stabant in circuitu throni, et ceciderunt in conspectu throni in facies suas, et adoraverunt Deum.
 3. Redemisti nos, \* Domine Deus, in sanguine tuo ex omni tribu, et lingua, et populo, et natione, et fecisti nos Deo nostro regnum.
 4. Benedicite Dominum, omnes electi ejus, agite dies lætitiæ, et confitemini illi.<!-- sic: asterisk omitted -->
@@ -36414,7 +36414,7 @@ In sæculorum sæcula. Amen.
 ℣. Exultabunt Sancti in gloria. \
 ℟. Lætabuntur in cubilibus suis.
 
-[]{#omnium-sanctorum-ad-benedictus}[Ad Benedictus, Antiph.]{.rubric} Te gloriosus \* Apostolorum chorus, te Prophetarum laudabilis numerus, te Martyrum candidatus laudat exercitus, te omnes Sancti et electi voce confitentur unanimes, beata Trinitas, unus Deus.
+[]{#omnium-sanctorum-ad-benedictus}[Ad Benedictus, Antiph.]{.antiphon} Te gloriosus \* Apostolorum chorus, te Prophetarum laudabilis numerus, te Martyrum candidatus laudat exercitus, te omnes Sancti et electi voce confitentur unanimes, beata Trinitas, unus Deus.
 
 ::: heading
 [Oratio.]{.oration}
@@ -36428,9 +36428,9 @@ In sæculorum sæcula. Amen.
 
 Et omnes Angeli.
 
-[Capit.]{.rubric} [Ecce ego Joannes. [ut supra]{.rubric} 1591.](#omnium-sanctorum-capitulum-laudes)
+[Capit.]{.capitulum-ref} [Ecce ego Joannes. [ut supra]{.rubric} 1591.](#omnium-sanctorum-capitulum-laudes)
 
-℟. [br.]{.rubric} Lætamini in Domino, \* Et exultate, justi. Lætamini. ℣. Et gloriamini, omnes recti corde. Et exultate. Gloria Patri. Lætamini. \
+℟. [br.]{.responsory} Lætamini in Domino, \* Et exultate, justi. Lætamini. ℣. Et gloriamini, omnes recti corde. Et exultate. Gloria Patri. Lætamini. \
 ℣. Exultent justi in conspectu Dei. \
 ℟. Et delectentur in lætitia.
 
@@ -36446,7 +36446,7 @@ Redemisti nos.
 
 [P]{.lettrine}[ost]{.smallcaps} hæc vidi turbam magnam, quam dinumerare nemo poterat ex omnibus gentibus, et tribubus, et populis, et linguis, stantes ante thronum Dei, in conspectu Agni, amicti stolis albis, et palmæ in manibus eorum.
 
-℟. [br.]{.rubric} Exultent justi \* In conspectu Dei. Exultent. ℣. Et delectentur in lætitia. In conspectu. Gloria Patri. Exultent. \
+℟. [br.]{.responsory} Exultent justi \* In conspectu Dei. Exultent. ℣. Et delectentur in lætitia. In conspectu. Gloria Patri. Exultent. \
 ℣. Justi autem in perpetuum vivent. \
 ℟. Et apud Dominum est merces eorum.
 
@@ -36462,7 +36462,7 @@ Hymnus omnibus.
 
 [B]{.lettrine}[enedictio]{.smallcaps}, et claritas, et sapientia, et gratiarum actio, honor, virtus, et fortitudo Deo nostro, in sæcula sæculorum. Amen.
 
-℟. [br.]{.rubric} Justi autem \* In perpetuum vivent. Justi. ℣. Et apud Dominum est merces eorum. In. Gloria Patri. Justi. \
+℟. [br.]{.responsory} Justi autem \* In perpetuum vivent. Justi. ℣. Et apud Dominum est merces eorum. In. Gloria Patri. Justi. \
 ℣. Exultabunt sancti in gloria. \
 ℟. Lætabuntur in cubilibus suis.
 
@@ -36474,9 +36474,9 @@ Hymnus omnibus.
 []{#pg-1593}℣. Exultabunt Sancti in gloria. \
 ℟. Lætabuntur in cubilibus suis.
 
-[]{#omnium-sanctorum-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.rubric} O quam gloriosum est regnum, \* in quo cum Christo gaudent omnes sancti! Amicti stolis albis, sequuntur Agnum quocumque ierit.
+[]{#omnium-sanctorum-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.antiphon} O quam gloriosum est regnum, \* in quo cum Christo gaudent omnes sancti! Amicti stolis albis, sequuntur Agnum quocumque ierit.
 
-[Oratio,]{.rubric} Omnipotens sempiterne, [ut supra.]{.rubric} [1592.](#omnium-sanctorum-oratio)
+[Oratio]{.oration}, Omnipotens sempiterne, [ut supra.]{.rubric} [1592.](#omnium-sanctorum-oratio)
 
 []{#p1593-commemoratio-defunctorum}[Dicto]{.rubric} Benedicamus Domino, [dicuntur Vesperæ Defunctorum incipiendo ab Antiph.]{.rubric} Placebo Domino, [quæ integra dicitur ante et post Psalmum, similiter et aliæ Antiph. ad modum Duplicis. Ps.]{.rubric} [Dilexi, [cum reliquis ut in Vesperis Defunctorum, ut infra.]{.rubric} cxlv.](05-officia-et-preces.md#officium-defunctorum-vesperae) [excepto Ps.]{.rubric} Lauda anima mea, [qui omittitur, et post]{.rubric} Pater noster, [dicitur tantum Oratio,]{.rubric} Fidelium Deus, [cum sua longiori conclusione et suis ℣℣. ut ibidem notatur.]{.rubric}
 
@@ -36711,7 +36711,7 @@ Hymnus omnibus.
 
 [In Laudibus fit com. Octavæ Omnium Sanctorum.]{.rubric}
 
-[Postea SS. Vitalis et Agricolæ Mart. Antiph.]{.rubric} [Vestri capilli.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. [Exultent justi.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [Oratio,]{.rubric} Præsta, quæsumus, [ut supra.]{.rubric} [1596.](#ss-vitalis-et-agricolae-oratio)
+[Postea SS. Vitalis et Agricolæ Mart. Antiph.]{.rubric} [Vestri capilli.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. [Exultent justi.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [Oratio]{.oration}, Præsta, quæsumus, [ut supra.]{.rubric} [1596.](#ss-vitalis-et-agricolae-oratio)
 
 [Vesp. a Capit. de]{.rubric} [[seq.]{.rubric}](#p1598-b-raynerii-aretini) [com. præc. Oct. et B. Helenæ Virg.]{.rubric}
 
@@ -36733,7 +36733,7 @@ Hymnus omnibus.
 
 []{#b-raynerii-aretini-oratio}[D]{.lettrine}[omine]{.smallcaps} Jesu Christe, qui beatum Raynerium Confessorem, per arduas humilitatis, paupertatis, obedientiæ et patientiæ semitas in tui imitatione mirabilem effecisti; ejus nobis intercessione et exemplo concede, ut secundum te vivere valeamus. Qui vivis et regnas.
 
-[Et fit com. S. Caroli. Ant.]{.rubric} [Amavit.](04-commune-sanctorum.md#commune-confessoris-pontificis) ℣. [Justum.](04-commune-sanctorum.md#commune-confessoris-pontificis) [Oratio,]{.rubric} Ecclesiam, [ut supra.]{.rubric} [1596.](#s-caroli-oratio)
+[Et fit com. S. Caroli. Ant.]{.rubric} [Amavit.](04-commune-sanctorum.md#commune-confessoris-pontificis) ℣. [Justum.](04-commune-sanctorum.md#commune-confessoris-pontificis) [Oratio]{.oration}, Ecclesiam, [ut supra.]{.rubric} [1596.](#s-caroli-oratio)
 
 [Deinde Octavæ Omnium SS.]{.rubric}
 
@@ -36786,7 +36786,7 @@ Hymnus omnibus.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-[In Laudibus fit com. Oct. Omnium Sanctorum, et B. Helenæ, Antiph.]{.rubric} [Simile.](04-commune-sanctorum.md#commune-virginum) ℣. [Diffusa.](04-commune-sanctorum.md#commune-virginum) [Oratio,]{.rubric} Deus recte valentium, [ut supra.]{.rubric} [1598.](#b-helenae-enselminae-oratio)
+[In Laudibus fit com. Oct. Omnium Sanctorum, et B. Helenæ, Antiph.]{.rubric} [Simile.](04-commune-sanctorum.md#commune-virginum) ℣. [Diffusa.](04-commune-sanctorum.md#commune-virginum) [Oratio]{.oration}, Deus recte valentium, [ut supra.]{.rubric} [1598.](#b-helenae-enselminae-oratio)
 
 [In Vesp. com.]{.rubric} [[seq.]{.rubric}](#p1600-b-felicis-medae) [et Oct. Omnium Sanctorum.]{.rubric}
 
@@ -36800,7 +36800,7 @@ Hymnus omnibus.
 
 [Omnia de Communi Virginum.]{.rubric} [lxxxvi.](04-commune-sanctorum.md#commune-virginum) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} [Veni.](04-commune-sanctorum.md#commune-virginum) ℣. [Specie.](04-commune-sanctorum.md#commune-virginum)
+[Antiph.]{.antiphon-ref} [Veni.](04-commune-sanctorum.md#commune-virginum) ℣. [Specie.](04-commune-sanctorum.md#commune-virginum)
 
 ::: heading
 [Oratio.]{.oration}
@@ -36864,7 +36864,7 @@ Hymnus omnibus.
 
 []{#b-bernardini-a-fossa-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui beatum Bernardinum Seraphici spiritus ardore succensum ad animarum salutem verbi tui præconem eximium effecisti: concede propitius; ut ejusdem imitatione charitatis opera exercentes, misericordiam tuam consequi valeamus. Per Dominum.
 
-[Et fit com. B. Felicis: Antiph.]{.rubric} [Veni.](04-commune-sanctorum.md#commune-virginum) ℣. [Diffusa.](04-commune-sanctorum.md#commune-virginum) [Oratio,]{.rubric} Deus qui, [ut supra.]{.rubric} [1600.](#b-felicis-medae-oratio) [Deinde Oct. Omnium Sanctorum.]{.rubric}
+[Et fit com. B. Felicis: Antiph.]{.rubric} [Veni.](04-commune-sanctorum.md#commune-virginum) ℣. [Diffusa.](04-commune-sanctorum.md#commune-virginum) [Oratio]{.oration}, Deus qui, [ut supra.]{.rubric} [1600.](#b-felicis-medae-oratio) [Deinde Oct. Omnium Sanctorum.]{.rubric}
 
 [In i. Nocturno Lectiones de Scriptura occurrente.]{.rubric}
 
@@ -36910,7 +36910,7 @@ Hymnus omnibus.
 
 [Omnia ut in Festo.]{.rubric} [1587.](#p1587-omnium-sanctorum)
 
-[Et fit. com. B. Bernardini. Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. [Justum.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [Oratio,]{.rubric} Deus, qui beatum, [ut supra.]{.rubric} [1602.](#b-bernardini-a-fossa-oratio)
+[Et fit. com. B. Bernardini. Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. [Justum.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [Oratio]{.oration}, Deus, qui beatum, [ut supra.]{.rubric} [1602.](#b-bernardini-a-fossa-oratio)
 
 [Postea SS. Quatuor Coronatorum Martyrum. Antiph.]{.rubric} [Istorum.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. [Exultabunt.](04-commune-sanctorum.md#commune-plurimorum-martyrum)
 
@@ -36990,7 +36990,7 @@ Hymnus omnibus.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-[In Laudibus fit com. SS. Mart. Quatuor Coronatorum, Antiph.]{.rubric} [Vestri capilli.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. [Lætamini.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [Oratio,]{.rubric} Præsta, quæsumus, [ut supra.]{.rubric} [1603.](#ss-quatuor-coronatorum-oratio)
+[In Laudibus fit com. SS. Mart. Quatuor Coronatorum, Antiph.]{.rubric} [Vestri capilli.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. [Lætamini.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [Oratio]{.oration}, Præsta, quæsumus, [ut supra.]{.rubric} [1603.](#ss-quatuor-coronatorum-oratio)
 
 [In ii. Vesperis a Capitulo fit de Dedicatione Basilicæ SS. Salvatoris, cum com. Oct. Omnium Sanctorum et S. Theodori Martyris.]{.rubric}
 
@@ -37024,7 +37024,7 @@ Hymnus omnibus.
 
 [Omnia ut in Comm. Dedicationis Ecclesiæ.]{.rubric} [civ.](04-commune-sanctorum.md#commune-dedicationis-ecclesiae) [præter Lectiones i. et ii. Nocturni.]{.rubric}
 
-[Et fit comm. Oct. Omnium Sanctorum, Antiph.]{.rubric} [O quam gloriosum.](#omnium-sanctorum-ad-magnificat-ii) ℣. [Exultabunt. 1593.](#omnium-sanctorum-ad-magnificat-ii) [Oratio,]{.rubric} Omnipotens, [ut supra.]{.rubric} [1592.](#omnium-sanctorum-oratio)
+[Et fit comm. Oct. Omnium Sanctorum, Antiph.]{.rubric} [O quam gloriosum.](#omnium-sanctorum-ad-magnificat-ii) ℣. [Exultabunt. 1593.](#omnium-sanctorum-ad-magnificat-ii) [Oratio]{.oration}, Omnipotens, [ut supra.]{.rubric} [1592.](#omnium-sanctorum-oratio)
 
 []{#festum-theodorus}[Deinde S. Theodori, Martyris, Antiph.]{.rubric} [Iste Sanctus.](04-commune-sanctorum.md#commune-unius-martyris) ℣. [Gloria et.](04-commune-sanctorum.md#commune-unius-martyris)
 
@@ -37100,7 +37100,7 @@ Hymnus omnibus.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-[In Laudibus fit com. S. Theodori, Mart. Antiph.]{.rubric} [Qui odit.](04-commune-sanctorum.md#commune-unius-martyris) ℣. [Justus.](04-commune-sanctorum.md#commune-unius-martyris) [Oratio,]{.rubric} Deus, qui nos, [ut supra.]{.rubric} [1605.](#s-theodori-oratio)
+[In Laudibus fit com. S. Theodori, Mart. Antiph.]{.rubric} [Qui odit.](04-commune-sanctorum.md#commune-unius-martyris) ℣. [Justus.](04-commune-sanctorum.md#commune-unius-martyris) [Oratio]{.oration}, Deus, qui nos, [ut supra.]{.rubric} [1605.](#s-theodori-oratio)
 
 [Vesp. a Capit. de]{.rubric} [[seq.]{.rubric}](#p1607-s-andreae-avellini) [com. præc. et SS. Mart. Tryphonis, Respicii, et Nymphæ.]{.rubric}
 
@@ -37170,7 +37170,7 @@ Hymnus omnibus.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-[In Laudibus fit com. SS. Tryphonis et Soc. Mart. Antiph.]{.rubric} [Vestri capilli.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. [Exultabunt.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [Oratio,]{.rubric} Fac nos, [ut sup.]{.rubric} [1607.](#ss-tryphonis-respicii-et-nymphae-oratio)
+[In Laudibus fit com. SS. Tryphonis et Soc. Mart. Antiph.]{.rubric} [Vestri capilli.](04-commune-sanctorum.md#commune-plurimorum-martyrum) ℣. [Exultabunt.](04-commune-sanctorum.md#commune-plurimorum-martyrum) [Oratio]{.oration}, Fac nos, [ut sup.]{.rubric} [1607.](#ss-tryphonis-respicii-et-nymphae-oratio)
 
 [Vesperæ a Capitulo de]{.rubric} [[sequenti,]{.rubric}](#p1609-s-martini) [com. præc. et S. Mennæ, Mart.]{.rubric}
 
@@ -37182,13 +37182,13 @@ Hymnus omnibus.
 [Duplex minus.]{.rank}
 :::
 
-[]{#s-martini-i-vesperae}[¶ Si i. Vesperæ dicantur integræ, Antiph.]{.rubric} [[de Laudibus,]{.rubric}](#s-martini-laudes)<!-- sic: "Laudibus.," --> [Psalm.]{.rubric} [Dixit Dominus, [cum reliquis ut in i. Vesperis Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
+[]{#s-martini-i-vesperae}[¶ Si i. Vesperæ dicantur integræ, Antiph.]{.rubric} [[de Laudibus,]{.rubric}](#s-martini-laudes)<!-- sic: "Laudibus.," --> [Psalm.]{.psalm-ref} [Dixit Dominus, [cum reliquis ut in i. Vesperis Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
 
 [Capitulum, Hymnus, et ℣. de Communi Conf. Pont.]{.rubric} [liv.](04-commune-sanctorum.md#commune-confessoris-pontificis)
 
 [Ad Magnificat, Antiph. et Oratio ut ad Laudes.]{.rubric}
 
-[Et fit com. S. Andreæ Avellini, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. [Justum.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [Oratio,]{.rubric} Deus, qui, [ut sup.]{.rubric} [1607.](#s-andreae-avellini-oratio)
+[Et fit com. S. Andreæ Avellini, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. [Justum.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [Oratio]{.oration}, Deus, qui, [ut sup.]{.rubric} [1607.](#s-andreae-avellini-oratio)
 
 []{#festum-mennas}[Postea S. Mennæ, Mart. Antiph.]{.rubric} [Iste sanctus.](04-commune-sanctorum.md#commune-unius-martyris) ℣. [Gloria et.](04-commune-sanctorum.md#commune-unius-martyris)
 
@@ -37198,19 +37198,19 @@ Hymnus omnibus.
 
 []{#s-mennae-oratio}[P]{.lettrine}[ræsta]{.smallcaps}, quæsumus, omnipotens Deus: ut qui beati Mennæ Martyris tui natalitia colimus, intercessione ejus, in <!-- pdf 1715 = p. 1610 -->[]{#pg-1610} tui nominis amore roboremur. Per Dominum nostrum.
 
-[]{#s-martini-matutinum}[Ad Matutinum, Invitatorium.]{.rubric} Laudemus Deum nostrum, \* In confessione beati Martini. [Ps.]{.rubric} [Venite. 1.](01-psalterium.md#invitatorium-venite)
+[]{#s-martini-matutinum}[Ad Matutinum]{.hour}, [Invitatorium.]{.invitatory} Laudemus Deum nostrum, \* In confessione beati Martini. [Ps.]{.psalm-ref} [Venite. 1.](01-psalterium.md#invitatorium-venite)
 
-[Hymnus.]{.rubric} [Iste Confessor. liv.](04-commune-sanctorum.md#hymnus-iste-confessor)
+[Hymnus.]{.hymn-ref} [Iste Confessor. liv.](04-commune-sanctorum.md#hymnus-iste-confessor)
 
 ::: heading
 [In primo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Martinus adhuc catechumenus hac me veste contexit. [Psalmi Nocturnorum de Communi unius Martyris.]{.rubric} [xxii.](04-commune-sanctorum.md#commune-unius-martyris-matutinum)
+[Antiph.]{.antiphon} Martinus adhuc catechumenus hac me veste contexit. [Psalmi Nocturnorum de Communi unius Martyris.]{.rubric} [xxii.](04-commune-sanctorum.md#commune-unius-martyris-matutinum)
 
-[Antiph.]{.rubric} Sanctæ Trinitatis fidem Martinus confessus est, et baptismi gratiam percepit.
+[Antiph.]{.antiphon} Sanctæ Trinitatis fidem Martinus confessus est, et baptismi gratiam percepit.
 
-[Antiph.]{.rubric} Ego signo Crucis non clypeo protectus aut galea, hostium cuneos penetrabo securus.
+[Antiph.]{.antiphon} Ego signo Crucis non clypeo protectus aut galea, hostium cuneos penetrabo securus.
 
 ℣. Amavit eum Dominus, et ornavit eum. \
 ℟. Stolam gloriæ induit eum.
@@ -37230,11 +37230,11 @@ Hymnus omnibus.
 [In secundo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Confido in Domino, quod filia mea precibus tuis reddenda sit sanitati.
+[Antiph.]{.antiphon} Confido in Domino, quod filia mea precibus tuis reddenda sit sanitati.
 
-[Antiph.]{.rubric} Tetradius, cognita Dei virtute, ad baptismi gratiam pervenit.
+[Antiph.]{.antiphon} Tetradius, cognita Dei virtute, ad baptismi gratiam pervenit.
 
-[Antiph.]{.rubric} O ineffabilem virum, per quem nobis tanta miracula coruscant!
+[Antiph.]{.antiphon} O ineffabilem virum, per quem nobis tanta miracula coruscant!
 
 ℣. Elegit eum Dominus sacerdotem sibi. \
 ℟. Ad sacrificandum ei hostiam laudis.
@@ -37270,11 +37270,11 @@ Hymnus omnibus.
 [In tertio Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Dominus Jesus Christus non purpuratum, aut diademate renitentem se venturum esse prædixit.
+[Antiph.]{.antiphon} Dominus Jesus Christus non purpuratum, aut diademate renitentem se venturum esse prædixit.
 
-[Antiph.]{.rubric} Sacerdos Dei Martine, aperti sunt tibi cœli, et regnum Patris mei.
+[Antiph.]{.antiphon} Sacerdos Dei Martine, aperti sunt tibi cœli, et regnum Patris mei.
 
-[Antiph.]{.rubric} Sacerdos Dei Martine pastor egregie, ora pro nobis Deum.
+[Antiph.]{.antiphon} Sacerdos Dei Martine pastor egregie, ora pro nobis Deum.
 
 ℣. Tu es sacerdos in æternum. \
 ℟. Secundum ordinem Melchisedech.
@@ -37323,7 +37323,7 @@ Hymnus omnibus.
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Dixerunt discipuli \* ad beatum Martinum: Cur nos pater deseris? aut cui nos desolatos relinquis? invadent enim gregem tuum lupi rapaces. [Psalm.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Dixerunt discipuli \* ad beatum Martinum: Cur nos pater deseris? aut cui nos desolatos relinquis? invadent enim gregem tuum lupi rapaces. [Psalm.]{.psalm-ref} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 2. Domine, \* si adhuc populo tuo sum necessarius, non recuso laborem: fiat voluntas tua.
 3. O virum ineffabilem, \* nec labore victum, nec morte vincendum! <!-- pdf 1718 = p. 1613 -->[]{#pg-1613} qui nec mori timuit, nec vivere recusavit.
 4. Oculis ac manibus in cœlum semper intentus, invictum ab oratione spiritum non relaxabat, alleluja.
@@ -37331,7 +37331,7 @@ Hymnus omnibus.
 
 [Capitulum, Hymnus et ℣. de Comm. Conf. Pont.]{.rubric} [xlviii.](04-commune-sanctorum.md#commune-confessoris-pontificis-laudes)<!-- sic: the Commune Conf. Pont. begins at p. liv -->
 
-[]{#s-martini-ad-benedictus}[Ad Benedictus, Antiph.]{.rubric} O beatum virum, cujus anima paradisum possidet, unde exultant Angeli, lætantur Archangeli, chorus Sanctorum proclamat, turba Virginum invitat, Mane nobiscum in æternum!
+[]{#s-martini-ad-benedictus}[Ad Benedictus, Antiph.]{.antiphon} O beatum virum, cujus anima paradisum possidet, unde exultant Angeli, lætantur Archangeli, chorus Sanctorum proclamat, turba Virginum invitat, Mane nobiscum in æternum!
 
 ::: heading
 [Oratio.]{.oration}
@@ -37339,7 +37339,7 @@ Hymnus omnibus.
 
 []{#s-martini-oratio}[D]{.lettrine}[eus]{.smallcaps} qui conspicis, quia ex nulla nostra virtute subsistimus: concede propitius; ut intercessione beati Martini, Confessoris tui atque Pontificis, contra omnia adversa muniamur. Per Dominum.
 
-[Et fit com. S. Mennæ, Mart. Antiph.]{.rubric} [Qui odit.](04-commune-sanctorum.md#commune-unius-martyris) ℣. [Justus.](04-commune-sanctorum.md#commune-unius-martyris) [Oratio,]{.rubric} Præsta quæsumus, [ut supra.]{.rubric} [1609.](#s-mennae-oratio)
+[Et fit com. S. Mennæ, Mart. Antiph.]{.rubric} [Qui odit.](04-commune-sanctorum.md#commune-unius-martyris) ℣. [Justus.](04-commune-sanctorum.md#commune-unius-martyris) [Oratio]{.oration}, Præsta quæsumus, [ut supra.]{.rubric} [1609.](#s-mennae-oratio)
 
 [Ad Horas, Antiph. de Laudibus, Capitulum et ℟℟. br. ut in Communi Conf. Pont.]{.rubric} [lxii.](04-commune-sanctorum.md#commune-confessoris-pontificis-ad-tertiam)
 
@@ -37361,7 +37361,7 @@ Hymnus omnibus.
 [IN I. VESPERIS.]{#s-didaci-i-vesperae .hour}
 :::
 
-[Antiph. et Capitulum]{.rubric} [[de Laudibus,]{.rubric}](#s-didaci-laudes) [Psalm.]{.rubric} [Dixit Dominus, [cum reliquis ut in i. Vesperis Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
+[Antiph. et Capitulum]{.rubric} [[de Laudibus,]{.rubric}](#s-didaci-laudes) [Psalm.]{.psalm-ref} [Dixit Dominus, [cum reliquis ut in i. Vesperis Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
 
 ::: heading
 [Hymnus.]{.hymn}
@@ -37396,7 +37396,7 @@ Amen.
 ℣. Ora pro nobis, beate Didace. \
 ℟. Ut digni efficiamur, [etc.]{.rubric}
 
-[]{#s-didaci-ad-magnificat-i}[Ad Magnificat, Antiph.]{.rubric} Tanto beatus Didacus erga Christi pauperes amore flagrabat, ut cum illorum calamitates pro voto sublevare non posset, vim lacrymarum profundens, verbis eos dulcissimis solaretur.
+[]{#s-didaci-ad-magnificat-i}[Ad Magnificat, Antiph.]{.antiphon} Tanto beatus Didacus erga Christi pauperes amore flagrabat, ut cum illorum calamitates pro voto sublevare non posset, vim lacrymarum profundens, verbis eos dulcissimis solaretur.
 
 [Oratio ut ad Laudes.]{.rubric}
 
@@ -37410,7 +37410,7 @@ Amen.
 
 []{#b-joannis-de-pace-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui beatum Joannem spiritu pœnitentiæ, et mira in proximum charitate clarescere fecisti; concede nobis famulis tuis, ut ejus vestigiis inhærentes, cupiditatibus animi corporisque coercitis, indigentibus misericordiam exhibeamus in terris, et immarcescibilem gloriæ coronam consequi mereamur in cœlis. Per Dominum.
 
-[]{#s-didaci-matutinum}[Ad Matutinum, Invitatorium.]{.rubric} Deum, cui semper humilium deprecatio placuit, \* Venite, adoremus. [Ps.]{.rubric} [Venite. 1.](01-psalterium.md#invitatorium-venite)
+[]{#s-didaci-matutinum}[Ad Matutinum]{.hour}, [Invitatorium.]{.invitatory} Deum, cui semper humilium deprecatio placuit, \* Venite, adoremus. [Ps.]{.psalm-ref} [Venite. 1.](01-psalterium.md#invitatorium-venite)
 
 ::: heading
 [Hymnus.]{.hymn}
@@ -37446,11 +37446,11 @@ Amen.
 [In primo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Cum beatus Didacus ægrotorum Fratrum Romæ curam gereret, in publica inopia apud Christi pauperes omnia abundabant. [Psalmi de Communi Conf. non Pont.]{.rubric} [lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-matutinum)
+[Antiph.]{.antiphon} Cum beatus Didacus ægrotorum Fratrum Romæ curam gereret, in publica inopia apud Christi pauperes omnia abundabant. [Psalmi de Communi Conf. non Pont.]{.rubric} [lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-matutinum)
 
-[Antiph.]{.rubric} Servo suo iter agenti mensam paravit Deus, et vero Israelitæ in deserto cibaria ministravit.
+[Antiph.]{.antiphon} Servo suo iter agenti mensam paravit Deus, et vero Israelitæ in deserto cibaria ministravit.
 
-[Antiph.]{.rubric} Ægrotos signo Crucis obsignans, oleo lampadis perungebat, multorum varios languores mirabiliter Crucis virtute sanabat.
+[Antiph.]{.antiphon} Ægrotos signo Crucis obsignans, oleo lampadis perungebat, multorum varios languores mirabiliter Crucis virtute sanabat.
 
 ℣. Amavit eum Dominus et ornavit eum. \
 ℟. Stolam gloriæ induit eum.
@@ -37488,11 +37488,11 @@ Amen.
 [In secundo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Puerum e succenso furno extractum, sanctæ Dei Genitricis auxilio, matri incolumem repræsentavit.
+[Antiph.]{.antiphon} Puerum e succenso furno extractum, sanctæ Dei Genitricis auxilio, matri incolumem repræsentavit.
 
-[Antiph.]{.rubric} Corpus, quod vivens Spiritus sancti templum fuerat, mortuum non computruit, sed suavi odore omnes mirifice recreabat.
+[Antiph.]{.antiphon} Corpus, quod vivens Spiritus sancti templum fuerat, mortuum non computruit, sed suavi odore omnes mirifice recreabat.
 
-[Antiph.]{.rubric} Puella surda, et muta, et paralysi debilitata, beati Didaci mortui manu tacta, illico sensus recepit, totoque corpore est roborata.
+[Antiph.]{.antiphon} Puella surda, et muta, et paralysi debilitata, beati Didaci mortui manu tacta, illico sensus recepit, totoque corpore est roborata.
 
 ℣. Os justi meditabitur sapientiam. \
 ℟. Et lingua ejus loquetur judicium.
@@ -37528,11 +37528,11 @@ Amen.
 [In tertio Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Adolescens in beati Didaci sacello orans, et vigilans, a miserabili dæmoni vexatione curatur.
+[Antiph.]{.antiphon} Adolescens in beati Didaci sacello orans, et vigilans, a miserabili dæmoni vexatione curatur.
 
-[Antiph.]{.rubric} Meritis beati Didaci parturiens a propinqua morte liberatur, fœtus mortuus ad vitam revocatur.
+[Antiph.]{.antiphon} Meritis beati Didaci parturiens a propinqua morte liberatur, fœtus mortuus ad vitam revocatur.
 
-[Antiph.]{.rubric} Dixit beatus Didacus in somni quiete filio Regis: Confide in Domino, Princeps, quia sanus fies: et mox summo vitæ periculo liberatur.
+[Antiph.]{.antiphon} Dixit beatus Didacus in somni quiete filio Regis: Confide in Domino, Princeps, quia sanus fies: et mox summo vitæ periculo liberatur.
 
 ℣. Lex Dei ejus in corde ipsius. \
 ℟. Et non supplantabuntur gressus ejus.<!-- sic: comma for stop -->
@@ -37593,7 +37593,7 @@ Amen.
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Beatus Didacus \* stadium virtutis ingressus, carnem suam laboribus et flagellis, vigiliis ac jejuniis edomabat. [Ps.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Beatus Didacus \* stadium virtutis ingressus, carnem suam laboribus et flagellis, vigiliis ac jejuniis edomabat. [Ps.]{.psalm-ref} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 2. Orationi semper intentus, \* Dei colloquio jugiter fruebatur.
 3. In schola orationis \* divinitus eruditus, de rebus cœlestibus sensus mirificos proferebat.
 4. Ad insulas Canarias missus<!-- asterisk not visible in scan --> infideles multos ad Christi fidem verbo atque exemplo perduxit.
@@ -37638,7 +37638,7 @@ Amen.
 ℣. Ora pro nobis, beate Didace. \
 ℟. Ut digni efficiamur, [etc.]{.rubric}
 
-[]{#s-didaci-ad-benedictus}[Ad Benedictus, Antiph.]{.rubric} Ad beati Didaci corpus surdi audiunt, muti loquuntur, paralytici sanantur, ab obsessis corporibus dæmones expelluntur, ægroti ad vitam ab ipso mortis limine revocantur.
+[]{#s-didaci-ad-benedictus}[Ad Benedictus, Antiph.]{.antiphon} Ad beati Didaci corpus surdi audiunt, muti loquuntur, paralytici sanantur, ab obsessis corporibus dæmones expelluntur, ægroti ad vitam ab ipso mortis limine revocantur.
 
 ::: heading
 [Oratio.]{.oration}
@@ -37646,13 +37646,13 @@ Amen.
 
 []{#s-didaci-oratio}[O]{.lettrine}[mnipotens]{.smallcaps} sempiterne Deus, qui dispositione mirabili infirma mundi eligis, ut fortia quæque confundas: concede propitius humilitati nostræ ut piis beati Didaci, Confessoris tui, precibus, ad perennem in cœlis gloriam sublimari mereamur. Per Dominum.
 
-[Et fit comm. B. Joannis de Pace, Conf. Ant.]{.rubric} [Euge serve.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. [Justum.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [Oratio,]{.rubric} Deus, qui beatum Joannem, [ut sup.]{.rubric} [1614.](#b-joannis-de-pace-oratio)
+[Et fit comm. B. Joannis de Pace, Conf. Ant.]{.rubric} [Euge serve.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. [Justum.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [Oratio]{.oration}, Deus, qui beatum Joannem, [ut sup.]{.rubric} [1614.](#b-joannis-de-pace-oratio)
 
-[]{#s-didaci-ad-tertiam}[Ad Tertiam, Antiph.]{.rubric} Orationi semper intentus.
+[]{#s-didaci-ad-tertiam}[Ad Tertiam]{.hour}, [Antiph.]{.antiphon} Orationi semper intentus.
 
-[Capitulum.]{.rubric} [Fratres, Videte.](#s-didaci-capitulum-laudes) ℟. [br.]{.rubric} [Amavit. ℣. Os justi. lxxviii.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-ad-tertiam)
+[Capitulum.]{.capitulum-ref} [Fratres, Videte.](#s-didaci-capitulum-laudes) ℟. [br.]{.responsory-ref} [Amavit. ℣. Os justi. lxxviii.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-ad-tertiam)
 
-[]{#s-didaci-ad-sextam}[Ad Sextam, Antiph.]{.rubric} In schola orationis.
+[]{#s-didaci-ad-sextam}[Ad Sextam]{.hour}, [Antiph.]{.antiphon} In schola orationis.
 
 ::: heading
 [Capitulum.]{.capitulum} [1. Cor. 1. 30.]{.citation}
@@ -37660,9 +37660,9 @@ Amen.
 
 [E]{.lettrine}[x]{.smallcaps} ipso autem vos estis in Christo Jesu qui factus est nobis sapientia a Deo, et justitia, et sanctificatio, et redemptio, ut quemadmodum scriptum est: Qui gloriatur, in Domino glorietur.
 
-℟. [br.]{.rubric} [Os justi. ℣. Lex Dei. lxxix.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-ad-sextam)
+℟. [br.]{.responsory-ref} [Os justi. ℣. Lex Dei. lxxix.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-ad-sextam)
 
-[]{#s-didaci-ad-nonam}[Ad Nonam, Antiph.]{.rubric} Omnes in servo Dei.
+[]{#s-didaci-ad-nonam}[Ad Nonam]{.hour}, [Antiph.]{.antiphon} Omnes in servo Dei.
 
 ::: heading
 [Capitulum.]{.capitulum} [1. Cor. 2. 12.]{.citation} <!-- sic: for 2. 2 -->
@@ -37670,11 +37670,11 @@ Amen.
 
 [N]{.lettrine}[on]{.smallcaps} enim judicavi me scire aliquid inter vos, nisi Jesum Christum, et hunc crucifixum.
 
-℟. [br.]{.rubric} [Lex Dei. ℣. Justum. lxxix.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-ad-nonam)
+℟. [br.]{.responsory-ref} [Lex Dei. ℣. Justum. lxxix.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-ad-nonam)
 
 []{#s-didaci-ii-vesperae}[In ii. Vesperis Antiph. et Capit.]{.rubric} [[de Laudibus]{.rubric}](#s-didaci-laudes) [Hymnus et ℣. ut in]{.rubric} [[i. Vesperis.]{.rubric}](#hymnus-fallacis-undas)
 
-[]{#s-didaci-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.rubric} Beatus Didacus, dum tempus suæ resolutionis instaret, Crucem amplexus et osculatus, atque oculis in vitale lignum defixis, et verba illa magno affectu pronuntians: Dulce lignum, dulces clavos, dulcia ferens pondera, quæ sola fuisti digna portare Regem cœlorum et Dominum; sanctam Deo animam reddidit.
+[]{#s-didaci-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.antiphon} Beatus Didacus, dum tempus suæ resolutionis instaret, Crucem amplexus et osculatus, atque oculis in vitale lignum defixis, et verba illa magno affectu pronuntians: Dulce lignum, dulces clavos, dulcia ferens pondera, quæ sola fuisti digna portare Regem cœlorum et Dominum; sanctam Deo animam reddidit.
 
 [Oratio ut supra.]{.rubric}
 
@@ -37692,7 +37692,7 @@ Amen.
 
 [Omnia de Communi unius Mart.]{.rubric} [xxii.](04-commune-sanctorum.md#commune-unius-martyris) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} [Iste sanctus.](04-commune-sanctorum.md#commune-unius-martyris) ℣. [Gloria et.](04-commune-sanctorum.md#commune-unius-martyris)
+[Antiph.]{.antiphon-ref} [Iste sanctus.](04-commune-sanctorum.md#commune-unius-martyris) ℣. [Gloria et.](04-commune-sanctorum.md#commune-unius-martyris)
 
 ::: heading
 [Oratio.]{.oration}
@@ -37752,7 +37752,7 @@ Amen.
 
 []{#b-gabrielis-ferretti-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui a sede Majestatis tuæ humilia benignus respicis, et alta a longe cognoscis: concede famulis tuis; ut beati Gabrielis Confessoris tui meritis et exemplo mundi vanitatem ac sæculi desideria abnegantes, promissa humilibus <!-- pdf 1726 = p. 1621 -->[]{#pg-1621} præmia consequi mereamur. Per Dominum.
 
-[Pro com. S. Martini Papæ et Mart. Antiph.]{.rubric} [Qui vult.](04-commune-sanctorum.md#commune-unius-martyris) ℣. [Justus.](04-commune-sanctorum.md#commune-unius-martyris) [Oratio,]{.rubric} Deus, qui nos, [ut supra.]{.rubric} [1620.](#s-martini-papae-oratio)
+[Pro com. S. Martini Papæ et Mart. Antiph.]{.rubric} [Qui vult.](04-commune-sanctorum.md#commune-unius-martyris) ℣. [Justus.](04-commune-sanctorum.md#commune-unius-martyris) [Oratio]{.oration}, Deus, qui nos, [ut supra.]{.rubric} [1620.](#s-martini-papae-oratio)
 
 [In i. Nocturno Lectiones de Scriptura occurrente.]{.rubric}
 
@@ -37802,7 +37802,7 @@ Amen.
 
 []{#s-gertrudis-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui in corde beatæ Gertrudis Virginis jucundam tibi mansionem præparasti, ipsius meritis et intercessione cordis nostri maculas clementer absterge, et ejusdem tribue gaudere consortio. Per Dominum.
 
-[Et fit com. B. Gabrielis, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. [Justum.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [Oratio,]{.rubric} Deus, qui [ut supra.]{.rubric} [1620.](#b-gabrielis-ferretti-oratio)
+[Et fit com. B. Gabrielis, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. [Justum.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [Oratio]{.oration}, Deus, qui [ut supra.]{.rubric} [1620.](#b-gabrielis-ferretti-oratio)
 
 [In i. Nocturno Lectiones de Scriptura occurrente.]{.rubric}
 
@@ -37852,7 +37852,7 @@ Amen.
 
 []{#s-agnetis-assisiensis-oratio}[D]{.lettrine}[omine]{.smallcaps} Jesu Christe, qui beatam Agnetem multis virginibus evangelicæ perfectionis exemplum et ducem præposuisti: da quæsumus; ut spiritus ille Seraphicus, quem sapienter docuit, ac sanctitatis exemplis mirifice confirmavit, purus in nobis jugiter perseveret. Qui vivis et regnas.
 
-[Et fit com. S. Gertrudis Virg. Antiph.]{.rubric} [Simile.](04-commune-sanctorum.md#commune-virginum) ℣. [Diffusa.](04-commune-sanctorum.md#commune-virginum) [Oratio,]{.rubric} Deus, qui in corde, [ut supra.]{.rubric} [1622.](#s-gertrudis-oratio)
+[Et fit com. S. Gertrudis Virg. Antiph.]{.rubric} [Simile.](04-commune-sanctorum.md#commune-virginum) ℣. [Diffusa.](04-commune-sanctorum.md#commune-virginum) [Oratio]{.oration}, Deus, qui in corde, [ut supra.]{.rubric} [1622.](#s-gertrudis-oratio)
 
 [In i. Nocturno Lectiones,]{.rubric} [De Virginibus. lxxxviii.](04-commune-sanctorum.md#commune-virginum-i-nocturno)
 
@@ -37930,7 +37930,7 @@ Amen.
 
 [Omnia de Communi Virginum.]{.rubric} [lxxxvi.](04-commune-sanctorum.md#commune-virginum) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} [Simile est.](04-commune-sanctorum.md#commune-virginum) ℣. [Specie tua.](04-commune-sanctorum.md#commune-virginum)
+[Antiph.]{.antiphon-ref} [Simile est.](04-commune-sanctorum.md#commune-virginum) ℣. [Specie tua.](04-commune-sanctorum.md#commune-virginum)
 
 ::: heading
 [Oratio.]{.oration}
@@ -37980,7 +37980,7 @@ Amen.
 
 [Omnia de Communi Dedicat. Ecclesiæ.]{.rubric} [civ.](04-commune-sanctorum.md#commune-dedicationis-ecclesiae) [præter Lectiones.]{.rubric}
 
-[Pro com. B. Salomeæ, Antiph.]{.rubric} [Veni, sponsa.](04-commune-sanctorum.md#commune-virginum) ℣. [Diffusa.](04-commune-sanctorum.md#commune-virginum) [Oratio,]{.rubric} Deus, qui in beata, [ut supra.]{.rubric} [1625.](#b-salomeae-oratio)
+[Pro com. B. Salomeæ, Antiph.]{.rubric} [Veni, sponsa.](04-commune-sanctorum.md#commune-virginum) ℣. [Diffusa.](04-commune-sanctorum.md#commune-virginum) [Oratio]{.oration}, Deus, qui in beata, [ut supra.]{.rubric} [1625.](#b-salomeae-oratio)
 
 ::: heading
 [In primo Nocturno.]{.nocturn}
@@ -38131,7 +38131,7 @@ Amen.
 
 [Omnia de Comm. Conf. non Pont.]{.rubric} [lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [præter sequentia.]{.rubric}
 
-[Antiph.]{.rubric} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. [Amavit.](04-commune-sanctorum.md#commune-confessoris-non-pontificis)
+[Antiph.]{.antiphon-ref} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. [Amavit.](04-commune-sanctorum.md#commune-confessoris-non-pontificis)
 
 ::: heading
 [Oratio.]{.oration}
@@ -38193,7 +38193,7 @@ Amen.
 
 []{#praesentatio-bmv-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui beatam Mariam semper Virginem Spiritus sancti habitaculum, hodierna die in templo præsentari voluisti: præsta, quæsumus; ut ejus intercessione, in templo gloriæ tuæ præsentari mereamur. Per Dominum. In unitate ejusdem.
 
-[Et fit com. S. Felicis, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. [Justum.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [Oratio.]{.rubric} Deus, qui [ut sup.]{.rubric} [1630.](#s-felicis-de-valois-oratio)
+[Et fit com. S. Felicis, Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. [Justum.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [Oratio.]{.oration} Deus, qui [ut sup.]{.rubric} [1630.](#s-felicis-de-valois-oratio)
 
 ::: heading
 [In secundo Nocturno.]{.nocturn}
@@ -38239,7 +38239,7 @@ Amen.
 
 []{#s-caeciliae-i-vesperae}[Si aliquam ob causam contigerit habere i. Vesperas integras, tunc ad Vesperas Antiphonæ]{.rubric} [[de Laudibus,]{.rubric}](#s-caeciliae-laudes) [Psalmi, Capitulum, Hymnus et ℣. de Communi Virginum.]{.rubric} [lxxxiv.](04-commune-sanctorum.md#commune-virginum)
 
-[]{#s-caeciliae-ad-magnificat-i}[Ad Magnificat, Antiph.]{.rubric} Est secretum, Valeriane, quod tibi volo dicere: Angelum Dei habeo amatorem, qui nimio zelo custodit corpus meum. ℣. [Specie.](04-commune-sanctorum.md#commune-virginum)
+[]{#s-caeciliae-ad-magnificat-i}[Ad Magnificat, Antiph.]{.antiphon} Est secretum, Valeriane, quod tibi volo dicere: Angelum Dei habeo amatorem, qui nimio zelo custodit corpus meum. ℣. [Specie.](04-commune-sanctorum.md#commune-virginum)
 
 [Oratio ut ad Laudes.]{.rubric}
 
@@ -38249,11 +38249,11 @@ Amen.
 [In primo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Cæcilia virgo Almachium superabat, Tiburtium et Valerianum ad coronas vocabat.
+[Antiph.]{.antiphon} Cæcilia virgo Almachium superabat, Tiburtium et Valerianum ad coronas vocabat.
 
-[Antiph.]{.rubric} Expansis manibus orabat ad Dominum, ut eam eriperet de inimicis.
+[Antiph.]{.antiphon} Expansis manibus orabat ad Dominum, ut eam eriperet de inimicis.
 
-[Antiph.]{.rubric} Cilicio Cæcilia membra domabat, Deum gemitibus exorabat.
+[Antiph.]{.antiphon} Cilicio Cæcilia membra domabat, Deum gemitibus exorabat.
 
 ℣. Specie tua, et pulchritudine tua. \
 ℟. Intende, prospere procede, et regna.
@@ -38273,11 +38273,11 @@ Amen.
 [In secundo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Domine Jesu Christe, seminator casti consilii, suscipe seminum fructus, quos in Cæcilia seminasti.
+[Antiph.]{.antiphon} Domine Jesu Christe, seminator casti consilii, suscipe seminum fructus, quos in Cæcilia seminasti.
 
-[Antiph.]{.rubric} Beata Cæcilia dixit ad Tiburtium: Hodie te fateor meum cognatum, quia amor Dei te fecit esse contemptorem idolorum.
+[Antiph.]{.antiphon} Beata Cæcilia dixit ad Tiburtium: Hodie te fateor meum cognatum, quia amor Dei te fecit esse contemptorem idolorum.
 
-[Antiph.]{.rubric} Fiat, Domine, cor meum, et corpus meum immaculatum ut non confundar.
+[Antiph.]{.antiphon} Fiat, Domine, cor meum, et corpus meum immaculatum ut non confundar.
 
 ℣. Adjuvabit eam Deus vultu suo. \
 ℟. Deus in medio ejus, non commovebitur.
@@ -38316,11 +38316,11 @@ Amen.
 [In tertio Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Credimus Christum Filium Dei verum Deum esse, qui sibi talem elegit famulam.
+[Antiph.]{.antiphon} Credimus Christum Filium Dei verum Deum esse, qui sibi talem elegit famulam.
 
-[Antiph.]{.rubric} Nos scientes sanctum nomen ejus, omnino negare non possumus.
+[Antiph.]{.antiphon} Nos scientes sanctum nomen ejus, omnino negare non possumus.
 
-[Antiph.]{.rubric} Tunc Valerianus perrexit, et signo, quod acceperat, <!-- pdf 1740 = p. 1635 -->[]{#pg-1635} invenit sanctum Urbanum.
+[Antiph.]{.antiphon} Tunc Valerianus perrexit, et signo, quod acceperat, <!-- pdf 1740 = p. 1635 -->[]{#pg-1635} invenit sanctum Urbanum.
 
 ℣. Elegit eam Deus, et præelegit eam. \
 ℟. In tabernaculo suo habitare facit eam.
@@ -38367,15 +38367,15 @@ Amen.
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Cantantibus organis, \* Cæcilia Domino decantabat, dicens; Fiat cor meum immaculatum, ut non confundar. [Ps.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Cantantibus organis, \* Cæcilia Domino decantabat, dicens; Fiat cor meum immaculatum, ut non confundar. [Ps.]{.psalm-ref} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 2. Valerianus \* in cubiculo Cæciliam cum Angelo orantem invenit.
 3. Cæcilia famula tua, \* Domine, quasi apis tibi argumentosa deservit.
 4. Benedico te,<!-- asterisk not visible in scan --> Pater Domini mei Jesu Christi, quia per Filium tuum ignis extinctus est a latere meo.
 5. Triduanas \* a Domino poposci inducias, ut domum meam Ecclesiam consecrarem.
 
-[Capitulum,]{.rubric} [Fratres: Qui gloriatur.](04-commune-sanctorum.md#commune-virginum-laudes) [Hymnus,]{.rubric} [Jesu, corona.](04-commune-sanctorum.md#hymnus-jesu-corona-virginum) ℣. [Diffusa. xcv.](04-commune-sanctorum.md#commune-virginum-laudes)
+[Capitulum]{.capitulum-ref}, [Fratres: Qui gloriatur.](04-commune-sanctorum.md#commune-virginum-laudes) [Hymnus]{.hymn-ref}, [Jesu, corona.](04-commune-sanctorum.md#hymnus-jesu-corona-virginum) ℣. [Diffusa. xcv.](04-commune-sanctorum.md#commune-virginum-laudes)
 
-[]{#s-caeciliae-ad-benedictus}[Ad Benedictus, Antiph.]{.rubric} Dum aurora finem daret, Cæcilia exclamavit, dicens: Eja, milites Christi, abjicite opera tenebrarum, et induimini arma lucis.
+[]{#s-caeciliae-ad-benedictus}[Ad Benedictus, Antiph.]{.antiphon} Dum aurora finem daret, Cæcilia exclamavit, dicens: Eja, milites Christi, abjicite opera tenebrarum, et induimini arma lucis.
 
 ::: heading
 [Oratio.]{.oration}
@@ -38395,15 +38395,15 @@ Amen.
 [Duplex minus.]{.rank}
 :::
 
-[]{#s-clementis-i-vesperae}[Si aliquam ob causam contigerit habere i. Vesperas tunc Antiph.]{.rubric} [[de Laudibus,]{.rubric}](#s-clementis-laudes) [Psalm.]{.rubric} [Dixit Dominus, [cum reliquis ut in i. Vesperis Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
+[]{#s-clementis-i-vesperae}[Si aliquam ob causam contigerit habere i. Vesperas tunc Antiph.]{.rubric} [[de Laudibus,]{.rubric}](#s-clementis-laudes) [Psalm.]{.psalm-ref} [Dixit Dominus, [cum reliquis ut in i. Vesperis Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
 
 [Capitulum, Hymnus et ℣. de Comm. unius Mart.]{.rubric} [xxii.](04-commune-sanctorum.md#commune-unius-martyris)
 
-[]{#s-clementis-ad-magnificat-i}[Ad Magnificat, Antiph.]{.rubric} Oremus omnes ad Dominum Jesum Christum, ut Confessoribus suis fontis venam aperiat.
+[]{#s-clementis-ad-magnificat-i}[Ad Magnificat, Antiph.]{.antiphon} Oremus omnes ad Dominum Jesum Christum, ut Confessoribus suis fontis venam aperiat.
 
 [Oratio ut ad Laudes.]{.rubric}
 
-[Et fit com. S. Cæciliæ, Ant.]{.rubric} Virgo gloriosa semper Evangelium Christi gerebat in pectore suo, et non diebus, neque noctibus a colloquiis divinis, et oratione cessabat. ℣. [Diffusa.](04-commune-sanctorum.md#commune-virginum-laudes) [Oratio,]{.rubric} [Deus, qui, [ut supra.]{.rubric}](#s-caeciliae-oratio)
+[Et fit com. S. Cæciliæ, Ant.]{.rubric} Virgo gloriosa semper Evangelium Christi gerebat in pectore suo, et non diebus, neque noctibus a colloquiis divinis, et oratione cessabat. ℣. [Diffusa.](04-commune-sanctorum.md#commune-virginum-laudes) [Oratio]{.oration-ref}, [Deus, qui, [ut supra.]{.rubric}](#s-caeciliae-oratio)
 
 []{#festum-felicitas}[Deinde S. Felicitatis Martyris, Antiph.]{.rubric} [Simile est.](04-commune-sanctorum.md#commune-virginum) ℣. [Specie.](04-commune-sanctorum.md#commune-virginum)
 
@@ -38475,7 +38475,7 @@ Amen.
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Orante \* sancto Clemente, apparuit ei Agnus Dei. [Psalm.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Orante \* sancto Clemente, apparuit ei Agnus Dei. [Psalm.]{.psalm-ref} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 2. Non meis meritis \* ad vos me misit Dominus, vestris coronis participem fieri.
 3. Vidi supra montem \* Agnum stantem, de sub cujus pede fons vivus emanat.
 4. De sub cujus pede<!-- asterisk not visible in scan --> fons vivus emanat: fluminis impetus lætificat civitatem Dei.
@@ -38483,7 +38483,7 @@ Amen.
 
 [Capitulum, Hymnus et ℣. de Comm.]{.rubric} [xxx.](04-commune-sanctorum.md#commune-unius-martyris-laudes)
 
-[]{#s-clementis-ad-benedictus}[Ad Benedictus, Antiph.]{.rubric} Cum iter ad mare cœpisset, populus voce magna clamabat: Domine Jesu Christe, salva illum; et Clemens cum lacrymis dicebat: Suscipe, Pater, spiritum meum.
+[]{#s-clementis-ad-benedictus}[Ad Benedictus, Antiph.]{.antiphon} Cum iter ad mare cœpisset, populus voce magna clamabat: Domine Jesu Christe, salva illum; et Clemens cum lacrymis dicebat: Suscipe, Pater, spiritum meum.
 
 ::: heading
 [Oratio.]{.oration}
@@ -38491,7 +38491,7 @@ Amen.
 
 []{#s-clementis-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui nos annua beati Clementis, Martyris tui atque Pontificis solemnitate lætificas: concede propitius; ut cujus natalitia colimus, virtutem quoque passionis imitemur. Per Dominum.
 
-[Et fit com. S. Felicitatis, Ant.]{.rubric} [Date ei de fructu.](04-commune-sanctorum.md#commune-nec-virginum-nec-martyrum-laudes) ℣. [Diffusa.](04-commune-sanctorum.md#commune-virginum-laudes) [Oratio,]{.rubric} Præsta, quæsumus, [ut supra.]{.rubric} [1636.](#s-felicitatis-oratio)
+[Et fit com. S. Felicitatis, Ant.]{.rubric} [Date ei de fructu.](04-commune-sanctorum.md#commune-nec-virginum-nec-martyrum-laudes) ℣. [Diffusa.](04-commune-sanctorum.md#commune-virginum-laudes) [Oratio]{.oration}, Præsta, quæsumus, [ut supra.]{.rubric} [1636.](#s-felicitatis-oratio)
 
 [Ad Horas, Antiph. de Laudibus, Capit. et ℟℟. br. de Comm. unius Mart.]{.rubric} [xxxi.](04-commune-sanctorum.md#commune-unius-martyris-ad-tertiam)
 
@@ -38518,7 +38518,7 @@ Amen.
 []{#s-joannis-a-cruce-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui sanctum Joannem Confessorem tuum perfectæ sui abnegationis, et crucis amatorem eximium effecisti, concede: ut ejus imitationi jugiter inhærentes, gloriam assequamur æternam. Per Dominum.
 
 <!-- pdf 1744 = p. 1639 -->
-[]{#pg-1639}[Deinde fit com. S. Clementis, Papæ et Mart. Antiph.]{.rubric} Dedisti Domine, habitaculum Martyri tuo Clementi in mari, in modum templi mormorei,<!-- sic --> Angelicis manibus præparatum, iter præbens populo terræ, ut enarrent mirabilia tua. ℣. Justus ut palma florebit. ℟. Sicut cedrus Libani multiplicabitur. [Oratio,]{.rubric} Deus, qui nos, [ut supra.]{.rubric} [1638.](#s-clementis-oratio)
+[]{#pg-1639}[Deinde fit com. S. Clementis, Papæ et Mart. Antiph.]{.rubric} Dedisti Domine, habitaculum Martyri tuo Clementi in mari, in modum templi mormorei,<!-- sic --> Angelicis manibus præparatum, iter præbens populo terræ, ut enarrent mirabilia tua. ℣. Justus ut palma florebit. ℟. Sicut cedrus Libani multiplicabitur. [Oratio]{.oration}, Deus, qui nos, [ut supra.]{.rubric} [1638.](#s-clementis-oratio)
 
 []{#festum-chrysogonus}[Postea S. Chrysogoni Mart. Antiph.]{.rubric} [Iste sanctus.](04-commune-sanctorum.md#commune-unius-martyris) ℣. [Gloria et.](04-commune-sanctorum.md#commune-unius-martyris)
 
@@ -38568,7 +38568,7 @@ Amen.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-[In Laudibus fit com. S. Chrysogoni <!-- pdf 1746 = p. 1641 -->[]{#pg-1641} Mart. Antiph.]{.rubric} [Qui odit.](04-commune-sanctorum.md#commune-unius-martyris) ℣. [Justus.](04-commune-sanctorum.md#commune-unius-martyris) [Oratio,]{.rubric} Adesto, Domine, [ut supra.]{.rubric} [1639.](#s-chrysogoni-oratio)
+[In Laudibus fit com. S. Chrysogoni <!-- pdf 1746 = p. 1641 -->[]{#pg-1641} Mart. Antiph.]{.rubric} [Qui odit.](04-commune-sanctorum.md#commune-unius-martyris) ℣. [Justus.](04-commune-sanctorum.md#commune-unius-martyris) [Oratio]{.oration}, Adesto, Domine, [ut supra.]{.rubric} [1639.](#s-chrysogoni-oratio)
 
 [Vesperæ a Capitulo de]{.rubric} [[seq.]{.rubric}](#p1641-s-catharinae) [com. præc. et B. Elisabeth Bonæ, Virg. iii. Ordinis.]{.rubric}
 
@@ -38588,7 +38588,7 @@ Amen.
 
 []{#s-catharinae-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui dedisti legem Moysi in summitate montis Sinai, et in eodem loco per sanctos Angelos tuos corpus beatæ Catharinæ Virginis et Martyris tuæ mirabiliter collocasti: præsta quæsumus; ut ejus meritis et intercessione, ad montem, qui Christus est, pervenire valeamus. Qui tecum vivit et regnat.
 
-[Et fit com. S. Joannis a Cruce, Conf. Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. [Justum.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [Oratio,]{.rubric} Deus qui, [ut supra.]{.rubric} [1638.](#s-joannis-a-cruce-oratio)
+[Et fit com. S. Joannis a Cruce, Conf. Antiph.]{.rubric} [Hic vir.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. [Justum.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [Oratio]{.oration}, Deus qui, [ut supra.]{.rubric} [1638.](#s-joannis-a-cruce-oratio)
 
 []{#festum-elisabeth-bona}[Deinde B. Elisabeth Virg. Antiph.]{.rubric} [Simile est.](04-commune-sanctorum.md#commune-virginum) ℣. [Diffusa.](04-commune-sanctorum.md#commune-virginum)
 
@@ -38652,7 +38652,7 @@ Amen.
 []{#s-leonardi-i-vesperae}[Ad Vesperas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Spiritus Domini misit me, ut prædicarem captivis indulgentiam, et mederer contritis corde. [Psalm.]{.rubric} [Dixit Dominus, [cum reliquis ut in i. Vesperis Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
+1. Spiritus Domini misit me, ut prædicarem captivis indulgentiam, et mederer contritis corde. [Psalm.]{.psalm-ref} [Dixit Dominus, [cum reliquis ut in i. Vesperis Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
 2. Data est mihi gratia a Deo ut sim minister Christi Jesu, sanctificans Evangelium Dei.
 3. In sua infirmitate non despexit seipsum; sed oravit Dominum, et ipse curavit eum.
 4. Concaluit cor meum intra me, et in meditatione mea exardescet ignis.
@@ -38706,7 +38706,7 @@ Temperat orbem. Amen.
 ℣. Ora pro nobis, beate Leonarde. \
 ℟. Ut digni efficiamur promissionibus Christi.
 
-[]{#s-leonardi-ad-magnificat-i}[Ad Magnificat, Antiph.]{.rubric} Quasi sol illuminans per omnia respexit, et gloria Domini plenum fuit ministerium ejus.
+[]{#s-leonardi-ad-magnificat-i}[Ad Magnificat, Antiph.]{.antiphon} Quasi sol illuminans per omnia respexit, et gloria Domini plenum fuit ministerium ejus.
 
 ::: heading
 [Oratio.]{.oration}
@@ -38714,19 +38714,19 @@ Temperat orbem. Amen.
 
 []{#s-leonardi-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui in obstinatis peccatorum cordibus ad pœnitentiam flectendis beatum Leonardum Confessorem tuum <!-- pdf 1749 = p. 1644 -->[]{#pg-1644} opere ac sermone potentem effecisti: da quæsumus; ut per ejus preces et merita e cordibus nostris contritionis lacrymas elicere valeamus. Per Dominum.
 
-[]{#s-leonardi-matutinum}[Ad Matutinum, Invitatorium.]{.rubric} Deum qui dat verbum evangelizantibus, \* Venite adoremus. [Psalm.]{.rubric} [Venite. 1.](01-psalterium.md#invitatorium-venite)
+[]{#s-leonardi-matutinum}[Ad Matutinum]{.hour}, [Invitatorium.]{.invitatory} Deum qui dat verbum evangelizantibus, \* Venite adoremus. [Psalm.]{.psalm-ref} [Venite. 1.](01-psalterium.md#invitatorium-venite)
 
-[Hymnus,]{.rubric} [Dum tuas festo [ut supra in i. Vesperis.]{.rubric}](#hymnus-dum-tuas-festo)
+[Hymnus]{.hymn-ref}, [Dum tuas festo [ut supra in i. Vesperis.]{.rubric}](#hymnus-dum-tuas-festo)
 
 ::: heading
 [In primo Nocturno]{.nocturn} <!-- stop not visible in scan -->
 :::
 
-[Antiph.]{.rubric} Ipse est directus divinitus in pœnitentiam gentis, et tulit abominationem impietatis. [Psalmi de Comm. Conf. non Pont.]{.rubric}<!-- "t" not visible in scan --> [lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-matutinum)
+[Antiph.]{.antiphon} Ipse est directus divinitus in pœnitentiam gentis, et tulit abominationem impietatis. [Psalmi de Comm. Conf. non Pont.]{.rubric}<!-- "t" not visible in scan --> [lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-matutinum)
 
-[Antiph.]{.rubric} Consumpta est caro ejus a suppliciis, revertatur ad dies adolescentiæ suæ.
+[Antiph.]{.antiphon} Consumpta est caro ejus a suppliciis, revertatur ad dies adolescentiæ suæ.
 
-[Antiph.]{.rubric} Non moriar, sed vivam, et narrabo opera Domini.
+[Antiph.]{.antiphon} Non moriar, sed vivam, et narrabo opera Domini.
 
 ℣. Deprecabitur Deum, et placabilis ei erit. \
 ℟. Et videbit faciem ejus in jubilo.
@@ -38765,11 +38765,11 @@ Temperat orbem. Amen.
 [In secundo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Castigans castigavit me Dominus, et morti non tradidit me.
+[Antiph.]{.antiphon} Castigans castigavit me Dominus, et morti non tradidit me.
 
-[Antiph.]{.rubric} Surgam, et circuibo civitates, per vicos et plateas.
+[Antiph.]{.antiphon} Surgam, et circuibo civitates, per vicos et plateas.
 
-[Antiph.]{.rubric} Et continuo convaluit, et confortatus est, et prædicavit Dominum Jesum Christum.
+[Antiph.]{.antiphon} Et continuo convaluit, et confortatus est, et prædicavit Dominum Jesum Christum.
 
 ℣. A Domino factum est istud. \
 ℟. Et est mirabile in oculis nostris.
@@ -38805,12 +38805,12 @@ Temperat orbem. Amen.
 [In tertio Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.rubric} Stupebant autem omnes in magnitudine Dei: omnibus mirantibus in omnibus quæ faciebat.
+[Antiph.]{.antiphon} Stupebant autem omnes in magnitudine Dei: omnibus mirantibus in omnibus quæ faciebat.
 
 <!-- pdf 1752 = p. 1647 -->
-[]{#pg-1647}[Antiph.]{.rubric} Tonabat Deus in voce sua mirabiliter, faciens magna et inscrutabilia.
+[]{#pg-1647}[Antiph.]{.antiphon} Tonabat Deus in voce sua mirabiliter, faciens magna et inscrutabilia.
 
-[Antiph.]{.rubric} Sive in una tribu, sive in terra sua, sive in quocumque loco, singuli noverunt mirabilia Dei.
+[Antiph.]{.antiphon} Sive in una tribu, sive in terra sua, sive in quocumque loco, singuli noverunt mirabilia Dei.
 
 ℣. Spiritus Dei fecit illum. \
 ℟. Et spiraculum Omnipotentis vivificavit illum.
@@ -38863,7 +38863,7 @@ Temperat orbem. Amen.
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1. Paravit cor suum, ut investigaret legem Domini, et faceret et doceret in Israel. [Ps.]{.rubric} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1. Paravit cor suum, ut investigaret legem Domini, et faceret et doceret in Israel. [Ps.]{.psalm-ref} [Dominus regnavit, [cum reliquis.]{.rubric} 16.](01-psalterium.md#psalmus-92)
 2. In bonitate, et alacritate animæ suæ placuit Deo, et invenit gratiam coram oculis Domini.
 3. Cor hominum investigavit, revelans quæ præterierunt, et quæ superventura sunt.
 4. Florete flores quasi lilium, et date odorem, et frondete in gratiam, et collaudate canticum, et benedicite Deum in operibus suis.
@@ -38921,9 +38921,9 @@ Amen.
 ℣. Ora pro nobis, beate Leonarde. \
 ℟. Ut digni efficiamur promissionibus Christi.
 
-[]{#s-leonardi-ad-benedictus}[Ad Benedictus, Antiph.]{.rubric} Dedit illi Dominus fortitudinem, et usque in senectutem permansit illi virtus, ut ascenderet in excelsum locum, et obtinuit hæreditatem ejus.
+[]{#s-leonardi-ad-benedictus}[Ad Benedictus, Antiph.]{.antiphon} Dedit illi Dominus fortitudinem, et usque in senectutem permansit illi virtus, ut ascenderet in excelsum locum, et obtinuit hæreditatem ejus.
 
-[Oratio,]{.rubric} Deus, qui in obstinatis, [ut supra.]{.rubric} [1643.](#s-leonardi-oratio)
+[Oratio]{.oration}, Deus, qui in obstinatis, [ut supra.]{.rubric} [1643.](#s-leonardi-oratio)
 
 [Et fit com. S. Petri Alexandrini Episc. et Mart. Antiph.]{.rubric} [Qui odit.](04-commune-sanctorum.md#commune-unius-martyris) ℣. [Justus.](04-commune-sanctorum.md#commune-unius-martyris)
 
@@ -38933,16 +38933,16 @@ Amen.
 
 []{#s-petri-alexandrini-oratio}[I]{.lettrine}[nfirmitatem]{.smallcaps} nostram respice, omnipotens Deus: et, quia pondus propriæ actionis gravat, beati Petri, Martyris tui atque Pontificis, intercessio gloriosa nos protegat. Per Dominum nostrum.
 
-[]{#s-leonardi-ad-tertiam}[Ad Tertiam, Antiph.]{.rubric} In bonitate.
+[]{#s-leonardi-ad-tertiam}[Ad Tertiam]{.hour}, [Antiph.]{.antiphon} In bonitate.
 
-[Capitulum,]{.rubric} [Fratres, ipsi scitis,](#s-leonardi-capitulum-laudes) [ut supra.]{.rubric}
+[Capitulum]{.capitulum-ref}, [Fratres, ipsi scitis,](#s-leonardi-capitulum-laudes) [ut supra.]{.rubric}
 
-℟. [br.]{.rubric} Deprecabitur Deum: \* Et placabilis ei erit. Deprecabitur. \
+℟. [br.]{.responsory} Deprecabitur Deum: \* Et placabilis ei erit. Deprecabitur. \
 ℣. Et videbit faciem ejus in jubilo. Et. Gloria Patri. Deprecabitur. \
 ℣. A Domino factum est istud. \
 ℟. Et est mirabile in oculis nostris.
 
-[]{#s-leonardi-ad-sextam}[Ad Sextam, Antiph.]{.rubric} Cor hominum.
+[]{#s-leonardi-ad-sextam}[Ad Sextam]{.hour}, [Antiph.]{.antiphon} Cor hominum.
 
 ::: heading
 [Capitulum.]{.capitulum} [1. ad Thess. 2]{.citation}
@@ -38950,12 +38950,12 @@ Amen.
 
 [V]{.lettrine}[os]{.smallcaps} testes estis, et Deus, quam sancte, et juste, et sine querela vobis, qui credidistis, fuimus.
 
-℟. [br.]{.rubric} A Domino \* Factum est istud. A Domino. \
+℟. [br.]{.responsory} A Domino \* Factum est istud. A Domino. \
 ℣. Et est mirabile in oculis nostris. Factum. Gloria Patri. A Domino. \
 ℣. Spiritus Dei fecit <!-- pdf 1755 = p. 1650 -->[]{#pg-1650} illum. \
 ℟. Et spiraculum omnipotentis vivificavit illum.
 
-[]{#s-leonardi-ad-nonam}[Ad Nonam, Antiph.]{.rubric} In sonitu magno.
+[]{#s-leonardi-ad-nonam}[Ad Nonam]{.hour}, [Antiph.]{.antiphon} In sonitu magno.
 
 ::: heading
 [Capitulum.]{.capitulum} [1. ad Thess. 2.]{.citation}
@@ -38963,14 +38963,14 @@ Amen.
 
 [I]{.lettrine}[deo]{.smallcaps} et nos gratias agimus Deo sine intermissione, quoniam cum accepissetis a nobis verbum auditus Dei, accepistis illud, non ut verbum hominum; sed, sicut est vere, verbum Dei; qui operatur in vobis, qui credidistis.
 
-℟. [br.]{.rubric} Spiritus Dei \* Fecit illum. Spiritus. \
+℟. [br.]{.responsory} Spiritus Dei \* Fecit illum. Spiritus. \
 ℣. Et spiraculum omnipotentis vivificavit illum. Fecit. Gloria Patri. Spiritus. \
 ℣. Vota mea Domino reddam in conspectu omnis populi ejus. \
 ℟. In atriis domus Domini, in medio tui Jerusalem.
 
 []{#s-leonardi-ii-vesperae}[In ii. Vesp. omnia ut in]{.rubric} [[primis]{.rubric}](#s-leonardi-i-vesperae) [præter ad Magnificat]{.rubric}
 
-[]{#s-leonardi-ad-magnificat-ii}[Antiph.]{.rubric} Corona fratrum circa illum, quasi rami palmæ, steterunt omnes. Et ipse quasi oliva pullulans, et quasi cypressus se extollens, accepit a Domino stolam gloriæ in consummationem virtutis.
+[]{#s-leonardi-ad-magnificat-ii}[Antiph.]{.antiphon} Corona fratrum circa illum, quasi rami palmæ, steterunt omnes. Et ipse quasi oliva pullulans, et quasi cypressus se extollens, accepit a Domino stolam gloriæ in consummationem virtutis.
 
 ::: heading
 [Oratio]{.oration-ref} [[ut supra.]{.ref}](#s-leonardi-oratio)
@@ -38988,7 +38988,7 @@ Amen.
 
 [Omnia de Communi Virginum,]{.rubric} [lxxxvi.](04-commune-sanctorum.md#commune-virginum) [præter sequentia.]{.rubric}
 
-[Ant.]{.rubric} [Veni sponsa.](04-commune-sanctorum.md#commune-virginum) [℣.]{.rubric} [Specie.](04-commune-sanctorum.md#commune-virginum)
+[Ant.]{.antiphon-ref} [Veni sponsa.](04-commune-sanctorum.md#commune-virginum) [℣.]{.versicle-ref} [Specie.](04-commune-sanctorum.md#commune-virginum)
 
 ::: heading
 [Oratio.]{.oration}
@@ -38998,7 +38998,7 @@ Amen.
 
 [Deinde Feriæ in Adventu.]{.rubric}
 
-[]{#festum-raymundus-lullus}[Postea B. Raymundi Lulli Martyris iii. Ordinis, Antiph.]{.rubric} [Iste sanctus.](04-commune-sanctorum.md#commune-unius-martyris) [℣.]{.rubric} [Gloria et.](04-commune-sanctorum.md#commune-unius-martyris)
+[]{#festum-raymundus-lullus}[Postea B. Raymundi Lulli Martyris iii. Ordinis, Antiph.]{.rubric} [Iste sanctus.](04-commune-sanctorum.md#commune-unius-martyris) [℣.]{.versicle-ref} [Gloria et.](04-commune-sanctorum.md#commune-unius-martyris)
 
 ::: heading
 [Oratio.]{.oration}
@@ -39082,7 +39082,7 @@ Amen.
 
 [In Laudibus fit com. Feriæ in Adventu.]{.rubric}
 
-[Deinde B. Raymundi Lulli Mart. Antiph.]{.rubric} [Qui odit.](04-commune-sanctorum.md#commune-unius-martyris) ℣. [Justus.](04-commune-sanctorum.md#commune-unius-martyris) [Oratio,]{.rubric} Deus, qui beatum, [ut supra.]{.rubric} [1650.](#b-raymundi-lulli-oratio)
+[Deinde B. Raymundi Lulli Mart. Antiph.]{.rubric} [Qui odit.](04-commune-sanctorum.md#commune-unius-martyris) ℣. [Justus.](04-commune-sanctorum.md#commune-unius-martyris) [Oratio]{.oration}, Deus, qui beatum, [ut supra.]{.rubric} [1650.](#b-raymundi-lulli-oratio)
 
 [Vesperæ de]{.rubric} [[seq.]{.rubric}](#p1653-s-jacobi-de-marchia) [com. præc. et Feriæ in Adventu.]{.rubric}
 
@@ -39105,7 +39105,7 @@ Amen.
 
 []{#s-jacobi-de-marchia-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui ad animarum salutem, et peccatores e vitiorum cœno ad viam virtutis revocandos, beatum Jacobum Confessorem tuum Evangelii præconem eximium effecisti: concede propitius; ut ejus intercessione a peccatis omnibus expiati, vitam consequamur æternam. Per Dominum.
 
-[Et fit com. B. Delphinæ, Ant.]{.rubric} [Veni sponsa.](04-commune-sanctorum.md#commune-virginum) ℣. [Diffusa.](04-commune-sanctorum.md#commune-virginum) [Oratio,]{.rubric} Deus, qui beatam, [ut supra.]{.rubric} [1650.](#b-delphinae-oratio)
+[Et fit com. B. Delphinæ, Ant.]{.rubric} [Veni sponsa.](04-commune-sanctorum.md#commune-virginum) ℣. [Diffusa.](04-commune-sanctorum.md#commune-virginum) [Oratio]{.oration}, Deus, qui beatam, [ut supra.]{.rubric} [1650.](#b-delphinae-oratio)
 
 <!-- pdf 1759 = p. 1654 -->
 []{#pg-1654}[Deinde commemoratio Feriæ in Adventu.]{.rubric}

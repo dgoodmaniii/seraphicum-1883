@@ -199,7 +199,7 @@ Joannes Ponzi Substitutus.
 
 1\. Quae est ista, \* speciósa sicut colúmba, quasi rosa plantáta super rivos aquárum?
 
-[Psalmi]{.rubric} [[ut in Festis B. M. V.]{.rubric}](04-commune-sanctorum.md#festa-bmv-per-annum-i-vesperae)
+[Psalmi]{.psalm-ref} [[ut in Festis B. M. V.]{.rubric}](04-commune-sanctorum.md#festa-bmv-per-annum-i-vesperae)
 
 2\. Virgo potens, \* sicut turris David; mille clypei pendent ex ea, omnis armatúra fórtium.
 
@@ -270,7 +270,7 @@ Beata es, \* Virgo María, Dei Génitrix, quae credidísti Dómino; perfécta su
 []{#supplementum-ssmi-rosarii-matutinum}[Ad Matutinum.]{.hour}
 :::
 
-[Invitatorium.]{.rubric} Solemnitátem Rosárii Vírginis Maríae celebrémus: \* Christum ejus Fílium adorémus Dóminum.
+[Invitatorium.]{.invitatory} Solemnitátem Rosárii Vírginis Maríae celebrémus: \* Christum ejus Fílium adorémus Dóminum.
 
 ::: heading
 []{#hymnus-in-monte-olivis-consito}[Hymnus.]{.hymn}
@@ -310,13 +310,13 @@ In sempitérna saecula. Amen
 []{#supplementum-ssmi-rosarii-i-nocturno}[In primo Nocturno.]{.nocturn}
 :::
 
-[Ant.]{.rubric} Angelus Gábriel \* nuntiávit Maríae: et concépit de Spíritu Sancto.
+[Ant.]{.antiphon} Angelus Gábriel \* nuntiávit Maríae: et concépit de Spíritu Sancto.
 
 [Psalmi trium Nocturnorum]{.rubric} [[ut in Festis B. M. V.]{.rubric}](04-commune-sanctorum.md#festa-bmv-per-annum-i-nocturno-psalmi)
 
-[Ant.]{.rubric} Intrávit María \* in domum Zacharíae, et salutávit Elísabeth.
+[Ant.]{.antiphon} Intrávit María \* in domum Zacharíae, et salutávit Elísabeth.
 
-[Ant.]{.rubric} Péperit Fílium \* suum primogénitum, et reclinávit eum in praesépio.
+[Ant.]{.antiphon} Péperit Fílium \* suum primogénitum, et reclinávit eum in praesépio.
 
 ℣. Sancta Dei Génitrix semper Virgo María. \
 ℟. Intercéde pro nobis ad Dóminum Deum nostrum.
@@ -354,11 +354,11 @@ In sempitérna saecula. Amen
 []{#supplementum-ssmi-rosarii-ii-nocturno}[In secundo Nocturno.]{.nocturn}
 :::
 
-[Ant.]{.rubric} Cum indúcerent \* Jesum paréntes ejus, ut sísterent eum Dómino, Símeon accépit eum in ulnas suas, et benedíxit Deum.
+[Ant.]{.antiphon} Cum indúcerent \* Jesum paréntes ejus, ut sísterent eum Dómino, Símeon accépit eum in ulnas suas, et benedíxit Deum.
 
-[Ant.]{.rubric} Requiréntes \* Jesum paréntes ejus, invenérunt illum post tríduum in médio doctórum.
+[Ant.]{.antiphon} Requiréntes \* Jesum paréntes ejus, invenérunt illum post tríduum in médio doctórum.
 
-[Ant.]{.rubric} Coepit contristári, \* et factus est sudor ejus in horto, sicut guttae sánguinis.
+[Ant.]{.antiphon} Coepit contristári, \* et factus est sudor ejus in horto, sicut guttae sánguinis.
 
 ℣. Post partum, Virgo, invioláta permansísti. \
 ℟. Dei Génitrix, intercéde pro nobis.
@@ -394,11 +394,11 @@ In sempitérna saecula. Amen
 []{#supplementum-ssmi-rosarii-iii-nocturno}[In tertio Nocturno.]{.nocturn}
 :::
 
-[Ant.]{.rubric} Apprehéndit \* Pilátus Jesum, et flagellávit.
+[Ant.]{.antiphon} Apprehéndit \* Pilátus Jesum, et flagellávit.
 
-[Ant.]{.rubric} Milites plecténtes \* corónam de spinis, imposuérunt super caput ejus.
+[Ant.]{.antiphon} Milites plecténtes \* corónam de spinis, imposuérunt super caput ejus.
 
-[Ant.]{.rubric} Crucis impérium \* super húmerum ejus: regnávit a ligno Deus.
+[Ant.]{.antiphon} Crucis impérium \* super húmerum ejus: regnávit a ligno Deus.
 
 ℣. Speciósa facta es et suavis. \
 ℟. In delíciis tuis, sancta Dei Génitrix.
@@ -443,7 +443,7 @@ In sempitérna saecula. Amen
 [et per Horas]{.hour}, [Antiph.]{.antiphon}
 :::
 
-1\. Laetáre, \* Virgo Mater; surréxit Christus de sepúlchro. [Psalm.]{.rubric} [Dóminus regnávit, [cum reliquis]{.rubric} 16.](01-psalterium.md#psalmus-92)
+1\. Laetáre, \* Virgo Mater; surréxit Christus de sepúlchro. [Psalm.]{.psalm-ref} [Dóminus regnávit, [cum reliquis]{.rubric} 16.](01-psalterium.md#psalmus-92)
 
 2\. Ascéndit Deus \* in jubilatióne, et Dóminus in voce tubae.
 
@@ -498,7 +498,7 @@ In sempitérna saecula. Amen.
 
 Solemnitátem \* hodiérnam sanctíssimi Rosárii Genitrícis Dei Maríae devóte celebrémus, ut ipsa pro nobis intercédat ad Dóminum Jesum Christum.
 
-[Oratio.]{.rubric} [Deus, cujus, [ut ad Vesperas.]{.rubric}](#supplementum-ssmi-rosarii-oratio)
+[Oratio.]{.oration-ref} [Deus, cujus, [ut ad Vesperas.]{.rubric}](#supplementum-ssmi-rosarii-oratio)
 
 [Deinde fit com. Dominicae.]{.rubric}
 

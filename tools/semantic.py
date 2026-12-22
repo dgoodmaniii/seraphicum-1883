@@ -389,6 +389,61 @@ def mark_refs(line):
     return line
 
 
+# inline labels: a rubric span that is only a label ("Antiph.", "Psalm.", "Ad Magnificat, Antiph.")
+LABELS = [
+    ('antiphon', r'(?:Alia\s+)?(?:Antiph|Ant|Antiphona|Antiphonæ|Antiphonae)\.?'),
+    ('psalm', r'(?:Ps|Psal|Psalm|Psalmus|Psalmi)\.?'),
+    ('hymn', r'(?:Hymnus|Hymn)\.?'),
+    ('capitulum', r'(?:Capitulum|Capit|Cap)\.?'),
+    ('oration', r'(?:Oremus\.?\s+)?(?:Alia\s+)?Oratio\.?|Oremus\.?'),
+    ('blessing', r'Benedictio\.?'),
+    ('absolution', r'Absolutio\.?'),
+    ('invitatory', r'(?:Invitatorium|Invitator|Invitat)\.?'),
+    ('responsory', r'(?:℟\.\s*)?br\.|Responsorium(?:\s+breve)?\.?'),
+    ('versicle', r'℣\.|Versus\.?|Versiculus\.?'),
+    ('lesson', r'Lectio\s+brevis\.?|Lectio\s+br\.'),
+    ('canticle', r'Canticum\.?'),
+    ('preces', r'Preces\.?'),
+]
+SEASON = (r'(?:Tempore\s+Paschali|Temp\.\s*Pasch\.|T\.\s*P\.|Per\s+Annum|In\s+Adventu|In\s+Quadrag(?:esima|\.)|'
+          r'Tempore\s+Passionis|Extra\s+Tempus\s+Paschale)')
+
+
+def label_class(t):
+    """Return marked-up label text for a rubric span's content, or None."""
+    t = t.strip()
+    m = re.fullmatch(r'(.*?)([,;:]?)', t)
+    core, punct = m.group(1), m.group(2)
+    for cls, pat in LABELS:
+        if re.fullmatch(pat, core):
+            return f'[{core}]{{.{cls}}}' + punct
+    mm = re.fullmatch(rf'({CANTICLE_AD})[.,]?\s*(?:{PART["antiphon"]})?', core)
+    if mm:
+        return f'[{core}]{{.antiphon}}' + punct
+    for pre, cls0 in ((HOUR, 'hour'), (SEASON, 'season')):
+        mm = re.fullmatch(rf'({pre})([.,]?)\s+(.*)', core)
+        if mm:
+            rest = label_class(mm.group(3))
+            if rest:
+                return f'[{mm.group(1)}]{{.{cls0}}}{mm.group(2)} ' + rest + punct
+    return None
+
+
+INLINE_RUB = re.compile(r'\[([^\[\]]{1,60})\]\{\.rubric\}(\s+\[(?:[^\[\]]|\[[^\]]*\]\{[^}]*\})*\]\()?')
+
+
+def mark_labels(line):
+    def rep(m):
+        lab = label_class(m.group(1))
+        if lab is None:
+            return m.group(0)
+        if m.group(2):
+            # followed by a link: a label that points to a text printed elsewhere
+            lab = re.sub(r'\{\.(\w+)\}(?=[,;:]?$)', r'{.\1-ref}', lab)
+        return lab + (m.group(2) or '')
+    return INLINE_RUB.sub(rep, line)
+
+
 def convert(text):
     lines = text.split('\n')
     out = []
@@ -438,6 +493,12 @@ def convert(text):
     # mark reference headings inside heading blocks
     buf = re.sub(r'^::: heading\n.*?\n:::$',
                  lambda m: '\n'.join(mark_refs(l) for l in m.group(0).split('\n')), buf, flags=re.M | re.S)
+    # inline labels everywhere outside heading blocks
+    parts = re.split(r'(^::: heading\n.*?\n:::$)', buf, flags=re.M | re.S)
+    buf = ''.join(p if p.startswith('::: heading\n') else
+                  '\n'.join(l if l.lstrip().startswith('<!--') and l.rstrip().endswith('-->') else mark_labels(l)
+                            for l in p.split('\n'))
+                  for p in parts)
     buf = smallcaps(buf)
     # fenced divs need blank lines around them
     buf = re.sub(r'([^\n])\n(::: (?:heading|center)\n)', r'\1\n\n\2', buf)
