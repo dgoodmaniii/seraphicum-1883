@@ -535,16 +535,20 @@ local function make_heading(group)
 end
 
 -- Split the lines of a heading block into headings.
--- "Ad Vesperas, Capitulum. Rom. 13. 11" in one heading line: split into
--- the hour heading and a capitulum heading of its own.  Likewise a rank
+-- "Ad Vesperas, Capitulum. Rom. 13. 11" (or ", Antiph.", ", Invitatorium.",
+-- ". Hymnus.", ", Oratio.") in one heading line: split into the hour
+-- heading and a heading of its own for the rest.  Likewise a rank
 -- printed on the same line as the feast name.
+local SPLIT_AFTER_HOUR = set { 'capitulum', 'capitulum-ref', 'antiphon', 'antiphon-ref',
+                               'invitatory', 'invitatory-ref', 'hymn', 'hymn-ref',
+                               'oration', 'oration-ref' }
 local function split_hour_capitulum(para)
   local inl = para.content
   local first, cap
   for i, el in ipairs(inl) do
     if el.t == 'Span' and #el.content > 0 then
       if not first then first = el end
-      if first and has(first, 'hour') and (has(el, 'capitulum') or has(el, 'capitulum-ref')) then
+      if first and has(first, 'hour') and el ~= first and SPLIT_AFTER_HOUR[el.classes[1]] then
         cap = i
         break
       end
