@@ -120,7 +120,12 @@
 \NewDocumentCommand\versline{}{\hangindent=1em\hangafter=1\relax}
 \NewDocumentEnvironment{brvcenter}{}{\par\begin{center}\setlength\parskip{0pt}}{\end{center}}
 \NewDocumentEnvironment{brvright}{}{\par\begin{flushright}}{\end{flushright}}
-\NewDocumentCommand\separator{}{\par\begin{center}\rule{.25\linewidth}{.3pt}\end{center}}
+% a short centred rule; no page or column break on either side of it, so
+% that it never ends a column under a heading or opens one
+\NewDocumentCommand\separator{}
+  {\par\nopagebreak\vspace{\topsep}\nopagebreak
+   {\centering\rule{.25\linewidth}{.3pt}\par}
+   \nopagebreak\vspace{\topsep}\nopagebreak}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% columns
 \usepackage{multicol}
