@@ -1,0 +1,239 @@
+%% breviarium-preamble.tex
+%% Preamble for breviarium.tex, the LaTeX edition of the
+%% Breviarium Romano-Seraphicum (Romae, 1883).
+%%
+%% Compile breviarium.tex with LuaLaTeX (TeX Live 2025 or later; the
+%% headings use the kernel's heading templates and the document is
+%% tagged).  breviarium.tex itself starts with
+%%   \DocumentMetadata{lang=la, pdfversion=2.0, pdfstandard=ua-2, tagging=on}
+%%   \documentclass[twoside]{book}
+%%   \input{breviarium-preamble}
+%%
+%% The page imitates the original: a small format set in two columns,
+%% a running title with the page number at the outer corner, centred
+%% headings, two-line initials followed by small capitals, and red
+%% rubrics.  References (page numbers and the text of a cross-reference,
+%% e.g. "Venite, 3") are printed in black even inside a red rubric.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% page
+\usepackage[paperwidth=110mm, paperheight=180mm,
+            top=13mm, bottom=9mm, inner=10mm, outer=9mm,
+            headheight=11pt, headsep=2.5mm, footskip=4mm]{geometry}
+\usepackage[fontsize=9pt]{fontsize}
+\linespread{1.0}
+\setlength\parindent{0pt}
+\setlength\parskip{0pt plus .5pt}
+\setlength\emergencystretch{1.5em}
+\clubpenalty=500 \widowpenalty=500
+\raggedbottom
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% fonts
+\usepackage{fontspec}
+% Signs that EB Garamond lacks (the crosses) come from FreeSerif.
+\directlua{
+  luaotfload.add_fallback("brvfallback", {"FreeSerif:mode=node;"})
+}
+\setmainfont{EBGaramond}[
+  Extension      = .otf,
+  UprightFont    = *-Regular,
+  ItalicFont     = *-Italic,
+  BoldFont       = *-SemiBold,
+  BoldItalicFont = *-SemiBoldItalic,
+  Ligatures      = {Common},
+  RawFeature     = {fallback=brvfallback}]
+% Gothic (blackletter) for the large headings: yfonts' Gothisch, OTF.
+\newfontfamily\gothfamily{ygoth.otf}[RawFeature={fallback=brvfallback}]
+
+\usepackage[latin]{babel}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% colour
+\usepackage{xcolor}
+\definecolor{rubrum}{RGB}{185,28,22}
+
+% A rubric (an instruction) and the label words inside the text
+% ("Antiph.", "Psalm.", "Lectio"): red.
+\NewDocumentCommand\rubrica{m}{{\color{rubrum}#1}}
+\NewDocumentCommand\lab{m}{{\color{rubrum}#1}}
+% A label inside a rubric: already red; no further marking.
+\NewDocumentCommand\labinrub{m}{#1}
+% Versicle and response signs, and the editorial signs of the cross:
+% red.
+\NewDocumentCommand\versiculum{}{{\color{rubrum}℣}}
+\NewDocumentCommand\responsum{}{{\color{rubrum}℟}}
+\NewDocumentCommand\crux{m}{{\color{rubrum}#1}}
+% References: black, even inside a rubric.  \xref links its text to its
+% target; \pgref prints the page of the target (replacing the page
+% number of the original edition); \refer is the pointer of a reference
+% heading ("ut ad Laudes").
+\NewDocumentCommand\xref{mm}{{\color{black}\hyperref[#1]{#2}}}
+\NewDocumentCommand\pgref{m}{\pageref*{#1}}
+\NewDocumentCommand\refer{m}{{\color{black}#1}}
+% A link target.
+\NewDocumentCommand\anchor{m}{\phantomsection\label{#1}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% initials
+\usepackage{lettrine}
+\setcounter{DefaultLines}{2}
+\setlength\DefaultNindent{0pt}
+\setlength\DefaultSlope{0pt}
+\renewcommand\LettrineFontHook{\color{black}}
+\renewcommand\LettrineTextFont{\scshape}
+\setlength\DefaultFindent{.5pt}
+% A large initial that does not begin a paragraph.
+\NewDocumentCommand\initialis{m}{{\fontsize{13pt}{9pt}\selectfont #1}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% verses
+% Psalm verses, hymn lines, preces: each line its own paragraph, with
+% its continuation lines indented.
+\NewDocumentEnvironment{versus}{}{\par}{\par}
+\NewDocumentCommand\versline{}{\hangindent=1em\hangafter=1\relax}
+\NewDocumentEnvironment{brvcenter}{}{\par\begin{center}\setlength\parskip{0pt}}{\end{center}}
+\NewDocumentEnvironment{brvright}{}{\par\begin{flushright}}{\end{flushright}}
+\NewDocumentCommand\separator{}{\par\begin{center}\rule{.25\linewidth}{.3pt}\end{center}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% columns
+\usepackage{multicol}
+\setlength\columnsep{4mm}
+\setlength\columnseprule{.2pt}
+\setlength\multicolsep{2pt plus 1pt}
+\NewDocumentCommand\brvcolumnson{}{\begin{multicols}{2}}
+\NewDocumentCommand\brvcolumnsoff{}{\end{multicols}}
+\NewDocumentCommand\brvmainmatter{}{\mainmatter}
+
+% Lists (Pandoc's compact lists)
+\providecommand\tightlist{\setlength\itemsep{0pt}\setlength\parskip{0pt}}
+
+% Tables (calendar and tables of the front matter): full width, small.
+\usepackage{longtable,booktabs,array,calc}
+\NewDocumentEnvironment{brvtable}{}{\par\footnotesize\setlength\tabcolsep{2pt}}{\par}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% running heads
+\NewMarkClass{brv}
+\usepackage{fancyhdr}
+\fancyhf{}
+\fancyhead[C]{\footnotesize\itshape\FirstMark{brv}}
+\fancyhead[LE,RO]{\footnotesize\thepage}
+\renewcommand\headrulewidth{0pt}
+\pagestyle{fancy}
+\fancypagestyle{plain}{\fancyhf{}\fancyhead[LE,RO]{\footnotesize\thepage}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% headings
+% Every heading of the book is a template heading (kernel heading
+% templates, \DeclareInstance{heading}...), so that it is tagged as a
+% section title (H1-H6) at its level.  The levels:
+%   -1 part            (Gothic)   PROPRIUM SANCTORUM
+%    0 title, month, season (Gothic)  bulls, rubric chapters, FESTA JULII
+%      (part, month and season run across both columns; the rest stand
+%      in a column, as in the original)
+%    1 date, day                  DIE I. JULII; DOMINICA I. ADVENTUS
+%    2 feast                      In Festo Pretiosissimi Sanguinis...
+%    3 hour                       Ad Laudes; In i. Vesperis
+%    4 nocturn                    In ii. Nocturno
+%    5 lesson, capitulum, hymn, oration, antiphon, invitatory, psalm,
+%      canticle, absolution, blessing, responsory, versicle, preces,
+%      and their -ref forms ("Oratio ut ad Laudes"), generic
+% Lines that only qualify a heading (rank, source, citation, variant)
+% are set as further lines of that heading, styled by \brvline.
+%
+% A heading is written \brvhead{<class>}{<keys>}{<title>}, the keys
+% being bookmark=, running= (for the running head) and label=.
+\ExplSyntaxOn
+\cs_new_protected:Npn \__brv_counter:n #1
+  { \cs_if_exist:cF { c@brv#1 } { \newcounter{brv#1} } }
+\NewDocumentCommand \brvhead { m m +m }
+  { \ParseLaTeXeHeading { brv-#1 } { \BooleanTrue } { #2 } { #3 } }
+% per-line styles inside a heading
+\NewDocumentCommand \brvline { m +m }
+  { \use:c { brv@line@#1 } {#2} }
+\cs_new_protected:Npn \__brv_linestyle:nn #1 #2
+  { \cs_set_protected:cpn { brv@line@#1 } ##1 { { #2 ##1 } } }
+\clist_map_inline:nn
+  { part, title, month, season, date, day, feast, hour, nocturn, plain,
+    generic, lesson, capitulum, hymn, oration, antiphon, invitatory,
+    psalm, canticle, absolution, blessing, responsory, versicle, preces }
+  { \__brv_linestyle:nn {#1} { } }
+\clist_map_inline:nn
+  { lesson, capitulum, hymn, oration, antiphon, invitatory, psalm,
+    canticle, absolution, blessing, responsory, versicle, preces }
+  { \__brv_linestyle:nn {#1-ref} { } }
+\__brv_linestyle:nn { rank }     { \itshape \small }
+\__brv_linestyle:nn { source }   { \upshape }
+\__brv_linestyle:nn { citation } { \itshape }
+\__brv_linestyle:nn { variant }  { \itshape }
+
+% all headings are centred, with the "headformat" below
+\DeclareInstance{headformat}{brv-centred}{hang}{ heading-indent = 0pt }
+
+% \__brv_heading:nnnnnn {class}{level}{before}{after}{decls}{bookmark level}
+\cs_new_protected:Npn \__brv_heading:nnnnnn #1 #2 #3 #4 #5 #6
+  {
+    \__brv_counter:n {#1}
+    \cs_gset:cpn { toclevel@brv#1 } {#6}
+    \DeclareInstance{heading}{brv-#1}{display}
+      {
+        , name                = brv#1
+        , level               = #2
+        , before-vspace       = #3
+        , after-vspace        = #4
+        , heading-decls       = \normalfont \centering #5
+        , mark-cmd            = \InsertMark{brv}{##1}
+        , headformat-instance = brv-centred
+      }
+  }
+
+% Gothic headings: black
+\__brv_heading:nnnnnn { part }   { -1 } { 0pt } { 6mm plus 2mm }
+  { \gothfamily \fontsize{19pt}{22pt}\selectfont } { 0 }
+\__brv_heading:nnnnnn { title }  { 0 } { 3mm plus 1.5mm minus 1mm } { 1.5mm plus .5mm }
+  { \gothfamily \fontsize{12pt}{14pt}\selectfont } { 1 }
+\__brv_heading:nnnnnn { month }  { 0 } { 4mm plus 2mm minus 1mm } { 2mm plus 1mm }
+  { \gothfamily \fontsize{15pt}{17pt}\selectfont } { 1 }
+\__brv_heading:nnnnnn { season } { 0 } { 4mm plus 2mm minus 1mm } { 2mm plus 1mm }
+  { \gothfamily \fontsize{13pt}{15pt}\selectfont } { 1 }
+% Other headings: red
+\__brv_heading:nnnnnn { date }   { 1 } { 3mm plus 1mm minus 1mm } { .5mm }
+  { \color{rubrum} \small } { 2 }
+\__brv_heading:nnnnnn { day }    { 1 } { 3mm plus 1mm minus 1mm } { 1mm }
+  { \color{rubrum} \large } { 2 }
+\__brv_heading:nnnnnn { feast }  { 2 } { 2mm plus 1mm minus .5mm } { 1mm }
+  { \color{rubrum} } { 3 }
+\__brv_heading:nnnnnn { hour }   { 3 } { 2mm plus 1mm minus .5mm } { .5mm }
+  { \color{rubrum} \itshape } { 4 }
+\__brv_heading:nnnnnn { nocturn } { 4 } { 1.5mm plus .5mm } { .5mm }
+  { \color{rubrum} \itshape } { 5 }
+\clist_map_inline:nn
+  { lesson, capitulum, hymn, oration, antiphon, invitatory, psalm,
+    canticle, absolution, blessing, responsory, versicle, preces, generic,
+    source, citation, rank, variant, plain }
+  {
+    \__brv_heading:nnnnnn {#1} { 5 } { 1mm plus .5mm } { .3mm }
+      { \color{rubrum} \itshape } { 6 }
+    \__brv_heading:nnnnnn {#1-ref} { 5 } { 1mm plus .5mm } { .3mm }
+      { \color{rubrum} \itshape } { 6 }
+  }
+% part headings begin a new page
+\DeclareInstance{heading}{brv-part}{display}
+  {
+    , name                = brvpart
+    , level               = -1
+    , start-code          = \clearpage
+    , after-penalty-vspace = 4mm
+    , after-vspace        = 6mm plus 2mm
+    , heading-decls       = \normalfont \centering
+                            \gothfamily \fontsize{19pt}{23pt}\selectfont
+    , mark-cmd            = \InsertMark{brv}{#1}
+    , headformat-instance = brv-centred
+  }
+\ExplSyntaxOff
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% links
+\usepackage{hyperref}
+\hypersetup{
+  hidelinks,
+  bookmarksdepth = 3,
+  bookmarksopen  = true,
+  bookmarksopenlevel = 0,
+  pdftitle   = {Breviarium Romano-Seraphicum (Romae, 1883)},
+  pdflang    = la,
+  pdfdisplaydoctitle = true,
+}

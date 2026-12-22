@@ -112,6 +112,16 @@ The rest of the book was checked automatically for other non-text graphics, and 
 - **Pages out of order.** The scan has pp. 151–152 after pp. 153–154. The assembled text follows the printed order. See `work/page-order.txt`.
 - **Manuscript note.** One marginal manuscript correction, on p. 1580, is recorded in a comment.
 
+## LaTeX edition
+
+[latex/breviarium.tex](latex/breviarium.tex) is a LaTeX version of the whole book, generated from `text/` by `python3 tools/to_latex.py` (Pandoc with the filter `tools/latex_filter.lua`). The Markdown is not changed by it. The layout is defined in [latex/breviarium-preamble.tex](latex/breviarium-preamble.tex), which is written by hand. Compile with LuaLaTeX (TeX Live 2025 or later), running it three times so that the page references settle: `lualatex breviarium.tex`.
+
+- The half-title and title pages are left out. The text begins with *Breviarii Romano-Seraphici initia et progressus*.
+- The page imitates the original: a small page (110 × 180 mm) in two columns, a running title with the page number at the outer corner, centred headings, and two-line initials followed by small capitals. The type is EB Garamond, with yfonts' Gothic (`ygoth.otf`) for the large headings: parts, months and seasons across both columns, and the titles of bulls, decrees and rubric chapters within a column. The signs of the cross, which EB Garamond lacks, are taken from FreeSerif.
+- Rubrics, labels such as *Antiph.* and *Psalm.*, and the signs ℣., ℟., ✚, ✠ and ☨ are red, as are the headings below the Gothic ones. References are black even inside a red rubric: both the text of a cross-reference (e.g. *Venite*, followed by its page) and the page numbers.
+- Page numbers in references are those of the LaTeX edition. A link text that ends in a page number of the 1883 print has that number replaced by `\pageref` to the link's target (5,103 places), so the print's own wrong page numbers are mended too. Numbers of rules, tables, responsories and ordinals are left as they are.
+- Every heading is a template heading (`\DeclareInstance{heading}…`), with a level from −1 (part) to 5 (lesson, hymn, psalm…), and the PDF is tagged (`\DocumentMetadata{… tagging=on}`, PDF 2.0, PDF/UA-2). Rank, source, citation and variant lines are set as further lines of the heading they qualify. Parts, titles, months, seasons, dates, days and feasts appear in the PDF bookmarks.
+
 ## Working files and regeneration
 
 - `work/pages/GGGG.md` is one file per PDF page. This is the editable source. G = PDF page; pages 1001–1972 are in `brev_02.pdf` at G − 1000.
@@ -120,3 +130,4 @@ The rest of the book was checked automatically for other non-text graphics, and 
 - `tools/assemble.py` builds `text/` from the page files: `python3 tools/assemble.py`.
 - `tools/linkcheck.py work/pages` reports missing link targets and duplicate ids.
 - `tools/rg_anchors.py` adds paragraph anchors to the Rubricæ generales.
+- `tools/to_latex.py` builds `latex/breviarium.tex` from `text/`.
