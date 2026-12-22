@@ -551,6 +551,17 @@ local function make_heading(group)
         done = true
       end
     end
+    -- "Ad Laudes, et per Horas": "et per Horas" a red line beneath the hour
+    if not done and ln.cls == 'hour' and stringify(inl):match('et per Horas%.?$') then
+      local pre = stringify(inl):match('^(.-),?%s*et per Horas%.?$')
+      if pre ~= '' then
+        table.insert(linesTex, '\\brvline{hour}{' .. texescape(pre) .. '}')
+      elseif #linesTex > 0 then
+        linesTex[#linesTex] = linesTex[#linesTex]:gsub(',}$', '}')
+      end
+      table.insert(linesTex, '\\brvline{perhoras}{et per Horas}')
+      done = true
+    end
     if not done then
       inl = conv(lettrines(inl))
       -- a line of another class inside the heading (a source or lesson
