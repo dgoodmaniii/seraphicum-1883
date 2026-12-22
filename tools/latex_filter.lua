@@ -1115,6 +1115,7 @@ local function drop_rules(blocks)
       end
       drop = heading_has(near(i - 1, -1), function(sp) return has(sp, 'part') end)
           or heading_has(near(i + 1, 1), function(sp) return sp.identifier == 'rubricae-generales' end)
+          or heading_has(near(i - 1, -1), function(sp) return sp.identifier == 'kalendarium' end)
     end
     if not drop then res:insert(b) end
   end
