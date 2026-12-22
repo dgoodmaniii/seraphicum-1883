@@ -65,7 +65,7 @@ The text in `text/` is [Pandoc Markdown](https://pandoc.org/MANUAL.html#pandocs-
   - The page files in `work/pages/` are working files in an HTML-span notation, with visible page markers for proofreading against the scan. `tools/assemble.py` converts them to Pandoc Markdown (via `tools/to_pandoc.py`).
 - **Psalms, canticles and hymns**: each verse line ends with a hard break (` \`) and stanzas are separated by blank lines. The asterisk at the mediant is `\*` and the flex is `†`.
 - **Versicles and responses** are written ℣. and ℟. A responsory is `℟. … \* …` followed by `℣. …`.
-- **Italic** print is `*…*`. Spelling and accents are kept exactly as printed. The diphthongs *ae* and *oe* are always written with the ligatures æ and œ, even where the print sets two letters, as it often does in the Supplementum. Where the letters are pronounced apart they stay separate (*Israel*, *Michael*, *Noe*, *aer*, *introeo*, *coerceo*, *coegit*). The print's own spellings are kept as they are, so *cælum* and *cœlum*, *cæteris* and *ceteris*, and *Raphæl* and *Raphael* all occur.
+- **Italic** print is `*…*`. Spelling and accents are kept exactly as printed. The diphthongs *ae* and *oe* are always written with the ligatures æ and œ, even where the print sets two letters, as it often does in the Supplementum. Where the letters are pronounced apart they stay separate (*Israel*, *Michael*, *Noe*, *aer*, *introeo*, *coerceo*, *coegit*). The book normally writes *alleluja*; the few places that print *alleluia* are made to agree. The print's own spellings are kept as they are, so *cælum* and *cœlum*, *cæteris* and *ceteris*, and *Raphæl* and *Raphael* all occur.
 - **Printer's errors** are transcribed as printed, with an HTML comment such as `<!-- sic: for … -->` (1,132 notes). Doubtful or damaged readings are also flagged in comments.
 
 ## Cross-references
@@ -77,7 +77,6 @@ Every printed cross-reference is a link to the text it actually refers to, not j
 - All 8,586 links in the section files resolve, and no id is used twice (checked by `tools/linkcheck.py` on the page files, and again on the assembled files).
 
 A few references point to texts that are not printed in this volume. Each case is noted in an HTML comment:
-- **Octave of S. Elisabeth.** The calendar says its office is "in fine Proprii Sanctorum", but it is not printed there. The links go to the only related rubric, on p. 1643.
 - **Renewal of Profession.** The rubric for 16 April refers to "in fine Rubricarum" for the renewal of Profession, but nothing on it is printed there. This reference is left unlinked.
 - **References that name several texts at once.** "Rubricæ circa finem Breviarii" (Rubricæ generales xxxvii) and the Lenten rubric on p. 333 each refer to several rubrics. An editorial list of links has been added after each, marked `<span class="editorial">[ed.: …]</span>`.
 
@@ -89,6 +88,7 @@ The rest of the book was checked automatically for other non-text graphics, and 
 
 ## Defects of the source scan and of this copy
 
+- **Octave of S. Elisabeth.** The calendar (19 and 26 November) says that among the Nuns of the Third Order the feast has an Octave, whose octave day is "ut in fine Proprii Sanctorum". The office is not printed there in this edition. It is **supplied editorially** at the end of the Proprium Sanctorum (end of `work/pages/1761.md`, between `BEGIN SUPPLIED TEXT` and `END SUPPLIED TEXT` comments), and the calendar links now go to it. The source is the earlier *Breviarium Romano-Seraphicum* (Rome: Typographia Tiberina, 1858), appendix pp. cxxvii–cxxix, read from the page images of the scan in the companion repository `seraphicum`. It gives the lessons of the second and third Nocturns (St Bonaventure's sermon on St Elisabeth; St Augustine on *Simile est regnum cælorum thesauro*). Its responsory references are linked to the same responsories in this book. Its closing rubrics about St Peter of Alexandria and Bl. Leonard of Port Maurice belong to the 1858 calendar; comments note how this book differs.
 - **Officium B. Mariæ in Sabbato.** Rubricæ generales viii and xxv send the reader to this office "circa finem Breviarii", but it is not printed in this edition. It is **supplied editorially** after the Festa B. M. V. per annum (end of `work/pages/1896.md`, between `BEGIN SUPPLIED TEXT` and `END SUPPLIED TEXT` comments). The source is the *Breviarium Romanum* (Pustet, 1898), read from its page images:
   - *Pars hiemalis*, pp. 158\*–161\*: the office per annum, the variants from Christmas to the Purification, and the third lessons for January to March;
   - *Pars verna*, pp. 172\*–174\*: the Paschaltide form, and the lessons for April and May;

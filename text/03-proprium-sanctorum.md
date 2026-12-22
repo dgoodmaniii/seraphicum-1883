@@ -39180,6 +39180,81 @@ Amen.
 
 [[Vesperæ]{.hour-inrub} de]{.rubric} [[sequenti]{.rubric}](#p835-omnium-ss-trium-ordinum) [cum commemoratione præcedentis et Feriæ in Adventu.]{.rubric}
 
+<!-- BEGIN SUPPLIED TEXT: Octava S. Elisabeth (26 Nov.). The calendar (p. XXXV-XXXVI) says that among the Nuns of the Third Order the feast of S. Elisabeth has an Octave, and the octave day is "duplex minus, ut in fine Proprii Sanctorum"; but nothing is printed here in this volume. It is supplied editorially from the earlier Breviarium Romano-Seraphicum (Romæ: ex Typographia Tiberina, 1858), appendix "Octavæ Sanctorum qui celebrantur a Tertio Ordine S. P. N. Francisci tamquam Patroni", pp. cxxvii-cxxix, read from the page images of the Google Books scan in the repository dgoodmaniii/seraphicum (pdf pages 1404-1406). Accents are omitted, as everywhere in this book; otherwise the wording, spelling, abbreviations and punctuation are those of the 1858 print. Its page references (lxvii, lxxviii: its Commune nec Virginum nec Martyrum) are replaced by links to the same responsories in this book. The heading of the eighth lesson is illegible in the scan and is supplied. In the 1858 book the feast of S. Elisabeth itself is marked "Omnia ut in corp. Breviarii hac ipsa die, sed de S. Pontiano nihil", as in this book's calendar. -->
+
+::: heading
+[DIE XXVI. NOVEMBRIS.]{#octava-s-elisabeth .date}
+
+[Octava S. Elisabeth.]{.feast}
+
+[Duplex minus.]{.rank}
+:::
+
+[Omnia ut in]{.rubric} [[Festo,]{.rubric}](#festum-elisabeth) [præter seq. [Lect.]{.lesson-inrub} I. [Noct.]{.nocturn-inrub} de Script. occurr.]{.rubric}
+
+::: heading
+[]{#octava-s-elisabeth-ii-nocturno}[In ii. Nocturno.]{.nocturn}
+
+[Ex Sermone sancti Bonaventuræ Episcopi de sancta Elisabeth.]{.source}
+
+[Lectio iv.]{.lesson}
+:::
+
+[C]{.lettrine}[ommendatur]{.smallcaps} beata Elisabeth super personam Judith, de qua dicitur: Hæc erat in omnibus famosissima; timebat enim Deum valde, nec erat qui loqueretur verbum malum de ea. Hæc erat famosissima ex timore cordis; timebat enim Deum ex testimonio oris, nec erat qui loqueretur de ea verbum malum. Ex tribus siquidem, quantum ad proximum, acquiritur bona fama. Ex probitate; sic enim famosus fuit rex David, qui interpretatur manus fortis. Ex sapientia; sic enim famosus fuit rex Salomon: omnes enim desiderabant audire sapientiam ejus. Ex sanctitate: sic famosus fuit rex Josias. Sed beata Elisabeth fuit in omnibus his famosissima. Famosa enim fuit ex probitate, quam habuit contra carnem, quam subjugavit per cilicium asperitatis; contra mundum, quem subjugavit per eminentiam paupertatis; contra diabolum, quem subjugavit per exercitium humilitatis. De primo; Confortatum est cor tuum, eo quod castitatem amaveris, et post virum tuum alium nescieris: et ideo manus Domini confortavit te, et eris benedicta in æternum. Maximæ enim fuit austeritatis, carnem mortificavit austeritate, spiritum castitate. Vovit enim castitatem, sive continentiam in matrimonio, si superviveret marito, et in juventute elegit beatum Joannem Evangelistam castitatis suæ custodem.
+
+℟. [Propter veritatem. c.](04-commune-sanctorum.md#commune-nec-virginum-nec-martyrum-r4)
+
+::: heading
+[Lectio v.]{.lesson}
+:::
+
+[D]{.lettrine}[e]{.smallcaps} secundo, juxta Apostoli monitum: In omnibus exhibeamus nos, sicut Dei ministros, in multa patientia, in tribulatione; et sequitur: Per infamiam et bonam famam. Ista enim ministravit Domino in ministerio paupertatis. Cum enim esset filia regis, expulsa fuit a dotalitio sponsi, post mortem ejus compulsa in paupertate manere, vel vivere; in hara porcorum pernoctare, et media nocte veniens ad Fratres Minores, fecit eos cantare: Te Deum laudamus, præ gaudio paupertatis inventæ. Hæc confundit eos, qui paupertatem voverunt, et eidem libellum repudii porrigunt. Et nota, quod dicit, per infamiam et bonam famam. Hodie enim pauperes Christi infamantur, qui bonæ famæ sunt apud Deum, dum a malis hominibus blasphemantur, et eis molestiæ, et injuriæ inferuntur et detractiones. De tertio: Auribus nostris audivimus famam ejus. Verba sunt Angelorum famam Job commendantium. Cujus humilitas patuit, cum vetula, cui benefica fuerat, eam in lutum impulit, et signum fuit perfectæ humilitatis corde, et habitu Minorum, quem, ut potuit, assumpsit; sicut ego ipse audivi ab ejus Confessore, et ab ejus ancilla, quæ fuerat secum nutrita a juventute; quæ tantæ austeritatis erat, quod nec panem, nec carnes, nec pisces edebat, nec vinum bibebat, et super tabulas ad dormiendum jacebat.
+
+℟. [Dilexisti justitiam. c.](04-commune-sanctorum.md#commune-nec-virginum-nec-martyrum-r5)
+
+::: heading
+[Lectio vi.]{.lesson}
+:::
+
+[B]{.lettrine}[eata]{.smallcaps} Elisabeth fuit famosa in sapientia; sapiens enim fuit thesauraria, scholastica, operaria. De primo: Inventa pretiosa margarita, dedit omnia sua, et comparavit eam, non de vilibus, hoc est, de temporalibus, sed de lapidibus pretiosis fecit thesaurum suum, hoc est, de bonis spiritualibus, scilicet virtutum operibus. Unde regnum mundi commutavit in regnum cœli. Fama nominis ejus crescebat, et per cuncta ora volitabat. Unde ad exemplum ejus multæ nobiles egerunt pœnitentiam, et ingressæ sunt Religionem. De secundo; Sicut Salomoni infusa est sapientia dormiendo, sic isti Beatæ in orando, ut impleretur in ea illud: Vicisti famam virtutibus tuis. Legebat in libro conscientiæ, et conferebat cum Domino oratione, et Deus inspirabat sibi sapientiam suam in devotione, quod signatum est in juvene illo scholari, pro quo oravit, et oratione infusa eum inflammavit, et sic inflammatus Ordinem Minorum intravit: in quo diu et sancte vixit. De tertio; Patet in ejus miraculis; infirmos curabat, mortuos suscitabat, ut impleretur in ea illud: Exivit fama ejus in universam terram illam. Fuit etiam famosa pro religione et sanctitate sua. Sancta enim fuit per puritatem respectu sui, per pietatem respectu proximi, per charitatem respectu Dei. De primo: Velox apud cunctos fama percrebuit: Hæccine est illa inter pulchras pulcherrima? Pulchra enim fuit in conscientia, et pura. Cum enim adhuc esset quinquennis, ibat ante altare, Psalterium aperiendo, genuflexiones faciendo, et propter hanc puritatem contraxit divinam amicitiam. Qui diligit cordis munditiam, propter gratiam labiorum habebit amicum Regem. De secundo: Fama bona impinguat ossa. Erat enim plena pinguedine compassionis, quæ irrigat ariditatem mentis, condonat enim faciliter delinquentibus. Nunquam enim, sicut lego, invenitur irata, vel turbata: donabat indigentibus, serviebat impotentibus, ulcera, et apostemata contrectabat propriis manibus, esurientes alebat, nudis vestimenta præbebat, et mortuis sepulturam sollicite exhibebat. Et hoc patuit in Hospitali, quod ipsa construxit, ubi compassionem suam per opera pietatis ostendit. De tertio: Fama virtutis ejus diffundebatur ubique: quia charitas Dei erat diffusa in ejus corde; ut scilicet soli Christo per dilectionem adhæreret, omni alio delectabili ab ea remoto. Nam proprium filium anni et dimidii a se elongari fecit: duas ancillas, quas a juventute habuerat, ab ea ejus confessor amovit: possessionibus omnibus renuntiavit. Quia dicitur: Si dederit homo omnem substantiam domus suæ pro dilectione, quasi nihil reputabit eam. Unde ergo fuit famosa in sanctitate? Quia purissima in conversione, piissima in compassione, et ardentissima in dilectione.
+
+℟. [Fallax gratia. c.](04-commune-sanctorum.md#commune-nec-virginum-nec-martyrum-r6)
+
+::: heading
+[]{#octava-s-elisabeth-iii-nocturno}[In iii. Nocturno.]{.nocturn}
+
+[Lectio sancti Evangelii secundum Matthæum.]{.source}
+
+[Lectio vii.]{.lesson} [Cap. 13. 44.]{.citation}
+:::
+
+[I]{.lettrine}[n]{.smallcaps} illo tempore: Dixit Jesus discipulis suis parabolam hanc: Simile est regnum cœlorum thesauro abscondito in agro. Et reliqua.
+
+::: heading
+[Homilia sancti Augustini Episcopi.]{.source}
+
+[Quæst. ex Matth. q. 16.]{.citation}
+:::
+
+<!-- citation faint in the scan; "16" uncertain -->
+
+[I]{.lettrine}[deo]{.smallcaps} omnis scriba doctus in regno cœlorum similis est homini patri familias, qui profert de thesauro suo nova, et vetera. Utrum ista conclusione exponere voluit, quem dixerit thesaurum in agro absconditum? Quoniam sacræ Scripturæ intelliguntur: quæ nomine duorum Testamentorum, novi et veteris concluduntur, quemadmodum apud alium Evangelistam gladium bis acutum tali conclusione videtur exponere.
+
+℟. [Os suum aperuit. ci.](04-commune-sanctorum.md#commune-nec-virginum-nec-martyrum-r7)
+
+::: heading
+[Lectio viii.]{.lesson}
+:::
+
+[A]{.lettrine}[n]{.smallcaps} quia in parabolis ista locutus est? Et cum quæsisset ab eis, utrum intellexissent, responderunt, se intellexisse. Fortasse ista similitudine ultima patrisfamilias, proferentis de thesauro suo nova, et vetera, ostendere voluit, eum doctum habendum esse in Ecclesia, qui etiam Scripturas veteres parabolis explicatas intellexit, ab istis novis accipiens regulas, quia et ista Dominus per parabolas enuntiavit, quamvis ipse Christus esset finis illorum, id est, ut in eo illa die vetera complerentur.
+
+℟. [Regnum mundi. ci.](04-commune-sanctorum.md#commune-nec-virginum-nec-martyrum-r8)
+
+[Nona [Lectio]{.lesson-inrub} S. Petri Alexandrini Episc. et Martyr. ut in Breviario.]{.rubric}<!-- this Breviary prints no lesson of S. Peter of Alexandria: on 26 Nov. he has only a commemoration (p. 1643) -->
+
+[Festum B. Leonardi a Portu Mauritio reponitur extra Stat. Ecclesiast. in die ix. Decembr. In Stat. vero Ecclesiast. in die xii. ejusd. Mensis, tamquam in die propr. in perpetuum respective assignato.]{.rubric}<!-- this rubric belongs to the 1858 calendar, where B. Leonard was a duplex majus. In this book S. Leonard is a duplex ii. classis on 26 Nov., and the rubric on p. 1643 says that among the Nuns of the Third Order only a commemoration is made of the octave day of S. Elisabeth. -->
+<!-- END SUPPLIED TEXT: Octava S. Elisabeth. -->
+
 * * *
 
 [← 02-proprium-de-tempore.md](02-proprium-de-tempore.md) | [Contents](README.md) | [04-commune-sanctorum.md →](04-commune-sanctorum.md)

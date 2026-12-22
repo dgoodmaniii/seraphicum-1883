@@ -7901,7 +7901,7 @@ Pater noster. Ave, Maria. ℣. [Deus in adjutorium. 15.](#psalterium-dominica-la
 
 [Antiph.]{.antiphon} Dixit Dominus.
 
-[]{#rubrica-antiphona-alleluia-vesperarum}[Tempore Paschali]{.season}, [Antiph.]{.antiphon} Alleluia. [Sub qua sola [Antiph.]{.antiphon-inrub} dicuntur omnes [Psalmi]{.psalm-inrub} Vesperarum, tam in Dominicis, quam in Feriis.]{.rubric}
+[]{#rubrica-antiphona-alleluja-vesperarum}[Tempore Paschali]{.season}, [Antiph.]{.antiphon} Alleluja. [Sub qua sola [Antiph.]{.antiphon-inrub} dicuntur omnes [Psalmi]{.psalm-inrub} Vesperarum, tam in Dominicis, quam in Feriis.]{.rubric}
 
 ::: heading
 []{#psalmus-109}[Psalmus 109.]{.psalm}
@@ -9725,12 +9725,12 @@ Et pro nobis Christum exora.
 
 []{#regina-caeli}[A [Completorio]{.hour-inrub} Sabbati sancti usque [ad Nonam]{.hour-inrub} Sabbati post Pentecosten inclusive. [Ant.]{.antiphon-inrub}]{.rubric}
 
-[R]{.lettrine}[egina]{.smallcaps} cœli, lætare, alleluia.\
-Quia quem meruisti portare, alleluia.\
-Resurrexit sicut dixit, alleluia.\
-Ora pro nobis Deum, alleluia.
+[R]{.lettrine}[egina]{.smallcaps} cœli, lætare, alleluja.\
+Quia quem meruisti portare, alleluja.\
+Resurrexit sicut dixit, alleluja.\
+Ora pro nobis Deum, alleluja.
 
-℣. Gaude, et lætare, Virgo Maria, alleluia. ℟. Quia surrexit Dominus vere, alleluia.
+℣. Gaude, et lætare, Virgo Maria, alleluja. ℟. Quia surrexit Dominus vere, alleluja.
 
 ::: heading
 [Oremus. Oratio.]{.oration}

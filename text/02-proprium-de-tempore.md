@@ -19926,11 +19926,11 @@ Mulieres sedentes ad monumentum lamentabantur, flentes Dominum.
 
 [Et sic dicitur usque [ad Nonam]{.hour-inrub}.]{.rubric}
 
-[]{#sabbato-sancto-vesperae}[Dictis [Horis]{.hour-inrub}]{.rubric} [[ut supra]{.rubric} 468.](#feria-v-in-coena-domini-horae) [dicitur Missa ut in Ordinario: et facta Communione Sacerdotis, statim pro [Vesperis]{.hour-inrub} dicitur [Antiph.]{.antiphon-inrub}]{.rubric} Alleluia, alleluia, alleluia.
+[]{#sabbato-sancto-vesperae}[Dictis [Horis]{.hour-inrub}]{.rubric} [[ut supra]{.rubric} 468.](#feria-v-in-coena-domini-horae) [dicitur Missa ut in Ordinario: et facta Communione Sacerdotis, statim pro [Vesperis]{.hour-inrub} dicitur [Antiph.]{.antiphon-inrub}]{.rubric} Alleluja, alleluja, alleluja.
 
 [Ps.]{.psalm-ref} [Laudate Dominum, omnes gentes. 109.](01-psalterium.md#psalmus-116) [Et in fine]{.rubric} Gloria Patri. Sicut erat.
 
-[Et repetitur [Antiph.]{.antiphon-inrub}]{.rubric} Alleluia, alleluia, alleluia.
+[Et repetitur [Antiph.]{.antiphon-inrub}]{.rubric} Alleluja, alleluja, alleluja.
 
 [[Capitulum]{.capitulum-inrub}, [Hymnus]{.hymn-inrub} et [℣.]{.versicle-inrub} non dicuntur.]{.rubric}
 
@@ -19938,7 +19938,7 @@ Mulieres sedentes ad monumentum lamentabantur, flentes Dominum.
 [Ad Magnificat, Antiph.]{.antiphon}
 :::
 
-[]{#antiphona-vespere-autem-sabbati}Vespere autem Sabbati, quæ lucescit in prima Sabbati, venit Maria Magdalene, et altera Maria videre sepulchrum, alleluia. [Canticum]{.canticle-ref} [Magnificat. 108.](01-psalterium.md#canticum-magnificat) [cum]{.rubric} Gloria Patri. [Et repetitur [Antiph.]{.antiphon-inrub}]{.rubric} Vespere autem Sabbati. [Deinde Sacerdos dicit,]{.rubric} Dominus vobiscum.
+[]{#antiphona-vespere-autem-sabbati}Vespere autem Sabbati, quæ lucescit in prima Sabbati, venit Maria Magdalene, et altera Maria videre sepulchrum, alleluja. [Canticum]{.canticle-ref} [Magnificat. 108.](01-psalterium.md#canticum-magnificat) [cum]{.rubric} Gloria Patri. [Et repetitur [Antiph.]{.antiphon-inrub}]{.rubric} Vespere autem Sabbati. [Deinde Sacerdos dicit,]{.rubric} Dominus vobiscum.
 
 Oremus. [Oratio.]{.oration}
 
@@ -19946,13 +19946,13 @@ Oremus. [Oratio.]{.oration}
 
 [Deinde,]{.rubric} Dominus vobiscum.
 
-[Postea Diaconus dicit,]{.rubric} Ite missa est, alleluia, alleluia. ℟. Deo gratias, alleluia, alleluia.
+[Postea Diaconus dicit,]{.rubric} Ite missa est, alleluja, alleluja. ℟. Deo gratias, alleluja, alleluja.
 
-[Extra Chorum, dicto]{.rubric} Pater noster, [et]{.rubric} Ave Maria, [[Vesperæ]{.hour-inrub} inchoantur absolute ab [Antiph.]{.antiphon-inrub}]{.rubric} Alleluia, [cum reliquis, ut supra; et loco,]{.rubric} Ite missa est, alleluia, alleluia, [dicitur]{.rubric} ℣. Benedicamus Domino, alleluia, alleluia. ℟. Deo gratias, alleluia, alleluia.
+[Extra Chorum, dicto]{.rubric} Pater noster, [et]{.rubric} Ave Maria, [[Vesperæ]{.hour-inrub} inchoantur absolute ab [Antiph.]{.antiphon-inrub}]{.rubric} Alleluja, [cum reliquis, ut supra; et loco,]{.rubric} Ite missa est, alleluja, alleluja, [dicitur]{.rubric} ℣. Benedicamus Domino, alleluja, alleluja. ℟. Deo gratias, alleluja, alleluja.
 
 [Deinde additur]{.rubric} Pater noster, [et nihil aliud.]{.rubric}
 
-[]{#sabbato-sancto-completorium}[[Ad Completorium]{.hour-inrub}]{.rubric} ℣. Jube, domne. [Lectio brevis]{.lesson-ref}, [Fratres, Sobrii estote.](01-psalterium.md#lectio-brevis-completorii) ℣. Adjutorium nostrum. Pater noster, [et facta Confessione et [Absolutione]{.absolution-inrub} dicitur.]{.rubric} [℣. Converte nos, Deus. ℣. Deus, in adjutorium.](01-psalterium.md#versus-converte-nos-completorii) Gloria Patri, [et amplius non dicitur]{.rubric} Laus tibi, Domine, Rex æternæ gloriæ; [sed ejus loco deinceps dicitur]{.rubric} Alleluia.
+[]{#sabbato-sancto-completorium}[[Ad Completorium]{.hour-inrub}]{.rubric} ℣. Jube, domne. [Lectio brevis]{.lesson-ref}, [Fratres, Sobrii estote.](01-psalterium.md#lectio-brevis-completorii) ℣. Adjutorium nostrum. Pater noster, [et facta Confessione et [Absolutione]{.absolution-inrub} dicitur.]{.rubric} [℣. Converte nos, Deus. ℣. Deus, in adjutorium.](01-psalterium.md#versus-converte-nos-completorii) Gloria Patri, [et amplius non dicitur]{.rubric} Laus tibi, Domine, Rex æternæ gloriæ; [sed ejus loco deinceps dicitur]{.rubric} Alleluja.
 
 [Deinde sine [Antiph.]{.antiphon-inrub} dicuntur [Psalmi]{.psalm-inrub} consueti.]{.rubric}
 
@@ -19981,9 +19981,9 @@ Oremus. [Oratio.]{.oration}
 [AD MATUTINUM.]{#dominica-resurrectionis-matutinum .hour}
 :::
 
-Pater noster. Ave Maria. Credo. ℣. Domine, labia mea aperies. Deus, in adjutorium. Gloria Patri. Alleluia.
+Pater noster. Ave Maria. Credo. ℣. Domine, labia mea aperies. Deus, in adjutorium. Gloria Patri. Alleluja.
 
-[]{#invitatorium-surrexit-dominus-vere}[Invitatorium.]{.invitatory} Surrexit Dominus vere, \* Alleluia. [Ps.]{.psalm-ref} [Venite. 1.](01-psalterium.md#psalmus-94)
+[]{#invitatorium-surrexit-dominus-vere}[Invitatorium.]{.invitatory} Surrexit Dominus vere, \* Alleluja. [Ps.]{.psalm-ref} [Venite. 1.](01-psalterium.md#psalmus-94)
 
 [[Hymni]{.hymn-inrub}, et [Capitula]{.capitulum-inrub} non dicuntur in aliqua Horarum, usque [ad Vesperas]{.hour-inrub} Sabbati in Albis, nec versiculi, nisi [in Nocturno]{.nocturn-inrub}.]{.rubric}
 
@@ -20268,7 +20268,7 @@ Pater noster. [Absolutio.]{.absolution-ref} [Ipsius pietas.](00-praefatio.md#abs
 
 [I]{.lettrine}[n]{.smallcaps} corpore autem resurgemus. Seminatur enim corpus animale, surgit corpus spiritale: sed illud subtilius, hoc crassius, utpote adhuc terrenæ labis qualitate concretum. Nam quomodo non corpus, in quo manebant insignia vulnerum, vestigia cicatricum, quæ Dominus palpanda obtulit? In quo non solum fidem firmat, sed etiam devotionem acuit, quod vulnera suscepta pro nobis cœlo inferre maluit, abolére noluit, ut Deo Patri nostræ pretia libertatis ostenderet. Talem sibi Pater ad dexteram locat, trophæum nostræ salutis amplectens: tales illic martyres nobis cicatricis suæ corona monstravit.
 
-[]{#feria-iii-infra-octavam-paschae-r2}℟. De ore prudentis procedit mel, alleluja: dulcedo mellis est sub lingua ejus, alleluia. <!-- sic: asterisk omitted --> Favus distillans labia ejus, alleluja, alleluja. ℣. Sapientia requiescit in corde ejus, et prudentia in sermone oris illius. Favus. Gloria Patri. Favus.
+[]{#feria-iii-infra-octavam-paschae-r2}℟. De ore prudentis procedit mel, alleluja: dulcedo mellis est sub lingua ejus, alleluja. <!-- sic: asterisk omitted --> Favus distillans labia ejus, alleluja, alleluja. ℣. Sapientia requiescit in corde ejus, et prudentia in sermone oris illius. Favus. Gloria Patri. Favus.
 
 [Benedictio.]{.blessing-ref} [Ad societatem.](00-praefatio.md#benedictio-9)
 
@@ -26368,7 +26368,7 @@ Vincenti.
 
 []{#in-festo-corporis-christi-capitulum-nonae}[Q]{.lettrine}[uicumque]{.smallcaps} manducaverit panem hunc, vel biberit calicem Domini indigne, reus erit corporis, et sanguinis Domini.
 
-[]{#responsorium-breve-nonae-corporis-christi}℟. br. Educas panem de terra, \* Alleluja, alleluia.<!-- sic --> Educas. ℣. Et vinum lætificet cor hominis. Alleluja, alleluja. Gloria Patri. Educas. ℣. Posuit fines tuos pacem, alleluja. ℟. Et adipe frumenti satiat te, alleluja.
+[]{#responsorium-breve-nonae-corporis-christi}℟. br. Educas panem de terra, \* Alleluja, alleluja.<!-- original prints "alleluia"; normalized to "alleluja" --> Educas. ℣. Et vinum lætificet cor hominis. Alleluja, alleluja. Gloria Patri. Educas. ℣. Posuit fines tuos pacem, alleluja. ℟. Et adipe frumenti satiat te, alleluja.
 
 []{#in-festo-corporis-christi-ii-vesperae}[[[In ii. Vesperis]{.hour-inrub} omnia ut in i.]{.rubric} 607.](#in-festo-corporis-christi-i-vesperae)
 

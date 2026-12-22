@@ -1124,7 +1124,7 @@ Feria VI. post Octavam Corporis Christi. Sacratissimi Cordis D. N. Jesu Christi,
 | vi | e | xvi | 16 | S. Agnetis Virginis Assisiensis II. Ordinis, duplex majus. [1623](03-proprium-sanctorum.md#p1623-s-agnetis-assisiensis). |
 | v | f | xv | 17 | B. Salomeæ Virginis, duplex minus. [1625](03-proprium-sanctorum.md#p1625-b-salomeae). |
 | iv | g | xiv | 18 | Dedicatio Basilic. SS. Apostol. Petri et Pauli, duplex minus. [1627](03-proprium-sanctorum.md#p1627-dedicatio-basilicarum-petri-et-pauli). |
-| iii | A | xiii | 19 | S. Elisabeth Hungariæ Reg. Viduæ III. Ord., duplex ii. Classis cum comm. S. Pontiani Papæ et Mart. in Laud. tantum. [1628](03-proprium-sanctorum.md#p1628-s-elisabeth-hungariae). (Apud Moniales III. Ordinis, duplex i. Classis cum Octava, sine comm. S. Pontiani, ut [in fine Proprii Sanctorum](03-proprium-sanctorum.md#rubrica-octava-s-elisabeth)<!-- no separate office for the Octave of S. Elisabeth is printed at the end of the Proprium Sanctorum in this volume; linked to the only related rubric (p. 1643) -->.) |
+| iii | A | xiii | 19 | S. Elisabeth Hungariæ Reg. Viduæ III. Ord., duplex ii. Classis cum comm. S. Pontiani Papæ et Mart. in Laud. tantum. [1628](03-proprium-sanctorum.md#p1628-s-elisabeth-hungariae). (Apud Moniales III. Ordinis, duplex i. Classis cum Octava, sine comm. S. Pontiani, ut [in fine Proprii Sanctorum](03-proprium-sanctorum.md#octava-s-elisabeth)<!-- the Octave is not printed in this volume; it is supplied editorially, from the Breviarium Romano-Seraphicum of 1858, at the end of the Proprium Sanctorum (see the comment there) -->.) |
 | ii | b | xii | 20 | S. Felicis de Valois Confessoris, duplex minus. [1630](03-proprium-sanctorum.md#p1630-s-felicis-de-valois). |
 | i | c | xi | 21 | Præsentatio B. Mariæ Virg., duplex majus. [1632](03-proprium-sanctorum.md#p1632-praesentatio-bmv). |
 | \* | d | x | 22 | S. Cæciliæ Virginis et Martyris, duplex minus. [1633](03-proprium-sanctorum.md#p1633-s-caeciliae). |
@@ -1138,7 +1138,7 @@ Feria VI. post Octavam Corporis Christi. Sacratissimi Cordis D. N. Jesu Christi,
 
 | Cyclus Epactar. | Litt. Dom. | | Dies mens. | |
 |---|---|---|---|---|
-| | | | | (Apud Moniales III. Ordinis Octava S. Elisabeth, duplex minus, ut [in fine Proprii Sanctorum](03-proprium-sanctorum.md#rubrica-octava-s-elisabeth)<!-- no separate office for the Octave of S. Elisabeth is printed at the end of the Proprium Sanctorum in this volume; linked to the only related rubric (p. 1643) -->.) |
+| | | | | (Apud Moniales III. Ordinis Octava S. Elisabeth, duplex minus, ut [in fine Proprii Sanctorum](03-proprium-sanctorum.md#octava-s-elisabeth)<!-- the Octave is not printed in this volume; it is supplied editorially, from the Breviarium Romano-Seraphicum of 1858, at the end of the Proprium Sanctorum (see the comment there) -->.) |
 | **25.** xxiv | b | v | 27 | B. Delphinæ Virg. III. Ordinis, duplex majus cum comm. B. Raymundi Lulli Mart. III. Ord. [1650](03-proprium-sanctorum.md#p1650-b-delphinae). |
 | xxiii | c | iv | 28 | S. Jacobi de Marchia Confess. I. Ordinis, duplex ii. Classis. [1653](03-proprium-sanctorum.md#p1653-s-jacobi-de-marchia). |
 | xxii | d | iii | 29 | Omnium Sanctorum Trium Ordinum S. P. N. Francisci, duplex ii. Classis cum commem. Vigiliæ, si fit ante Adventum, ac S. Saturnini Martyris in Laud. tantum. [835](03-proprium-sanctorum.md#p835-omnium-ss-trium-ordinum). |

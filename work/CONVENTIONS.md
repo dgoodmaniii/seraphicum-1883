@@ -26,7 +26,7 @@ Markup:
 - Headings: markdown #, with explicit anchors `<a id="..."></a>` on the line before when a target.
 - ℣. ℟. for versicle/response; ✠ for cross; † for flex; `\*` for mediant asterisk.
 - Verse lines (hymns): end lines with backslash hard break; stanzas separated by blank line.
-- Italic print -> *...*. Keep accents and spelling as printed. Write the diphthongs ae/oe as æ/œ even where the print sets two letters (hiatus words such as Israel, Michael, Noe, aer, introeo, coerceo stay unligatured). Ignore colour, running heads.
+- Italic print -> *...*. Keep accents and spelling as printed. Write the diphthongs ae/oe as æ/œ even where the print sets two letters (hiatus words such as Israel, Michael, Noe, aer, introeo, coerceo stay unligatured). Write "alleluja" (the book's usual form) even where the print has "alleluia". Ignore colour, running heads.
 - Cross-refs: `[orig text](#target-id)`; record unresolved/forward ones in work/refs.tsv (G, page, target-desc, id). Resolve later; ids must point to referenced text itself.
 - Images: record in work/images.tsv. Extract the embedded image at its native resolution (pdfimages); never upsample.
 - Printer errors: transcribe as printed.
