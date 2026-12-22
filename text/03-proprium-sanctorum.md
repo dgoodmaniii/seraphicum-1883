@@ -2733,7 +2733,7 @@ O Virgo virginum, quomodo fiet istud: quia nec primam similem visa es, nec haber
 ℟. [Stola.](04-commune-sanctorum.md#commune-unius-martyris)
 
 ::: heading
-[In tertio Nocurno.]{.nocturn} <!-- "t" not visible in scan -->
+[In tertio Nocturno.]{.nocturn} <!-- "t" not visible in scan; supplied -->
 
 [Lectio sancti Evang. secundum Joannem.]{.source}
 
