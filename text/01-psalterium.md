@@ -16,17 +16,17 @@
 [AD MATUTINUM]{#psalterium-dominica-matutinum .hour}
 :::
 
-[Ante [Matutinum]{.hour}, et omnes [Horas]{.hour}, præterquam [ad Completorium]{.hour}, dicitur secreto:]{.rubric}
+[Ante [Matutinum]{.hour-inrub}, et omnes [Horas]{.hour-inrub}, præterquam [ad Completorium]{.hour-inrub}, dicitur secreto:]{.rubric}
 
 []{#pater-noster}[P]{.lettrine}ater noster, qui es in cœlis: sanctificetur nomen tuum: adveniat regnum tuum: fiat voluntas tua, sicut in cœlo, et in terra. Panem nostrum quotidianum da nobis hodie: et dimitte nobis debita nostra, sicut et nos dimittimus debitoribus nostris. Et ne nos inducas in tentationem: sed libera nos a malo. Amen.
 
 []{#ave-maria}[A]{.lettrine}ve, Maria, gratia plena: Dominus tecum: Benedicta tu in mulieribus, et benedictus fructus ventris tui Jesus. Sancta Maria, Mater Dei, ora pro nobis peccatoribus, nunc, et in hora mortis nostræ. Amen.
 
-[In principio [Matutini]{.hour}, et Primæ, ac in fine [Completorii]{.hour} dicitur etiam Symbolum Apostolorum.]{.rubric}
+[In principio [Matutini]{.hour-inrub}, et Primæ, ac in fine [Completorii]{.hour-inrub} dicitur etiam Symbolum Apostolorum.]{.rubric}
 
 []{#symbolum-apostolorum}[C]{.lettrine}redo in Deum, Patrem omnipotentem, Creatorem cœli et terræ. Et in Jesum Christum, Filium ejus unicum, Dominum nostrum: qui conceptus est de Spiritu sancto, natus ex Maria virgine: passus sub Pontio Pilato, crucifixus, mortuus, et sepultus: descendit ad inferos: tertia die resurrexit a mortuis: ascendit ad cœlos, sedet ad dexteram Dei Patris omnipotentis: inde venturus est judicare vivos et mortuos. Credo in Spiritum sanctum, sanctam Ecclesiam Catholicam, Sanctorum communionem, remissionem peccatorum, carnis resurrectionem, vitam æternam. Amen.
 
-[Deinde clara voce dicitur [℣.]{.versicle}]{.rubric}
+[Deinde clara voce dicitur [℣.]{.versicle-inrub}]{.rubric}
 
 []{#domine-labia-mea}[D]{.lettrine}omine, labia mea aperies.\
 ℟. Et os meum annuntiabit laudem tuam.
@@ -37,11 +37,11 @@
 Gloria Patri, et Filio, et Spiritui sancto.\
 Sicut erat in principio, et nunc, et semper, et in sæcula sæculorum. Amen. Alleluja.
 
-[Sic dicitur]{.rubric} Alleluja [ad omnes [Horas]{.hour} per totum Annum, præterquam a Dominica in Septuag. usque ad Feriam v. in Cœna Domini: tunc enim dicitur.]{.rubric}
+[Sic dicitur]{.rubric} Alleluja [ad omnes [Horas]{.hour-inrub} per totum Annum, præterquam a Dominica in Septuag. usque ad Feriam v. in Cœna Domini: tunc enim dicitur.]{.rubric}
 
 []{#laus-tibi-domine}Laus tibi, Domine, Rex æternæ gloriæ.
 
-[[Invitatorium]{.invitatory} sequens dicitur ab Octava Epiphaniæ usque ad Dominicam septuagesimæ, et ab Octava Pentecostes usque ad Adventum.]{.rubric}
+[[Invitatorium]{.invitatory-inrub} sequens dicitur ab Octava Epiphaniæ usque ad Dominicam septuagesimæ, et ab Octava Pentecostes usque ad Adventum.]{.rubric}
 
 []{#invitatorium-adoremus-dominum}[Invitat.]{.invitatory} Adoremus Dominum, \* Qui fecit nos. [Repetitur.]{.rubric} Adoremus Dominum, qui fecit nos.
 
@@ -76,7 +76,7 @@ Qui fecit nos.
 
 Adoremus Dominum, qui fecit nos.
 
-[Sequens [Hymnus]{.hymn} dicitur ab Octava Epiphaniæ usque ad Dominicam i. Quadrages. et a Dominica proximiori Kalendis Octobris usque ad Adventum.]{.rubric}
+[Sequens [Hymnus]{.hymn-inrub} dicitur ab Octava Epiphaniæ usque ad Dominicam i. Quadrages. et a Dominica proximiori Kalendis Octobris usque ad Adventum.]{.rubric}
 
 ::: heading
 []{#hymnus-primo-die}[Hymnus.]{.hymn}
@@ -123,7 +123,7 @@ Cum Spiritu Paraclito\
 Regnans per omne sæculum.\
 Amen.
 
-[Sequens [Hymnus]{.hymn} dicitur ab Octav. Pentec. usque ad Dominicam proximiorem Kalend. Octobris.]{.rubric}
+[Sequens [Hymnus]{.hymn-inrub} dicitur ab Octav. Pentec. usque ad Dominicam proximiorem Kalend. Octobris.]{.rubric}
 
 ::: heading
 []{#hymnus-nocte-surgentes}[Hymnus.]{.hymn}
@@ -145,13 +145,13 @@ Patris, ac Nati, pariterque sancti\
 Spiritus, cujus resonat per omnem\
 Gloria mundum. Amen.
 
-[[Invitatorium]{.invitatory} et [Hymnus]{.hymn} sequens dicitur in Adventu.]{.rubric}
+[[Invitatorium]{.invitatory-inrub} et [Hymnus]{.hymn-inrub} sequens dicitur in Adventu.]{.rubric}
 
-[]{#invitatorium-adventus}[In Dominica i. et ii. Adventus [Invitatorium]{.invitatory}.]{.rubric} Regem venturum Dominum, \* Venite, adoremus. [Ps.]{.psalm-ref} [Venite. 1.](#invitatorium-venite)
+[]{#invitatorium-adventus}[In Dominica i. et ii. Adventus [Invitatorium]{.invitatory-inrub}.]{.rubric} Regem venturum Dominum, \* Venite, adoremus. [Ps.]{.psalm-ref} [Venite. 1.](#invitatorium-venite)
 
 [Et dicitur etiam in Feriis usque ad Dominicam iii. Adventus.]{.rubric}
 
-[]{#invitatorium-prope-est}[In Dominica iii. et iv. Adventus dicitur sequens [Invitatorium]{.invitatory}.]{.rubric} Prope est jam Dominus: \* Venite, adoremus. [Ps.]{.psalm-ref} [Venite. 1.](#invitatorium-venite)
+[]{#invitatorium-prope-est}[In Dominica iii. et iv. Adventus dicitur sequens [Invitatorium]{.invitatory-inrub}.]{.rubric} Prope est jam Dominus: \* Venite, adoremus. [Ps.]{.psalm-ref} [Venite. 1.](#invitatorium-venite)
 
 [Et dicitur quotidie usque ad Vigiliam Nativitatis Domini exclusive.]{.rubric}
 
@@ -185,7 +185,7 @@ Sicut fuit, sit jugiter,\
 Sæculum per omne gloria.\
 Amen.
 
-[[Invitatorium]{.invitatory} et [Hymnus]{.hymn} sequens dicitur a Dom. i. Quadrag. usque ad Dom. Passionis.]{.rubric}
+[[Invitatorium]{.invitatory-inrub} et [Hymnus]{.hymn-inrub} sequens dicitur a Dom. i. Quadrag. usque ad Dom. Passionis.]{.rubric}
 
 []{#invitatorium-quadragesimae}[Invitatorium.]{.invitatory} Non sit vobis vanum mane surgere ante lucem: \* Quia promisit Dominus coronam vigilantibus. [Ps.]{.psalm-ref} [Venite exultemus. 1.](#invitatorium-venite)
 
@@ -684,17 +684,17 @@ Qui facit hæc, \* non movebitur in æternum.
 ℣. Surrexit Dominus de sepulchro, alleluja.\
 ℟. Qui pro nobis pependit in ligno, alleluja.
 
-[Post [Versiculum]{.versicle} cujuslibet [Nocturni]{.nocturn} dicitur]{.rubric} Pater noster [secreto.]{.rubric}
+[Post [Versiculum]{.versicle-inrub} cujuslibet [Nocturni]{.nocturn-inrub} dicitur]{.rubric} Pater noster [secreto.]{.rubric}
 
 ℣. Et ne nos inducas in tentationem.\
 ℟. Sed libera nos a malo.
 
-[Absolutio.]{.absolution-ref} [Exaudi, Domine,](00-praefatio.md#absolutio-exaudi) [et [Benedictiones]{.blessing} positæ in [I. Dominica Adv.](02-proprium-de-tempore.md#dominica-i-adventus)]{.rubric}
+[Absolutio.]{.absolution-ref} [Exaudi, Domine,](00-praefatio.md#absolutio-exaudi) [et [Benedictiones]{.blessing-inrub} positæ in [I. Dominica Adv.](02-proprium-de-tempore.md#dominica-i-adventus)]{.rubric}
 
-[Deinde Leguntur [Lect.]{.lesson} cum]{.rubric}
+[Deinde Leguntur [Lect.]{.lesson-inrub} cum]{.rubric}
 
 <!-- pdf 0117 = p. 10 -->
-[]{#pg-10}[[℟℟.]{.responsory}, ut in Proprio de Tempore assignantur.]{.rubric}
+[]{#pg-10}[[℟℟.]{.responsory-inrub}, ut in Proprio de Tempore assignantur.]{.rubric}
 
 ::: heading
 [IN SECUNDO NOCTURNO]{#psalterium-dominica-nocturnus-2 .nocturn}
@@ -704,7 +704,7 @@ Qui facit hæc, \* non movebitur in æternum.
 
 [Per Annum]{.season}, [Ant.]{.antiphon} Bonorum meorum.
 
-[Temp. Paschali, [Antiph.]{.antiphon}]{.rubric} Alleluja.
+[Temp. Paschali, [Antiph.]{.antiphon-inrub}]{.rubric} Alleluja.
 
 ::: heading
 []{#psalmus-15}[Psalmus 15]{.psalm}
@@ -732,7 +732,7 @@ Quoniam non derelinques animam meam in inferno: \* nec dabis Sanctum tuum videre
 
 Notas mihi fecisti vias vitæ, adimplebis me lætitia cum vultu tuo: \* delectationes in dextera tua usque in finem.
 
-[In Adv. [Antiph.]{.antiphon}]{.rubric} Gaude, et lætare, filia Jerusalem: ecce Rex tuus veniet tibi: Sion, noli timere, quia cito veniet salus tua.
+[In Adv. [Antiph.]{.antiphon-inrub}]{.rubric} Gaude, et lætare, filia Jerusalem: ecce Rex tuus veniet tibi: Sion, noli timere, quia cito veniet salus tua.
 
 [Antiph.]{.antiphon} Rex noster.
 
@@ -785,7 +785,7 @@ Ego autem in justitia apparebo conspectui tuo: \* satiabor, cum apparuerit glori
 
 [Antiph.]{.antiphon} Diligam te.
 
-[Et non repetitur in [Psalmo]{.psalm}: quod semper fit, quando [Antiphona]{.antiphon} incipit a primo versu [Psalmi]{.psalm}, et [Psalmus]{.psalm} tunc incipitur ab eo verbo, in quo desinit [Antiphona]{.antiphon}, sive integra dicatur, sive tantum inchoata: si tamen eadem sint verba, et continuetur [Antiph.]{.antiphon} cum [Psalmo]{.psalm}.]{.rubric}
+[Et non repetitur in [Psalmo]{.psalm-inrub}: quod semper fit, quando [Antiphona]{.antiphon-inrub} incipit a primo versu [Psalmi]{.psalm-inrub}, et [Psalmus]{.psalm-inrub} tunc incipitur ab eo verbo, in quo desinit [Antiphona]{.antiphon-inrub}, sive integra dicatur, sive tantum inchoata: si tamen eadem sint verba, et continuetur [Antiph.]{.antiphon-inrub} cum [Psalmo]{.psalm-inrub}.]{.rubric}
 
 ::: heading
 []{#psalmus-17}[Psalmus 17.]{.psalm}
@@ -1034,7 +1034,7 @@ Quoniam pones eos dorsum; \* in reliquiis tuis præparabis vultum eorum.
 
 Exaltare, Domine, in virtute tua: \* cantabimus et psallemus virtutes tuas.
 
-[In Adv. [Antiph.]{.antiphon}]{.rubric} In adventu summi Regis mundentur corda hominum, ut digne ambulemus in occursum illius: quia ecce veniet, et non tardabit.
+[In Adv. [Antiph.]{.antiphon-inrub}]{.rubric} In adventu summi Regis mundentur corda hominum, ut digne ambulemus in occursum illius: quia ecce veniet, et non tardabit.
 
 ℣. Egredietur Dominus de loco sancto suo.\
 ℟. Veniet, ut salvet populum suum.
@@ -1056,7 +1056,7 @@ Exaltare, Domine, in virtute tua: \* cantabimus et psallemus virtutes tuas.
 
 Pater noster. [Absol.]{.rubric} [A vinculis.](00-praefatio.md#absolutio-a-vinculis)
 
-[Sequens [Hymn.]{.hymn} semper dicitur post ult. [Lect.]{.lesson} in omnibus Dominicis, et Festis tantum (excepto festo SS. Innocentium, quando non venit in Dominica) a Paschate usque ad Adv. et a Nativit. Domini usque ad Septuag. In Adv. autem, et a Septuag. usque ad Pascha non dicitur, nisi in Festis: a Paschate vero usque ad Pentec. dicit. etiam in fer. Officio, excepta Fer. ii. Rogat. Alio tempore numquam dicitur in fer. Offic. Quando vero non dicitur, ejus loco ponitur nonum, aut tertium [Responsorium]{.responsory}.]{.rubric}
+[Sequens [Hymn.]{.hymn-inrub} semper dicitur post ult. [Lect.]{.lesson-inrub} in omnibus Dominicis, et Festis tantum (excepto festo SS. Innocentium, quando non venit in Dominica) a Paschate usque ad Adv. et a Nativit. Domini usque ad Septuag. In Adv. autem, et a Septuag. usque ad Pascha non dicitur, nisi in Festis: a Paschate vero usque ad Pentec. dicit. etiam in fer. Officio, excepta Fer. ii. Rogat. Alio tempore numquam dicitur in fer. Offic. Quando vero non dicitur, ejus loco ponitur nonum, aut tertium [Responsorium]{.responsory-inrub}.]{.rubric}
 
 ::: heading
 []{#te-deum}[Hymnus SS. Ambrosii et Augustini.]{.hymn}
@@ -1104,7 +1104,7 @@ In te, Domine, speravi: non confundar in æternum.
 Gloria Patri, et Filio, et Spiritui Sancto.\
 Sicut erat in principio, et nunc et semper, et in sæcula sæculorum. Amen. Alleluja, [vel]{.rubric} Laus tibi, Domine, Rex æternæ gloriæ, [pro temporis diversitate.]{.rubric}
 
-[A Dominica post Oct. Epiph. usque ad Septuag., et ab Oct. Pentec. usque ad Adventum, et tempore Paschali, [Antiph.]{.antiphon}]{.rubric} Alleluja.
+[A Dominica post Oct. Epiph. usque ad Septuag., et ab Oct. Pentec. usque ad Adventum, et tempore Paschali, [Antiph.]{.antiphon-inrub}]{.rubric} Alleluja.
 
 ::: heading
 []{#psalmus-92}[Psalmus 92.]{.psalm}
@@ -1229,7 +1229,7 @@ Benedicamus Patrem et Filium cum sancto Spiritu: \* laudemus et superexaltemus e
 
 Benedictus es, Domine, in firmamento cœli: \* et laudabilis, et gloriosus, et superexaltatus in sæcula.
 
-[Hic non dicitur]{.rubric} Gloria Patri, [neque]{.rubric} Amen: [in aliis [Canticis]{.canticle} dicuntur.]{.rubric}
+[Hic non dicitur]{.rubric} Gloria Patri, [neque]{.rubric} Amen: [in aliis [Canticis]{.canticle-inrub} dicuntur.]{.rubric}
 
 [Tempore Paschali]{.season}, [Antiph.]{.antiphon} Surrexit Christus de sepulchro, qui liberavit tres pueros de camino ignis ardentis, alleluja. [Antiph.]{.antiphon} Alleluja.
 
@@ -1312,7 +1312,7 @@ Laudate eum in tympano, et choro: \* laudate eum in chordis et organo.
 
 Laudate eum in cymbalis benesonantibus: laudate eum in cymbalis jubilationis: \* omnis spiritus laudet Dominum. Gloria.
 
-[Tempore Paschali, et per Annum, [Antiph.]{.antiphon}]{.rubric} Alleluja, alleluja, alleluja.
+[Tempore Paschali, et per Annum, [Antiph.]{.antiphon-inrub}]{.rubric} Alleluja, alleluja, alleluja.
 
 [Sequens Cap. dicitur in Dominicis, a ii. post Epiph. usque ad Septuagesimam, et a Domin. iii. post Pent. usque ad Advent.]{.rubric}
 
@@ -1323,9 +1323,9 @@ Laudate eum in cymbalis benesonantibus: laudate eum in cymbalis jubilationis: \*
 [B]{.lettrine}enedictio, et claritas, et sapientia, et gratiarum actio, honor, et virtus, et fortitudo Deo nostro, in sæcula sæculorum. Amen. ℟. Deo gratias.
 
 <!-- pdf 0126 = p. 19 -->
-[]{#pg-19}[Sic respondetur in fine omnium [Capit.]{.capitulum}]{.rubric}
+[]{#pg-19}[Sic respondetur in fine omnium [Capit.]{.capitulum-inrub}]{.rubric}
 
-[Quando ad [Nocturnum]{.nocturn} dicitur [Hymnus]{.hymn}]{.rubric} [Primo die,](#hymnus-primo-die) [[ad Laudes]{.hour} dicitur sequens.]{.rubric}
+[Quando ad [Nocturnum]{.nocturn-inrub} dicitur [Hymnus]{.hymn-inrub}]{.rubric} [Primo die,](#hymnus-primo-die) [[ad Laudes]{.hour-inrub} dicitur sequens.]{.rubric}
 
 ::: heading
 []{#hymnus-aeterne-rerum-conditor}[Hymnus.]{.hymn}
@@ -1381,7 +1381,7 @@ Amen.
 
 []{#versus-domine-refugium}[A Septuagesima usque ad Quadrages.]{.rubric} ℣. Domine, refugium factus es nobis. ℟. A generatione, et progenie.
 
-[Quando ad [Nocturnum]{.nocturn} dicitur [Hymn.]{.hymn}]{.rubric} [Nocte surgentes,](#hymnus-nocte-surgentes) [[ad Laud.]{.hour} dicitur [Hymn.]{.hymn}]{.rubric}
+[Quando ad [Nocturnum]{.nocturn-inrub} dicitur [Hymn.]{.hymn-inrub}]{.rubric} [Nocte surgentes,](#hymnus-nocte-surgentes) [[ad Laud.]{.hour-inrub} dicitur [Hymn.]{.hymn-inrub}]{.rubric}
 
 []{#hymnus-ecce-jam-noctis}[E]{.lettrine}cce jam noctis tenuatur umbra,\
 Lux et aurora rutilans coruscat,\
@@ -1400,7 +1400,7 @@ Gloria mundum. Amen.
 
 [Per Annum,]{.rubric} ℣. Dominus regnavit, decorem induit. ℟. Induit Dominus fortitudinem, et præcinxit se virtute.
 
-[Sequens [Hymn.]{.hymn} cum suo [℣.]{.versicle} dicitur in Dom. et Feriis Adv.]{.rubric}
+[Sequens [Hymn.]{.hymn-inrub} cum suo [℣.]{.versicle-inrub} dicitur in Dom. et Feriis Adv.]{.rubric}
 
 ::: heading
 []{#hymnus-en-clara-vox}[Hymnus.]{.hymn}
@@ -1434,7 +1434,7 @@ In sæculorum sæcula. Amen.
 <!-- pdf 0127 = p. 20 -->
 []{#pg-20}℣. Vox clamantis in deserto: Parate viam Domini. ℟. Rectas facite semitas ejus.
 
-[Sequens [Hymnus]{.hymn} cum suo [℣.]{.versicle} dicitur a Dominica i. Quadrag. usque ad Sabbatum ante Dominicam Passionis inclusive.]{.rubric}
+[Sequens [Hymnus]{.hymn-inrub} cum suo [℣.]{.versicle-inrub} dicitur a Dominica i. Quadrag. usque ad Sabbatum ante Dominicam Passionis inclusive.]{.rubric}
 
 ::: heading
 []{#hymnus-o-sol-salutis}[Hymnus.]{.hymn}
@@ -1469,7 +1469,7 @@ Amen.
 []{#versus-angelis-suis}℣. Angelis suis Deus mandavit de te.\
 ℟. Ut custodiant te in omnibus viis tuis.
 
-[Sequens [Hymnus]{.hymn} cum suo [℣.]{.versicle} dicitur a Dominica in Albis usque ad Ascensionem.]{.rubric}
+[Sequens [Hymnus]{.hymn-inrub} cum suo [℣.]{.versicle-inrub} dicitur a Dominica in Albis usque ad Ascensionem.]{.rubric}
 
 ::: heading
 []{#hymnus-aurora-caelum-purpurat}[Hymnus.]{.hymn}
@@ -1537,7 +1537,7 @@ Illuminare his, qui in tenebris, <!-- pdf 0128 = p. 21 -->[]{#pg-21} et in umbra
 
 Gloria Patri.
 
-[Deinde dicitur [Antiphona]{.antiphon}, et [Oratio]{.oration} propria, et post eam, si occurrat eo die aliquod Festum Simpl. fit de eo comm. Postremo (si id tempus requirit) fiunt Commem. de S. Maria, de Apostolis, et de Patrono Ecclesiæ in ordine aliarum Commemorationum, secundum illius dignitatem, et ultimo loco de Pace, [ut infra in Vesper. Sabbati.](#suffragia-sanctorum) In fine, si discedendum sit a Choro, dicitur una ex [[Antiphonis]{.antiphon} B. Mariæ, ut habetur infra post [Completorium]{.hour}.](#antiphonae-finales-bmv)]{.rubric}
+[Deinde dicitur [Antiphona]{.antiphon-inrub}, et [Oratio]{.oration-inrub} propria, et post eam, si occurrat eo die aliquod Festum Simpl. fit de eo comm. Postremo (si id tempus requirit) fiunt Commem. de S. Maria, de Apostolis, et de Patrono Ecclesiæ in ordine aliarum Commemorationum, secundum illius dignitatem, et ultimo loco de Pace, [ut infra in Vesper. Sabbati.](#suffragia-sanctorum) In fine, si discedendum sit a Choro, dicitur una ex [[Antiphonis]{.antiphon-inrub} B. Mariæ, ut habetur infra post [Completorium]{.hour-inrub}.](#antiphonae-finales-bmv)]{.rubric}
 
 ::: heading
 [DOMINICA]{#psalterium-dominica-prima .day} [AD PRIMAM.]{.hour}
@@ -1577,7 +1577,7 @@ Cum Spiritu Paraclito,\
 Nunc, et per omne sæculum.\
 Amen.
 
-[In Dominicis per Annum, et tempore Paschali [Antiph.]{.antiphon}]{.rubric} Alleluja.
+[In Dominicis per Annum, et tempore Paschali [Antiph.]{.antiphon-inrub}]{.rubric} Alleluja.
 
 ::: heading
 []{#psalmus-53}[Psalmus 53.]{.psalm}
@@ -1597,7 +1597,7 @@ Voluntarie sacrificabo tibi, \* et confitebor nomini tuo, Domine, quoniam bonum 
 
 Quoniam ex omni tribulatione eripuisti me: \* et super inimicos meos despexit oculus meus.
 
-[Sequens [Psalm.]{.psalm}]{.rubric} [Confitemini Domino,](#psalmus-117) [dicitur tantum in Dominicis, quando fit Officium de Dominica, ut in Psalt. præterquam in Dominicis a Paschate usque ad Pentec. A Septuages. vero ad Pascha, ejus loco dicitur [Psalm.]{.psalm}]{.rubric} [Dominus regnavit,](#psalmus-92) [ut supra [in Laudibus]{.hour}. 16.]{.rubric}
+[Sequens [Psalm.]{.psalm-inrub}]{.rubric} [Confitemini Domino,](#psalmus-117) [dicitur tantum in Dominicis, quando fit Officium de Dominica, ut in Psalt. præterquam in Dominicis a Paschate usque ad Pentec. A Septuages. vero ad Pascha, ejus loco dicitur [Psalm.]{.psalm-inrub}]{.rubric} [Dominus regnavit,](#psalmus-92) [ut supra [in Laudibus]{.hour-inrub}. 16.]{.rubric}
 
 ::: heading
 []{#psalmus-117}[Psalmus 117.]{.psalm}
@@ -1733,7 +1733,7 @@ Adhæsi testimoniis tuis, Domine: \* noli me confundere.
 
 Viam mandatorum tuorum cucurri, \* cum dilatasti cor meum.
 
-[Sequens Symbolum dicitur in Dominicis tantum quando fit Offic. de Dominica ut in [Psal.]{.psalm} et in Festo SS. Trinitatis, nec non in die Octava, non vero infra Oct., ubi celebratur.]{.rubric}
+[Sequens Symbolum dicitur in Dominicis tantum quando fit Offic. de Dominica ut in [Psal.]{.psalm-inrub} et in Festo SS. Trinitatis, nec non in die Octava, non vero infra Oct., ubi celebratur.]{.rubric}
 
 ::: heading
 []{#symbolum-athanasii}[Symbolum S. Athanasii.]{.title}
@@ -1849,11 +1849,11 @@ Hæc est fides catholica: \* quam nisi quisque fideliter, firmiterque crediderit
 
 ℟. Et libera nos propter nomen tuum.
 
-[]{#preces-primae}[Sequentes [Preces]{.preces} non dicuntur in Duplicibus, nec infra Octavas, sed tunc dicto ℟. brevi, dicitur]{.rubric} Dominus vobiscum, [et [Oratio]{.oration},]{.rubric} Domine Deus, [ut infra.]{.rubric}
+[]{#preces-primae}[Sequentes [Preces]{.preces-inrub} non dicuntur in Duplicibus, nec infra Octavas, sed tunc dicto ℟. brevi, dicitur]{.rubric} Dominus vobiscum, [et [Oratio]{.oration-inrub},]{.rubric} Domine Deus, [ut infra.]{.rubric}
 
-[K]{.lettrine}[yrie]{.smallcaps}, eleison. Christe, eleison. Kyrie, eleison. Pater noster [secreto usque ad [℣.]{.versicle}]{.rubric} Et ne nos inducas in tentationem.
+[K]{.lettrine}[yrie]{.smallcaps}, eleison. Christe, eleison. Kyrie, eleison. Pater noster [secreto usque ad [℣.]{.versicle-inrub}]{.rubric} Et ne nos inducas in tentationem.
 
-℟. Sed libera nos a malo. Credo in Deum, [secr. usque ad [℣.]{.versicle}]{.rubric} Carnis resurrectionem.
+℟. Sed libera nos a malo. Credo in Deum, [secr. usque ad [℣.]{.versicle-inrub}]{.rubric} Carnis resurrectionem.
 
 ℟. Vitam æternam. Amen.
 
@@ -1980,7 +1980,7 @@ Oremus. [Oratio.]{.oration}
 
 ℣. Jube domne benedicere. [Benedictio.]{.blessing} Dies et actus nostros in sua pace disponat Dominus omnipotens. ℟. Amen.
 
-[]{#lectio-brevis-primae}[Ad Abs. [Capit.]{.capitulum} in Dominicis et Feriis per Annum, ab Oct. Epiph. usque ad Dominicam i. Quadr. et ab Oct. Pentec. usque ad Adv. exclusive.]{.rubric}
+[]{#lectio-brevis-primae}[Ad Abs. [Capit.]{.capitulum-inrub} in Dominicis et Feriis per Annum, ab Oct. Epiph. usque ad Dominicam i. Quadr. et ab Oct. Pentec. usque ad Adv. exclusive.]{.rubric}
 
 ::: heading
 [Lectio brevis.]{.lesson} [2. Thess. 3. 5.]{.citation}
@@ -2007,7 +2007,7 @@ Oremus. [Oratio.]{.oration}
 
 []{#lectio-brevis-primae-paschalis}[S]{.lettrine}[i]{.smallcaps} consurrexistis cum Christo, quæ sursum sunt quærite, ubi Christus est in dextera Dei sedens: quæ sursum sunt sapite, non quæ super terram. Tu autem.
 
-[Post [Lectionem]{.lesson} brevem dicitur]{.rubric} ℣. Adjutorium nostrum in nomine Domini.
+[Post [Lectionem]{.lesson-inrub} brevem dicitur]{.rubric} ℣. Adjutorium nostrum in nomine Domini.
 
 ℟. Qui fecit cœlum et terram.
 
@@ -2027,13 +2027,13 @@ Pater. Ave. Credo. ℣. [Deus in adjutorium. 15.](#psalterium-dominica-laudes)
 
 [Per Annum]{.season}, [Antiph.]{.antiphon} Beati qui ambulant.
 
-[Tempore Adventus, [Antiph.]{.antiphon} de [Laudibus]{.hour} Dominicæ, aut ex propriis [Laudibus]{.hour}.]{.rubric}
+[Tempore Adventus, [Antiph.]{.antiphon-inrub} de [Laudibus]{.hour-inrub} Dominicæ, aut ex propriis [Laudibus]{.hour-inrub}.]{.rubric}
 
-[Tempore Quadrag. [Antiph.]{.antiphon}]{.rubric} Vivo ego.
+[Tempore Quadrag. [Antiph.]{.antiphon-inrub}]{.rubric} Vivo ego.
 
 [Tempore Passionis]{.season}, [Antiph.]{.antiphon} Libera me, Domine. [Psalm.]{.psalm-ref} [Deus in nomine tuo. 21.](#psalmus-53)
 
-[]{#rubrica-psalmi-feriales-primae}[Post [Psalm.]{.psalm}]{.rubric} Deus in nomine tuo, [loco [Psalmi]{.psalm}]{.rubric} Confitemini, [dicitur unus ex infrascriptis [Psalmis]{.psalm}, secundum Ferias distinctis. Sabbato autem dicuntur tantum tres [Psalmi]{.psalm} sicut in Festis.]{.rubric}
+[]{#rubrica-psalmi-feriales-primae}[Post [Psalm.]{.psalm-inrub}]{.rubric} Deus in nomine tuo, [loco [Psalmi]{.psalm-inrub}]{.rubric} Confitemini, [dicitur unus ex infrascriptis [Psalmis]{.psalm-inrub}, secundum Ferias distinctis. Sabbato autem dicuntur tantum tres [Psalmi]{.psalm-inrub} sicut in Festis.]{.rubric}
 
 ::: heading
 [FERIA II.]{#psalterium-feria-ii-prima .day}
@@ -2242,11 +2242,11 @@ Et anima mea illi vivet: \* et semen meum serviet ipsi.
 
 Annuntiabitur Domino generatio ventura: \* et annuntiabunt cœli justitiam ejus populo, qui nascetur, quem fecit Dominus.
 
-[Sabbato nihil additur, ut supra in [Rubrica 27](#rubrica-psalmi-feriales-primae). Deinde dicuntur psalm.]{.rubric} [Beati immaculati](#psalmus-118-beati-immaculati) [et]{.rubric} [Retribue servo tuo](#psalmus-118-retribue), [ut supra [22](#psalmus-118-beati-immaculati). [23](#psalmus-118-retribue). Per Annum, [Ant.]{.antiphon}]{.rubric} Beati, qui ambulant in lege tua, Domine.
+[Sabbato nihil additur, ut supra in [Rubrica 27](#rubrica-psalmi-feriales-primae). Deinde dicuntur psalm.]{.rubric} [Beati immaculati](#psalmus-118-beati-immaculati) [et]{.rubric} [Retribue servo tuo](#psalmus-118-retribue), [ut supra [22](#psalmus-118-beati-immaculati). [23](#psalmus-118-retribue). Per Annum, [Ant.]{.antiphon-inrub}]{.rubric} Beati, qui ambulant in lege tua, Domine.
 
-[Tempore Adventus, [Antiph.]{.antiphon} de [Laud.]{.hour} Dominicæ, aut ex propriis [Laudibus]{.hour}.]{.rubric}
+[Tempore Adventus, [Antiph.]{.antiphon-inrub} de [Laud.]{.hour-inrub} Dominicæ, aut ex propriis [Laudibus]{.hour-inrub}.]{.rubric}
 
-[]{#antiphona-primae-quadragesimae}[Tempore Quadragesimæ [Antiph.]{.antiphon}]{.rubric} Vivo ego, dicit Dominus; nolo mortem peccatoris, sed ut magis convertatur, et vivat.
+[]{#antiphona-primae-quadragesimae}[Tempore Quadragesimæ [Antiph.]{.antiphon-inrub}]{.rubric} Vivo ego, dicit Dominus; nolo mortem peccatoris, sed ut magis convertatur, et vivat.
 
 []{#antiphona-primae-passionis}[Tempore Passionis]{.season}, [Antiph.]{.antiphon} Libera me, Domine, et pone me juxta te: et cujusvis manus pugnet contra me.
 
@@ -2272,9 +2272,9 @@ Annuntiabitur Domino generatio ventura: \* et annuntiabunt cœli justitiam ejus 
 
 ℟. Et spiritu principali confirma me.
 
-[Quando [ad Laudes]{.hour} non sunt dictæ [Preces]{.preces} feriales, statim dicit.]{.rubric} Adjutorium nostrum, [et]{.rubric} [Confiteor Deo, etc.](#confiteor) [ut sup. [25](#confiteor).]{.rubric}
+[Quando [ad Laudes]{.hour-inrub} non sunt dictæ [Preces]{.preces-inrub} feriales, statim dicit.]{.rubric} Adjutorium nostrum, [et]{.rubric} [Confiteor Deo, etc.](#confiteor) [ut sup. [25](#confiteor).]{.rubric}
 
-[Quando autem [ad Laudes]{.hour} dictæ sunt [Preces]{.preces} feriales inferius positæ [post [Laud.]{.hour} Feriæ ii.](#preces-feriales-laudes), tunc [ad Primam]{.hour} prædictæ Præces, et sequentes dicuntur flexis genibus.]{.rubric}
+[Quando autem [ad Laudes]{.hour-inrub} dictæ sunt [Preces]{.preces-inrub} feriales inferius positæ [post [Laud.]{.hour-inrub} Feriæ ii.](#preces-feriales-laudes), tunc [ad Primam]{.hour-inrub} prædictæ Præces, et sequentes dicuntur flexis genibus.]{.rubric}
 
 ℣. Eripe me, Domine, ab homine malo.
 
@@ -2329,7 +2329,7 @@ Annuntiabitur Domino generatio ventura: \* et annuntiabunt cœli justitiam ejus 
 
 ℟. Qui fecit cœlum, et terram.
 
-[Deinde Hebdomadarius facit Confessionem,]{.rubric} [Confiteor etc.](#confiteor), [et reliqua, ut supra [ad Primam]{.hour}. [25](#confiteor).]{.rubric}
+[Deinde Hebdomadarius facit Confessionem,]{.rubric} [Confiteor etc.](#confiteor), [et reliqua, ut supra [ad Primam]{.hour-inrub}. [25](#confiteor).]{.rubric}
 
 ::: heading
 []{#psalterium-tp-prima}[IN FERIALI OFFICIO.]{.title}
@@ -2337,9 +2337,9 @@ Annuntiabitur Domino generatio ventura: \* et annuntiabunt cœli justitiam ejus 
 
 [Temp. Paschali, et in festis per Annum.]{.rubric}
 
-[Post [Psal.]{.psalm}]{.rubric} Deus, in nomine tuo, [dicuntur tantum [Psal.]{.psalm}]{.rubric} [Beati immaculati](#psalmus-118-beati-immaculati), [et]{.rubric} [Retribue 23](#psalmus-118-retribue). [Deinde [Antiph.]{.antiphon} competens et reliqua, ut sup. in Dominica, [25](#preces-primae). sed in Duplicibus, et infra Octavas non dicuntur preces. Dicto]{.rubric} Benedicamus Domino, [dicitur Prima de beata Maria, si dicenda est; postea legitur Martyrologium in Choro. Deinde dicitur.]{.rubric} ℣. [Pretiosa](#pretiosa-primae), [cum reliquis ut supra, [26](#pretiosa-primae).]{.rubric}
+[Post [Psal.]{.psalm-inrub}]{.rubric} Deus, in nomine tuo, [dicuntur tantum [Psal.]{.psalm-inrub}]{.rubric} [Beati immaculati](#psalmus-118-beati-immaculati), [et]{.rubric} [Retribue 23](#psalmus-118-retribue). [Deinde [Antiph.]{.antiphon-inrub} competens et reliqua, ut sup. in Dominica, [25](#preces-primae). sed in Duplicibus, et infra Octavas non dicuntur preces. Dicto]{.rubric} Benedicamus Domino, [dicitur Prima de beata Maria, si dicenda est; postea legitur Martyrologium in Choro. Deinde dicitur.]{.rubric} ℣. [Pretiosa](#pretiosa-primae), [cum reliquis ut supra, [26](#pretiosa-primae).]{.rubric}
 
-[Ad [Absolutionem]{.absolution} Capituli in Festis dicitur [Capitulum]{.capitulum} Nonæ.]{.rubric}
+[Ad [Absolutionem]{.absolution-inrub} Capituli in Festis dicitur [Capitulum]{.capitulum-inrub} Nonæ.]{.rubric}
 
 ::: heading
 [AD TERTIAM.]{#psalterium-tertia .hour}
@@ -2367,13 +2367,13 @@ Cum Spiritu Paraclito\
 Regnans per omne sæculum.\
 Amen.
 
-[In Dominicis per Annum, et tempore Paschali, [Antiph.]{.antiphon}]{.rubric} Alleluja.
+[In Dominicis per Annum, et tempore Paschali, [Antiph.]{.antiphon-inrub}]{.rubric} Alleluja.
 
-[In feriali Officio, per Annum, [Antiph.]{.antiphon}]{.rubric} Deduc me.
+[In feriali Officio, per Annum, [Antiph.]{.antiphon-inrub}]{.rubric} Deduc me.
 
-[Tempore Adventus, [Antiph.]{.antiphon} de Laudib. Dominicæ, aut ex propriis Laudib.]{.rubric}
+[Tempore Adventus, [Antiph.]{.antiphon-inrub} de Laudib. Dominicæ, aut ex propriis Laudib.]{.rubric}
 
-[Tempore Quadrag. [Antiph.]{.antiphon}]{.rubric} Advenerunt nobis.
+[Tempore Quadrag. [Antiph.]{.antiphon-inrub}]{.rubric} Advenerunt nobis.
 
 [Tempore Passionis]{.season}, [Antiph.]{.antiphon} Judicasti Domine.
 
@@ -2479,7 +2479,7 @@ Fiat cor meum immaculatum in justificationibus tuis: \* ut non confundar.
 
 [Antiph.]{.antiphon} Alleluja, alleluja, alluja. <!-- sic --> [Tempore Pasch. additur aliud]{.rubric} alleluja.
 
-[]{#rubrica-capitula-dominicalia}[Sequens [Capit.]{.capitulum} et alia in aliis [Horis]{.hour}, dicuntur in Dominicis, a ii. post Epiph. usque ad Septuag. et a iii. post Pentec. usque ad Adventum. [℟℟.]{.responsory} brevia etiam usque ad Dominicam i. Quadrag. similiter et quæ sequuntur in feriali Officio.]{.rubric}
+[]{#rubrica-capitula-dominicalia}[Sequens [Capit.]{.capitulum-inrub} et alia in aliis [Horis]{.hour-inrub}, dicuntur in Dominicis, a ii. post Epiph. usque ad Septuag. et a iii. post Pentec. usque ad Adventum. [℟℟.]{.responsory-inrub} brevia etiam usque ad Dominicam i. Quadrag. similiter et quæ sequuntur in feriali Officio.]{.rubric}
 
 ::: heading
 []{#capitulum-deus-charitas-est}[Capitulum.]{.capitulum} [1. Jo. 4. 16.]{.citation}
@@ -2491,7 +2491,7 @@ Fiat cor meum immaculatum in justificationibus tuis: \* ut non confundar.
 
 ℣. Ego dixi: Domine, miserere mei. ℟. Sana animam meam, quia peccavi tibi.
 
-[In feriali Officio per Annum. [Antiph.]{.antiphon}]{.rubric} Deduc me, Domine, in semitam mandatorum tuorum.
+[In feriali Officio per Annum. [Antiph.]{.antiphon-inrub}]{.rubric} Deduc me, Domine, in semitam mandatorum tuorum.
 
 ::: heading
 []{#capitulum-sana-me-domine}[Capitulum.]{.capitulum} [Jer. 17. 14.]{.citation}
@@ -2503,7 +2503,7 @@ Fiat cor meum immaculatum in justificationibus tuis: \* ut non confundar.
 
 ℣. Adjutor meus esto, ne derelinquas me. ℟. Neque despicias me, Deus salutaris meus.
 
-[]{#preces-feriales-horarum}[Quando [ad Matut.]{.hour} dictæ sunt [Preces]{.preces}, [ad Tertiam]{.hour}, [Sextam]{.hour}, et [Nonam]{.hour} flexis genibus dicitur,]{.rubric} Kyrie, eleison. Christe, eleison. Kyrie, eleison. Pater noster, [secreto.]{.rubric}
+[]{#preces-feriales-horarum}[Quando [ad Matut.]{.hour-inrub} dictæ sunt [Preces]{.preces-inrub}, [ad Tertiam]{.hour-inrub}, [Sextam]{.hour-inrub}, et [Nonam]{.hour-inrub} flexis genibus dicitur,]{.rubric} Kyrie, eleison. Christe, eleison. Kyrie, eleison. Pater noster, [secreto.]{.rubric}
 
 ℣. Et ne nos inducas in tentationem. ℟. Sed libera nos a malo.
 
@@ -2519,9 +2519,9 @@ Fiat cor meum immaculatum in justificationibus tuis: \* ut non confundar.
 
 ℟. Et cum spiritu tuo.
 
-Oremus. [[Oratio]{.oration} conveniens.]{.rubric}
+Oremus. [[Oratio]{.oration-inrub} conveniens.]{.rubric}
 
-[Tempore Adv. in ferial. Offic. [Antiph.]{.antiphon} de Laudib. Dominicæ, aut ex propriis [Laud.]{.hour}]{.rubric}
+[Tempore Adv. in ferial. Offic. [Antiph.]{.antiphon-inrub} de Laudib. Dominicæ, aut ex propriis [Laud.]{.hour-inrub}]{.rubric}
 
 <!-- pdf 0141 = p. 34 -->
 []{#pg-34}
@@ -2530,9 +2530,9 @@ Oremus. [[Oratio]{.oration} conveniens.]{.rubric}
 []{#capitulum-ecce-dies-veniunt}[Capitulum.]{.capitulum} [Jer. 23. 5.]{.citation}
 :::
 
-[E]{.lettrine}[cce]{.smallcaps} dies veniunt, dicit Dominus; et suscitabo David germen justum: et regnabit Rex, et sapiens erit: et faciet judicium et justitiam in terra. ℟. Deo gratias. ℟. [br.]{.responsory} Veni ad liberandum nos, \* Domine Deus virtutum. Veni. ℣. Ostende faciem tuam, et salvi erimus. Domine. Gloria. Veni. ℣. Timebunt gentes nomen tuum, Domine. ℟. Et omnes reges terræ gloriam tuam. [Kyrie, eleison.](#preces-feriales-horarum) [ut supra. [Oratio]{.oration} conveniens.]{.rubric}
+[E]{.lettrine}[cce]{.smallcaps} dies veniunt, dicit Dominus; et suscitabo David germen justum: et regnabit Rex, et sapiens erit: et faciet judicium et justitiam in terra. ℟. Deo gratias. ℟. [br.]{.responsory} Veni ad liberandum nos, \* Domine Deus virtutum. Veni. ℣. Ostende faciem tuam, et salvi erimus. Domine. Gloria. Veni. ℣. Timebunt gentes nomen tuum, Domine. ℟. Et omnes reges terræ gloriam tuam. [Kyrie, eleison.](#preces-feriales-horarum) [ut supra. [Oratio]{.oration-inrub} conveniens.]{.rubric}
 
-[Tempore Quadragesimæ in fer. Offic. [Antiph.]{.antiphon}]{.rubric} Advenerunt nobis dies pœnitentiæ, ad redimenda peccata, ad salvandas animas.
+[Tempore Quadragesimæ in fer. Offic. [Antiph.]{.antiphon-inrub}]{.rubric} Advenerunt nobis dies pœnitentiæ, ad redimenda peccata, ad salvandas animas.
 
 ::: heading
 []{#capitulum-convertimini}[Capitulum.]{.capitulum} [Joelis 2. 12.]{.citation}
@@ -2540,7 +2540,7 @@ Oremus. [[Oratio]{.oration} conveniens.]{.rubric}
 
 [C]{.lettrine}[onvertimini]{.smallcaps} ad me in toto corde vestro, in jejunio, et fletu, et planctu: et scindite corda vestra, et non vestimenta vestra, ait Dominus omnipotens.
 
-℟. [br.]{.responsory} Ipse liberavit me, \* De laqueo venantium. Ipse ℣. Et a verbo aspero. De laqueo. Gloria. Ipse. ℣. Scapulis suis obumbrabit tibi. ℟. Et sub pennis ejus sperabis. [Kyrie, eleison.](#preces-feriales-horarum) [[Oratio]{.oration} conveniens.]{.rubric}
+℟. [br.]{.responsory} Ipse liberavit me, \* De laqueo venantium. Ipse ℣. Et a verbo aspero. De laqueo. Gloria. Ipse. ℣. Scapulis suis obumbrabit tibi. ℟. Et sub pennis ejus sperabis. [Kyrie, eleison.](#preces-feriales-horarum) [[Oratio]{.oration-inrub} conveniens.]{.rubric}
 
 [Tempore Passionis in feriali Officio.]{.rubric}
 
@@ -2552,9 +2552,9 @@ Oremus. [[Oratio]{.oration} conveniens.]{.rubric}
 
 [D]{.lettrine}[omine]{.smallcaps}, omnes qui te derelinquunt, confundentur: recedentes a te, in terra scribentur: quoniam dereliquerunt venam aquarum viventium Dominum. ℟. [br.]{.responsory} Erue a framea, \* Deus, animam meam. Erue. ℣. Et de manu canis unicam meam. Deus. Erue a framea. ℣. De ore leonis libera me, Domine. ℟. Et a cornibus unicornium humilitatem meam.
 
-[Kyrie, eleison.](#preces-feriales-horarum) [[Oratio]{.oration} conveniens.]{.rubric}
+[Kyrie, eleison.](#preces-feriales-horarum) [[Oratio]{.oration-inrub} conveniens.]{.rubric}
 
-[Tempore Pasch. in feriali Offic. [Antiph.]{.antiphon}]{.rubric} Alleluja, alleluja, alleluja, alleluja.
+[Tempore Pasch. in feriali Offic. [Antiph.]{.antiphon-inrub}]{.rubric} Alleluja, alleluja, alleluja, alleluja.
 
 ::: heading
 []{#capitulum-christus-resurgens}[Capitulum.]{.capitulum} [Rom. 6. 9.]{.citation}
@@ -2562,7 +2562,7 @@ Oremus. [[Oratio]{.oration} conveniens.]{.rubric}
 
 [C]{.lettrine}[hristus]{.smallcaps} resurgens ex mortuis jam non moritur, mors illi ultra non dominabitur. Quod enim mortuus est peccato, mortuus est semel: quod autem vivit, vivit Deo.
 
-℟. [br.]{.responsory} Surrexit Dominus de sepulchro, \* Alleluja, alleluja. Surrexit. ℣. Qui pro nobis pependit in ligno. Alleluja, alleluja. Gloria. Surrexit. ℣. Surrexit Dominus vere, alleluja. ℟. Et apparuit Simoni, alleluja. [[Oratio]{.oration} conveniens.]{.rubric}
+℟. [br.]{.responsory} Surrexit Dominus de sepulchro, \* Alleluja, alleluja. Surrexit. ℣. Qui pro nobis pependit in ligno. Alleluja, alleluja. Gloria. Surrexit. ℣. Surrexit Dominus vere, alleluja. ℟. Et apparuit Simoni, alleluja. [[Oratio]{.oration-inrub} conveniens.]{.rubric}
 
 ::: heading
 [AD SEXTAM.]{#psalterium-sexta .hour}
@@ -2590,13 +2590,13 @@ Cum Spiritu Paraclito\
 Regnans per omne sæculum.\
 Amen.
 
-[In Dominicis per Annum, et tempore Paschali, [Antiph.]{.antiphon}]{.rubric} Alleluja.
+[In Dominicis per Annum, et tempore Paschali, [Antiph.]{.antiphon-inrub}]{.rubric} Alleluja.
 
-[In feriali Officio per Annum, [Antiph.]{.antiphon}]{.rubric} Adjuva me.
+[In feriali Officio per Annum, [Antiph.]{.antiphon-inrub}]{.rubric} Adjuva me.
 
-[Tempore Adventus, [Antiphona]{.antiphon} de [Laud.]{.hour} Dominicæ, aut ex propriis [Laudibus]{.hour}.]{.rubric}
+[Tempore Adventus, [Antiphona]{.antiphon-inrub} de [Laud.]{.hour-inrub} Dominicæ, aut ex propriis [Laudibus]{.hour-inrub}.]{.rubric}
 
-[Tempore Quadrages. [Antiph.]{.antiphon}]{.rubric} Commendemus nosmetipsos.
+[Tempore Quadrages. [Antiph.]{.antiphon-inrub}]{.rubric} Commendemus nosmetipsos.
 
 <!-- pdf 0142 = p. 35 -->
 []{#pg-35}[Tempore Passionis]{.season}, [Antiph.]{.antiphon} Popule meus.
@@ -2718,7 +2718,7 @@ Propterea ad omnia mandata tua dirigebar: \* omnem viam iniquam odio habui. [Ant
 
 ℟. In loco pascuæ, ibi me collocavit.
 
-[In feriali Officio per Annum, [Antiph.]{.antiphon}]{.rubric} Adjuva me, et salvus ero, Domine.
+[In feriali Officio per Annum, [Antiph.]{.antiphon-inrub}]{.rubric} Adjuva me, et salvus ero, Domine.
 
 [Capit.]{.capitulum-ref} [Alter alterius](#capitulum-alter-alterius), [ut supra.]{.rubric} ℟. [br.]{.responsory} Benedicam Dominum, \* In omni tempore. Benedicam. ℣. Semper laus ejus in ore meo. In omni. Gloria. Benedicam.
 
@@ -2726,9 +2726,9 @@ Propterea ad omnia mandata tua dirigebar: \* omnem viam iniquam odio habui. [Ant
 
 ℟. In loco pascuæ, ibi me collocavit.
 
-[Kyrie, eleison, etc.](#preces-feriales-horarum) [si dicendum sit, ut supra [ad Tertiam]{.hour} [33](#preces-feriales-horarum). [Oratio]{.oration} conveniens.]{.rubric}
+[Kyrie, eleison, etc.](#preces-feriales-horarum) [si dicendum sit, ut supra [ad Tertiam]{.hour-inrub} [33](#preces-feriales-horarum). [Oratio]{.oration-inrub} conveniens.]{.rubric}
 
-[Tempore Adv. in fer. Officio, [Antiph.]{.antiphon} de [Laudibus]{.hour} Dominicæ, aut ex propriis [Laudibus]{.hour}.]{.rubric}
+[Tempore Adv. in fer. Officio, [Antiph.]{.antiphon-inrub} de [Laudibus]{.hour-inrub} Dominicæ, aut ex propriis [Laudibus]{.hour-inrub}.]{.rubric}
 
 ::: heading
 []{#capitulum-in-diebus-illis-salvabitur}[Capitulum.]{.capitulum} [Jer. 23. 6.]{.citation}
@@ -2736,9 +2736,9 @@ Propterea ad omnia mandata tua dirigebar: \* omnem viam iniquam odio habui. [Ant
 
 [I]{.lettrine}[n]{.smallcaps} diebus illis salvabitur Juda, et Israel habitabit confidenter: et hoc est nomen, quod vocabunt eum, Dominus justus noster.
 
-℟. [breve.]{.rubric} Ostende nobis, Domine, \* Misericordiam tuam. Ostende. ℣. Et salutare tuum da nobis. Misericordiam. Gloria Patri. Ostende. ℣. Memento nostri, Domine, in beneplacito populi tui. ℟. Visita nos in salutari tuo. [Kyrie, eleison. 33.](#preces-feriales-horarum) [[Oratio]{.oration} conveniens.]{.rubric}
+℟. [breve.]{.rubric} Ostende nobis, Domine, \* Misericordiam tuam. Ostende. ℣. Et salutare tuum da nobis. Misericordiam. Gloria Patri. Ostende. ℣. Memento nostri, Domine, in beneplacito populi tui. ℟. Visita nos in salutari tuo. [Kyrie, eleison. 33.](#preces-feriales-horarum) [[Oratio]{.oration-inrub} conveniens.]{.rubric}
 
-[Tempore Quadr. in fer. Officio, [Antiph.]{.antiphon}]{.rubric} Commendemus nosmetipsos in multa patientia, in jejuniis multis, per arma justitiæ.
+[Tempore Quadr. in fer. Officio, [Antiph.]{.antiphon-inrub}]{.rubric} Commendemus nosmetipsos in multa patientia, in jejuniis multis, per arma justitiæ.
 
 ::: heading
 []{#capitulum-derelinquat-impius}[Capitulum.]{.capitulum} [Isa. 55. 7.]{.citation}
@@ -2752,9 +2752,9 @@ Propterea ad omnia mandata tua dirigebar: \* omnem viam iniquam odio habui. [Ant
 
 ℟. Non timebis a timore nocturno.
 
-[Kyrie, eleison.](#preces-feriales-horarum) [ut supra [ad Tertiam]{.hour}. [33](#preces-feriales-horarum). [Oratio]{.oration} conveniens.]{.rubric}
+[Kyrie, eleison.](#preces-feriales-horarum) [ut supra [ad Tertiam]{.hour-inrub}. [33](#preces-feriales-horarum). [Oratio]{.oration-inrub} conveniens.]{.rubric}
 
-[Tempore Passionis, in feriali Officio, [Antiph.]{.antiphon}]{.rubric} Popule meus, quid feci tibi? aut quid molestus fui? Responde mihi.
+[Tempore Passionis, in feriali Officio, [Antiph.]{.antiphon-inrub}]{.rubric} Popule meus, quid feci tibi? aut quid molestus fui? Responde mihi.
 
 ::: heading
 []{#capitulum-confundantur-qui-me}[Capitulum.]{.capitulum} [Jer. 17. 18.]{.citation}
@@ -2764,9 +2764,9 @@ Propterea ad omnia mandata tua dirigebar: \* omnem viam iniquam odio habui. [Ant
 
 ℟. [br.]{.responsory} De ore leonis, \* Libera me, Domine. De ore. ℣. Et a cornibus unicornium humilitatem meam. Libera. De ore.
 
-℣. Ne perdas cum impiis, Deus, animam meam. ℟. Et cum viris sanguinum vitam meam. [Kyrie, eleison. 33.](#preces-feriales-horarum) [[Oratio]{.oration} conveniens.]{.rubric}
+℣. Ne perdas cum impiis, Deus, animam meam. ℟. Et cum viris sanguinum vitam meam. [Kyrie, eleison. 33.](#preces-feriales-horarum) [[Oratio]{.oration-inrub} conveniens.]{.rubric}
 
-[Tempore Paschali, in fer. Officio. [Antiph.]{.antiphon}]{.rubric} Alleluja, alleluja, alleluja alleluja.
+[Tempore Paschali, in fer. Officio. [Antiph.]{.antiphon-inrub}]{.rubric} Alleluja, alleluja, alleluja alleluja.
 
 ::: heading
 []{#capitulum-christus-resurrexit}[Capitulum.]{.capitulum} [1. Cor. 15. 20.]{.citation}
@@ -2778,7 +2778,7 @@ Propterea ad omnia mandata tua dirigebar: \* omnem viam iniquam odio habui. [Ant
 
 ℣. Gavisi sunt discipuli, alleluja.
 
-℟. Viso Domino, allel. [[Oratio]{.oration} conveniens.]{.rubric}
+℟. Viso Domino, allel. [[Oratio]{.oration-inrub} conveniens.]{.rubric}
 
 ::: heading
 [AD NONAM.]{#psalterium-nona .hour}
@@ -2806,13 +2806,13 @@ Cum Spiritu Paraclito\
 Regnans per omne sæculum.\
 Amen.
 
-[In Dominicis per Annum, et tempore Paschali, [Antiph.]{.antiphon}]{.rubric} Alleluja.
+[In Dominicis per Annum, et tempore Paschali, [Antiph.]{.antiphon-inrub}]{.rubric} Alleluja.
 
-[In fer. Off. per Ann., [Antiph.]{.antiphon}]{.rubric} Aspice in me.
+[In fer. Off. per Ann., [Antiph.]{.antiphon-inrub}]{.rubric} Aspice in me.
 
-[Tempore Adventus, [Antiph.]{.antiphon} ex [Laudibus]{.hour} Dominicæ, aut ex propriis Laudib.]{.rubric}
+[Tempore Adventus, [Antiph.]{.antiphon-inrub} ex [Laudibus]{.hour-inrub} Dominicæ, aut ex propriis Laudib.]{.rubric}
 
-[Temp. Quadrag. [Antiph.]{.antiphon}]{.rubric} Per arma justitiæ.
+[Temp. Quadrag. [Antiph.]{.antiphon-inrub}]{.rubric} Per arma justitiæ.
 
 [Tempore Passionis]{.season}, [Antiph.]{.antiphon} Nunquid redditur.
 
@@ -2929,15 +2929,15 @@ Erravi sicut ovis, quæ periit: \* quære servum tuum, quia mandata tua non sum 
 
 []{#responsorium-breve-clamavi}℟. [br.]{.responsory} Clamavi in toto corde meo, \* Exaudi me, Domine. Clamavi. ℣. Justificationes tuas requiram. Exaudi. Gloria. Clamavi. ℣. Ab occultis meis munda me, Domine. ℟. Et ab alienis parce servo tuo.
 
-[In feriali Officio per Annum, [Antiph.]{.antiphon}]{.rubric} Aspice in me, et miserere mei, Domine. [Capitulum]{.capitulum-ref} [Empti enim estis](#capitulum-empti-enim-estis), [ut supra.]{.rubric} ℟. [br.]{.responsory} Redime me, Domine, \* et miserere mei. Redime. ℣. Pes enim meus stetit in via recta. Et miserere. Gloria Patri. Redime.
+[In feriali Officio per Annum, [Antiph.]{.antiphon-inrub}]{.rubric} Aspice in me, et miserere mei, Domine. [Capitulum]{.capitulum-ref} [Empti enim estis](#capitulum-empti-enim-estis), [ut supra.]{.rubric} ℟. [br.]{.responsory} Redime me, Domine, \* et miserere mei. Redime. ℣. Pes enim meus stetit in via recta. Et miserere. Gloria Patri. Redime.
 
 ℣. Ab occultis meis munda me, Domine.
 
 ℟. Et ab alienis parce servo tuo.
 
-[Kyrie, eleison. etc.](#preces-feriales-horarum) [si dicendum sit ut supra [ad Tertiam]{.hour}. [33](#preces-feriales-horarum). [Oratio]{.oration} conveniens.]{.rubric}
+[Kyrie, eleison. etc.](#preces-feriales-horarum) [si dicendum sit ut supra [ad Tertiam]{.hour-inrub}. [33](#preces-feriales-horarum). [Oratio]{.oration-inrub} conveniens.]{.rubric}
 
-[Tempore Adv. in feriali Offic. [Antiph.]{.antiphon} de [Laudibus]{.hour} Dominicæ, aut ex [Laudibus]{.hour} propriis.]{.rubric}
+[Tempore Adv. in feriali Offic. [Antiph.]{.antiphon-inrub} de [Laudibus]{.hour-inrub} Dominicæ, aut ex [Laudibus]{.hour-inrub} propriis.]{.rubric}
 
 ::: heading
 []{#capitulum-prope-est}[Capitulum.]{.capitulum} [Isa. 14.]{.citation}
@@ -2951,9 +2951,9 @@ Erravi sicut ovis, quæ periit: \* quære servum tuum, quia mandata tua non sum 
 
 ℟. Relaxa facinora plebi tuæ.
 
-[Kyrie, eleison. 33.](#preces-feriales-horarum) [[Oratio]{.oration} conveniens.]{.rubric}
+[Kyrie, eleison. 33.](#preces-feriales-horarum) [[Oratio]{.oration-inrub} conveniens.]{.rubric}
 
-[Tempore Quadrag. in feriali officio [Antiph.]{.antiphon}]{.rubric} Per arma justitiæ virtutis Dei commendemus nosmetipsos in multa patientia.
+[Tempore Quadrag. in feriali officio [Antiph.]{.antiphon-inrub}]{.rubric} Per arma justitiæ virtutis Dei commendemus nosmetipsos in multa patientia.
 
 ::: heading
 []{#capitulum-frange-esurienti}[Capitulum.]{.capitulum} [Isa. 58. 7.]{.citation}
@@ -2967,9 +2967,9 @@ Erravi sicut ovis, quæ periit: \* quære servum tuum, quia mandata tua non sum 
 
 ℟. Ut custodiant te in omnibus viis tuis.
 
-[Kyrie, eleison. 31.](#preces-feriales-horarum) <!-- sic; the Preces are on p. 33 --> [[Oratio]{.oration} conveniens.]{.rubric}
+[Kyrie, eleison. 31.](#preces-feriales-horarum) <!-- sic; the Preces are on p. 33 --> [[Oratio]{.oration-inrub} conveniens.]{.rubric}
 
-[Tempore Passionis in feriali Officio, [Antiph.]{.antiphon}]{.rubric} Numquid redditur pro bono malum, quia foderunt foveam animæ meæ?
+[Tempore Passionis in feriali Officio, [Antiph.]{.antiphon-inrub}]{.rubric} Numquid redditur pro bono malum, quia foderunt foveam animæ meæ?
 
 ::: heading
 []{#capitulum-recordare}[Capitulum.]{.capitulum} [Jer. 18. 20.]{.citation}
@@ -2982,9 +2982,9 @@ Erravi sicut ovis, quæ periit: \* quære servum tuum, quia mandata tua non sum 
 <!-- pdf 0147 = p. 40 -->
 []{#pg-40}℣. Et cum viris sanguinum vitam meam. Deus. Ne perdas. ℣. Eripe me, Domine, ab homine malo. ℟. A viro iniquo eripe me.
 
-[Kyrie, eleison. 33.](#preces-feriales-horarum) [[Orat.]{.oration} conven.]{.rubric}
+[Kyrie, eleison. 33.](#preces-feriales-horarum) [[Orat.]{.oration-inrub} conven.]{.rubric}
 
-[Temp. Pasch. in fer. Offic. [Antiph.]{.antiphon}]{.rubric} Alleluja, alleluja, alleluja, alleluja.
+[Temp. Pasch. in fer. Offic. [Antiph.]{.antiphon-inrub}]{.rubric} Alleluja, alleluja, alleluja, alleluja.
 
 ::: heading
 []{#capitulum-christus-semel}[Capitulum.]{.capitulum} [1. Pet. 3. 18.]{.citation}
@@ -2992,9 +2992,9 @@ Erravi sicut ovis, quæ periit: \* quære servum tuum, quia mandata tua non sum 
 
 [C]{.lettrine}[hristus]{.smallcaps} semel pro peccatis nostris mortuus est, justus pro injustis, ut nos offerret Deo, mortificatus quidem carne, vivificatus autem spiritu.
 
-℟. [br.]{.responsory} Gavisi sunt discipuli: \* Alleluja. Allel. Gavisi. ℣. Viso Domino. Alleluja, allel. Gloria Patri. Gavisi. ℣. Mane nobiscum, Domine, alleluja. ℟. Quoniam advesperascit, alleluja. [[Oratio]{.oration} conveniens.]{.rubric}
+℟. [br.]{.responsory} Gavisi sunt discipuli: \* Alleluja. Allel. Gavisi. ℣. Viso Domino. Alleluja, allel. Gloria Patri. Gavisi. ℣. Mane nobiscum, Domine, alleluja. ℟. Quoniam advesperascit, alleluja. [[Oratio]{.oration-inrub} conveniens.]{.rubric}
 
-[[Vesperæ]{.hour} in Dominica, et in feriis habentur inferius [post [Laudes]{.hour} Sabbati](#psalterium-vesperae).]{.rubric}
+[[Vesperæ]{.hour-inrub} in Dominica, et in feriis habentur inferius [post [Laudes]{.hour-inrub} Sabbati](#psalterium-vesperae).]{.rubric}
 
 ::: heading
 [FERIA SECUNDA]{#psalterium-feria-ii-matutinum .day} [AD MATUTINUM.]{.hour}
@@ -3036,11 +3036,11 @@ Cum Spiritu Paraclito,\
 Regnans per omne sæculum.\
 Amen.
 
-[Invitatoria per ferias dicunt. in fer. Offic., ab Oct. Epiph. usque ad Dominicam Pass., et ab Oct. Pentec. usque ad Adv. [Hymni]{.hymn} vero tam [ad Matut.]{.hour} quam [ad Laudes]{.hour} et [Vesperas]{.hour} usque ad Dominicam. i. Quadr. [Antiphonæ]{.antiphon} autem Nocturn. per totum Annum, ut infra. [Antiph.]{.antiphon}]{.rubric} Dominus defensor.
+[Invitatoria per ferias dicunt. in fer. Offic., ab Oct. Epiph. usque ad Dominicam Pass., et ab Oct. Pentec. usque ad Adv. [Hymni]{.hymn-inrub} vero tam [ad Matut.]{.hour-inrub} quam [ad Laudes]{.hour-inrub} et [Vesperas]{.hour-inrub} usque ad Dominicam. i. Quadr. [Antiphonæ]{.antiphon-inrub} autem Nocturn. per totum Annum, ut infra. [Antiph.]{.antiphon-inrub}]{.rubric} Dominus defensor.
 
 [Temp. Pasch.]{.season}, [Ant.]{.antiphon} Alleluja.
 
-[Sub qua una [Antiph.]{.antiphon} dicuntur omnes [Psalmi]{.psalm} [Nocturni]{.nocturn}.]{.rubric}
+[Sub qua una [Antiph.]{.antiphon-inrub} dicuntur omnes [Psalmi]{.psalm-inrub} [Nocturni]{.nocturn-inrub}.]{.rubric}
 
 ::: heading
 []{#psalmus-26}[Psalmus 26.]{.psalm}
@@ -3655,7 +3655,7 @@ Intende in adjutorium meum, \* Domine Deus salutis meæ.
 
 [Deus, in adjutorium meum, ut supra 15.](#psalterium-dominica-laudes)
 
-[]{#rubrica-laudes-feriales}[Tempore Paschali dicuntur [Psalmi]{.psalm}, et [Antiphonæ]{.antiphon} de Dominica ii. Capitul. vero, [Hymn.]{.hymn} [℣.]{.versicle} et [Antiph.]{.antiphon} ad Benedictus, ut in Proprio de Tempore. Aliis temporibus per Annum, quando non assignantur propriæ [Antiphonæ]{.antiphon}, dicitur [Antiphona]{.antiphon}]{.rubric} Miserere.
+[]{#rubrica-laudes-feriales}[Tempore Paschali dicuntur [Psalmi]{.psalm-inrub}, et [Antiphonæ]{.antiphon-inrub} de Dominica ii. Capitul. vero, [Hymn.]{.hymn-inrub} [℣.]{.versicle-inrub} et [Antiph.]{.antiphon-inrub} ad Benedictus, ut in Proprio de Tempore. Aliis temporibus per Annum, quando non assignantur propriæ [Antiphonæ]{.antiphon-inrub}, dicitur [Antiphona]{.antiphon-inrub}]{.rubric} Miserere.
 
 ::: heading
 []{#psalmus-50}[Psalmus 50.]{.psalm}
@@ -3778,7 +3778,7 @@ Exulta, et lauda, habitatio Sion: \* quia magnus in medio tui sanctus Israel.
 
 [Laudate Dominum de cœlis: \* laudate eum in excelsis. 18.](#psalmus-148)
 
-[[Capitulum]{.capitulum} sequens dicitur in feriali Officio, ab Oct. Pentec. usque ad Adventum, et ab Oct. Epiphaniæ usque ad Dominicam <!-- pdf 0158 = p. 51 -->[]{#pg-51} i. Quadragesimæ: aliis temporibus habentur propria.]{.rubric}
+[[Capitulum]{.capitulum-inrub} sequens dicitur in feriali Officio, ab Oct. Pentec. usque ad Adventum, et ab Oct. Epiphaniæ usque ad Dominicam <!-- pdf 0158 = p. 51 -->[]{#pg-51} i. Quadragesimæ: aliis temporibus habentur propria.]{.rubric}
 
 ::: heading
 []{#capitulum-nox-praecessit}[Capitulum.]{.capitulum} [Rom. 13. 12.]{.citation}
@@ -3840,9 +3840,9 @@ Amen.
 
 [Ad Benedictus, Antiph.]{.antiphon-ref} [Benedictus Dominus Deus Israel.](#canticum-benedictus)
 
-[]{#preces-feriales-laudes}[In Feriis Adventus, Quadrag. Quatuor Temp. et Vigiliarum, quæ jejunantur (excepta Vigilia Nativ. Domini, et Vigilia ac Quatuor Temporibus Pentec.) post [Antiph.]{.antiphon} ad Benedictus, et in Vesper. ad Magnificat, dicuntur sequentes [Preces]{.preces} flexis genibus: aliis temporibus non dicuntur.]{.rubric}
+[]{#preces-feriales-laudes}[In Feriis Adventus, Quadrag. Quatuor Temp. et Vigiliarum, quæ jejunantur (excepta Vigilia Nativ. Domini, et Vigilia ac Quatuor Temporibus Pentec.) post [Antiph.]{.antiphon-inrub} ad Benedictus, et in Vesper. ad Magnificat, dicuntur sequentes [Preces]{.preces-inrub} flexis genibus: aliis temporibus non dicuntur.]{.rubric}
 
-[K]{.lettrine}yrie, eleison. Christe, eleison. Kyrie, eleison. Pater noster [totum dicitur clara voce, ab Hebdomadario etiam [in Vesperis]{.hour}.]{.rubric} ℣. Et ne nos inducas in tentationem.
+[K]{.lettrine}yrie, eleison. Christe, eleison. Kyrie, eleison. Pater noster [totum dicitur clara voce, ab Hebdomadario etiam [in Vesperis]{.hour-inrub}.]{.rubric} ℣. Et ne nos inducas in tentationem.
 
 ℟. Sed libera nos a malo.
 
@@ -3903,7 +3903,7 @@ Amen.
 
 ℟. Et clamor meus ad te veniat.
 
-[Deinde dicitur [Psalmus]{.psalm}.]{.rubric} [De profundis, clamavi ad te, Domine,](#psalmus-129) [qui infra habetur [in Vesperis]{.hour} Feriæ quartæ, et in fine]{.rubric} Gloria Patri. [[In Vesperis]{.hour}, ejus loco dicitur [Psalmus]{.psalm}]{.rubric} [Miserere mei, Deus. 49.](#psalmus-50) [Finito [Psalmo]{.psalm}, dicitur]{.rubric} ℣. Domine Deus virtutum, converte nos.
+[Deinde dicitur [Psalmus]{.psalm-inrub}.]{.rubric} [De profundis, clamavi ad te, Domine,](#psalmus-129) [qui infra habetur [in Vesperis]{.hour-inrub} Feriæ quartæ, et in fine]{.rubric} Gloria Patri. [[In Vesperis]{.hour-inrub}, ejus loco dicitur [Psalmus]{.psalm-inrub}]{.rubric} [Miserere mei, Deus. 49.](#psalmus-50) [Finito [Psalmo]{.psalm-inrub}, dicitur]{.rubric} ℣. Domine Deus virtutum, converte nos.
 
 ℟. Et ostende faciem tuam, et salvi erimus.
 
@@ -3919,9 +3919,9 @@ Amen.
 
 ℟. Et cum spiritu tuo.
 
-[Deinde dicitur [Oratio]{.oration} propria.]{.rubric}
+[Deinde dicitur [Oratio]{.oration-inrub} propria.]{.rubric}
 
-[]{#commemoratio-de-cruce}[Et quando in feriali Officio fiunt Commemorationes communes de S. Maria, de Apostolis, et de Pace, ante eas fit sequens commemoratio de Cruce, [Ant.]{.antiphon}]{.rubric} Per signum Crucis de inimicis nostris libera nos, Deus noster.
+[]{#commemoratio-de-cruce}[Et quando in feriali Officio fiunt Commemorationes communes de S. Maria, de Apostolis, et de Pace, ante eas fit sequens commemoratio de Cruce, [Ant.]{.antiphon-inrub}]{.rubric} Per signum Crucis de inimicis nostris libera nos, Deus noster.
 
 ℣. Omnis terra adoret te, et psallat tibi.
 
@@ -3931,7 +3931,7 @@ Oremus. [Oratio.]{.oration}
 
 [P]{.lettrine}[erpetua]{.smallcaps} nos, quæsumus, Domine, pace custodi: quos per lignum sanctæ Crucis redimere dignatus es.
 
-[Quæ commemoratio de Cruce fit etiam, quando non dicuntur [Preces]{.preces}, in feriali tantum Officio.]{.rubric}
+[Quæ commemoratio de Cruce fit etiam, quando non dicuntur [Preces]{.preces-inrub}, in feriali tantum Officio.]{.rubric}
 
 [Tempore Paschali fit alia commem. de Cruce, quæ habetur [Feria ii. post Dominicam in Albis](02-proprium-de-tempore.md#commemoratio-de-cruce-paschalis), omissis aliis commemorationibus, ut supra.]{.rubric}
 
@@ -4601,7 +4601,7 @@ Amen.
 
 [Ad Benedictus, Antiph.]{.antiphon} Erexit nobis Dominus cornu salutis, in domo David pueri sui.
 
-[[Preces]{.preces} quando dicuntur habentur supra in [Feria secunda. 51](#preces-feriales-laudes).]{.rubric}
+[[Preces]{.preces-inrub} quando dicuntur habentur supra in [Feria secunda. 51](#preces-feriales-laudes).]{.rubric}
 
 ::: heading
 [FERIA QUARTA]{#psalterium-feria-iv-matutinum .day} [AD MATUTINUM.]{.hour}
@@ -5257,7 +5257,7 @@ Amen.
 
 [Ad Benedictus, Antiph.]{.antiphon} De manu omnium, qui oderunt nos, libera nos, Domine.
 
-[[Preces]{.preces} quando dicuntur, habentur supra in [secunda Feria 51](#preces-feriales-laudes).]{.rubric}
+[[Preces]{.preces-inrub} quando dicuntur, habentur supra in [secunda Feria 51](#preces-feriales-laudes).]{.rubric}
 
 ::: heading
 [FERIA QUINTA]{#psalterium-feria-v-matutinum .day} [AD MATUTINUM.]{.hour}
@@ -6161,7 +6161,7 @@ Amen.
 
 [Ad Benedictus Ant.]{.antiphon} In sanctitate serviamus Domino, et liberabit nos ab inimicis nostris.
 
-[[Preces]{.preces}, quando dicuntur, habentur supra in [Feria ij. 51.](#preces-feriales-laudes)]{.rubric}
+[[Preces]{.preces-inrub}, quando dicuntur, habentur supra in [Feria ij. 51.](#preces-feriales-laudes)]{.rubric}
 
 ::: heading
 [FERIA SEXTA]{#psalterium-feria-vi-matutinum .day} [AD MATUTINUM.]{.hour}
@@ -6895,7 +6895,7 @@ Amen.
 
 [Ad Benedictus, Antiph.]{.antiphon} Per viscera misericordiæ Dei nostri visitavit nos oriens ex alto.
 
-[[Preces]{.preces}, quando dicuntur, habentur supra in [Feria ij. 51.](#preces-feriales-laudes)]{.rubric}
+[[Preces]{.preces-inrub}, quando dicuntur, habentur supra in [Feria ij. 51.](#preces-feriales-laudes)]{.rubric}
 
 <!-- pdf 0199 = p. 92 -->
 
@@ -6990,7 +6990,7 @@ Exaltate Dominum Deum nostrum, et adorate in monte sancto ejus: \* quoniam sanct
 [Antiph.]{.antiphon} Quia mirabilia fecit Dominus.
 
 <!-- pdf 0200 = p. 93 -->
-[]{#pg-93}[]{#rubrica-jubilate-sabbato}[Sequens [Antiph.]{.antiphon}, et [Psalmus]{.psalm}]{.rubric} Jubilate, [hic prætermittitur, quando dicitur [in Laudibus]{.hour}, ut in Sabbatis, in quibus fit Officium de S. Maria, et in Vigilia Nativ. Domini in Sabbato occurrente, et ejus loco dicitur [Antiph.]{.antiphon} et [Ps.]{.psalm}]{.rubric} [Bonum est confiteri,](#psalmus-91) [ut infra.]{.rubric}
+[]{#pg-93}[]{#rubrica-jubilate-sabbato}[Sequens [Antiph.]{.antiphon-inrub}, et [Psalmus]{.psalm-inrub}]{.rubric} Jubilate, [hic prætermittitur, quando dicitur [in Laudibus]{.hour-inrub}, ut in Sabbatis, in quibus fit Officium de S. Maria, et in Vigilia Nativ. Domini in Sabbato occurrente, et ejus loco dicitur [Antiph.]{.antiphon-inrub} et [Ps.]{.psalm-inrub}]{.rubric} [Bonum est confiteri,](#psalmus-91) [ut infra.]{.rubric}
 
 [Antiph.]{.antiphon} Jubilate.
 
@@ -7068,7 +7068,7 @@ In matutino interficiebam omnes peccatores terræ: \* ut disperderem de civitate
 
 [Antiph.]{.antiphon} Jubilate Deo, omnis terra.
 
-[vel [Antiph.]{.antiphon}]{.rubric} Bonum est confiteri Domino.
+[vel [Antiph.]{.antiphon-inrub}]{.rubric} Bonum est confiteri Domino.
 
 [Antiph.]{.antiphon} Clamor meus.
 
@@ -7891,7 +7891,7 @@ Amen.
 
 [Ad Benedictus, Antiph.]{.antiphon} Illuminare, Domine, his qui in tenebris sedent: et dirige pedes nostros in viam pacis, Deus Israel.
 
-[[Preces]{.preces}, quando dicuntur, habentur supra in [Feria ij. 51.](#preces-feriales-laudes)]{.rubric}
+[[Preces]{.preces-inrub}, quando dicuntur, habentur supra in [Feria ij. 51.](#preces-feriales-laudes)]{.rubric}
 
 ::: heading
 [DOMINICA]{#psalterium-vesperae .day} [AD VESPERAS.]{.hour}
@@ -7901,7 +7901,7 @@ Pater noster. Ave, Maria. ℣. [Deus in adjutorium. 15.](#psalterium-dominica-la
 
 [Antiph.]{.antiphon} Dixit Dominus.
 
-[]{#rubrica-antiphona-alleluia-vesperarum}[Tempore Paschali]{.season}, [Antiph.]{.antiphon} Alleluia. [Sub qua sola [Antiph.]{.antiphon} dicuntur omnes [Psalmi]{.psalm} Vesperarum, tam in Dominicis, quam in Feriis.]{.rubric}
+[]{#rubrica-antiphona-alleluia-vesperarum}[Tempore Paschali]{.season}, [Antiph.]{.antiphon} Alleluia. [Sub qua sola [Antiph.]{.antiphon-inrub} dicuntur omnes [Psalmi]{.psalm-inrub} Vesperarum, tam in Dominicis, quam in Feriis.]{.rubric}
 
 ::: heading
 []{#psalmus-109}[Psalmus 109.]{.psalm}
@@ -8110,7 +8110,7 @@ Amen.
 ℟. Sicut incensum in conspectu tuo.
 
 <!-- pdf 0215 = p. 108 -->
-[]{#pg-108}[]{#rubrica-hymnus-lucis-creator}[Prædictus [Hymnus]{.hymn} cum suo [℣.]{.versicle} dicitur a Dominica ii. post Epiph. usque ad Dom. 1. Quadrag., et a Dominica iii. post Pentec. usque ad Adventum. [Capit.]{.capitulum} vero prædictum dicitur in eisdem Dominicis post Pentec. et Epiph. usque ad Septuag. tantum. Dicitur etiam in feriali Officio ab Octava Pentec. usque ad Adventum et ab Octava Epiph. usque ad Dom. i. Quadrag. Similiter et [Versiculi]{.versicle}. [Antiphonæ]{.antiphon} autem cum [Psalmis]{.psalm} semper dicuntur ut supra, quando fit Officium de Dominica, exceptis Dominicis Adventus, quæ haben <!-- sic --> [Antiphonas]{.antiphon} proprias.]{.rubric}
+[]{#pg-108}[]{#rubrica-hymnus-lucis-creator}[Prædictus [Hymnus]{.hymn-inrub} cum suo [℣.]{.versicle-inrub} dicitur a Dominica ii. post Epiph. usque ad Dom. 1. Quadrag., et a Dominica iii. post Pentec. usque ad Adventum. [Capit.]{.capitulum-inrub} vero prædictum dicitur in eisdem Dominicis post Pentec. et Epiph. usque ad Septuag. tantum. Dicitur etiam in feriali Officio ab Octava Pentec. usque ad Adventum et ab Octava Epiph. usque ad Dom. i. Quadrag. Similiter et [Versiculi]{.versicle-inrub}. [Antiphonæ]{.antiphon-inrub} autem cum [Psalmis]{.psalm-inrub} semper dicuntur ut supra, quando fit Officium de Dominica, exceptis Dominicis Adventus, quæ haben <!-- sic --> [Antiphonas]{.antiphon-inrub} proprias.]{.rubric}
 
 ::: heading
 []{#canticum-magnificat}[Canticum B. Mariæ Virginis. Luc. 1. c.]{.canticle}
@@ -8136,7 +8136,7 @@ Suscepit Israel puerum suum, \* recordatus misericordiæ suæ.
 
 Sicut locutus est ad patres nostros, \* Abraham, et semini ejus in sæcula. Gloria Patri.
 
-[Deinde dicitur [Antiphona]{.antiphon}, et [Oratio]{.oration} propria.]{.rubric}
+[Deinde dicitur [Antiphona]{.antiphon-inrub}, et [Oratio]{.oration-inrub} propria.]{.rubric}
 
 ::: heading
 [FERIA SECUNDA]{#psalterium-feria-ii-vesperae .day} [AD VESPERAS.]{.hour}
@@ -8294,11 +8294,11 @@ Amen.
 
 [Ad Magnificat, Antiph.]{.antiphon} Magnificat anima mea Dominum, quia respexit Deus humilitatem meam.
 
-[]{#rubrica-preces-vesperarum}[In Feriis Advent., Quadrag., Quatuor Temp. (exceptis Quatuor Temp. Pentec.) post [Antiph.]{.antiphon} ad Magnificat dicuntur [Preces]{.preces} flexis genibus, si dicendæ sint, ut supra in [[Laud.]{.hour} Feriæ ii. 51.](#preces-feriales-laudes)]{.rubric}
+[]{#rubrica-preces-vesperarum}[In Feriis Advent., Quadrag., Quatuor Temp. (exceptis Quatuor Temp. Pentec.) post [Antiph.]{.antiphon-inrub} ad Magnificat dicuntur [Preces]{.preces-inrub} flexis genibus, si dicendæ sint, ut supra in [[Laud.]{.hour-inrub} Feriæ ii. 51.](#preces-feriales-laudes)]{.rubric}
 
-[[Oratio]{.oration}, quando propria non assignatur, dicitur de Dominica præcedenti ut habetur in Proprio de Tempore.]{.rubric}
+[[Oratio]{.oration-inrub}, quando propria non assignatur, dicitur de Dominica præcedenti ut habetur in Proprio de Tempore.]{.rubric}
 
-[]{#rubrica-vesperae-feriales}[[Antiphonæ]{.antiphon} cum [Psalmis]{.psalm} semper dicuntur [ad Vesperas]{.hour} in Officio feriali ut hic in Psalterio. [Hymni]{.hymn} vero ab Octava Pentec. usque ad Adventum, et ab Oct. Epiph. usque ad Dominicam i Quadrag. [Antiphonæ]{.antiphon} autem ad Magnificat eisdem temporibus usque ad Septuag.]{.rubric}
+[]{#rubrica-vesperae-feriales}[[Antiphonæ]{.antiphon-inrub} cum [Psalmis]{.psalm-inrub} semper dicuntur [ad Vesperas]{.hour-inrub} in Officio feriali ut hic in Psalterio. [Hymni]{.hymn-inrub} vero ab Octava Pentec. usque ad Adventum, et ab Oct. Epiph. usque ad Dominicam i Quadrag. [Antiphonæ]{.antiphon-inrub} autem ad Magnificat eisdem temporibus usque ad Septuag.]{.rubric}
 
 ::: heading
 [FERIA TERTIA]{#psalterium-feria-iii-vesperae .day} [AD VESPERAS.]{.hour}
@@ -8461,7 +8461,7 @@ Amen.
 [Ad Magnificat Antiph.]{.antiphon} Exultet spiritus meus in Deo salutari meo.
 
 <!-- pdf 0219 = p. 112 -->
-[]{#pg-112}[[Preces]{.preces}, quando dicendæ sun<!-- sic -->, habentur supra in [Feria ij. 51.](#preces-feriales-laudes)]{.rubric}
+[]{#pg-112}[[Preces]{.preces-inrub}, quando dicendæ sun<!-- sic -->, habentur supra in [Feria ij. 51.](#preces-feriales-laudes)]{.rubric}
 
 ::: heading
 [FERIA QUARTA]{#psalterium-feria-iv-vesperae .day} [AD VESPERAS.]{.hour}
@@ -8469,7 +8469,7 @@ Amen.
 
 [Antiph.]{.antiphon} Non confundetur.
 
-[Temp. Paschali, [Ant.]{.antiphon}]{.rubric} Allel.
+[Temp. Paschali, [Ant.]{.antiphon-inrub}]{.rubric} Allel.
 
 ::: heading
 []{#psalmus-126}[Psalmus 126.]{.psalm}
@@ -8620,7 +8620,7 @@ Amen.
 
 [Ad Magnificat, Antiph.]{.antiphon} Respexit Dominus humilitatem meam, et fecit in me magna, qui potens est.
 
-[[Preces]{.preces}, quando dicuntur, habentur supra in [Feria ij 51.](#preces-feriales-laudes)]{.rubric}
+[[Preces]{.preces-inrub}, quando dicuntur, habentur supra in [Feria ij 51.](#preces-feriales-laudes)]{.rubric}
 
 ::: heading
 [FERIA QUINTA]{#psalterium-feria-v-vesperae .day} [AD VESPERAS.]{.hour}
@@ -8881,7 +8881,7 @@ Amen.
 
 [Ad Magnificat, Antiph.]{.antiphon} Fac, Deus, potentiam in brachio tuo: disperde superbos, et exalta humiles.
 
-[[Preces]{.preces}, quando dicuntur, habentur supra in [Feria ii. 51.](#preces-feriales-laudes)]{.rubric}
+[[Preces]{.preces-inrub}, quando dicuntur, habentur supra in [Feria ii. 51.](#preces-feriales-laudes)]{.rubric}
 
 ::: heading
 [FERIA SEXTA]{#psalterium-feria-vi-vesperae .day} [AD VESPERAS.]{.hour}
@@ -9108,7 +9108,7 @@ Amen.
 
 [Ad Magnificat. Antiph.]{.antiphon} Deposuit potentes, sanctos persequentes: et exaltavit humiles, Christum confitentes.
 
-[[Preces]{.preces}, quando dicuntur, habentur supra in [Feria ij. 51.](#preces-feriales-laudes)]{.rubric}
+[[Preces]{.preces-inrub}, quando dicuntur, habentur supra in [Feria ij. 51.](#preces-feriales-laudes)]{.rubric}
 
 ::: heading
 [SABBATO]{#psalterium-sabbato-vesperae .day} [AD VESPERAS.]{.hour}
@@ -9332,9 +9332,9 @@ Amen.
 
 [Ad Magnificat, Antiph.]{.antiphon} Suscepit Deus Israel puerum suum: sicut locutus est ad Abraham, et semen ejus: exaltare humiles usque in sæculum.
 
-[Capitulum.]{.capitulum} O altitudo, [dicitur [in Vesperis]{.hour} Sabbati ab Oct. Pentec. usque ad Advent., et ab Oct. Epiph. usque ad Septuag. [Hymnus]{.hymn} et [℣.]{.versicle} etiam usque ad Quadrag. [Antiph.]{.antiphon} ad Magnificat, ab Oct. Epiph. usque ad Septuag. tantum. Post [Antiph.]{.antiphon} dicitur [Oratio]{.oration} propria.]{.rubric}
+[Capitulum.]{.capitulum} O altitudo, [dicitur [in Vesperis]{.hour-inrub} Sabbati ab Oct. Pentec. usque ad Advent., et ab Oct. Epiph. usque ad Septuag. [Hymnus]{.hymn-inrub} et [℣.]{.versicle-inrub} etiam usque ad Quadrag. [Antiph.]{.antiphon-inrub} ad Magnificat, ab Oct. Epiph. usque ad Septuag. tantum. Post [Antiph.]{.antiphon-inrub} dicitur [Oratio]{.oration-inrub} propria.]{.rubric}
 
-[]{#suffragia-sanctorum}[Deinde fiunt sequentes Commemorationes communes, seu Suffragia Sanctorum quæ dicuntur etiam [ad Laudes]{.hour}.]{.rubric}
+[]{#suffragia-sanctorum}[Deinde fiunt sequentes Commemorationes communes, seu Suffragia Sanctorum quæ dicuntur etiam [ad Laudes]{.hour-inrub}.]{.rubric}
 
 ::: heading
 [COMMEMORATIO DE CRUCE.]{#suffragium-de-cruce .feast}
@@ -9352,7 +9352,7 @@ Amen.
 
 [P]{.lettrine}[erpetua]{.smallcaps} nos, quæsumus Domine, pace custodi: quos per lignum sanctæ Crucis redimere dignatus es.
 
-[]{#suffragium-de-cruce-tp}[Tempore Paschali [in Laudibus]{.hour} [Antiph.]{.antiphon} de Cruce.]{.rubric} Crucifixus surrexit a mortuis, et redemit nos, alleluja, alleluja.
+[]{#suffragium-de-cruce-tp}[Tempore Paschali [in Laudibus]{.hour-inrub} [Antiph.]{.antiphon-inrub} de Cruce.]{.rubric} Crucifixus surrexit a mortuis, et redemit nos, alleluja, alleluja.
 
 ℣. Dicite in nationibus, alleluja.
 
@@ -9366,7 +9366,7 @@ Amen.
 
 [In Vesperis]{.hour}, [Antiph.]{.antiphon} Crucem sanctam subiit, qui infernum confregit: accinctus est potentia, surrexit die tertia, alleluja.
 
-[[℣.]{.versicle} et [Oratio]{.oration} ut supra.]{.rubric}
+[[℣.]{.versicle-inrub} et [Oratio]{.oration-inrub} ut supra.]{.rubric}
 
 ::: heading
 [COMMEMORATIONES]{#commemorationes-communes .feast}
@@ -9384,7 +9384,7 @@ Amen.
 
 ℣. Ora pro nobis, sancta Dei <!-- pdf 0230 = p. 123 -->[]{#pg-123} Genitrix. ℟. Ut digni efficiamur promissionibus Christi.
 
-[Quando vero occurrit Officium per Annum S. Bonaventuræ, vel S. Antonii, aut S. Claræ, quia [in Laudibus]{.hour}, vel [in Vesperis]{.hour} dictus est [℣.]{.versicle}]{.rubric} Ora pro nobis, [ejus loco dicatur [℣.]{.versicle}]{.rubric} Dignare me laudare te, Virgo sacrata. ℟. Da mihi virtutem contra hostes tuos.
+[Quando vero occurrit Officium per Annum S. Bonaventuræ, vel S. Antonii, aut S. Claræ, quia [in Laudibus]{.hour-inrub}, vel [in Vesperis]{.hour-inrub} dictus est [℣.]{.versicle-inrub}]{.rubric} Ora pro nobis, [ejus loco dicatur [℣.]{.versicle-inrub}]{.rubric} Dignare me laudare te, Virgo sacrata. ℟. Da mihi virtutem contra hostes tuos.
 
 ::: heading
 [Oremus. Oratio.]{.oration}
@@ -9392,7 +9392,7 @@ Amen.
 
 [C]{.lettrine}[oncede]{.smallcaps} nos famulos tuos, quæsumus Domine Deus, perpetua mentis et corporis sanitate gaudere: et gloriosa beatæ Mariæ semper Virginis intercessione, a præsenti liberari tristitia, et æterna perfrui lætitia.
 
-[Ab Oct. Epiph. usque ad Purificationem, nempe usque ad diem ii. Februarii, etsi Festum transferatur dicitur [℣.]{.versicle}]{.rubric} Post partum, Virgo, inviolata permansisti. ℟. Dei Genitrix, intercede pro nobis.
+[Ab Oct. Epiph. usque ad Purificationem, nempe usque ad diem ii. Februarii, etsi Festum transferatur dicitur [℣.]{.versicle-inrub}]{.rubric} Post partum, Virgo, inviolata permansisti. ℟. Dei Genitrix, intercede pro nobis.
 
 ::: heading
 [Oremus. Oratio.]{.oration}
@@ -9444,9 +9444,9 @@ Amen.
 
 ℣. Ora pro nobis, beate Pater noster Francisce. ℟. Ut digni efficiamur promissionibus Christi.
 
-[Sed quando [℣.]{.versicle}]{.rubric} Ora pro nobis, [dictus fuerit, tunc dicitur [℣.]{.versicle}]{.rubric} Signasti, Domine, servum tuum <!-- pdf 0231 = p. 124 -->[]{#pg-124} Franciscum. ℟. Signis redemptionis nostræ.
+[Sed quando [℣.]{.versicle-inrub}]{.rubric} Ora pro nobis, [dictus fuerit, tunc dicitur [℣.]{.versicle-inrub}]{.rubric} Signasti, Domine, servum tuum <!-- pdf 0231 = p. 124 -->[]{#pg-124} Franciscum. ℟. Signis redemptionis nostræ.
 
-[Ad Laudes]{.hour}, [Antiph.]{.antiphon} Sancte Francisce propera, veni Pater, accelera ad populum, qui premitur, et teritur sub onere, palea, luto, latere, et sepulto Ægyptio sub sabulo, nos libera, carnis extincto vitio. [[℣.]{.versicle} ut supra.]{.rubric}
+[Ad Laudes]{.hour}, [Antiph.]{.antiphon} Sancte Francisce propera, veni Pater, accelera ad populum, qui premitur, et teritur sub onere, palea, luto, latere, et sepulto Ægyptio sub sabulo, nos libera, carnis extincto vitio. [[℣.]{.versicle-inrub} ut supra.]{.rubric}
 
 ::: heading
 [Oremus Oratio.]{.oration}
@@ -9456,7 +9456,7 @@ Amen.
 
 [De Patrono, vel Titulari Ecclesiæ fiat commemoratio consueta ante, vel post Commemorationes prædictas pro dignitate illius. Videatur [Rubrica particularis ad Tit. XXXV.](00-praefatio.md#rp-ad-tit-xxxv)]{.rubric}
 
-[]{#suffragium-de-sanctis-ordinis}[[In Vesperis]{.hour} ac [Laudibus]{.hour} pro Sanctis Ordinis, [Antiph.]{.antiphon}]{.rubric} Vos Sancti Dei inclyti, qui estis mente lucidi, Franciscum imitati, orate, ut intrepidi hic simus semper fervidi, et postmodum beati.
+[]{#suffragium-de-sanctis-ordinis}[[In Vesperis]{.hour-inrub} ac [Laudibus]{.hour-inrub} pro Sanctis Ordinis, [Antiph.]{.antiphon-inrub}]{.rubric} Vos Sancti Dei inclyti, qui estis mente lucidi, Franciscum imitati, orate, ut intrepidi hic simus semper fervidi, et postmodum beati.
 
 ℣. Æterna fac cum Sanctis tuis, Domine. ℟. In gloria numerari.
 
@@ -9506,7 +9506,7 @@ Amen.
 
 ℣. Adjutorium nostrum in nomine <!-- pdf 0232 = p. 125 -->[]{#pg-125} Domini. ℟. Qui fecit cœlum et terram. Pater noster, [dicitur totum secreto.]{.rubric}
 
-[Deinde Hebdomadarius facit Confessionem, et alia, ut habetur in [Psalterio [ad Primam]{.hour}. 25](#confiteor) Et facta [Absolutione]{.absolution}, dicitur [℣.]{.versicle}]{.rubric}
+[Deinde Hebdomadarius facit Confessionem, et alia, ut habetur in [Psalterio [ad Primam]{.hour-inrub}. 25](#confiteor) Et facta [Absolutione]{.absolution-inrub}, dicitur [℣.]{.versicle-inrub}]{.rubric}
 
 []{#versus-converte-nos-completorii}[C]{.lettrine}[onverte]{.smallcaps} nos, Deus salutaris noster ℟. Et averte iram tuam a nobis. ℣. Deus, in adjutorium meum intende. ℟. Domine, ad adjuvandum me festina. Gloria Patri. Sicut erat.
 
@@ -9638,7 +9638,7 @@ Amen.
 
 ℣. Custodi nos, Domine, ut pupillam oculi. ℟. Sub umbra alarum tuarum protege nos.
 
-[A [Completorio]{.hour} Sabbati ante Dominicam in Albis inclusive usque ad Sabbatum post Festum Pentecostes exclusive, dicitur sequens]{.rubric}
+[A [Completorio]{.hour-inrub} Sabbati ante Dominicam in Albis inclusive usque ad Sabbatum post Festum Pentecostes exclusive, dicitur sequens]{.rubric}
 
 []{#responsorium-breve-completorii-tp}℟. [br.]{.responsory} In manus tuas, Domine, commendo spiritum meum. \* Alleluja, alleluja. In manus. ℣. Redemisti nos, Domine Deus veritatis. Alleluja, alleluja. Gloria Patri. In manus.
 
@@ -9664,7 +9664,7 @@ Gloria Patri.
 
 [Tempore Pasch. additur]{.rubric} Alleluja.
 
-[]{#preces-completorii}[Sequentes [Preces]{.preces} semper dicuntur, præterquam in Officio Duplici, et infra Octavas, quæ in feriali Officio, Tempore Adventus, Quadragesimæ, e<!-- sic --> in Quatuor Temporibus, quando dictæ sunt [Preces]{.preces} [in Vesperis]{.hour}, dicuntur flexis genibus.]{.rubric}
+[]{#preces-completorii}[Sequentes [Preces]{.preces-inrub} semper dicuntur, præterquam in Officio Duplici, et infra Octavas, quæ in feriali Officio, Tempore Adventus, Quadragesimæ, e<!-- sic --> in Quatuor Temporibus, quando dictæ sunt [Preces]{.preces-inrub} [in Vesperis]{.hour-inrub}, dicuntur flexis genibus.]{.rubric}
 
 [K]{.lettrine}[yrie]{.smallcaps}, eleison. Christe eleison. Kyrie, eleison. Pater noster. [secreto,]{.rubric} ℣. Et ne nos inducas in tentationem. ℟. Sed libera nos a malo. Credo in Deum, [secreto]{.rubric} ℣. Carnis resurrectionem. ℟. Vitam æternam. Amen. ℣. Benedictus es, Domine Deus patrum nostrorum. ℟. Et laudabilis, et gloriosus in sæcula. ℣. Benedicamus Patrem, et Filium, cum sancto Spiritu. ℟. Laudemus, et superexaltemus eum in sæcula. ℣. Benedictus es, Domine, in firmamento cœli. ℟. Et laudabilis, et gloriosus, et superexaltatus in sæcula. ℣. Benedicat, et custodiat nos omnipotens, et misericors Dominus. ℟. Amen. ℣. Dignare, Domine, nocte ista. ℟. Sine peccato nos custodire. ℣. Miserere nostri, Domine. ℟. Miserere nostri. ℣. Fiat misericordia tua, Domine, super nos. ℟. Quemadmodum speravimus in te. ℣. Domine exaudi orationem meam. ℟. Et clamor meus ad te veniat. ℣. Dominus vobiscum. ℟. Et cum spiritu tuo.
 
@@ -9676,9 +9676,9 @@ Gloria Patri.
 
 ℣. Dominus vobiscum. ℟. Et cum spiritu tuo. ℣. Benedicamus Domino. ℟. Deo gratias.
 
-[Benedictio.]{.blessing} Benedicat, et custodiat nos omnipotens, et misericors Dominus, Pater, et Filius, et Spiritus sanctus. ℟. Amen. [Et non dicitur,]{.rubric} Fidelium animæ, [sed immediate dicitur una ex infrascriptis [Antiph.]{.antiphon} pro tempore.]{.rubric}
+[Benedictio.]{.blessing} Benedicat, et custodiat nos omnipotens, et misericors Dominus, Pater, et Filius, et Spiritus sanctus. ℟. Amen. [Et non dicitur,]{.rubric} Fidelium animæ, [sed immediate dicitur una ex infrascriptis [Antiph.]{.antiphon-inrub} pro tempore.]{.rubric}
 
-[]{#antiphonae-finales-bmv}[]{#alma-redemptoris-mater}[A [Vesperis]{.hour} Sabbati ante Dominicam j. Adventus usque ad Purificationem inclusive, [Ant.]{.antiphon}]{.rubric}
+[]{#antiphonae-finales-bmv}[]{#alma-redemptoris-mater}[A [Vesperis]{.hour-inrub} Sabbati ante Dominicam j. Adventus usque ad Purificationem inclusive, [Ant.]{.antiphon-inrub}]{.rubric}
 
 [A]{.lettrine}[lma]{.smallcaps} Redemptoris Mater, quæ pervia cœli\
 Porta manes, et stella maris, succurre cadenti.\
@@ -9695,7 +9695,7 @@ Sumens illud Ave, peccatorum miserere.
 
 [G]{.lettrine}[ratiam]{.smallcaps} tuam, quæsumus Domine, mentibus nostris infunde: ut qui, Angelo nuntiante, Christi Filii tui incarnationem cognovimus, per passionem ejus et crucem ad resurrectionis gloriam perducamur. Per eumdem Christum Dominum nostrum. ℟. Amen.
 
-[A [primis Vesperis]{.hour} Nativitatis et deinceps.]{.rubric} ℣. Post partum, Virgo, inviolata permansisti. ℟. Dei Genitrix, intercede pro nobis.
+[A [primis Vesperis]{.hour-inrub} Nativitatis et deinceps.]{.rubric} ℣. Post partum, Virgo, inviolata permansisti. ℟. Dei Genitrix, intercede pro nobis.
 
 ::: heading
 [Oremus. Oratio.]{.oration}
@@ -9703,7 +9703,7 @@ Sumens illud Ave, peccatorum miserere.
 
 [D]{.lettrine}[eus]{.smallcaps}, qui salutis æternæ, beatæ Mariæ virginitate <!-- pdf 0235 = p. 128 -->[]{#pg-128} fœcunda, humano generi præmia præstitisti: tribue, quæsumus; ut ipsam pro nobis intercedere sentiamus, per quam meruimus auctorem vitæ suscipere Dominum nostrum Jesum Christum Filium tuum. ℟. Amen
 
-[]{#ave-regina-caelorum}[Post Purificationem, id est, a fine [Completorii]{.hour} illius diei ij. Februarii inclusive, etiam quando transfertur Festum Purificationis beatæ Mariæ Virginis, vel habet Oct. usque ad Feriam quintam in Cœna Domini exclusive, [Antiph.]{.antiphon}]{.rubric}
+[]{#ave-regina-caelorum}[Post Purificationem, id est, a fine [Completorii]{.hour-inrub} illius diei ij. Februarii inclusive, etiam quando transfertur Festum Purificationis beatæ Mariæ Virginis, vel habet Oct. usque ad Feriam quintam in Cœna Domini exclusive, [Antiph.]{.antiphon-inrub}]{.rubric}
 
 [A]{.lettrine}[ve]{.smallcaps}, Regina cœlorum,\
 Ave, Domina Angelorum,\
@@ -9723,7 +9723,7 @@ Et pro nobis Christum exora.
 
 [C]{.lettrine}[oncede]{.smallcaps}, misericors Deus, fragilitati nostræ præsidium: ut qui sanctæ Dei Genitricis memoriam agimus; intercessionis ejus auxilio a nostris iniquitatibus resurgamus. Per eumdem Christum Dominum nostrum. ℟. Amén.
 
-[]{#regina-caeli}[A [Completorio]{.hour} Sabbati sancti usque [ad Nonam]{.hour} Sabbati post Pentecosten inclusive. [Ant.]{.antiphon}]{.rubric}
+[]{#regina-caeli}[A [Completorio]{.hour-inrub} Sabbati sancti usque [ad Nonam]{.hour-inrub} Sabbati post Pentecosten inclusive. [Ant.]{.antiphon-inrub}]{.rubric}
 
 [R]{.lettrine}[egina]{.smallcaps} cœli, lætare, alleluia.\
 Quia quem meruisti portare, alleluia.\
@@ -9738,7 +9738,7 @@ Ora pro nobis Deum, alleluia.
 
 [D]{.lettrine}[eus]{.smallcaps}, qui per resurrectionem Filii tui Domini nostri Jesu Christi mundum lætificare dignatus es: præsta, quæsumus; ut per ejus Genitricem Virginem Mariam, perpetuæ capiamus gaudia vitæ. Per eumdem Christum Dominum nostrum ℟. Amen.
 
-[]{#salve-regina}[A [primis Vesperis]{.hour} Festi Trinitatis usque [ad Nonam]{.hour} Sabbati ante Adventum, [Antiph.]{.antiphon}]{.rubric}
+[]{#salve-regina}[A [primis Vesperis]{.hour-inrub} Festi Trinitatis usque [ad Nonam]{.hour-inrub} Sabbati ante Adventum, [Antiph.]{.antiphon-inrub}]{.rubric}
 
 [S]{.lettrine}[alve]{.smallcaps} Regina, Mater misericordiæ, vita, dulcedo, et spes nostra, salve. Ad te clamamus, exules filii Hevæ. Ad te suspiramus gementes, et flentes in hac lacrymarum valle. Eja ergo, advocata nostra, illos tuos misericordes oculos ad nos converte. Et Jesum benedictum fructum ventris tui nobis post hoc exilium ostende. O clemens, o pia, o dulcis Virgo Maria.
 
@@ -9752,15 +9752,15 @@ Ora pro nobis Deum, alleluia.
 
 ℣. Divinum auxilium maneat semper nobiscum. ℟. Amen.
 
-[Deinde dicitur secreto,]{.rubric} Pater noster, Ave, Maria, [et]{.rubric} Credo. [Sic dicitur [Completorium]{.hour} per totum Annum, præterquam in triduo majoris Hebdomadæ, et per Octavam Paschæ, ut suo loco dicetur.]{.rubric}
+[Deinde dicitur secreto,]{.rubric} Pater noster, Ave, Maria, [et]{.rubric} Credo. [Sic dicitur [Completorium]{.hour-inrub} per totum Annum, præterquam in triduo majoris Hebdomadæ, et per Octavam Paschæ, ut suo loco dicetur.]{.rubric}
 
-[Si post [Completorium]{.hour} immediate <!-- pdf 0236 = p. 129 -->[]{#pg-129} sequatur [Matutinum]{.hour}, tunc bis dicatur,]{.rubric} Pater noster, Ave, Maria, [et]{.rubric} Credo, [quia [Completorium]{.hour}, quod est finis Officii, sic terminari debet, et ante [Matutinum]{.hour} iterum repetitur pro principio Officii sequentis diei.]{.rubric}
+[Si post [Completorium]{.hour-inrub} immediate <!-- pdf 0236 = p. 129 -->[]{#pg-129} sequatur [Matutinum]{.hour-inrub}, tunc bis dicatur,]{.rubric} Pater noster, Ave, Maria, [et]{.rubric} Credo, [quia [Completorium]{.hour-inrub}, quod est finis Officii, sic terminari debet, et ante [Matutinum]{.hour-inrub} iterum repetitur pro principio Officii sequentis diei.]{.rubric}
 
-[[Antiph.]{.antiphon} prædictæ dicuntur etiam in fine Laudum, quando discedendum est a Choro; sed si immediate post [Matutinum]{.hour} subsequatur Prima, vel alia Hora, dicuntur in fine ultimæ Horæ, ita ut dicantur semper quando, terminata aliqua Hora, discedendum est a Choro, et tunc post [℣.]{.versicle}]{.rubric} Fidelium animæ, [et]{.rubric} Pater noster [secreto, dicitur]{.rubric} ℣. Dominus det nobis suam pacem. ℟. Et vitam æternam. Amen.
+[[Antiph.]{.antiphon-inrub} prædictæ dicuntur etiam in fine Laudum, quando discedendum est a Choro; sed si immediate post [Matutinum]{.hour-inrub} subsequatur Prima, vel alia Hora, dicuntur in fine ultimæ Horæ, ita ut dicantur semper quando, terminata aliqua Hora, discedendum est a Choro, et tunc post [℣.]{.versicle-inrub}]{.rubric} Fidelium animæ, [et]{.rubric} Pater noster [secreto, dicitur]{.rubric} ℣. Dominus det nobis suam pacem. ℟. Et vitam æternam. Amen.
 
-[Deinde una ex prædictis [Antiphonis]{.antiphon}, et in fine]{.rubric} Divinum auxilium maneat semper nobiscum. ℟. Amen.
+[Deinde una ex prædictis [Antiphonis]{.antiphon-inrub}, et in fine]{.rubric} Divinum auxilium maneat semper nobiscum. ℟. Amen.
 
-[Extra Chorum autem dicuntur in fine Laudum, si tunc terminandum sit Officium: alioquin in fine ultimæ Horæ. Post alias vero [Horas]{.hour}, quando terminatur Officium, dicitur tantum]{.rubric} Pater noster, [secreto.]{.rubric}
+[Extra Chorum autem dicuntur in fine Laudum, si tunc terminandum sit Officium: alioquin in fine ultimæ Horæ. Post alias vero [Horas]{.hour-inrub}, quando terminatur Officium, dicitur tantum]{.rubric} Pater noster, [secreto.]{.rubric}
 
 * * *
 
@@ -9772,7 +9772,7 @@ Ora pro nobis Deum, alleluia.
 
 * * *
 
-[]{#post-completorium-immaculata}[Pro Immac. Concept. B. M. V. [Ant.]{.antiphon}]{.rubric} ℣. Tota pulchra es, Maria. ℟. Tota pulchra es, Maria. ℣. Et macula originalis non est in te. ℟. Et macula originalis non est in te. ℣. Tu gloria Jerusalem. ℟. Tu lætitia Israel. ℣. Tu honorificentia populi nostri. ℟. Tu advocata peccatorum. ℣. O Maria. ℟. O Maria. ℣. Virgo prudentissima. ℟. Mater clementissima. ℣. Ora pro nobis. ℟. Intercede pro nobis ad Dominum Jesum Christum. ℣. In conceptione tua, Virgo, Immaculata fuisti. ℟. Ora pro nobis Patrem, cujus Filium peperisti.
+[]{#post-completorium-immaculata}[Pro Immac. Concept. B. M. V. [Ant.]{.antiphon-inrub}]{.rubric} ℣. Tota pulchra es, Maria. ℟. Tota pulchra es, Maria. ℣. Et macula originalis non est in te. ℟. Et macula originalis non est in te. ℣. Tu gloria Jerusalem. ℟. Tu lætitia Israel. ℣. Tu honorificentia populi nostri. ℟. Tu advocata peccatorum. ℣. O Maria. ℟. O Maria. ℣. Virgo prudentissima. ℟. Mater clementissima. ℣. Ora pro nobis. ℟. Intercede pro nobis ad Dominum Jesum Christum. ℣. In conceptione tua, Virgo, Immaculata fuisti. ℟. Ora pro nobis Patrem, cujus Filium peperisti.
 
 ::: heading
 [Oremus.]{.oration}
@@ -9804,9 +9804,9 @@ Ora pro nobis Deum, alleluia.
 [SUFFRAGIA]{#suffragia-pro-benefactoribus .title}
 :::
 
-[Pro benefactoribus nostris dicenda post [Completorium]{.hour} Feriæ ij., Feriæ iv., et Feriæ vj. quando Officium non est duplex. [Ps.]{.psalm}]{.rubric} [Deus misereatur nostri](#psalmus-66) <!-- pdf 0238 = p. 131 -->[]{#pg-131} et benedicat, [16.](#psalmus-66) [et in fine dicitur]{.rubric} Gloria Patri.
+[Pro benefactoribus nostris dicenda post [Completorium]{.hour-inrub} Feriæ ij., Feriæ iv., et Feriæ vj. quando Officium non est duplex. [Ps.]{.psalm-inrub}]{.rubric} [Deus misereatur nostri](#psalmus-66) <!-- pdf 0238 = p. 131 -->[]{#pg-131} et benedicat, [16.](#psalmus-66) [et in fine dicitur]{.rubric} Gloria Patri.
 
-[Deinde dicitur [Psalm.]{.psalm}]{.rubric} [De profundis. 112.](#psalmus-129) [cum]{.rubric} Requiem æternam. [Postea dicitur]{.rubric} Pater noster, [secreto]{.rubric} ℣. Et ne nos inducas in tentationem: ℟. Sed libera nos a malo. ℣. Oremus pro benefactoribus nostris. ℟. Retribuere dignare, Domine, omnibus nobis bona facientibus propter nomen tuum vitam æternam. Amen. ℣. Oremus pro fidelibus defunctis. ℟. Requiem æternam dona eis, Domine, et lux perpetua luceat eis. ℣. Requiescant in pace. ℟. Amen. ℣. Domine, exaudi orationem meam. ℟. Et clamor meus ad te veniat. ℣. Dominus vobiscum. ℟. Et cum spiritu tuo.
+[Deinde dicitur [Psalm.]{.psalm-inrub}]{.rubric} [De profundis. 112.](#psalmus-129) [cum]{.rubric} Requiem æternam. [Postea dicitur]{.rubric} Pater noster, [secreto]{.rubric} ℣. Et ne nos inducas in tentationem: ℟. Sed libera nos a malo. ℣. Oremus pro benefactoribus nostris. ℟. Retribuere dignare, Domine, omnibus nobis bona facientibus propter nomen tuum vitam æternam. Amen. ℣. Oremus pro fidelibus defunctis. ℟. Requiem æternam dona eis, Domine, et lux perpetua luceat eis. ℣. Requiescant in pace. ℟. Amen. ℣. Domine, exaudi orationem meam. ℟. Et clamor meus ad te veniat. ℣. Dominus vobiscum. ℟. Et cum spiritu tuo.
 
 ::: heading
 [Oremus]{.oration}
@@ -9816,7 +9816,7 @@ Ora pro nobis Deum, alleluia.
 
 [O]{.lettrine}[mnipotens]{.smallcaps} sempiterne Deus, qui vivorum dominaris simul et mortuorum, omniumque misereris, quos tuos fide, et opere futuros esse prænoscis: te supplices exoramus; ut pro quibus effundere preces decrevimus, quosque vel præsens sæculum adhuc in carne retinet, vel futurum jam exutos corpore suscepit, intercedentibus omnibus Sanctis tuis pietatis tuæ clementia, omnium delictorum suorum veniam consequantur. Per Christum Dominum nostrum. ℟. Amen.
 
-[]{#responsorium-s-antonii-si-quaeris}[[Oratio]{.oration}, sive [Responsorium]{.responsory} Seraphici Doctoris S. Bonaventuræ ad Divum Antonium de Padua.]{.rubric}
+[]{#responsorium-s-antonii-si-quaeris}[[Oratio]{.oration-inrub}, sive [Responsorium]{.responsory-inrub} Seraphici Doctoris S. Bonaventuræ ad Divum Antonium de Padua.]{.rubric}
 
 [S]{.lettrine}[i]{.smallcaps} quæris miracula, mors, error, calamitas,\
 Dæmon, lepra fugiunt: ægri surgunt sani.\

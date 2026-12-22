@@ -28,3 +28,4 @@ div.heading p          { margin: .15em 0; }
 /* reference headings: a heading that points to a text printed elsewhere ("Oratio ut ad Laudes") */
 [class$="-ref"]          { color: #b00000; font-style: italic; }
 .ref                   { font-style: italic; color: #b00000; font-size: .9em; }
+[class$="-inrub"]        { font-style: inherit; color: inherit; }

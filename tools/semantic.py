@@ -470,10 +470,10 @@ NEST_RE = re.compile('|'.join(f'(?P<{c}>{p})' for c, p in NEST))
 def _nest_text(t):
     out, pos = [], 0
     for m in re.finditer(r'<!--(?:(?!-->).)*-->', t, re.S):
-        out.append(NEST_RE.sub(lambda mm: f'[{mm.group(0)}]{{.{mm.lastgroup}}}', t[pos:m.start()]))
+        out.append(NEST_RE.sub(lambda mm: f'[{mm.group(0)}]{{.{mm.lastgroup}-inrub}}', t[pos:m.start()]))
         out.append(m.group(0))
         pos = m.end()
-    out.append(NEST_RE.sub(lambda mm: f'[{mm.group(0)}]{{.{mm.lastgroup}}}', t[pos:]))
+    out.append(NEST_RE.sub(lambda mm: f'[{mm.group(0)}]{{.{mm.lastgroup}-inrub}}', t[pos:]))
     return ''.join(out)
 
 
