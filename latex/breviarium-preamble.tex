@@ -19,7 +19,7 @@
 \usepackage[paperwidth=110mm, paperheight=180mm,
             top=13mm, bottom=9mm, inner=10mm, outer=9mm,
             headheight=11pt, headsep=2.5mm, footskip=4mm]{geometry}
-\usepackage[fontsize=9pt]{fontsize}
+\usepackage[fontsize=8pt]{fontsize}
 \linespread{1.0}
 \setlength\parindent{0pt}
 % single spaces after full stops, as in the original
@@ -35,7 +35,7 @@
 % as ☩, U+2629) are set in Symbola (George Douros; free
 % for any use; not part of TeX Live: install Symbola.ttf or
 % Symbola_hint.ttf, e.g. Debian/Ubuntu fonts-symbola, where luaotfload
-% finds it).  Symbola is also the fallback for any sign that EB Garamond
+% finds it).  Symbola is also the fallback for any sign that Alegreya
 % lacks; letters that the Gothic font lacks (Œ, é, ÿ...) come from EB
 % Garamond.
 \directlua{
@@ -43,12 +43,12 @@
   luaotfload.add_fallback("brvgothfallback",
     {"file:EBGaramond-Regular.otf:mode=node;", "Symbola:mode=node;"})
 }
-\setmainfont{EBGaramond}[
+\setmainfont{Alegreya}[
   Extension      = .otf,
   UprightFont    = *-Regular,
   ItalicFont     = *-Italic,
-  BoldFont       = *-SemiBold,
-  BoldItalicFont = *-SemiBoldItalic,
+  BoldFont       = *-Bold,
+  BoldItalicFont = *-BoldItalic,
   Ligatures      = {Common},
   RawFeature     = {fallback=brvfallback}]
 % Gothic (blackletter) for the large headings: yfonts' Gothisch, OTF.
@@ -94,13 +94,13 @@
 % Initials: red, in the Gothic font.
 \renewcommand\LettrineFontHook{\gothfamily\color{rubrum}}
 % Initials are slightly oversized so that their tops line up with the
-% ascenders of the first line (EB Garamond: cap height .650 em,
-% ascenders .705 em), not merely with its capitals.  Unscaled, an
+% ascenders of the first line (Alegreya: cap height .646 em,
+% ascenders .742 em), not merely with its capitals.  Unscaled, an
 % initial is one \baselineskip plus a cap height tall; the oversize is
 % the ascender excess over that height, computed for the body size.
 \AtBeginDocument{%
-  \edef\DefaultLoversize{\fpeval{round((.705-.650)*\fpeval{\csname f@size\endcsname}
-     /(\fpeval{\baselineskip/1pt}+.650*\csname f@size\endcsname),3)}}%
+  \edef\DefaultLoversize{\fpeval{round((.742-.646)*\fpeval{\csname f@size\endcsname}
+     /(\fpeval{\baselineskip/1pt}+.646*\csname f@size\endcsname),3)}}%
   \typeout{Lettrine oversize: \DefaultLoversize}}
 \renewcommand\LettrineTextFont{\scshape}
 \setlength\DefaultFindent{.5pt}
@@ -108,7 +108,7 @@
 % (the initial is two lines high): leave the second line free.
 \NewDocumentCommand\lettrineguard{}{\par\ifnum\prevgraf<2 \vspace{\baselineskip}\fi}
 % A large initial that does not begin a paragraph.
-\NewDocumentCommand\initialis{m}{{\gothfamily\fontsize{13pt}{9pt}\selectfont #1}}
+\NewDocumentCommand\initialis{m}{{\gothfamily\fontsize{11.6pt}{8pt}\selectfont #1}}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% verses
 % Hymn stanzas (and other verse): each line its own paragraph, with its
@@ -220,22 +220,22 @@
 
 % Gothic headings: black
 \__brv_heading:nnnnnn { part }   { -1 } { 0pt } { 6mm plus 2mm }
-  { \gothfamily \fontsize{19pt}{22pt}\selectfont } { 0 }
+  { \gothfamily \fontsize{16.9pt}{19.6pt}\selectfont } { 0 }
 \__brv_heading:nnnnnn { title }  { 0 } { 3mm plus 1.5mm minus 1mm } { 1.5mm plus .5mm }
-  { \gothfamily \fontsize{12pt}{14pt}\selectfont } { 1 }
+  { \gothfamily \fontsize{10.7pt}{12.4pt}\selectfont } { 1 }
 \__brv_heading:nnnnnn { month }  { 0 } { 4mm plus 2mm minus 1mm } { 2mm plus 1mm }
-  { \gothfamily \fontsize{15pt}{17pt}\selectfont } { 1 }
+  { \gothfamily \fontsize{13.3pt}{15.1pt}\selectfont } { 1 }
 \__brv_heading:nnnnnn { season } { 0 } { 4mm plus 2mm minus 1mm } { 2mm plus 1mm }
-  { \gothfamily \fontsize{13pt}{15pt}\selectfont } { 1 }
+  { \gothfamily \fontsize{11.6pt}{13.3pt}\selectfont } { 1 }
 % Day and hour headings: Gothic (above).  Other headings: small capitals
 \__brv_heading:nnnnnn { date }   { 1 } { 3mm plus 1mm minus 1mm } { .5mm }
   { \scshape \small } { 2 }
 \__brv_heading:nnnnnn { day }    { 1 } { 3mm plus 1mm minus 1mm } { 1mm }
-  { \gothfamily \fontsize{13pt}{15pt}\selectfont } { 2 }
+  { \gothfamily \fontsize{11.6pt}{13.3pt}\selectfont } { 2 }
 \__brv_heading:nnnnnn { feast }  { 2 } { 2mm plus 1mm minus .5mm } { 1mm }
   { \scshape } { 3 }
 \__brv_heading:nnnnnn { hour }   { 3 } { 2mm plus 1mm minus .5mm } { .8mm }
-  { \gothfamily \fontsize{12pt}{14pt}\selectfont } { 4 }
+  { \gothfamily \fontsize{10.7pt}{12.4pt}\selectfont } { 4 }
 \__brv_heading:nnnnnn { nocturn } { 4 } { 1.5mm plus .5mm } { .5mm }
   { \scshape } { 5 }
 \clist_map_inline:nn
@@ -252,7 +252,7 @@
 \clist_map_inline:nn { psalm, psalm-ref, canticle, canticle-ref }
   {
     \__brv_heading:nnnnnn {#1} { 5 } { 1.5mm plus .5mm } { .5mm }
-      { \gothfamily \fontsize{11pt}{13pt}\selectfont } { 6 }
+      { \gothfamily \fontsize{9.8pt}{11.6pt}\selectfont } { 6 }
   }
 \NewDocumentCommand \brvcanticlecite { m }
   { { \normalfont \itshape \footnotesize \color{rubrum} #1 } }
@@ -274,7 +274,7 @@
     , after-penalty-vspace = 4mm
     , after-vspace        = 6mm plus 2mm
     , heading-decls       = \normalfont \centering
-                            \gothfamily \fontsize{19pt}{23pt}\selectfont
+                            \gothfamily \fontsize{16.9pt}{20.4pt}\selectfont
     , mark-cmd            = \InsertMark{brv}{#1}
     , headformat-instance = brv-centred
   }
