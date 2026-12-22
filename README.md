@@ -48,6 +48,11 @@ The text in `text/` is [Pandoc Markdown](https://pandoc.org/MANUAL.html#pandocs-
   | `.capitulum`, `.hymn`, `.oration`, `.antiphon`, `.invitatory`, `.psalm`, `.canticle`, `.absolution`, `.blessing` | headings of those parts | Capitulum.; Ad Magnificat, Antiph.; Psalmus 92. |
   | `.variant` | the person or case a following text is for | Pro S. Prisca.; Pro Martyre tantum. |
 
+  | `.oration-ref`, `.capitulum-ref`, `.hymn-ref`, `.antiphon-ref`, `.lesson-ref` | a heading that points to a text printed elsewhere, instead of being followed by it | Oratio ut ad Laudes. |
+  | `.ref` | the pointer in such a heading (not marked as a rubric) | ut ad Laudes. |
+
+  A reference heading reads `[Oratio]{.oration-ref} [[ut ad Laudes.]{.ref}](#…-oratio-laudes)`, so it can be told apart from a heading that introduces its text, `[Oratio.]{.oration}`. This includes the 51 lines that are printed uncentred but have the same form.
+
   A line that combines several gets several spans, e.g. `[Ad Vesperas]{.hour}, [Antiph.]{.antiphon}` or `[Lectio vii.]{.lesson} [Cap. 19.]{.citation}`. Any part of a heading line that is a real instruction stays a rubric, e.g. `[Lectio ix.]{.lesson} [de Homilia Dominicæ.]{.rubric}`. Short labels at the start of a paragraph, such as `[Antiph.]{.rubric}` or `[Psalm.]{.rubric}`, are rubrics, not headings.
 - **Rubrics** (instructions) are `[…]{.rubric}`, including when a rubric is a whole paragraph. A rubric that runs over a page break is a single span. Colour is not recorded. Centred rubrics that are not headings are in `::: center` blocks.
 - **Lettrines** (large or decorated initials) are `[V]{.lettrine}`. The capitals that follow a lettrine are written in lower case as small caps: `[V]{.lettrine}[igilanti]{.smallcaps} verbo`. There are 6,221 lettrines.

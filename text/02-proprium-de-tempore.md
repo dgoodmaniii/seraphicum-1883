@@ -23602,7 +23602,7 @@ Cum venerit Paraclitus, \* quem ego mittam vobis, Spiritum veritatis, qui a Patr
 ::: heading
 [AD LAUDES,]{#dominica-infra-octavam-ascensionis-laudes .hour}
 
-[et per Horas]{.hour}, [Antiph.]{.antiphon} [557.](#in-ascensione-domini-laudes)
+[et per Horas]{.hour}, [Antiph.]{.antiphon-ref} [557.](#in-ascensione-domini-laudes)
 :::
 
 [Capit.]{.rubric} [Charissimi: Estote. [ut supra.]{.rubric} 563.](#dominica-infra-octavam-ascensionis-capitulum)

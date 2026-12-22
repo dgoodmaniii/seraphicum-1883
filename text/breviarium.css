@@ -24,3 +24,7 @@ div.heading p          { margin: .15em 0; }
 .source                { font-style: normal; }
 .citation              { font-style: italic; color: #b00000; font-size: .9em; }
 .variant               { font-style: italic; color: #b00000; }
+
+/* reference headings: a heading that points to a text printed elsewhere ("Oratio ut ad Laudes") */
+.oration-ref, .capitulum-ref, .hymn-ref, .antiphon-ref, .lesson-ref { color: #b00000; font-style: italic; }
+.ref                   { font-style: italic; color: #b00000; font-size: .9em; }

@@ -5080,7 +5080,7 @@ Hic vir despiciens mundum \* et terrena triumphans, divitias cœlo condidit ore,
 
 [Lectio sancti Evangelii secundum Matthæum.]{.source}
 
-[Lectio vii]{.lesson} <!-- stop not visible in scan --> [Cap. 19 d]{.rubric}<!-- stops not visible in scan -->
+[Lectio vii]{.lesson} [Cap. 19 d]{.citation} <!-- stop not visible in scan --> <!-- stops not visible in scan -->
 :::
 
 [I]{.lettrine}[n]{.smallcaps} illo tempore: Dixit Petrus ad Jesum: Ecce nos reliquimus omnia, et secuti sumus te: quid ergo erit nobis? Et reliqua.
@@ -5289,7 +5289,7 @@ In sæculorum sæcula. Amen.
 Veni, \* sponsa Christi, accipe coronam, quam tibi Dominus præparavit in æternum.
 
 ::: heading
-[[Oratio]{.oration} [ut ad Laudes.]{.rubric}](#commune-virginum-oratio)
+[[Oratio]{.oration-ref} [ut ad Laudes.]{.ref}](#commune-virginum-oratio)
 :::
 
 []{#commune-virginum-plures}[Si fuerint plures, in utrisque Vesperis ad Magnificat, et in Laudibus ad Benedictus, Ant.]{.rubric} Prudentes virgines, \* aptate vestras lampades: ecce Sponsus venit, exite obviam ei.
@@ -6081,7 +6081,7 @@ Veni sponsa Christi, \* accipe coronam, quam tibi Dominus præparavit in æternu
 Simile est regnum cœlorum \* homini negotiatori quærenti <!-- pdf 1860 = p. xcix -->[]{#pg-xcix} bonas margaritas: inventa una pretiosa, dedit omnia sua, et comparavit eam.
 
 ::: heading
-[[Oratio]{.oration} [ut ad Laudes.]{.rubric}](#commune-nec-virginum-nec-martyrum-oratio)
+[[Oratio]{.oration-ref} [ut ad Laudes.]{.ref}](#commune-nec-virginum-nec-martyrum-oratio)
 
 []{#commune-nec-virginum-nec-martyrum-matutinum}[Ad Matutinum]{.hour}, [Invitatorium.]{.invitatory}
 :::
@@ -6488,7 +6488,7 @@ Cui laus, potestas, gloria \
 Sanctificavit Dominus \* tabernaculum suum: quia hæc est domus Dei, in qua invocabitur nomen ejus, de quo scriptum est: Et erit nomen meum ibi, dicit Dominus.
 
 ::: heading
-[[Oratio]{.oration} [ut ad Laudes.]{.rubric}](#commune-dedicationis-ecclesiae-oratio)
+[[Oratio]{.oration-ref} [ut ad Laudes.]{.ref}](#commune-dedicationis-ecclesiae-oratio)
 
 []{#commune-dedicationis-ecclesiae-matutinum}[Ad Matutinum]{.hour}, [Invitatorium.]{.invitatory}
 :::

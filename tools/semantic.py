@@ -93,7 +93,9 @@ LINE_PATTERNS = [
     I(rf'^(?P<rubric>vel)\s+(?P<psalm>Psalmus\s+\d+\.?)$'),
     I(rf'^(?P<canticle>Canticum\s+Graduum\.?)\s+(?P<psalm>Psalmus\s+\d+\.?)$'),
     I(rf'^(?P<hour>{HOUR})[.,]?\s*(?P<capitulum>{PART["capitulum"]})\s*(?P<citation>\S.*\d.*)$'),
-    I(rf'^(?P<oration>{PART["oration"]}|{PART["capitulum"]}|{PART["hymn"]})\s+(?P<rubric>\[?ut\s.*)$'),
+    I(rf'^(?P<oration>{PART["oration"]})\s+(?P<rubric>\[?ut\s.*)$'),
+    I(rf'^(?P<capitulum>{PART["capitulum"]})\s+(?P<rubric>\[?ut\s.*)$'),
+    I(rf'^(?P<hymn>{PART["hymn"]})\s+(?P<rubric>\[?ut\s.*)$'),
     I(rf'^(?P<hour>{HOUR})[.,]?\s*(?P<antiphon>{PART["antiphon"]})(\s*\[.*\]\(.*\))$'),
     I(rf'^(?P<variant>Pro\s+[^.]*(?:\.\s*[A-Z][a-zæ]*)*?\.)\s+(?P<lesson>{LES})$'),
     I(rf'^(?P<variant>(?:Pro|PRO)\s.{{2,70}})$'),
@@ -139,14 +141,14 @@ def split_extras(s):
     """Pull leading anchors and trailing/leading comments off a line."""
     lead = ''
     while True:
-        m = re.match(r'\s*(' + ANCHOR + r'|<!--.*?-->)', s)
+        m = re.match(r'\s*(' + ANCHOR + r'|<!--(?:(?!-->).)*-->)', s)
         if not m:
             break
         lead += m.group(1)
         s = s[m.end():]
     tail = ''
     while True:
-        m = re.search(r'(\s*<!--.*?-->\s*)$', s)
+        m = re.search(r'(\s*<!--(?:(?!-->).)*-->\s*)$', s)
         if not m:
             break
         tail = m.group(1) + tail
@@ -360,6 +362,33 @@ def smallcaps(text):
     return LETTRINE.sub(rep, text)
 
 
+REF_LABEL = re.compile(r'^\[(Capitulum|Capit\.|Hymnus|Oratio|Antiph\.)[.,]?\]\{\.rubric\}\s*'
+                       r'(\[\[(?:ut|de)\b[^\]]*\]\{\.rubric\}\]\([^)]*\)|\[(?:ut|de)\b[^\]]*\]\{\.rubric\}'
+                       r'(?:\s*\[[^\]]*\]\([^)]*\))?)\s*$')
+REF_CLASSES = ('oration', 'capitulum', 'hymn', 'antiphon', 'lesson')
+REF_TEXT = r'(?:ut|de)\b'
+
+
+def mark_refs(line):
+    """In a heading line, a heading that points to a text printed elsewhere ("Oratio ut ad Laudes")
+    gets the class X-ref, and its pointer ("ut ad Laudes") the class ref instead of rubric."""
+    cls_pat = '|'.join(REF_CLASSES)
+    # [[Oratio]{.oration} [ut ad Laudes.]{.rubric}](#x)
+    m = re.search(r'\[\[([^\]]+)\]\{\.(' + cls_pat + r')\}\s+\[(' + REF_TEXT + r'[^\]]*)\]\{\.rubric\}\]\(', line)
+    if m:
+        return line[:m.start()] + f'[[{m.group(1)}]{{.{m.group(2)}-ref}} [{m.group(3)}]{{.ref}}](' + line[m.end():]
+    # [Oratio]{.oration} [ ut ... ]{.rubric}   (the pointer may contain a link)
+    m = re.search(r'\[([^\]]+)\]\{\.(' + cls_pat + r')\}\s+\[(\[?' + REF_TEXT
+                  + r'(?:[^\[\]]|\[[^\]]*\]\([^)]*\))*)\]\{\.rubric\}', line)
+    if m:
+        return line[:m.start()] + f'[{m.group(1)}]{{.{m.group(2)}-ref}} [{m.group(3)}]{{.ref}}' + line[m.end():]
+    # [et per Horas]{.hour}, [Antiph.]{.antiphon} [557.](#x)  -- a bare page reference
+    m = re.search(r'\[([^\]]+)\]\{\.(' + cls_pat + r')\}(\s+\[[^\]]*\]\([^)]*\))\s*$', line)
+    if m:
+        return line[:m.start()] + f'[{m.group(1)}]{{.{m.group(2)}-ref}}' + m.group(3)
+    return line
+
+
 def convert(text):
     lines = text.split('\n')
     out = []
@@ -394,6 +423,21 @@ def convert(text):
     # merge adjacent heading blocks
     buf = re.sub(r'\n:::\x01\n\n::: heading\n', '\n\n', buf)
     buf = buf.replace(':::\x01', ':::')
+    # standalone "Oratio ut ad Laudes" paragraphs are reference headings too
+    def refpara(m):
+        lead, core, tail = split_extras(m.group(0))
+        mm = REF_LABEL.match(core)
+        cls = {'Oratio': 'oration', 'Hymnus': 'hymn', 'Antiph.': 'antiphon'}.get(mm.group(1), 'capitulum')
+        line = f'[{mm.group(1)}]{{.{cls}}} ' + mm.group(2)
+        line = re.sub(r'^(\[[^\]]+\]\{\.\w+\} )\[\[(' + REF_TEXT + r'[^\]]*)\]\{\.rubric\}\]\(([^)]*)\)$',
+                      r'\1[[\2]{.rubric}](\3)', line)
+        out = ' '.join(x for x in (lead + line, tail) if x)
+        return '::: heading\n' + out + '\n:::'
+    buf = re.sub(r'^(?:(?:\[\]\{#[^}\s]+\}|<!--(?:(?!-->).)*-->)\s*)*\[(?:Capitulum|Capit\.|Hymnus|Oratio|Antiph\.)[.,]?\]\{\.rubric\}.*$',
+                 lambda m: refpara(m) if REF_LABEL.match(split_extras(m.group(0))[1]) else m.group(0), buf, flags=re.M)
+    # mark reference headings inside heading blocks
+    buf = re.sub(r'^::: heading\n.*?\n:::$',
+                 lambda m: '\n'.join(mark_refs(l) for l in m.group(0).split('\n')), buf, flags=re.M | re.S)
     buf = smallcaps(buf)
     # fenced divs need blank lines around them
     buf = re.sub(r'([^\n])\n(::: (?:heading|center)\n)', r'\1\n\n\2', buf)

@@ -454,7 +454,7 @@ In sempitérna saecula. Amen
 5\. Exaltáta est \* Virgo María super choros Angelórum, et in cápite ejus coróna stellárum duódecim.
 
 ::: heading
-[]{#supplementum-ssmi-rosarii-capitulum-laudes}[[Capitulum]{.capitulum} [ut in i Vesperis.]{.rubric}](#supplementum-ssmi-rosarii-capitulum)
+[]{#supplementum-ssmi-rosarii-capitulum-laudes}[[Capitulum]{.capitulum-ref} [ut in i Vesperis.]{.ref}](#supplementum-ssmi-rosarii-capitulum)
 
 []{#hymnus-jam-morte-victor-obruta}[Hymnus.]{.hymn}
 :::
@@ -513,7 +513,7 @@ Ascéndit Deus.
 <!-- pdf 1966 = third supplement p. vii -->
 
 ::: heading
-[]{#pg-suppl-c-vii}[[Capit.]{.capitulum} [de Laudibus.]{.rubric}](#supplementum-ssmi-rosarii-capitulum-laudes)
+[]{#pg-suppl-c-vii}[[Capit.]{.capitulum-ref} [de Laudibus.]{.ref}](#supplementum-ssmi-rosarii-capitulum-laudes)
 :::
 
 ℟. br. Sancta Dei Génitrix, \* Semper Virgo María. Sancta. \
