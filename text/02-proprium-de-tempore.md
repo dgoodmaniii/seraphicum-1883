@@ -24780,7 +24780,7 @@ Loquebantur.
 [Capitulum.]{.capitulum} [Act. 2.]{.citation}
 :::
 
-[C]{.lettrine}[um]{.smallcaps} complerentur dies Pentecostes, erant omnes discipuli pariter in eodem loco: et factus est repente de cælo sonus, tamquam advenientis spiritus vehementis, et replevit totam domum, ubi erant sedentes.
+[C]{.lettrine}[um]{.smallcaps} complerentur dies Pentecostes, erant omnes discipuli pariter in eodem loco: et factus est repente de cœlo sonus, tamquam advenientis spiritus vehementis, et replevit totam domum, ubi erant sedentes.
 
 [Hymnus.]{.hymn-ref} [Veni Creator. 582.](#hymnus-veni-creator-spiritus)
 

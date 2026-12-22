@@ -4288,7 +4288,7 @@ Gloriosæ virginis Mariæ Desponsationem dignissimam recolamus, quæ et genitric
 
 [Capitulum.]{.capitulum-ref} [Ab initio.](04-commune-sanctorum.md#festa-bmv-per-annum-capitulum) [Hymnus.]{.hymn-ref} [O gloriosa. cxxxiv.](04-commune-sanctorum.md#hymnus-o-gloriosa-virginum)
 
-℣. Desponsatio est hodie sanctae Mariæ Virginis. \
+℣. Desponsatio est hodie sanctæ Mariæ Virginis. \
 ℟. Cujus vita inclyta cunctas illustrat Ecclesias.
 
 ::: heading

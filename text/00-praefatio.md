@@ -1524,7 +1524,7 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rg-de-hymnis-6}6. A Dominica in Albis usque ad Ascens., in Pent. et per Oct., in fine omnium [Hymn.]{.hymn-inrub} dicitur, *Deo Patri sit gloria, Et Filio, qui a mortuis*, etiam in Festis Sanctorum eodem tempore Pasch. occurrentium; dummodo [Hymni]{.hymn-inrub} sint ejusdem metri, nec habeant ultimum versum proprium, qui non mutatur, ut supra.
 
-[]{#rg-de-hymnis-7}7. In Ascensione autem usque ad Pentecost., præterquam in [Hymn.]{.hymn-inrub} *Salutis humanæ Sator*, dicitur, *Jesu tibi sit gloria, Qui victor in cælum redis:* similiter etiam in Festis tunc occurrentibus.
+[]{#rg-de-hymnis-7}7. In Ascensione autem usque ad Pentecost., præterquam in [Hymn.]{.hymn-inrub} *Salutis humanæ Sator*, dicitur, *Jesu tibi sit gloria, Qui victor in cœlum redis:* similiter etiam in Festis tunc occurrentibus.
 
 []{#rg-de-hymnis-8}8. In Transfiguratione Domini dicitur, *Jesu, tibi sit gloria, Qui te revelas parvulis.* Aliis temporibus terminantur [Hymni]{.hymn-inrub}, ut suis locis ponitur.
 
@@ -1568,7 +1568,7 @@ Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
 
 []{#rg-de-psalmis-6}6. [Psalmi]{.psalm-inrub} de Dominica [ad Vesperas]{.hour-inrub}, ut plurimum dicuntur [in Vesperis]{.hour-inrub} Festorum, excepto ultimo, qui mutatur: cum vero aliter fieri debet, suis locis notatur. [In Vesperis]{.hour-inrub} infra Octavam dicuntur [Psalmi]{.psalm-inrub}, ut [in ii. Vesp.]{.hour-inrub} Festi: sed [in i. Vesp.]{.hour-inrub} diei Octavæ dicuntur ut [in i. Vesperis]{.hour-inrub} Festi, nisi aliter notetur.
 
-[]{#rg-de-psalmis-7}7. In fine Psalmorum semper dicitur, *Gloria Patri*, præterquam in [Psalmo]{.psalm-inrub}, *Deus Deus meus ad te de luce vigilo*, et in [Psalmo]{.psalm-inrub}, *Laudate Dominum de cælis*, qui conjunguntur cum aliis [Psalmis]{.psalm-inrub}, et in fine ultimi tantum dicitur: *Gloria*, ut suis locis notatur. Præterea non dicitur in triduo majoris Hebdomadæ ante Pascha, nec in Officio Defunctor. cujus loco pro Defunctis dicitur, *Requiem æternam dona eis, Domine*, etiam si fiat Officium pro uno tantum.
+[]{#rg-de-psalmis-7}7. In fine Psalmorum semper dicitur, *Gloria Patri*, præterquam in [Psalmo]{.psalm-inrub}, *Deus Deus meus ad te de luce vigilo*, et in [Psalmo]{.psalm-inrub}, *Laudate Dominum de cœlis*, qui conjunguntur cum aliis [Psalmis]{.psalm-inrub}, et in fine ultimi tantum dicitur: *Gloria*, ut suis locis notatur. Præterea non dicitur in triduo majoris Hebdomadæ ante Pascha, nec in Officio Defunctor. cujus loco pro Defunctis dicitur, *Requiem æternam dona eis, Domine*, etiam si fiat Officium pro uno tantum.
 
 []{#rg-de-psalmis-8}8. Ut sacræ Vulgatæ editionis puritas inconfusa, et illibata servetur, etiam quoad interpunctiones et distinctiones in sacris Bibliis appositas, additus est Asteriscus \*, ut sit nota musicæ partitionis in medio Versu.
 
