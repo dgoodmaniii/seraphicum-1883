@@ -371,6 +371,7 @@ local stats = { headings = {}, lettrine = 0 }
 -- Sext, None, Compline) have the hour alone.  Elsewhere the running head
 -- is the day or feast.
 local psalterium = false
+local mainmatter = false      -- set at \brvmainmatter
 local cur = { day = nil, hour = nil }
 local function lcfirst(t) return pandoc.text.lower(pandoc.text.sub(t, 1, 1)) .. pandoc.text.sub(t, 2) end
 local function ucfirst(t) return pandoc.text.upper(pandoc.text.sub(t, 1, 1)) .. pandoc.text.sub(t, 2) end
@@ -576,7 +577,7 @@ end
 ---------------------------------------------------------------- blocks
 local out = {}
 local incols = false
-local mainmatter = false
+-- (mainmatter is declared above, before the headings)
 local function colsOn()
   if not incols then table.insert(out, rawb('\\brvcolumnson')); incols = true end
 end
