@@ -31,7 +31,8 @@
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% fonts
 \usepackage{fontspec}
-% The signs of the cross (✚ ✠ ☨) are set in Symbola (George Douros; free
+% The signs of the cross (☩ ✠ ☨; the Greek cross ✚ of the Markdown is set
+% as ☩, U+2629) are set in Symbola (George Douros; free
 % for any use; not part of TeX Live: install Symbola.ttf or
 % Symbola_hint.ttf, e.g. Debian/Ubuntu fonts-symbola, where luaotfload
 % finds it).  Symbola is also the fallback for any sign that EB Garamond
@@ -226,15 +227,15 @@
   { \gothfamily \fontsize{15pt}{17pt}\selectfont } { 1 }
 \__brv_heading:nnnnnn { season } { 0 } { 4mm plus 2mm minus 1mm } { 2mm plus 1mm }
   { \gothfamily \fontsize{13pt}{15pt}\selectfont } { 1 }
-% Other headings: small capitals
+% Day and hour headings: Gothic (above).  Other headings: small capitals
 \__brv_heading:nnnnnn { date }   { 1 } { 3mm plus 1mm minus 1mm } { .5mm }
   { \scshape \small } { 2 }
 \__brv_heading:nnnnnn { day }    { 1 } { 3mm plus 1mm minus 1mm } { 1mm }
-  { \scshape \large } { 2 }
+  { \gothfamily \fontsize{13pt}{15pt}\selectfont } { 2 }
 \__brv_heading:nnnnnn { feast }  { 2 } { 2mm plus 1mm minus .5mm } { 1mm }
   { \scshape } { 3 }
-\__brv_heading:nnnnnn { hour }   { 3 } { 2mm plus 1mm minus .5mm } { .5mm }
-  { \scshape } { 4 }
+\__brv_heading:nnnnnn { hour }   { 3 } { 2mm plus 1mm minus .5mm } { .8mm }
+  { \gothfamily \fontsize{12pt}{14pt}\selectfont } { 4 }
 \__brv_heading:nnnnnn { nocturn } { 4 } { 1.5mm plus .5mm } { .5mm }
   { \scshape } { 5 }
 \clist_map_inline:nn

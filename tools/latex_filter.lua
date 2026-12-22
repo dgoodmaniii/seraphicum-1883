@@ -59,7 +59,7 @@ end
 
 ---------------------------------------------------------------- inlines
 local SIGNS = { ['℣'] = '\\versiculum{}', ['℟'] = '\\responsum{}',
-                ['✚'] = '\\crux{✚}', ['✠'] = '\\crux{✠}', ['☨'] = '\\crux{☨}' }
+                ['✚'] = '\\crux{☩}', ['✠'] = '\\crux{✠}', ['☨'] = '\\crux{☨}' }
 
 local inline_filter = {
   Str = function(el)
@@ -429,6 +429,54 @@ local function canticle_split(w)
   return nil
 end
 
+-- Running heads of the front matter: its divisions (the bulls and
+-- decrees, De Anno, the Easter tables, the Kalendarium by months, the
+-- General Rubrics by titles...), not the day or feast headings within
+-- them ("Quatuor Tempora").  A title that matches none of these (a
+-- subsection) leaves the running head as it is.
+local FRONT = {
+  { '^Initia et Progressus', 'Initia et Progressus' },
+  { '^Gregorius Episcopus', 'Gregorius Episcopus' },
+  { '^Summa Bullarum', 'Summa Bullarum' },
+  { '^Pius Papa Sextus', 'Pius Papa Sextus' },
+  { '^Generalia Decreta', 'Decreta Generalia' },
+  { '^Decreta pro Ordine', 'Decreta pro Ordine Nostro' },
+  { '^De Anno', 'De Anno et ejus Partibus' },
+  { '^De Indictione', 'De Indictione' },
+  { '^De Festis Mobilibus', 'De Festis Mobilibus' },
+  { '^Tabula Paschalis', 'Tabula Paschalis' },
+  { '^Tabula Temporaria', 'Tabula Temporaria Festorum Mobilium' },
+  { '^Kalendarium', 'Kalendarium' },
+  { '^Rubricæ Generales', 'Rubricæ Generales' },
+  { '^Rubricæ Peculiares', 'Rubricæ Peculiares' },
+  { '^Ritus Renovationis', 'Ritus Renovationis Votorum' },
+  { '^Decretum Rmi', 'Decretum Ministri Generalis' },
+  { '^Index Rubricarum', 'Index Rubricarum' },
+  { '^Duæ Tabellæ', 'Duæ Tabellæ ex Rubricis Excerptæ' },
+  { '^Observanda', 'Observanda in Divino Officio' },
+  { '^Laudes, et Orationes', 'Orationes ante Officium' },
+  { '^Laudes ad terminandam', 'Orationes post Officium' },
+  { '^Absolutiones et Benedictiones', 'Absolutiones et Benedictiones' },
+}
+local front_section = nil
+local function front_running(main, txt)
+  if main == 'month' then return txt end
+  if main ~= 'title' then return nil end
+  for _, f in ipairs(FRONT) do
+    if txt:find(f[1]) then front_section = f[2]; return f[2] end
+  end
+  -- the titles of the General and the Peculiar Rubrics
+  local n = txt:match('^%[?([IVXL]+)%.?%]?%.? ')
+  if n and front_section == 'Rubricæ Generales' then
+    return 'Rubricæ Generales, Tit. ' .. n
+  end
+  n = txt:match('^Ad Tit%. ([IVXL%[%]]+)')
+  if n and front_section == 'Rubricæ Peculiares' then
+    return 'Rubricæ Peculiares, ad Tit. ' .. n:gsub('[%[%]]', '')
+  end
+  return nil
+end
+
 local function make_heading(group)
   -- group = { cls = main class, lines = { {cls=, para=} ... } }
   local main = group.cls
@@ -465,7 +513,10 @@ local function make_heading(group)
   local keys = {}
   local ptxt = texescape(table.concat(plainMain, ' '):gsub('%s+', ' '))
   if BOOKMARK[main] then table.insert(keys, 'bookmark={' .. ptxt .. '}') end
-  if psalterium then
+  if not mainmatter then
+    local r = front_running(main, ptxt)
+    if r then table.insert(keys, 'running={' .. r .. '}') end
+  elseif psalterium then
     local r = psalterium_running(main, ptxt)
     if r then table.insert(keys, 'running={' .. r .. '}') end
   elseif RUNNING[main] then
@@ -537,6 +588,7 @@ local function starts_with_lettrine(inlines)
   for _, el in ipairs(inlines) do
     if el.t == 'RawInline' and el.text:find('^\\lettrine{') then return true end
     if not (el.t == 'Space' or el.t == 'SoftBreak' or
+            (el.t == 'Span' and #el.content == 0) or            -- an anchor
             (el.t == 'RawInline' and (el.text:find('^\\anchor') or el.text:find('^\\versline')))) then
       return false
     end
