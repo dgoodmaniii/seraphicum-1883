@@ -531,7 +531,7 @@ local function make_heading(group)
   if pre == '' and BOOKMARK[main] then pre = '\\phantomsection' end
   stats.headings[main] = (stats.headings[main] or 0) + 1
   return pre .. '\\brvhead{' .. main .. '}{' .. table.concat(keys, ',') .. '}{%\n'
-      .. table.concat(linesTex, '\\\\\n') .. '}'
+      .. table.concat(linesTex, '\\\\*\n') .. '}'   -- no break inside a heading
 end
 
 -- Split the lines of a heading block into headings.
