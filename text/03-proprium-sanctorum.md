@@ -11634,7 +11634,7 @@ Amen.
 [Duplex ii. classis.]{.rank}
 :::
 
-[¶ Hac die, in qua S. P. N. Franciscus anno 1209. Professionem emisit cum sociis suis, in manibus Innocentii tertii, omnes utriusque sexus Personæ, quibus usus hujus Breviarii concessus reperitur, renovare curent suam Professionem, et aliquam specialem devotionem assumere, in qua anno sequenti jugiter exerceantur: fietque communio generalis ab illis, qui Sacerdotes non fuerint, et pro omnibus impendetur a Superioribus facultas ad absolutiones a casibus reservatis. Cætera vide]{.rubric} [in fine Rubricarum, etc.]{.rubric}<!-- unresolved: no text on the renewal of Profession is printed at the end of the Rubricæ in this volume -->
+[¶ Hac die, in qua S. P. N. Franciscus anno 1209. Professionem emisit cum sociis suis, in manibus Innocentii tertii, omnes utriusque sexus Personæ, quibus usus hujus Breviarii concessus reperitur, renovare curent suam Professionem, et aliquam specialem devotionem assumere, in qua anno sequenti jugiter exerceantur: fietque communio generalis ab illis, qui Sacerdotes non fuerint, et pro omnibus impendetur a Superioribus facultas ad absolutiones a casibus reservatis. Cætera vide]{.rubric} [[in fine Rubricarum, etc.]{.rubric}](00-praefatio.md#ritus-renovationis-professionis)<!-- nothing on the renewal is printed at the end of the Rubrics in this volume; the rite is supplied editorially there from the Rituale Romano-Seraphicum of 1931 (see the comment there) -->
 
 []{#s-raphaelis-i-vesperae}[[In i. Vesperis]{.hour-inrub} [Antiph.]{.antiphon-inrub} et [Capitulum]{.capitulum-inrub}]{.rubric} [[de [Laudibus]{.hour-inrub},]{.rubric}](#s-raphaelis-laudes) [Psalm.]{.psalm-ref} [Dixit Dominus, [cum reliquis ut [in i. Vesperis]{.hour-inrub} Apost.]{.rubric} ii.](04-commune-sanctorum.md#commune-apostolorum-i-vesperae)
 
@@ -39227,7 +39227,7 @@ Amen.
 ::: heading
 [In iii. Nocturno.]{.nocturn}
 
-[Lectio sancti Evangelii secundum Marcum.]{.source} <!-- sic: the passage is Matthew 6. 28, as in the octave day below -->
+[Lectio sancti Evangelii secundum Matthæum.]{.source} <!-- the 1858 print misprints "Marcum"; the passage is Matthew 6. 28, as in the octave day below -->
 
 [Lectio vii.]{.lesson} [Cap. 6. 28.]{.citation}
 :::

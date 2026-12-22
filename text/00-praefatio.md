@@ -2506,6 +2506,137 @@ O. A. M. D. G.
 
 ::::
 
+<!-- BEGIN SUPPLIED TEXT: Ritus renovationis Professionis (16 April). The rubric of 16 April (p. 1087) bids all who use this Breviary renew their Profession on that day, and adds "Cætera vide in fine Rubricarum"; but nothing on the renewal is printed at the end of the Rubrics in this volume, nor in the earlier Breviarium Romano-Seraphicum of 1858, which has the same rubric. The rite is supplied editorially from the Rituale Romano-Seraphicum (1931), Titulus IV, Caput VI, "Ritus renovationis votorum (16 Aprilis)", pp. 276-280, read from the page images on archive.org (item ritualeromanoseraphicum, leaves 279-283). It is a later book than this Breviary, and its rite is written for the Friars Minor. Accents are omitted, as everywhere in this book. The capital letters that mark the cadences of the psalm tone in the Rituale, and its chant notation for the intonations, are not reproduced. Its page references (Veni Creator p. 92, Te Deum p. 94 or 97) are replaced by links to the same texts in this book. -->
+
+::: heading
+[RITUS RENOVATIONIS VOTORUM (16 APRILIS).]{#ritus-renovationis-professionis .title}
+:::
+
+[1\. Die 16 Aprilis, in qua S. P. N. Franciscus anno 1209 professionem cum Sociis suis in manibus Innocentii Papæ III. emisit, omnes Fratres et Sorores totius familiæ Seraphicæ suam professionem speciali devotione renovare curent.]{.rubric}
+
+[2\. Pridie hujus festi singuli Fratres congruis pietatis exercitiis et confessione sacramentali ad hanc votorum renovationem diligenter se præparent; die vero festi Communio generalis fiet ab illis, qui Sacerdotes non fuerint.]{.rubric}
+
+[3\. Post Missam conventualem, quæ hac die ab ipso Superiore celebretur, omnes Religiosi candelas ardentes in manibus tenentes in presbyterium se conferunt et circa altare quasi in gyro genuflectunt. Celebrans autem, depositis ad scamnum casula et manipulo, assumit pluviale coloris Officio diei congruentis et in infimo gradu genuflexus intonat [Hymnum]{.hymn-inrub}:]{.rubric}
+
+[Veni Creator Spiritus, etc. 582,](02-proprium-de-tempore.md#hymnus-veni-creator-spiritus)
+
+[quem ceteri, in suis locis pariter genuflexi usque ad finem, prosequuntur. Postmodum duo Assistentes subjungunt:]{.rubric}
+
+℣. Emitte Spiritum tuum, et creabuntur. \
+℟. Et renovabis faciem terræ.
+
+[Et Celebrans solus assurgens cantat [Orationem]{.oration-inrub}:]{.rubric}
+
+::: heading
+[Oremus. Oratio.]{.oration}
+:::
+
+[A]{.lettrine}[ctiones]{.smallcaps} nostras, quæsumus, Domine, aspirando præveni, et adjuvando prosequere: † ut cuncta nostra oratio et operatio a te semper incipiat, \* et per te cœpta finiatur. Per Christum Dominum nostrum. ℟. Amen.
+
+[4\. Tunc Celebrans suppedaneum ascendit et in scabello ad latus Evangelii præparato sedens, brevi et succincta oratione Fratres adstantes ad solemnem renovationem votorum devote peragendam exhortatur.]{.rubric}
+
+[Deinde sanctissimo Sacramento exposito, Cantores in tono quinto intonant [Psalmum]{.psalm-inrub} 115 Credidi, quem Religiosi circa altare genuflexi alternatim decantant.]{.rubric}
+
+::: heading
+[Psalmus 115.]{.psalm}
+:::
+
+Credidi propter quod locutus sum: \* ego autem humiliatus sum nimis.
+
+[Chorus:]{.rubric} Ego dixi in excessu meo: \* Omnis homo mendax.
+
+[Cantores:]{.rubric} Quid retribuam Domino, \* pro omnibus, quæ retribuit mihi?
+
+Calicem salutaris accipiam: \* et nomen Domini invocabo.
+
+Vota mea Domino reddam coram omni populo ejus: \* pretiosa in conspectu Domini mors sanctorum ejus.
+
+O Domine, quia ego servus tuus: \* ego servus tuus, et filius ancillæ tuæ.
+
+Dirupisti vincula mea: \* tibi sacrificabo hostiam laudis, et nomen Domini invocabo.
+
+Vota mea Domino reddam in conspectu omnis populi ejus: \* in atriis domus Domini, in medio tui Jerusalem.
+
+Gloria Patri, et Filio, \* et Spiritui Sancto.
+
+Sicut erat in principio, et nunc, et semper, \* et in sæcula sæculorum. Amen.
+
+[5\. [Psalmo]{.psalm-inrub} absoluto, Celebrans in infimo altaris gradu genuflexus formulam renovationis professionis religiosæ clara voce et devote pronuntiat, dum ceteri Fratres cum ipso suam quisque professionem mente renovant.]{.rubric}
+
+::: center
+[]{#formula-renovationis-professionis}[Formula renovationis professionis religiosæ.]{.rubric}
+:::
+
+[D]{.lettrine}[omine]{.smallcaps} Deus noster, ego, meo et omnium Fratrum meorum hic præsentium nomine, gratias ago infinitæ Majestati tuæ, pro singulari illo beneficio, quo me vilissimum peccatorem, de hoc sæculo nequam, per tuam pientissimam misericordiam, eduxisti, et ad professionem admisisti. Doleo ex toto corde, quod gratiæ huic non satis responderim, tantoque beneficio fuerim ingratus. Detestor omnes transgressiones et negligentias meas, in hoc statu commissas; et ad obtinendum verum renovationis spiritum, ego Frater N. N. iterato voveo et promitto Deo omnipotenti, beatæ Mariæ semper Virgini, beato Patri nostro Francisco, ac omnibus Sanctis, toto tempore vitæ meæ servare Regulam Fratrum Minorum, vivendo in obedientia, sine proprio, et in castitate: cupiens hunc actum renovationis votorum meorum coram sanctissima Trinitate gratum ac ratum haberi, semper durare, et collocatum in aspiratione et respiratione anhelitus mei, ut eumdem, quoad vixero, renovem, et perfecte adimpleam usque in finem.
+
+Quia vero ad hæc fideliter implenda me nimis infirmum et fragilem agnosco, rogo te, bone Jesu, ut qui dedisti mihi vovendi voluntatem, tribuas etiam exsequendi facultatem, meque ita dirigere digneris, ut non jam mihi, sed tibi soli vivam, omnesque Ordinis observantias, et quidquid perfectionem animæ meæ promovere potest, summo studio amplectar ad majorem tui Nominis gloriam, qui es Deus benedictus in sæcula.
+
+[Et omnes Religiosi respondent:]{.rubric} Amen.
+
+[6\. Professione sic renovata, Assistentes adhuc genuflexi canunt Versiculos:]{.rubric}
+
+℣. Confirma hoc, Deus, quod operatus es in nobis: \
+℟. A templo sancto tuo, quod est in Jerusalem. \
+℣. Fiat misericordia tua, Domine, super nos: \
+℟. Quemadmodum speravimus in te. \
+℣. Memento Congregationis tuæ: \
+℟. Quam possedisti ab initio. \
+℣. Domine, exaudi orationem meam. \
+℟. Et clamor meus ad te veniat.
+
+[Deinde Celebrans solus assurgens subjungit:]{.rubric}
+
+℣. Dominus vobiscum. \
+℟. Et cum spiritu tuo.
+
+::: heading
+[Oremus. Oratio.]{.oration}
+:::
+
+[D]{.lettrine}[eus]{.smallcaps}, qui diligentibus te bona invisibilia præparasti: † infunde cordibus nostris tui amoris affectum; \* ut te in omnibus et super omnia diligentes, promissiones tuas, quæ omne desiderium superant, consequamur.
+
+[F]{.lettrine}[amiliam]{.smallcaps} tuam, quæsumus, Domine, continua pietate custodi; † ut, quæ in sola spe gratiæ cælestis innititur, \* tua semper protectione muniatur. Per Christum Dominum nostrum. ℟. Amen.
+
+[7\. Quibus finitis, omnes surgunt, et Celebrans intonat [Hymnum]{.hymn-inrub}:]{.rubric}
+
+[Te Deum laudamus, etc. 15,](01-psalterium.md#te-deum)
+
+[quem Religiosi alternatim prosequuntur. Deinde duo Assistentes sequentes cantant Versiculos:]{.rubric}
+
+℣. Benedicamus Patrem, et Filium, cum Sancto Spiritu. \
+℟. Laudemus et superexaltemus eum in sæcula. \
+℣. In Conceptione tua, Virgo, immaculata fuisti. \
+℟. Ora pro nobis Patrem, cujus Filium peperisti. \
+℣. Signasti, Domine, servum tuum Franciscum: \
+℟. Signis Redemptionis nostræ. \
+℣. Orate pro nobis, omnes Sancti Ordinis Minorum. \
+℟. Ut digni efficiamur promissionibus Christi. \
+℣. Salvum fac populum tuum, Domine, et benedic hæreditati tuæ. \
+℟. Et rege eos, et extolle illos usque in æternum. \
+℣. Domine, exaudi orationem meam. \
+℟. Et clamor meus ad te veniat.
+
+[Celebrans vero cantat:]{.rubric}
+
+℣. Dominus vobiscum. \
+℟. Et cum spiritu tuo.
+
+::: heading
+[Oremus. Oratio.]{.oration}
+:::
+
+[D]{.lettrine}[eus]{.smallcaps}, cujus misericordiæ non est numerus, et bonitatis infinitus est thesaurus: † piissimæ majestati tuæ pro collatis donis gratias agimus, tuam semper clementiam exorantes; \* ut qui petentibus postulata concedis, eosdem non deserens, ad præmia futura disponas.
+
+[D]{.lettrine}[efende]{.smallcaps}, quæsumus Domine, beata Maria semper Virgine intercedente, † istam ab omni adversitate familiam: \* et toto corde tibi prostratam, ab hostium propitius tuere clementer insidiis.
+
+[D]{.lettrine}[omine]{.smallcaps} Jesu Christe, qui frigescente mundo, ad inflammandum corda nostra tui amoris igne, in carne beatissimi Patris nostri Francisci, Passionis tuæ sacra Stigmata renovasti: † concede propitius, ut ejus meritis et precibus crucem jugiter feramus, \* et dignos fructus pœnitentiæ faciamus.
+
+[C]{.lettrine}[oncede]{.smallcaps}, quæsumus, omnipotens Deus, † ut ad meliorem vitam Sanctorum tuorum Ordinum nostrorum beati Patris nostri Francisci exempla nos provocent: \* quatenus quorum memoriam agimus, etiam actus imitemur.
+
+[O]{.lettrine}[mnipotens]{.smallcaps} sempiterne Deus, cujus spiritu totum corpus Ecclesiæ sanctificatur et regitur: † exaudi nos pro universis ordinibus supplicantes; \* ut gratiæ tuæ munere, ab omnibus tibi gradibus fideliter serviatur. Per Dominum nostrum Jesum Christum Filium tuum: † Qui tecum vivit et regnat in unitate Spiritus Sancti Deus, \* per omnia sæcula sæculorum. ℟. Amen.
+
+[8\. Post hæc omnes suis in locis iterum genuflectunt, et cantato]{.rubric} [Tantum ergo](02-proprium-de-tempore.md#tantum-ergo) [datur benedictio cum sanctissimo Sacramento more solito. Reposito demum SS. Sacramento, Celebrans cum altaris Ministris in sacristiam revertitur et Religiosi, candelis suis exstinctis, in chorum se recipiunt.]{.rubric}<!-- END SUPPLIED TEXT: Ritus renovationis Professionis. -->
+
 <!-- pdf 0095 = p. [LXXXVIII] (unnumbered) -->
 
 ::: heading
