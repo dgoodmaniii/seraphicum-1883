@@ -6539,7 +6539,7 @@ In æternum servabo illi misericordiam meam: \* et testamentum meum fidele ipsi.
 
 Et ponam in sæculum sæculi semen ejus: \* et thronum ejus sicut dies cœli.
 
-Si autem dereliquerint filii ejus legem meam: \* et in judiciis meis non ambulaverint.
+[]{#psalmus-88-si-autem}Si autem dereliquerint filii ejus legem meam: \* et in judiciis meis non ambulaverint.
 
 Si justitias meas profanaverint: \* et mandata mea non custodierint:
 

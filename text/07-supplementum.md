@@ -612,6 +612,467 @@ Beata Mater \* et intácta Virgo, gloriósa Regína mundi, séntiant omnes tuum 
 Ad Claras Aquas, ex Typ. Collegii S. Bonaventuræ. — 1888.
 :::
 
+<!-- BEGIN SUPPLIED TEXT: In Festo D. N. Jesu Christi Regis (Dominica ultima Octobris). The feast was instituted by Pius XI in the Encyclical "Quas primas" of 11 December 1925, forty-two years after this volume, and so is not in it. The office is supplied editorially, read from the page images of the Breviarium Romanum (Pars Autumnalis, 1948 printing, pp. 696-713; the scans in the breviary_1948 repository, brev_4-14.pdf pp. 46-50 and brev_4-15.pdf pp. 1-13), not from any text layer. Harmonised to the spelling of this volume: no accents; cœlum, exultare, hæreditas, charitas, Israel; the text of the Encyclical (Lect. iv-vi) is left as printed in 1948. The 1948 book prints no rank under the title (the feast was Duplex I. classis). Psalms that the 1948 book prints in full at Matins are given here as references to the same psalms in the Psalterium of this volume; the Vulgate text is the same. The 1948 book follows the Psalter of Pius X (1911): it divides Ps. 88 into two parts at "Si autem dereliquerint", and its "Psalmi de Dominica" at Lauds and the Hours are those of the 1911 Psalter, not the older Sunday psalms of this volume, to which the references below point. -->
+
+::: heading
+[DOMINICA ULTIMA OCTOBRIS.]{#christi-regis .day}
+
+[IN FESTO D. N. JESU CHRISTI REGIS.]{.feast}
+:::
+
+* * *
+
+::: heading
+[]{#christi-regis-i-vesperae}[In primis Vesperis.]{.hour}
+
+[Antiphonæ.]{.antiphon}
+:::
+
+1\. Pacificus \* vocabitur, et thronus ejus erit firmissimus in perpetuum.
+
+[[Psalmi]{.psalm-inrub} de Dominica,]{.rubric} [105.](01-psalterium.md#psalterium-vesperae) [sed loco ultimi dicitur [Psalmus]{.psalm-inrub} 116.]{.rubric} [Laudate Dominum, omnes gentes. 109.](01-psalterium.md#psalmus-116)
+
+2\. Regnum ejus \* regnum sempiternum est, et omnes reges servient ei et obedient.
+
+3\. Ecce Vir Oriens \* nomen ejus: sedebit et dominabitur, et loquetur pacem gentibus.
+
+4\. Dominus \* judex noster, Dominus legifer noster: Dominus Rex noster, ipse salvabit nos.
+
+5\. Ecce dedi te \* in lucem gentium, ut sis salus mea usque ad extremum terræ.
+
+::: heading
+[]{#christi-regis-capitulum}[Capitulum.]{.capitulum} [Coloss. 1, 12-13.]{.citation}
+:::
+
+[F]{.lettrine}[ratres]{.smallcaps}: Gratias agimus Deo Patri, qui dignos nos fecit in partem sortis sanctorum in lumine, qui eripuit nos de potestate tenebrarum, et transtulit in regnum Filii dilectionis suæ.
+
+::: heading
+[]{#hymnus-te-saeculorum-principem}[Hymnus.]{.hymn}
+:::
+
+[T]{.lettrine}[e]{.smallcaps} sæculorum Principem, \
+Te, Christe, Regem gentium, \
+Te mentium, te cordium \
+Unum fatemur arbitrum.
+
+Scelesta turba clamitat: \
+Regnare Christum nolumus: \
+Te nos ovantes omnium \
+Regem supremum dicimus.
+
+O Christe, Princeps Pacifer, \
+Mentes rebelles subjice, \
+Tuoque amore devios \
+Ovile in unum congrega.
+
+Ad hoc cruenta ab arbore \
+Pendes apertis brachiis, \
+Diraque fossum cuspide \
+Cor igne flagrans exhibes.
+
+Ad hoc in aris abderis \
+Vini dapisque imagine, \
+Fundens salutem filiis \
+Transverberato pectore.
+
+Te nationum Præsides \
+Honore tollant publico, \
+Colant magistri, judices, \
+Leges et artes exprimant.
+
+Submissa regum fulgeant \
+Tibi dicata insignia: \
+Mitique sceptro patriam \
+Domosque subde civium.
+
+Jesu, tibi sit gloria, \
+Qui sceptra mundi temperas, \
+Cum Patre, et almo Spiritu, \
+In sempiterna sæcula. Amen. <!-- 1948 misprints "scepta" here; "sceptra" as in the same doxology at Matins and Lauds -->
+
+[Sic terminantur omnes [Hymni]{.hymn-inrub} usque [ad Completorium]{.hour-inrub} sequentis diei inclusive.]{.rubric}
+
+℣. Data est mihi omnis potestas. \
+℟. In cœlo et in terra.
+
+[]{#christi-regis-ad-magnificat-i}[Ad Magnif. Ant.]{.antiphon} Dabit illi \* Dominus Deus sedem David, patris ejus: et regnabit in domo Jacob in æternum, et regni ejus non erit finis, alleluja.
+
+::: heading
+[]{#christi-regis-ii-vesperae-propria}[In secundis Vesperis.]{.hour}
+:::
+
+℣. Multiplicabitur ejus imperium. \
+℟. Et pacis non erit finis.
+
+[]{#christi-regis-ad-magnificat-ii}[Ad Magnif. Ant.]{.antiphon} Habet in vestimento \* et in femore suo scriptum: Rex regum, et Dominus dominantium. Ipsi gloria et imperium in sæcula sæculorum.
+
+::: heading
+[]{#christi-regis-oratio}[Oratio.]{.oration}
+:::
+
+[O]{.lettrine}[mnipotens]{.smallcaps} sempiterne Deus, qui in dilecto Filio tuo, universorum Rege, omnia instaurare voluisti: concede propitius; ut cunctæ familiæ Gentium, peccati vulnere disgregatæ, ejus suavissimo subdantur imperio: Qui tecum.
+
+[Et fit Commemoratio Dominicæ occurrentis.]{.rubric}
+
+[[Completorium]{.hour-inrub} de Dominica.]{.rubric} [124.](01-psalterium.md#completorium-psalterii)
+
+::: heading
+[]{#christi-regis-matutinum}[Ad Matutinum.]{.hour}
+:::
+
+[Invitatorium.]{.invitatory} Jesum Christum, Regem regum: \* Venite, adoremus. [[Psalmus]{.psalm-inrub} 94.]{.rubric} [Venite, exultemus. 1.](01-psalterium.md#psalmus-94)
+
+::: heading
+[]{#hymnus-aeterna-imago-altissimi}[Hymnus.]{.hymn}
+:::
+
+[Æ]{.lettrine}[terna]{.smallcaps} Imago Altissimi, \
+Lumen, Deus, de Lumine, \
+Tibi, Redemptor, gloria, \
+Honor, potestas regia.
+
+Tu solus ante sæcula \
+Spes atque centrum temporum, \
+Cui jure sceptrum gentium \
+Pater supremum credidit.
+
+Tu flos pudicæ Virginis, \
+Nostræ caput propaginis, \
+Lapis caducus vertice \
+Ac mole terras occupans.
+
+Diro tyranno subdita, \
+Damnata stirps mortalium, \
+Per te refregit vincula \
+Sibique cœlum vindicat.
+
+Doctor, Sacerdos, Legifer \
+Præfers notatum sanguine \
+In veste «Princeps principum \
+Regumque Rex Altissimus».
+
+Tibi volentes subdimur, \
+Qui jure cunctis imperas: \
+Hæc civium beatitas \
+Tuis subesse legibus.
+
+Jesu, tibi sit gloria, \
+Qui sceptra mundi temperas, \
+Cum Patre, et almo Spiritu, \
+In sempiterna sæcula. Amen.
+
+::: heading
+[]{#christi-regis-i-nocturno}[In primo Nocturno.]{.nocturn}
+:::
+
+[Ant.]{.antiphon} Ego autem \* constitutus sum Rex ab eo super Sion montem sanctum ejus, prædicans præceptum ejus.
+
+[[Psalmus]{.psalm-inrub} 2.]{.rubric} [Quare fremuerunt gentes. 4.](01-psalterium.md#psalmus-2)
+
+[Ant.]{.antiphon} Gloria \* et honore coronasti eum, Domine: omnia subjecisti sub pedibus ejus.
+
+[[Psalmus]{.psalm-inrub} 8.]{.rubric} [Domine, Dominus noster. 6.](01-psalterium.md#psalmus-8)
+
+[Ant.]{.antiphon} Elevamini, \* portæ æternales, et introibit Rex gloriæ.
+
+[[Psalmus]{.psalm-inrub} 23.]{.rubric} [Domini est terra. 27.](01-psalterium.md#psalmus-23)
+
+℣. Data est mihi omnis potestas. \
+℟. In cœlo et in terra.
+
+::: heading
+[De Epistola beati Pauli Apostoli ad Colossenses.]{.citation}
+
+[Lectio i.]{.lesson} [Cap. 1, 3-23.]{.citation}
+:::
+
+[G]{.lettrine}[ratias]{.smallcaps} agimus Deo, et Patri Domini nostri Jesu Christi, semper pro vobis orantes, audientes fidem vestram in Christo Jesu, et dilectionem quam habetis in sanctos omnes, propter spem quæ reposita est vobis in cœlis, quam audistis in verbo veritatis evangelii, quod pervenit ad vos, sicut et in universo mundo est, et fructificat, et crescit, sicut in vobis, ex ea die qua audistis et cognovistis gratiam Dei in veritate, sicut didicistis ab Epaphra, charissimo conservo nostro, qui est fidelis pro vobis minister Christi Jesu, qui etiam manifestavit nobis dilectionem vestram in spiritu.
+
+[]{#christi-regis-r1}℟. Super solium David, et super regnum ejus sedebit in æternum: \* Et vocabitur nomen ejus Deus, Fortis, Princeps pacis. \
+℣. Multiplicabitur ejus imperium, et pacis non erit finis. Et.
+
+::: heading
+[Lectio ii.]{.lesson}
+:::
+
+[I]{.lettrine}[deo]{.smallcaps} et nos ex qua die audivimus, non cessamus pro vobis orantes, et postulantes ut impleamini agnitione voluntatis ejus, in omni sapientia et intellectu spiritali; ut ambuletis digne Deo per omnia placentes; in omni opere bono fructificantes, et crescentes in scientia Dei; in omni virtute confortati secundum potentiam claritatis ejus, in omni patientia et longanimitate cum gaudio gratias agentes Deo Patri, qui dignos nos fecit in partem sortis sanctorum in lumine, qui eripuit nos de potestate tenebrarum, et transtulit in regnum Filii dilectionis suæ, in quo habemus redemptionem per sanguinem ejus, remissionem peccatorum. Qui est imago Dei invisibilis, primogenitus omnis creaturæ; quoniam in ipso condita sunt universa in cœlis et in terra, visibilia et invisibilia, sive throni, sive dominationes, sive principatus, sive potestates: omnia per ipsum et in ipso creata sunt: et ipse est ante omnes, et omnia in ipso constant.
+
+[]{#christi-regis-r2}℟. Aspiciebam in visu noctis, et ecce in nubibus cœli Filius hominis veniebat: et datum est ei regnum et honor: \* Et omnis populus, tribus et linguæ servient ei. \
+℣. Potestas ejus, potestas æterna, quæ non auferetur: et regnum ejus, quod non corrumpetur. Et omnis.
+
+::: heading
+[Lectio iii.]{.lesson}
+:::
+
+[E]{.lettrine}[t]{.smallcaps} ipse est caput corporis Ecclesiæ, qui est principium, primogenitus ex mortuis, ut sit in omnibus ipse primatum tenens; quia in ipso complacuit omnem plenitudinem inhabitare, et per eum reconciliare omnia in ipsum, pacificans per sanguinem crucis ejus sive quæ in terris, sive quæ in cœlis sunt. Et vos cum essetis aliquando alienati, et inimici sensu in operibus malis; nunc autem reconciliavit in corpore carnis ejus per mortem, exhibere vos sanctos, et immaculatos, et irreprehensibiles coram ipso; si tamen permanetis in fide fundati, et stabiles, et immobiles a spe evangelii, quod audistis, quod prædicatum est in universa creatura quæ sub cœlo est, cujus factus sum ego Paulus minister.
+
+[]{#christi-regis-r3}℟. Tu Bethlehem Ephrata, parvulus in millibus Juda: ex te mihi egredietur qui sit dominator in Israel: \* Et erit iste Pax. \
+℣. Egressus ejus ab initio, a diebus æternitatis: stabit, et pascet in fortitudine Domini. Et erit. Gloria Patri. Et erit.
+
+::: heading
+[]{#christi-regis-ii-nocturno}[In secundo Nocturno.]{.nocturn}
+:::
+
+[Ant.]{.antiphon} Sedebit \* Dominus Rex in æternum: Dominus benedicet populo suo in pace.
+
+[[Psalmus]{.psalm-inrub} 28.]{.rubric} [Afferte Domino, filii Dei. 41.](01-psalterium.md#psalmus-28)
+
+[Ant.]{.antiphon} Virga directionis, \* virga regni tui: propterea populi confitebuntur tibi in æternum, et in sæculum sæculi.
+
+[[Psalmus]{.psalm-inrub} 44.]{.rubric} [Eructavit cor meum. 56.](01-psalterium.md#psalmus-44)
+
+[Ant.]{.antiphon} Psallite Regi nostro, \* psallite: quoniam Rex magnus super omnem terram.
+
+[[Psalmus]{.psalm-inrub} 46.]{.rubric} [Omnes gentes, plaudite manibus. 57.](01-psalterium.md#psalmus-46)
+
+℣. Afferte Domino, familiæ populorum. \
+℟. Afferte Domino gloriam et imperium.
+
+::: center
+[Ex Litteris Encyclicis Pii Papæ undecimi.]{.rubric}
+:::
+
+[Litt. Encycl. Quas primas, diei 11 Decembris 1925.]{.rubric}
+
+::: heading
+[Lectio iv.]{.lesson}
+:::
+
+[C]{.lettrine}[um]{.smallcaps} Annus sacer non unam ad inlustrandum Christi regnum habuerit opportunitatem, videmur rem facturi Apostolico muneri in primis consentaneam, si, plurimorum Patrum Cardinalium, Episcoporum fideliumque precibus, ad Nos aut singillatim aut communiter delatis, concedentes, hunc ipsum Annum peculiari festo Domini Nostri Jesu Christi Regis in ecclesiasticam liturgiam inducendo clauserimus. Ut translata verbi significatione Rex appellaretur Christus ob summum excellentiæ gradum, quo inter omnes res creatas præstat atque eminet, jam diu communiterque usu venit. Ita enim fit, ut regnare is «in mentibus hominum» dicatur non tam ob mentis aciem scientiæque suæ amplitudinem, quam quod ipse est Veritas, et veritatem ab eo mortales haurire atque obedienter accipere necesse est; «in voluntatibus» item «hominum», quia non modo sanctitati in eo voluntatis divinæ perfecta prorsus respondet humanæ integritas atque obtemperatio, sed etiam liberæ voluntati nostræ id permotione instinctuque suo subjicit, unde ad nobilissima quæque exardescamus. «Cordium» denique «Rex» Christus agnoscitur ob ejus «supereminentem scientiæ caritatem» et mansuetudinem benignitatemque animos allicientem: nec enim quemquam usque adeo ab universitate gentium, ut Christum Jesum, aut amari aliquando contigit aut amatum iri in posterum continget. Verum, ut rem pressius ingrediamur, nemo non videt, nomen potestatemque regis, propria quidem verbi significatione, Christo homini vindicari oportere; nam nisi quatenus homo est, a Patre «potestatem et honorem et regnum» accepisse dici nequit, quandoquidem Dei Verbum, cui eadem est cum Patre substantia, non potest omnia cum Patre non habere communia, propterea eaque ipsum in res creatas universas summum atque absolutissimum imperium.
+
+[]{#christi-regis-r4}℟. Exulta satis, filia Sion; jubila, filia Jerusalem: ecce Rex tuus veniet tibi justus et Salvator: \* Et loquetur pacem gentibus. \
+℣. Potestas ejus a mari usque ad mare: et a fluminibus usque ad fines terræ. Et loquetur.
+
+::: heading
+[Lectio v.]{.lesson}
+:::
+
+[Q]{.lettrine}[uo]{.smallcaps} autem hæc Domini nostri dignitas et potestas fundamento consistat, apte Cyrillus Alexandrinus animadvertit: «Omnium, ut verbo dicam, creaturarum dominatum obtinet, non per vim extortum, nec aliunde invectum, sed essentia sua et natura»; scilicet ejus principatus illa nititur unione mirabili, quam hypostaticam appellant. Unde consequitur, non modo ut Christus ab angelis et hominibus Deus sit adorandus, sed etiam ut ejus imperio Hominis, Angeli et homines pareant et subjecti sint: nempe ut vel solo hypostaticæ unionis nomine Christus potestatem in universas creaturas obtineat. Jamvero, ut hujus vim et naturam principatus paucis declaremus, dicere vix attinet triplici eum potestate contineri, qua si caruerit, principatus vix intelligitur. Id ipsum deprompta atque allata ex sacris Litteris de universali Redemptoris nostri imperio testimonia plus quam satis significant, atque est catholica fide credendum, Christum Jesum hominibus datum esse utique Redemptorem cui fidant, at una simul legislatorem cui obediant. Ipsum autem evangelia non tam leges condidisse narrant, quam leges condentem inducunt: quæ quidem præcepta quicumque servarint, iidem a divino Magistro, alias aliis verbis, et suam in eum caritatem probaturi et in dilectione ejus mansuri dicuntur. Judiciariam vero potestatem sibi a Patre attributam ipse Jesus Judæis, de Sabbati requiete per mirabilem debilis hominis sanationem violata criminantibus, denuntiat: «Neque enim Pater judicat quemquam, sed omne judicium dedit Filio». In quo id etiam comprehenditur (quoniam res a judicio disjungi nequit) ut præmia et pœnas hominibus adhuc viventibus jure suo deferat. At præterea potestas illa, quam exsecutionis vocant, Christo adjudicanda est, utpote cujus imperio parere omnes necesse sit, et ea quidem denuntiata contumacibus irrogatione suppliciorum, quæ nemo possit effugere.
+
+[]{#christi-regis-r5}℟. Oportet illum regnare, quoniam omnia subjecit Deus sub pedibus ejus: \* Ut sit Deus omnia in omnibus. \
+℣. Cum subjecta fuerint illi omnia, tunc et ipse Filius subjectus erit Patri. Ut sit.
+
+::: heading
+[Lectio vi.]{.lesson}
+:::
+
+[V]{.lettrine}[erumtamen]{.smallcaps} ejusmodi regnum præcipuo quodam modo et spirituale esse et ad spiritualia pertinere, cum ea, quæ ex Bibliis supra protulimus, verba planissime ostendunt, tum Christus Dominus sua agendi ratione confirmat. Siquidem, non una data occasione, cum Judæi, immo vel ipsi Apostoli, per errorem censerent, fore ut Messias populum in libertatem vindicaret regnumque Israel restitueret, vanam ipse opinionem ac spem adimere et convellere; rex a circumfusa admirantium multitudine renuntiandus, et nomen et honorem fugiendo latendoque detrectare; coram Præside romano edicere, regnum suum «de hoc mundo» non esse. Quod quidem regnum tale in evangeliis proponitur, in quod homines pœnitentiam agendo ingredi parent, ingredi vero nequeant nisi per fidem et baptismum, qui etsi est ritus externus, interiorem tamen regenerationem significat atque efficit; opponitur unice regno Satanæ et potestati tenebrarum, et ab asseclis postulat, non solum ut, abalienato a divitiis rebusque terrenis animo, morum præferant lenitatem et esuriant sitiantque justitiam, sed etiam ut semetipsos abnegent et crucem suam tollant. Cum autem Christus et Ecclesiam Redemptor sanguine suo acquisiverit et Sacerdos se ipse pro peccatis hostiam obtulerit perpetuoque offerat, cui non videatur regium ipsum munus utriusque illius naturam muneris induere ac participare? Turpiter, ceteroquin, erret, qui a Christo homine rerum civilium quarumlibet imperium abjudicet, cum is a Patre jus in res creatas absolutissimum sic obtineat, ut omnia in suo arbitrio sint posita. Itaque, auctoritate Nostra apostolica, festum Domini Nostri Jesu Christi Regis instituimus, quotannis, postremo mensis Octobris dominico die, qui scilicet Omnium Sanctorum celebritatem proxime antecedit, ubique terrarum agendum. Item præcipimus, ut eo ipso die generis humani Sacratissimo Cordi Jesu dedicatio quotannis renovetur.
+
+[]{#christi-regis-r6}℟. Fecit nos regnum et sacerdotes Deo et Patri suo: \* Ipsi gloria et imperium, in sæcula sæculorum. \
+℣. Ipse est primogenitus mortuorum, et princeps regum terræ. Ipsi gloria. Gloria Patri. Ipsi gloria.
+
+::: heading
+[]{#christi-regis-iii-nocturno}[In tertio Nocturno.]{.nocturn}
+:::
+
+[Ant.]{.antiphon} Benedicentur in ipso \* omnes tribus terræ; omnes gentes magnificabunt eum.
+
+[[Psalmus]{.psalm-inrub} 71.]{.rubric} [Deus, judicium tuum regi da. 72.](01-psalterium.md#psalmus-71)
+
+[Ant.]{.antiphon} Et ego primogenitum \* ponam illum: excelsum præ regibus terræ.
+
+[[Psalmus]{.psalm-inrub} 88, i.]{.rubric} [Misericordias Domini, 86.](01-psalterium.md#psalmus-88) [usque ad]{.rubric} [Si autem dereliquerint. 87.](01-psalterium.md#psalmus-88-si-autem)
+
+[Ant.]{.antiphon} Thronus ejus \* sicut sol in conspectu meo: et sicut luna perfecta in æternum.
+
+[[Psalmus]{.psalm-inrub} 88, ii.]{.rubric} [Si autem dereliquerint, usque ad finem. 87.](01-psalterium.md#psalmus-88-si-autem)
+
+℣. Adorabunt eum omnes reges terræ. \
+℟. Omnes gentes servient ei.
+
+::: heading
+[Lectio sancti Evangelii secundum Joannem.]{.source}
+
+[Lectio vii.]{.lesson} [Cap. 18, 33-37.]{.citation}
+:::
+
+[I]{.lettrine}[n]{.smallcaps} illo tempore: Dixit Pilatus ad Jesum: Tu es Rex Judæorum? Respondit Jesus: A temetipso hoc dicis, an alii dixerunt tibi de me? Et reliqua.
+
+::: heading
+[Homilia sancti Augustini Episcopi.]{.source}
+:::
+
+[Tract. 51 in Joann. 12-13 et Tract. 117 in Joann. 19-21.]{.rubric}
+
+[Q]{.lettrine}[uid]{.smallcaps} magnum fuit Regi sæculorum Regem fieri hominum? Non enim Rex Israel Christus ad exigendum tributum vel exercitum ferro armandum hostesque visibiliter debellandos; sed Rex Israel, quod mentes regat, quod in æternum consulat, quod in regnum cœlorum credentes, sperantes amantesque perducat. Dei ergo Filius æqualis Patri, Verbum per quod facta sunt omnia, quod Rex esse voluit Israel, dignatio est, non promotio; miserationis indicium est, non potestatis augmentum. Qui enim appellatus est in terra Rex Judæorum, in cœlis est Dominus Angelorum. Sed Judæorum tantum Rex est Christus, an et gentium? Immo et gentium. Cum enim dixisset in prophetia: Ego autem sum constitutus Rex ab eo super Sion montem sanctum ejus, prædicans præceptum Domini: ne propter montem Sion solis Judæis eum quisquam diceret constitutum, continuo subjecit: Dominus dixit ad me: Filius meus es tu, ego hodie genui te; postula a me et dabo tibi gentes hæreditatem tuam et possessionem tuam terminos terræ.
+
+[]{#christi-regis-r7}℟. Factum est regnum hujus mundi Domini nostri et Christi ejus: \* Et regnabit in sæcula sæculorum. \
+℣. Adorabunt in conspectu ejus universæ familiæ gentium; quoniam Domini est regnum. Et regnabit.
+
+::: heading
+[Lectio viii.]{.lesson} [Tract. 115 in Joann. 18-36.]{.citation}
+:::
+
+[R]{.lettrine}[espondit]{.smallcaps} Jesus: Regnum meum non est de hoc mundo. Si ex hoc mundo esset regnum meum, ministri mei utique decertarent, ut non traderer Judæis; nunc autem regnum meum non est hinc. Hoc est quod bonus Magister scire nos voluit; sed prius nobis demonstranda fuerat vana hominum de regno ejus opinio, sive gentium, sive Judæorum a quibus id Pilatus audierat: quasi propterea morte fuisset plectendus, quod illicitum affectaverit regnum, vel quoniam solent regnaturis invidere regnantes, et videlicet cavendum erat ne ejus regnum sive Romanis, sive Judæis esset adversum. Poterat autem Dominus quod ait, Regnum meum non est de hoc mundo, ad primam interrogationem præsidis respondere, ubi ei dixit, Tu es rex Judæorum? sed eum vicissim interrogans, utrum hoc a semetipso diceret, an audisset ab aliis, illo respondente ostendere voluit hoc sibi apud illum fuisse a Judæis velut crimen objectum: patefaciens nobis cogitationes hominum, quas ipse noverat, quoniam vanæ sunt; eisque post responsionem Pilati, jam Judæis et gentibus opportunius aptiusque respondens, Regnum meum non est de hoc mundo.
+
+[]{#christi-regis-r8}℟. Decem cornua quæ vidisti, decem reges sunt: Hi cum Agno pugnabunt, et Agnus vincet illos, \* Quoniam Dominus dominorum est, et Rex regum. \
+℣. Regnavit Dominus Deus noster omnipotens: gaudeamus et exultemus, et demus gloriam ei. Quoniam. Gloria Patri. Quoniam.
+
+::: heading
+[Lectio ix.]{.lesson}
+
+[De Homilia Dominicæ occurrentis.]{.citation}
+:::
+
+Te Deum laudamus.
+
+::: heading
+[]{#christi-regis-laudes}[Ad Laudes]{.hour}
+
+[et per Horas]{.hour}, [Antiph.]{.antiphon}
+:::
+
+1\. Suscitabit \* Deus cœli regnum quod comminuet et consumet universa regna, et ipsum stabit in æternum.
+
+[[Psalmi]{.psalm-inrub} de Dominica.]{.rubric} [15.](01-psalterium.md#psalterium-dominica-laudes)
+
+2\. Dedit ei Dominus \* potestatem et honorem et regnum; et omnes populi, tribus et linguæ ipsi servient.
+
+3\. Exibunt aquæ vivæ \* de Jerusalem; et erit Dominus Rex super omnem terram.
+
+4\. Magnificabitur \* usque ad terminos terræ, et erit iste pax.
+
+5\. Gens et regnum \* quod non servierit tibi, peribit: et gentes solitudine vastabuntur.
+
+::: heading
+[Capitulum.]{.capitulum} [Coloss. 1, 12-13.]{.citation}
+:::
+
+[F]{.lettrine}[ratres]{.smallcaps}: Gratias agimus Deo Patri, qui dignos nos fecit in partem sortis sanctorum in lumine, qui eripuit nos de potestate tenebrarum, et transtulit in regnum Filii dilectionis suæ.
+
+::: heading
+[]{#hymnus-vexilla-christus-inclyta}[Hymnus.]{.hymn}
+:::
+
+[V]{.lettrine}[exilla]{.smallcaps} Christus inclyta \
+Late triumphans explicat: \
+Gentes, adeste supplices, \
+Regique regum plaudite.
+
+Non Ille regna cladibus, \
+Non vi metuque subdidit: \
+Alto levatus stipite, \
+Amore traxit omnia.
+
+O ter beata civitas \
+Cui rite Christus imperat, \
+Quæ jussa pergit exsequi \
+Edicta mundo cœlitus!
+
+Non arma flagrant impia, \
+Pax usque firmat fœdera, \
+Arridet et concordia, \
+Tutus stat ordo civicus.
+
+Servat fides connubia, \
+Juventa pubet integra, \
+Pudica florent limina \
+Domesticis virtutibus.
+
+Optata nobis splendeat \
+Lux ista, Rex dulcissime: \
+Te, pace adepta candida, \
+Adoret orbis subditus.
+
+Jesu, tibi sit gloria, \
+Qui sceptra mundi temperas, \
+Cum Patre, et almo Spiritu, \
+In sempiterna sæcula. Amen.
+
+℣. Multiplicabitur ejus imperium. \
+℟. Et pacis non erit finis.
+
+[]{#christi-regis-ad-benedictus}[Ad Bened. Ant.]{.antiphon} Fecit nos Deo \* et Patri suo regnum, primogenitus mortuorum, et Princeps regum terræ, alleluja.
+
+::: heading
+[Oratio.]{.oration}
+:::
+
+[O]{.lettrine}[mnipotens]{.smallcaps} sempiterne Deus, qui in dilecto Filio tuo, universorum Rege, omnia instaurare voluisti: concede propitius; ut cunctæ familiæ Gentium, peccati vulnere disgregatæ, ejus suavissimo subdantur imperio: Qui tecum vivit.
+
+[Et fit Commemoratio Dominicæ occurrentis.]{.rubric}
+
+[[Ad Horas]{.hour-inrub} [Psalmi]{.psalm-inrub} de Dominica, [ad Primam]{.hour-inrub} tamen ut in Festis.]{.rubric} [21.](01-psalterium.md#psalterium-dominica-prima)
+
+::: heading
+[]{#christi-regis-prima}[Ad Primam.]{.hour}
+:::
+
+[Ant.]{.antiphon} Suscitabit \* Deus cœli regnum quod comminuet et consumet universa regna, et ipsum stabit in æternum.
+
+[In [℟. br.]{.responsory-inrub} [℣.]{.versicle-inrub}]{.rubric} Qui primatum in omnibus tenes.
+
+::: heading
+[]{#christi-regis-tertia}[Ad Tertiam.]{.hour}
+:::
+
+[Ant.]{.antiphon} Dedit ei Dominus \* potestatem et honorem et regnum; et omnes populi, tribus et linguæ ipsi servient.
+
+::: heading
+[Capitulum.]{.capitulum} [Coloss. 1, 12-13.]{.citation}
+:::
+
+[F]{.lettrine}[ratres]{.smallcaps}: Gratias agimus Deo Patri, qui dignos nos fecit in partem sortis sanctorum in lumine, qui eripuit nos de potestate tenebrarum, et transtulit in regnum Filii dilectionis suæ.
+
+℟. br. Data est mihi \* Omnis potestas. Data. \
+℣. In cœlo et in terra. Omnis. Gloria Patri. Data.
+
+℣. Afferte Domino, familiæ populorum. \
+℟. Afferte Domino gloriam et imperium.
+
+::: heading
+[]{#christi-regis-sexta}[Ad Sextam.]{.hour}
+:::
+
+[Ant.]{.antiphon} Exibunt aquæ vivæ \* de Jerusalem; et erit Dominus Rex super omnem terram.
+
+::: heading
+[Capitulum.]{.capitulum} [Coloss. 1, 16-17.]{.citation}
+:::
+
+[O]{.lettrine}[mnia]{.smallcaps} per ipsum et in ipso creata sunt, et ipse est ante omnes, et omnia in ipso constant. Et ipse est caput corporis Ecclesiæ, qui est principium, primogenitus ex mortuis, ut sit in omnibus ipse primatum tenens.
+
+℟. br. Afferte Domino, \* Familiæ populorum. Afferte. \
+℣. Afferte Domino gloriam et imperium. Familiæ. Gloria Patri. Afferte.
+
+℣. Adorabunt eum omnes reges terræ. \
+℟. Omnes gentes servient ei.
+
+::: heading
+[]{#christi-regis-nona}[Ad Nonam.]{.hour}
+:::
+
+[Ant.]{.antiphon} Gens et regnum \* quod non servierit tibi, peribit: et gentes solitudine vastabuntur.
+
+::: heading
+[Capitulum.]{.capitulum} [Coloss. 1, 19-20.]{.citation}
+:::
+
+[I]{.lettrine}[n]{.smallcaps} ipso complacuit omnem plenitudinem inhabitare, et per eum reconciliare omnia in ipsum, pacificans per sanguinem crucis ejus sive quæ in terris, sive quæ in cœlis sunt, in Christo Jesu Domino nostro.
+
+℟. br. Adorabunt eum \* Omnes reges terræ. Adorabunt. \
+℣. Omnes gentes servient ei. Omnes. Gloria Patri. Adorabunt.
+
+℣. Multiplicabitur ejus imperium. \
+℟. Et pacis non erit finis.
+
+::: heading
+[]{#christi-regis-ii-vesperae}[In secundis Vesperis.]{.hour}
+:::
+
+[Omnia ut in]{.rubric} [[[primis Vesperis]{.hour-inrub},]{.rubric}](#christi-regis-i-vesperae) [præter sequentia:]{.rubric}
+
+℣. Multiplicabitur ejus imperium. \
+℟. Et pacis non erit finis.
+
+[Ad Magnif. Ant.]{.antiphon} Habet in vestimento \* et in femore suo scriptum: Rex regum, et Dominus dominantium. Ipsi gloria et imperium, in sæcula sæculorum.
+
+[Et fit Commemoratio Dominicæ occurrentis.]{.rubric}
+
+[[Completorium]{.hour-inrub} de Dominica.]{.rubric} [124.](01-psalterium.md#completorium-psalterii)
+
+<!-- END SUPPLIED TEXT -->
+
 <!-- pdf 1967-1972: blank leaves (1967 shows only offset from the facing page), marbled endpapers and back cover (not transcribed) -->
 
 [← 06-indices.md](06-indices.md) | [Contents](README.md)
