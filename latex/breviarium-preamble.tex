@@ -206,7 +206,7 @@
 \cs_new_protected:Npn \__brv_linestyle:nn #1 #2
   { \cs_set_protected:cpn { brv@line@#1 } ##1 { { #2 ##1 } } }
 \clist_map_inline:nn
-  { part, title, month, season, date, day, feast, hour, nocturn, plain,
+  { part, title, kalendar, month, season, date, day, feast, hour, nocturn, plain,
     generic, lesson, capitulum, hymn, oration, antiphon, invitatory,
     psalm, canticle, absolution, blessing, responsory, versicle, preces }
   { \__brv_linestyle:nn {#1} { } }
@@ -246,6 +246,9 @@
   { \gothfamily \fontsize{16.9pt}{19.6pt}\selectfont } { 0 }
 \__brv_heading:nnnnnn { title }  { 0 } { 3mm plus 1.5mm minus 1mm } { 1.5mm plus .5mm }
   { \gothfamily \fontsize{10.7pt}{12.4pt}\selectfont } { 1 }
+% the heading of the Kalendarium: larger than the months under it
+\__brv_heading:nnnnnn { kalendar } { 0 } { 0pt } { 3mm plus 1mm }
+  { \gothfamily \fontsize{16.9pt}{19.6pt}\selectfont } { 1 }
 \__brv_heading:nnnnnn { month }  { 0 } { 4mm plus 2mm minus 1mm } { 2mm plus 1mm }
   { \gothfamily \fontsize{13.3pt}{15.1pt}\selectfont } { 1 }
 \__brv_heading:nnnnnn { season } { 0 } { 4mm plus 2mm minus 1mm } { 2mm plus 1mm }

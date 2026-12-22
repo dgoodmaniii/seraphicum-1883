@@ -478,6 +478,51 @@ local function front_running(main, txt)
   return nil
 end
 
+-- A running head that alone says little ("Feria Tertia", "Sabbato",
+-- "Quarta Die", "Die I", "Dominica I") is completed from the heading it
+-- depends on: the preceding Sunday ("Feria Tertia post Dom. IV. Adventus"),
+-- the octave ("Quarta Die infra Octavam Epiphaniæ") or, in the Proprium
+-- Sanctorum, the month ("Die I Februarii").
+local ctx = {}
+local ORD = '(Prima|Secunda|Tertia|Quarta|Quinta|Sexta|Septima)'
+local function generic_kind(t)
+  t = t:gsub('%.$', '')
+  if t:match('^Feria [%a]+$') or t == 'Sabbato' or t == 'Sabbato Primo' then return 'week' end
+  for _, o in ipairs { 'Prima', 'Secunda', 'Tertia', 'Quarta', 'Quinta', 'Sexta', 'Septima' } do
+    if t == o .. ' Die' then return 'octave' end
+  end
+  if t:match('^Die [IVXL]+$') or t:match('^Dominica [IVX]+$') then return 'month' end
+  return nil
+end
+function note_context(main, t)
+  if generic_kind(t) then return end
+  if main == 'month' then
+    local m = t:match('^Festa (.+)$')
+    ctx.month = m
+  elseif main == 'day' or main == 'feast' then
+    if main == 'feast' then
+      local f = t:gsub('^In Festo ', ''):gsub('^Octava ', ''):gsub('^In ', '')
+      ctx.feast = f
+    end
+    local dom = t:match('^Domin?i?c?a?%.? (.+)$')
+    if t:match('^Dom') and dom then ctx.sunday = 'Dom. ' .. dom end
+    local oct = t:match('([Ii]nfra Oct.+)$')
+    if oct then ctx.octave = oct:gsub('^I', 'i') end
+  end
+end
+function context_running(main, t)
+  -- "Dominica infra Oct.", "Die II. infra Octavam": whose octave
+  if ctx.feast and (t:match('infra Oct%.$') or t:match('infra Octavam$')) then
+    return t .. ' ' .. ctx.feast
+  end
+  local kind = generic_kind(t)
+  local base = t:gsub('%.$', '')
+  if kind == 'week' and ctx.sunday then return base .. ' post ' .. ctx.sunday end
+  if kind == 'octave' and ctx.octave then return base .. ' ' .. ctx.octave end
+  if kind == 'month' and ctx.month then return base .. ' ' .. ctx.month end
+  return t
+end
+
 local function make_heading(group)
   -- group = { cls = main class, lines = { {cls=, para=} ... } }
   local main = group.cls
@@ -524,7 +569,11 @@ local function make_heading(group)
     local r = psalterium_running(main, ptxt)
     if r then table.insert(keys, 'running={' .. r .. '}') end
   elseif RUNNING[main] then
-    table.insert(keys, 'running={' .. ptxt .. '}')
+    local r = context_running(main, ptxt)
+    table.insert(keys, 'running={' .. r .. '}')
+    if mainmatter and not psalterium then note_context(main, r) end
+  elseif mainmatter and not psalterium then
+    note_context(main, ptxt)
   end
   local pre = ''
   for _, id in ipairs(ids) do pre = pre .. '\\anchor{' .. id .. '}' end
@@ -839,7 +888,10 @@ local function process_block(b, ctx, dest)
       if SPANNING[g.cls] or ctx.span then colsOff() else colsOn() end
       local h = make_heading(g)
       -- the Kalendarium begins a page, as in the print
-      if h:find('bookmark={Kalendarium}', 1, true) then table.insert(dest, rawb('\\clearpage')) end
+      if h:find('bookmark={Kalendarium}', 1, true) then
+        table.insert(dest, rawb('\\clearpage'))
+        h = h:gsub('\\brvhead{title}', '\\brvhead{kalendar}'):gsub('\\brvline{title}', '\\brvline{kalendar}')
+      end
       table.insert(dest, rawb(h))
     end
     return
@@ -1122,9 +1174,83 @@ local function drop_rules(blocks)
   return res
 end
 
+-- A short responsory ("℟. br.") printed in the same paragraph as the
+-- capitulum before it begins a paragraph of its own (its "br." is then
+-- red, see red_lead).
+local function is_rbr_span(e)
+  if e.t ~= 'Span' or has(e, 'responsory-inrub') then return false end
+  local t = stringify(e)
+  return t == '℟. br.' or t == 'br.'
+end
+local function rbr_start(inl, i)
+  local e = inl[i]
+  if e.t == 'Span' and is_rbr_span(e) and stringify(e) == '℟. br.' then return i end
+  if e.t == 'Link' and e.content[1] and is_rbr_span(e.content[1]) and stringify(e.content[1]) == '℟. br.' then
+    return i
+  end
+  if e.t == 'Str' and e.text == '℟.' then
+    local k = i + 1
+    if inl[k] and inl[k].t == 'Space' then k = k + 1 end
+    if inl[k] and is_rbr_span(inl[k]) and stringify(inl[k]) == 'br.' then return i end
+  end
+  return nil
+end
+local function split_rbr(blocks)
+  local res = pandoc.Blocks {}
+  for _, b in ipairs(blocks) do
+    if b.t == 'Div' and not has(b, 'heading') then
+      b.content = split_rbr(b.content)
+      res:insert(b)
+    elseif b.t == 'Para' or b.t == 'Plain' then
+      local inl = b.content
+      local cur = pandoc.Inlines {}
+      local function flush()
+        while #cur > 0 and (cur[#cur].t == 'Space' or cur[#cur].t == 'SoftBreak'
+                            or cur[#cur].t == 'LineBreak') do cur:remove(#cur) end
+        if #cur > 0 then res:insert(pandoc.Para(cur)) end
+        cur = pandoc.Inlines {}
+      end
+      local seen = false
+      for i, e in ipairs(inl) do
+        local start = rbr_start(inl, i)
+        if seen and start then
+          flush()
+          stats.rbr = (stats.rbr or 0) + 1
+        end
+        if start then
+          if e.t == 'Link' then
+            -- "[[℟. br.]{.responsory} Inclina, ut in Psalterio](#…)": the
+            -- label outside the link, so that it leads the paragraph
+            cur:insert(pandoc.Span(pandoc.Inlines { e.content[1] }, pandoc.Attr('', { 'rubric' })))
+            cur:insert(pandoc.Space())
+            local rest = pandoc.Inlines {}
+            local k0 = 2
+            while e.content[k0] and (e.content[k0].t == 'Space' or e.content[k0].t == 'SoftBreak') do k0 = k0 + 1 end
+            for k = k0, #e.content do rest:insert(e.content[k]) end
+            e.content = rest
+          end
+        end
+        if not (e.t == 'Span' and #e.content == 0) and e.t ~= 'Space' and e.t ~= 'SoftBreak'
+           and not (e.t == 'RawInline' and e.format == 'html') then
+          seen = true
+        end
+        if is_rbr_span(e) then
+          cur:insert(pandoc.Span(pandoc.Inlines { e }, pandoc.Attr('', { 'rubric' })))
+        else
+          cur:insert(e)
+        end
+      end
+      flush()
+    else
+      res:insert(b)
+    end
+  end
+  return res
+end
+
 function Pandoc(doc)
   collect_bare(doc)
-  doc.blocks = drop_rules(merge_tables(doc.blocks))
+  doc.blocks = split_rbr(drop_rules(merge_tables(doc.blocks)))
   doc = doc:walk {
     Div = function(d) if d.classes:includes('heading') then d.content = jblocks(d.content, true); return d end end,
   }
@@ -1148,5 +1274,6 @@ function Pandoc(doc)
   table.sort(hs)
   io.stderr:write('headings: ' .. table.concat(hs, ' ') .. '\n')
   io.stderr:write('tables merged: ' .. (stats.merged or 0) .. '\n')
+  io.stderr:write('short responsories split off: ' .. (stats.rbr or 0) .. '\n')
   return d
 end

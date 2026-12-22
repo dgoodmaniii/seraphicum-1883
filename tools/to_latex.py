@@ -100,6 +100,25 @@ def move_crosses(s, stats):
     return CROSS_WORD.sub(rep, s)
 
 
+# The Tabula temporaria festorum mobilium of the print covers 1883-1917;
+# the edition gives the same columns for 2027-2050 (tools/computus.py).
+def later_years(s):
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import computus
+    out, which, done = [], None, set()
+    for ln in s.split('\n'):
+        if ln.startswith('| Anni Domini'):
+            which = 0 if 'Aureus' in ln else 1
+        elif which is not None and re.match(r'\| 1[89]\d\d \|', ln):
+            if which not in done:
+                out.extend(computus.md_rows(which))
+                done.add(which)
+            continue
+        out.append(ln)
+    assert done == {0, 1}, 'tabula temporaria not found'
+    return '\n'.join(out)
+
+
 def read_all():
     parts = []
     for f in FILES:
@@ -109,6 +128,7 @@ def read_all():
             a = s.index('<!-- pdf 0008')
             b = s.index('<!-- pdf 0012')
             s = s[:a] + s[b:]
+            s = later_years(s)
         if f == '01-psalterium.md':
             s = psalm_118_parts(s)
             s = ('```{=latex}\n\\brvmainmatter\n%brv-psalterium-begin\n```\n\n' + s
