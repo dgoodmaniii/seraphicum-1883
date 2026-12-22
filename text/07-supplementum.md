@@ -406,7 +406,7 @@ In sempitérna sæcula. Amen
 ::: heading
 [Léctio sancti Evangélii secúndum Lucam]{.source}
 
-[Lectio vii.]{.lesson} [Cap. 1.]{.citation} <!-- rest of line partly illegible in scan -->
+[Lectio vii.]{.lesson} [Cap. 1. c]{.citation} <!-- line partly illegible in scan; the faint letter after "1." agrees with "c", which the Breviarium Romanum (Pustet, 1898) prints for this Gospel (Lectio vij. Cap. 1. c) -->
 :::
 
 [I]{.lettrine}[n]{.smallcaps} illo témpore: Missus est Angelus Gábriel a Deo in civitátem Galilææ, cui nomen Názareth, ad Vírginem desponsátam viro, cui nomen erat Joseph de domo David, et nomen Vírginis María. Et réliqua.

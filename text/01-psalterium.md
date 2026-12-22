@@ -6688,7 +6688,7 @@ Confundantur omnes qui adorant sculptilia: \* et qui gloriantur in simulacris su
 
 Adorate eum, omnes Angeli ejus: \* audivit, et lætata est Sion.
 
-Et exultaverunt filiæ Iudæ, <!-- sic: J printed as I? --> \* propter judicia tua, Domine.
+Et exultaverunt filiæ Iudæ, <!-- the initial is damaged and may be I or J; the Breviarium Romano-Seraphicum of 1858 prints "Judæ" --> \* propter judicia tua, Domine.
 
 Quoniam tu Dominus altissimus super omnem terram: \* nimis exaltatus es super omnes deos.
 

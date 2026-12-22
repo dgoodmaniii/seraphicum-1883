@@ -742,7 +742,7 @@ Regnabit Dominus in sæcula, Deus tuus Sion, \* in generationem et generationem.
 
 [In die vero Commem. omnium fidelium Defunct. quando dicitur hæc ultima tantum [Oratio]{.oration-inrub}, dicitur:]{.rubric} Qui vivis et regnas cum Deo Patre in unitate Spiritus sancti Deus, per omnia sæcula sæculorum. ℟. Amen.
 
-[In fine vero primæ, et secundæ <!-- pdf 1909 = p. cxlviii -->[]{#pg-cxlviii} ex præcedentibus [Orationibus]{.oration-inrub} dicitur:]{.rubric} Per Dominum nostrum, etc. [Quæ quidem conclusiones longiores adhibentur semper, quando unica dicitur [Oratio]{.oration-inrub}; nisi statim sequatur Missa de Requiem, vel [Absolutio]{.absolution-inrub} ad tumulum; tunc enim<!-- partly illegible in scan --> dicitur conclusio brevis.]{.rubric}
+[In fine vero primæ, et secundæ <!-- pdf 1909 = p. cxlviii -->[]{#pg-cxlviii} ex præcedentibus [Orationibus]{.oration-inrub} dicitur:]{.rubric} Per Dominum nostrum, etc. [Quæ quidem conclusiones longiores adhibentur semper, quando unica dicitur [Oratio]{.oration-inrub}; nisi statim sequatur Missa de Requiem, vel [Absolutio]{.absolution-inrub} ad tumulum; tunc enim<!-- partly illegible in scan; the same rubric in the Breviarium Romano-Seraphicum of 1858 --> dicitur conclusio brevis.]{.rubric}
 
 ::: heading
 []{#oratio-in-die-depositionis}[In die depositionis Defuncti,]{.variant}
@@ -1055,7 +1055,7 @@ Innocentes et recti adhæserunt mihi: \* quia sustinui te.
 [Antiph.]{.antiphon} Credo videre bona Domini in terra viventium.
 
 ::: heading
-[]{#defunctorum-psalmus-26}[Psalmus 26.]{.psalm} <!-- partly illegible in scan -->
+[]{#defunctorum-psalmus-26}[Psalmus 26.]{.psalm} <!-- partly illegible in scan; the psalm (Dominus illuminatio) is Psalmus 26 -->
 :::
 
 [D]{.lettrine}[ominus]{.smallcaps} illuminatio mea et salus mea, \* quem timebo?

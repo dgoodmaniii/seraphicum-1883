@@ -418,7 +418,7 @@ Pater noster [Absolutio.]{.absolution} Exaudi, Domine. ℣. Jube, domne, benedic
 
 [H]{.lettrine}[æc]{.smallcaps} autem, fratres, transfiguravi in me et Apollo propter vos: ut in nobis discatis, ne supra quam scriptum est, unus adversus alterum infletur pro alio. Quis enim te discernit? Quid autem habes, quod non accepisti? Si autem accepisti, quid gloriaris quasi non acceperis? Jam saturati estis, jam divites facti estis, sine nobis regnatis: et utinam regnetis, ut et nos vobiscum regnemus. Puto enim quod Deus nos Apostolos novissimos ostendit, tamquam morti <!-- pdf 1768 = p. vii -->[]{#pg-vii} destinatos: quia spectaculum facti sumus mundo, et Angelis, et hominibus.
 
-[]{#commune-apostolorum-r2}℟.<!-- sic: printed as ℣. (faint) --> Tollite jugum meum super vos, dicit Dominus, et discite a me, quia mitis sum et humilis corde: \* Jugum enim meum suave est et onus meum leve. \
+[]{#commune-apostolorum-r2}℟.<!-- sic: printed as ℣. (faint); the Breviarium Romanum (Pustet, 1898) has ℟. --> Tollite jugum meum super vos, dicit Dominus, et discite a me, quia mitis sum et humilis corde: \* Jugum enim meum suave est et onus meum leve. \
 ℣. Et invenietis requiem animabus vestris. Jugum.
 
 [Benedictio.]{.blessing} Spiritus sancti.
@@ -2115,7 +2115,7 @@ Qui victor in cœlum redis, \
 Cum Patre, et almo Spiritu, \
 In sempiterna sæcula. Amen.
 
-[Pro pluribus Martyribus dicitur hymnus.]{.rubric}<!-- partly illegible in scan -->
+[Pro pluribus Martyribus dicitur hymnus.]{.rubric}<!-- partly illegible in scan; the same rubric in the Breviarium Romano-Seraphicum of 1858 -->
 
 []{#hymnus-rex-gloriose-martyrum}[R]{.lettrine}[ex]{.smallcaps} gloriose Martyrum, \
 Corona confitentium, \
@@ -3511,7 +3511,7 @@ Pater noster. [Absolutio.]{.absolution} Exaudi, Domine. ℣. Jube, domne. [Bened
 ::: heading
 [De Epistola ad Titum.]{.source}
 
-[Lectio ii.]{.lesson} [Cap. 1. b]{.citation} <!-- letter faint in scan -->
+[Lectio ii.]{.lesson} [Cap. 1. b]{.citation} <!-- letter faint in scan; "Cap. 1. b" confirmed by the Breviarium Romanum (Pustet, 1898) -->
 :::
 
 [O]{.lettrine}[portet]{.smallcaps} enim Episcopum sine crimine esse, sicut Dei dispensatorem: non superbum, non iracundum, non vinolentum, non percussorem, non turpis lucri cupidum; sed hospitalem, benignum, sobrium, justum, sanctum, continentem, amplectentem eum, qui secundum doctrinam est, fidelem sermonem: ut potens sit exhortari in doctrina sana, et eos qui contradicunt arguere. Sunt enim multi etiam inobedientes, vaniloqui, et seductores: maxime qui de circumcisione sunt, quos oportet redargui: qui universas domos subvertunt, docentes quæ non oportet, turpis lucri gratia.
@@ -4062,7 +4062,7 @@ Amavit eum Dominus, \* et ornavit eum: stolam gloriæ induit eum, et ad portas p
 
 [D]{.lettrine}[eus]{.smallcaps}, qui populo tuo æternæ salutis beatum N. ministrum tribuisti: præsta, quæsumus; ut, quem Doctorem vitæ habuimus in terris, intercessorem habere mereamur in cœlis. Per Dominum.
 
-[[Lectiones]{.lesson-inrub} sequentes leguntur in Festis Doctorum: Officium autem in illis fit<!-- partly illegible in scan --> de Confessoribus Pontificibus, vel non Pontificibus pro qualitate Festi.]{.rubric}
+[[Lectiones]{.lesson-inrub} sequentes leguntur in Festis Doctorum: Officium autem in illis fit<!-- partly illegible in scan; the same rubric in the Breviarium Romanum (Pustet, 1898) --> de Confessoribus Pontificibus, vel non Pontificibus pro qualitate Festi.]{.rubric}
 
 ::: heading
 []{#commune-doctorum-i-nocturno}[In primo Nocturno.]{.nocturn}
@@ -6361,7 +6361,7 @@ Ista est speciosa.
 ::: heading
 [Pro Martyre tantum.]{.variant}
 
-[Capitulum.]{.capitulum} [Eccli. 51. d.]{.citation} <!-- partly illegible in scan -->
+[Capitulum.]{.capitulum} [Eccli. 51. d.]{.citation} <!-- printed "Eccli. 5 . d.", the "1" not inked; "51" as in the Breviarium Romanum (Pustet, 1898) -->
 :::
 
 [L]{.lettrine}[audabit]{.smallcaps} usque ad mortem anima mea Dominum: quoniam eruis sustinentes te, et liberas eos de manu angustiæ, Domine Deus noster.
@@ -6408,7 +6408,7 @@ Manum suam \* aperuit inopi, et palmas suas extendit ad pauperem, et panem otios
 
 [Lectio iv.]{.lesson}
 
-[Serm. 67. de div. N. T. locis.]{.citation} <!-- partly illegible in scan -->
+[Serm. 67. de div. N. T. locis.]{.citation} <!-- partly illegible in scan; "Serm. 67." confirmed by the Breviarium Romanum (Pustet, 1898) -->
 :::
 
 [E]{.lettrine}[go]{.smallcaps} maxime commemorationes diligo Martyrum, diligo, et amplector; atque omnes quidem, sed tum præcipue, cum mulierum certamina proponuntur. <!-- pdf 1865 = p. civ -->[]{#pg-civ} Quanto enim infirmius est vas, tanto major est gratia, tanto illustrius est trophæum, tanto insignior est victoria, non ob imbecillitatem sexus athletarum, sed quod per ea, quibus vicerat inimicus, nunc etiam vincatur.
@@ -6750,7 +6750,7 @@ Pater noster. [Absolutio.]{.absolution} Ipsius pietas. ℣. Jube, domne.
 
 [Lectio iv.]{.lesson}
 
-[Serm. 252. de Tempore.]{.citation} <!-- partly illegible in scan -->
+[Serm. 252. de Tempore.]{.citation} <!-- partly illegible in scan; "Serm. 252. de Tempore" confirmed by the Breviarium Romanum (Pustet, 1898) -->
 :::
 
 [Q]{.lettrine}[uotiescumque]{.smallcaps}, fratres charissimi, altaris vel templi festivitatem colimus, si fideliter ac diligenter attendimus, et sancte ac juste vivimus, quidquid in templis manufactis agitur, totum in nobis spiritali ædificatione completur. Non enim mentitus est ille qui dixit: Templum enim Dei sanctum est, quod estis vos; et iterum: Nescitis quia corpora vestra templum sunt Spiritus sancti, qui in vobis est? Et ideo, fratres charissimi, quia nullis præcedentibus meritis per gratiam Dei meruimus fieri templum Dei, quantum possumus, cum ipsius adjutorio laboremus, ne Dominus noster in templo suo, hoc est in nobis ipsis, inveniat, quod oculos suæ majestatis offendat.
@@ -7964,7 +7964,7 @@ Pater, noster,<!-- sic --> [secreto.]{.rubric} [Absolutio.]{.absolution} Exaudi,
 [Antiph.]{.antiphon} Specie tua, et pulchritudine tua, intende, prospere procede, et regna.<!-- asterisk not printed -->
 
 ::: heading
-[]{#festa-bmv-psalmus-44}[Psalmus 44.]{.psalm} <!-- partly illegible in scan -->
+[]{#festa-bmv-psalmus-44}[Psalmus 44.]{.psalm} <!-- partly illegible in scan; the psalm (Eructavit) is Psalmus 44 -->
 :::
 
 [E]{.lettrine}[ructavit]{.smallcaps} cor meum verbum bonum: \* dico ego opera mea Regi.
@@ -8220,7 +8220,7 @@ Pater noster, [secreto.]{.rubric} [Absolutio.]{.absolution} A vinculis. ℣. Jub
 ::: heading
 [Homilia venerabilis Bedæ Presbyteri.]{.source}
 
-[Lib. 4. cap. 49. in Luc. 11.]{.citation} <!-- partly illegible in scan -->
+[Lib. 4. cap. 49. in Luc. 11.]{.citation} <!-- partly illegible in scan; "Lib. 4. cap. 49. in Luc. 11." confirmed by the Breviarium Romanum (Pustet, 1898) -->
 :::
 
 [M]{.lettrine}[agnæ]{.smallcaps} devotionis et fidei hæc mulier ostenditur, quæ Scribis et Pharisæis Dominum tentantibus, simul et blasphemantibus, tanta ejus incarnationem præ omnibus sinceritate cognoscit, tanta fiducia confitetur, ut et præsentium procerum calumniam, et futurorum confundat hæreticorum perfidiam. Nam sicut tunc Judæi, sancti Spiritus opera blasphemando, verum consubstantialemque Patri Dei Filium negabant: sic hæretici postea negando Mariam semper Virginem, sancti Spiritus operante virtute, nascituro cum humanis membris Unigenito Dei, carnis suæ materiam ministrasse, verum consubstantialemque Matri Filium hominis fateri non debere dixerunt.

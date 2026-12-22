@@ -2740,7 +2740,7 @@ O Virgo virginum, quomodo fiet istud: quia nec primam similem visa es, nec haber
 [Lectio vii.]{.lesson} [Cap. 10.]{.citation}
 :::
 
-[I]{.lettrine}[n]{.smallcaps} illo tempore.<!-- punctuation unclear in scan; probably a colon --> dixit Jesus Pharisæis: Ego sum pastor bonus. Bonus pastor animam suam dat pro ovibus suis. Et reliqua.
+[I]{.lettrine}[n]{.smallcaps} illo tempore.<!-- punctuation unclear in scan; a colon, as in the Breviarium Romanum (Pustet, 1898) --> dixit Jesus Pharisæis: Ego sum pastor bonus. Bonus pastor animam suam dat pro ovibus suis. Et reliqua.
 
 ::: heading
 [Homilia Sancti Joannis Chrysostomi.]{.source}
@@ -3723,7 +3723,7 @@ Tu es pastor ovium, princeps Apostolorum, tibi traditæ sunt claves regni cœlor
 ::: heading
 [Homilia sancti Hilarii Episcopi.]{.source}
 
-[Comm. in Matth. c. 16 post. ini.]{.citation} <!-- stops partly illegible in scan -->
+[Comm. in Matth. c. 16 post. ini.]{.citation} <!-- stops partly illegible in scan; the Breviarium Romanum (Pustet, 1898) has "Comment. in Matth. cap. 16. post initium" -->
 :::
 
 [D]{.lettrine}[ominus]{.smallcaps} a discipulis requirit, quem se homines esse dicerent: et adjecit, hominis Filium. Hæc enim confessionis tenenda ratio est, ut sicut Dei Filium, ita et filium hominis <!-- pdf 1021 = p. 916 -->[]{#pg-916} meminerimus: quia alterum sine altero nihil spei tribuit ad salutem. Editis itaque, quæ diversæ de eo erant, hominum opinionibus, quid de se ipsi sentiant, quærit. Petrus respondit: Tu es Christus Filius Dei vivi. Sed Petrus conditiones propositionis expenderat. Dominus enim dixerat: Quem me homines esse dicunt, filium hominis? Et certe Filium hominis contemplatio corporis præferebat. Sed addendo, Quem me esse dicunt, significavit præter id quod in se videbatur, esse aliud sentiendum: erat enim hominis filius. Quod igitur de se opinandi judicium desiderabat? Non illud arbitramur, quod de se ipse confessus est: sed occultum erat, de quo quærebatur, in quod se credentium fides debebat extendere.
@@ -4766,7 +4766,7 @@ Sancte Paule Apostole, prædicator veritatis et Doctor gentium, intercede pro no
 [Hom. 15. in Matth. sub. med.]{.citation}
 :::
 
-[A]{.lettrine}[ttendite]{.smallcaps}, quid dixerit, Vos estis sal terræ: per quod ostendit quam necessario ista præcipiat. Non enim de vestra, inquit, tantummodo vita, sed de <!-- pdf 1042 = p. 937 -->[]{#pg-937} universo orbe vobis ratio reddenda est. Non ad duas quippe urbes, aut decem, aut viginti, neque ad unam gentem vos mitto, sicut mittebam Prophetas: sed ad omnem terram prorsus ac mare totumque mundum, et hunc variis criminibus<!-- "r" damaged in scan --> oppressum.
+[A]{.lettrine}[ttendite]{.smallcaps}, quid dixerit, Vos estis sal terræ: per quod ostendit quam necessario ista præcipiat. Non enim de vestra, inquit, tantummodo vita, sed de <!-- pdf 1042 = p. 937 -->[]{#pg-937} universo orbe vobis ratio reddenda est. Non ad duas quippe urbes, aut decem, aut viginti, neque ad unam gentem vos mitto, sicut mittebam Prophetas: sed ad omnem terram prorsus ac mare totumque mundum, et hunc variis criminibus<!-- "r" damaged in scan; "criminibus" in the Breviarium Romano-Seraphicum of 1858 and the Breviarium Romanum (Pustet, 1898) --> oppressum.
 
 ℟. [Amavit eum Dominus.](04-commune-sanctorum.md#commune-confessoris-pontificis)
 
@@ -12670,7 +12670,7 @@ Trinus et unus. Amen.
 [Lectio vi.]{.lesson}
 :::
 
-[H]{.lettrine}[anc]{.smallcaps} Servi sui sanctitatem et aliis cœlestibus charismatibus Deus illustratam voluit, prophetiæ præsertim et miraculorum donis, quibus eum ditatum fuisse ex historicis documentis compertum est. Hisce vero ornatus, omnique christianarum virtutum genere præclarus, denique mortalis vitæ suæ finem lætus aspexit, anno circiter quadringentesimo et nonagesimo supra millesimum, die Aprilis vigesima septima, in Bitectensi Pencentiæ<!-- sic: for "Peucetiæ"? --> civitate tunc episcopali, ubi sacrum ejus corpus hactenus religioso cultu asservatur. Eumdem autem cultum ab immemorabili tempore beato Jacobo præstitum, Summus Pontifex Innocentius Duodecimus ratum habuit et confirmavit.
+[H]{.lettrine}[anc]{.smallcaps} Servi sui sanctitatem et aliis cœlestibus charismatibus Deus illustratam voluit, prophetiæ præsertim et miraculorum donis, quibus eum ditatum fuisse ex historicis documentis compertum est. Hisce vero ornatus, omnique christianarum virtutum genere præclarus, denique mortalis vitæ suæ finem lætus aspexit, anno circiter quadringentesimo et nonagesimo supra millesimum, die Aprilis vigesima septima, in Bitectensi Pencentiæ<!-- sic: for "Peucetiæ"? Not verifiable from the other editions: the Breviarium Romano-Seraphicum of 1858 gives Bl. James only an oration, with lessons from the Common, and the Breviarium Romanum lacks the feast --> civitate tunc episcopali, ubi sacrum ejus corpus hactenus religioso cultu asservatur. Eumdem autem cultum ab immemorabili tempore beato Jacobo præstitum, Summus Pontifex Innocentius Duodecimus ratum habuit et confirmavit.
 
 ℟. [Iste homo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis)
 
@@ -18308,7 +18308,7 @@ Dans rore sacro vividos.
 Hic stigmatum qui bajulo \
 Patri natus innititur, \
 Dum prædicat de titulo, \
-Confixus ille<!-- printed apparently "ilie" (damaged type?) --> cernitur.
+Confixus ille<!-- printed apparently "ilie" (damaged type); "ille" in the Breviarium Romano-Seraphicum of 1858 --> cernitur.
 
 Sub tanto duce militans, \
 Vincendo se, non vincitur, \
@@ -21086,7 +21086,7 @@ Ideo sunt.
 
 [S]{.lettrine}[i]{.smallcaps} sanguis hircorum et taurorum, et cinis vitulæ aspersus inquinatos sanctificat ad emundationem carnis: quanto magis Sanguis Christi, qui per Spiritum sanctum semetipsum obtulit immaculatum Deo, emundabit conscientiam nostram ab operibus mortuis, ad serviendum Deo viventi?
 
-℟. [br.]{.responsory} Sanguis Jesu Christi Filii Dei \* Emundat nos. Sanguis. ℣. Ab omni peccato. Emundat nos. Gloria Patri. Sanguis. <!-- stop after final "Sanguis" faint -->
+℟. [br.]{.responsory} Sanguis Jesu Christi Filii Dei \* Emundat nos. Sanguis. ℣. Ab omni peccato. Emundat nos. Gloria Patri. Sanguis. <!-- stop after final "Sanguis" faint; present in the Breviarium Romano-Seraphicum of 1858 and the Breviarium Romanum (Pustet, 1898) -->
 
 ℣. Christus dilexit nos. \
 ℟. Et lavit nos in Sanguine suo.
@@ -24417,7 +24417,7 @@ Laudetur omne Trinitas per sæculum. Amen.
 
  <!-- stop not visible in scan -->
 
-[S]{.lettrine}[i]{.smallcaps} tam medicabilis fuit obumbratio visitantis, quanto magis catena vincientis? Si inanis quædam species vacuæ imaginis habere potuit in se vim salutis, quanto plus de corpore meruerunt attrahere salubritatis ferreo pondere sacris impressa membris vincula passionis? Si ad præsidia supplicantium tam potens fuit ante martyrium, quanto magis efficax post triumphum? [¶]{.rubric} <!-- ¶ faint in scan --> Felices illi nexus, qui de manicis, et compedibus in coronam mutandi, Apostolum contingentes martyrem reddiderunt. Felicia vincula, quæ reum suum usque ad Christi crucem non tam condemnatura, quam consecratura miserunt!
+[S]{.lettrine}[i]{.smallcaps} tam medicabilis fuit obumbratio visitantis, quanto magis catena vincientis? Si inanis quædam species vacuæ imaginis habere potuit in se vim salutis, quanto plus de corpore meruerunt attrahere salubritatis ferreo pondere sacris impressa membris vincula passionis? Si ad præsidia supplicantium tam potens fuit ante martyrium, quanto magis efficax post triumphum? [¶]{.rubric} <!-- ¶ faint in scan; the Breviarium Romanum (Pustet, 1898) marks the same division (with *) --> Felices illi nexus, qui de manicis, et compedibus in coronam mutandi, Apostolum contingentes martyrem reddiderunt. Felicia vincula, quæ reum suum usque ad Christi crucem non tam condemnatura, quam consecratura miserunt!
 
 []{#s-petri-ad-vincula-r8}℟. Quem dicunt homines esse Filium hominis? dixit Jesus discipulis suis. Respondens Petrus, dixit: Tu es Christus Filius Dei vivi: \* Et ego dico tibi, quia tu es Petrus, et super hanc petram ædificabo Ecclesiam meam. ℣. Beatus es, Simon Bar-Jona, quia caro et sanguis non revelavit tibi, sed Pater meus, qui est in cœlis. Et. Gloria Patri. Et.
 
@@ -25400,10 +25400,10 @@ Summum Regem gloriæ, \* Christum adoremus. [Ps.]{.psalm-ref} [Venite, exultemus
 ::: heading
 [De Epist. secunda beati Petri Apostoli.]{.source}
 
-[Lectio i.]{.lesson} [Cap. 1. 10.]{.citation}
+[Lectio i.]{.lesson} [Cap. 1. b]{.citation}
 :::
 
-<!-- verse number damaged in scan ("1: b"); 2 Pet. 1. 10 -->
+<!-- printed "Cap. 1: b", the stop as a colon; the Breviarium Romanum (Pustet, 1898) has "Cap. 1. b" (earlier transcribed here as "1. 10") -->
 
 [F]{.lettrine}[ratres]{.smallcaps}, Magis satagite, ut per bona opera certam vestram vocationem et electionem faciatis: hæc enim facientes, non peccabitis aliquando. Sic enim abundanter ministrabitur vobis introitus in æternum regnum Domini nostri, et Salvatoris Jesu Christi. Propter quod incipiam vos semper commonere de his: et quidem scientes et confirmatos vos in præsenti veritate. Justum autem arbitror, quamdiu sum in hoc tabernaculo, suscitare vos in commonitione: certus quod velox est depositio tabernaculi mei, secundum quod et Dominus noster Jesus Christus significavit mihi.
 
@@ -39232,7 +39232,7 @@ Amen.
 [Lectio vii.]{.lesson} [Cap. 6. 28.]{.citation}
 :::
 
-<!-- the verse number is faint in the scan -->
+<!-- the verse number is faint in the scan; "Considerate lilia agri" is Matt. 6. 28 -->
 
 [I]{.lettrine}[n]{.smallcaps} illo tempore: Dixit Jesus discipulis suis: Considerate lilia agri, quomodo crescunt; non laborant, neque nent. Dico autem vobis, quoniam nec Salomon in omni gloria sua coopertus est sicut unum ex istis. Et reliqua.
 
@@ -39395,7 +39395,7 @@ Amen.
 [Quæst. ex Matth. q. 16.]{.citation}
 :::
 
-<!-- citation faint in the scan; "16" uncertain -->
+<!-- citation faint in the scan; "16" uncertain, but the Breviarium Romano-Seraphicum of 1858 cites the same homily elsewhere as "quæst. 16" -->
 
 [I]{.lettrine}[deo]{.smallcaps} omnis scriba doctus in regno cœlorum similis est homini patri familias, qui profert de thesauro suo nova, et vetera. Utrum ista conclusione exponere voluit, quem dixerit thesaurum in agro absconditum? Quoniam sacræ Scripturæ intelliguntur: quæ nomine duorum Testamentorum, novi et veteris concluduntur, quemadmodum apud alium Evangelistam gladium bis acutum tali conclusione videtur exponere.
 

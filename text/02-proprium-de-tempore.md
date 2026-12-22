@@ -269,7 +269,7 @@ In sæculorum sæcula. Amen.
 [Capitulum.]{.capitulum} [Rom. 13. 13.]{.citation}
 :::
 
-<!-- verse number damaged in print; supplied -->
+<!-- verse number damaged in print; supplied ("13. 13" follows "13. 11" and "13. 12" at Terce and Sext) -->
 
 [S]{.lettrine}[icut]{.smallcaps} in die honeste ambulemus, non in comessationibus, et ebrietatibus, non in cubilibus, et impudicitiis, non in contentione, et æmulatione: sed induimini Dominum Jesum Christum.
 
@@ -1391,7 +1391,7 @@ In sæculorum sæcula. Amen.
 [Lectio i.]{.lesson} [Cap. 33.]{.citation}
 :::
 
-<!-- chapter number damaged in print -->
+<!-- chapter number damaged in print; "33" confirmed by the Breviarium Romano-Seraphicum of 1858 and the Breviarium Romanum (Pustet, 1898) -->
 
 [V]{.lettrine}[æ]{.smallcaps} qui prædaris, nonne et ipse prædaberis? et qui spernis, nonne et ipse sperneris? cum consummaveris depredationem, deprædaberis: cum fatigatus desieris contemnere, contemneris. Domine, miserere nostri: te enim expectavimus: esto brachium nostrum in mane, et salus nostra in tempore tribulationis.
 
@@ -4328,7 +4328,7 @@ Christus natus est nobis, \* Venite, adoremus. [Ps.]{.psalm-ref} [Venite. 1.](01
 [Lectio viii.]{.lesson}
 :::
 
-[S]{.lettrine}[ed]{.smallcaps} quoniam prona<!-- print damaged: reads "prcna" --> quadam cupiditate peccandi, humanæ carnis et mentis fragilitas inextricabilibus vitiis implicatur, eo per octavum circumcisionis diem culpæ totius futura purgatio, resurrectionis præfigurabatur ætate. Hoc est enim illud: Quia omne masculinum adaperiens vulvam, sanctum Domino vocabitur. Verbis enim legis promittebatur Virginis partus. Et vere sanctus, quia immaculatus. Denique ipsum esse, qui lege signetur, in eumdem modum ab Angelo repetita verba declarant: Quod nascetur, inquit, Sanctum, vocabitur Filius Dei.
+[S]{.lettrine}[ed]{.smallcaps} quoniam prona<!-- print damaged: reads "prcna"; "prona" as in the Breviarium Romanum (Pustet, 1898) --> quadam cupiditate peccandi, humanæ carnis et mentis fragilitas inextricabilibus vitiis implicatur, eo per octavum circumcisionis diem culpæ totius futura purgatio, resurrectionis præfigurabatur ætate. Hoc est enim illud: Quia omne masculinum adaperiens vulvam, sanctum Domino vocabitur. Verbis enim legis promittebatur Virginis partus. Et vere sanctus, quia immaculatus. Denique ipsum esse, qui lege signetur, in eumdem modum ab Angelo repetita verba declarant: Quod nascetur, inquit, Sanctum, vocabitur Filius Dei.
 
 []{#circumcisio-domini-r8}℟. Nesciens Mater Virgo virum, péperit sine dolore, <!-- sic: asterisk omitted -->Salvatorem sæculorum, ipsum Regem Angelorum, sola Virgo lactabat ubere de cœlo pleno. ℣. Domus pudici pectoris templum repente fit Dei: intacta nesciens virum, verbo concepit Filium. Salvatorem. Gloria Patri. Salvatorem.
 
@@ -4751,7 +4751,7 @@ Christum natum, qui beatum hodie coronavit Stephanum, \* Venite, adoremus. [Psal
 ::: heading
 [Hom. S. Joannis Chrysostomi.]{.source}
 
-[Ex Hom. 8. in Matth. ante medium.]{.citation} <!-- print damaged: reads "an e medium" -->
+[Ex Hom. 8. in Matth. ante medium.]{.citation} <!-- print damaged: reads "an e medium"; "ante medium" as in the Breviarium Romanum (Pustet, 1898) -->
 :::
 
 [Q]{.lettrine}[uæ]{.smallcaps} cum audisset Joseph, nequaquam passus est scandalum: neque dixit: Incerta ista res est, ac prorsus ambigua. Tu paulo ante dicebas, quia salvabit populum suum, et nunc seipsum quidem non potest de periculis liberare: sed fuga nobis est necessaria, et peregrinatio, ac transmigratio longinqua. Contraria omnino sunt facta promissis. Sed horum nihil prorsus opponit: vir enim erat fidelis: neque reversionis tempus curiose inquírit, quod utique ab Angelo non signate fuerat expressum: sed, Esto ibi, inquit, usquequo dicam tibi.
@@ -5702,7 +5702,7 @@ Tribus miraculis ornatum diem sanctum colimus: hodie stella Magos duxit ad præs
 ::: heading
 [De Homilia sancti Gregorii Papæ.]{.source}
 
-[Ex Homilia 10. in Evangelia.]{.citation} <!-- print damaged: reads "o" -->
+[Ex Homilia 10. in Evangelia.]{.citation} <!-- print damaged: reads "o"; "Homil. 10." in the Breviarium Romanum (Pustet, 1898) -->
 :::
 
 [N]{.lettrine}[ativitate]{.smallcaps} Regis nostri cognita, Herodes ad callida argumenta convértitur: et ne terreno regno privaretur, renuntiari sibi, ubi puer inveniatur, postulat. Adorare eum velle se simulat, ut hunc, si inveniri possit, extinguat. Sed quanta est humana malitia contra consilium divinitatis? Scriptum quippe est: Non est sapientia, non est prudentia, non est consilium contra Dominum. Nam ea quæ apparuit stella, Magos perducit: natum Regem reperiunt, munera deferunt: et ne redire ad Herodem debeant, in somnis admonentur. Sicque fit, ut Jesum, quem quærit Herodes, invenire non possit. Cujus persona qui alii quam hypocritæ designantur, qui dum ficte quærunt, invenire Dominum numquam merentur?
@@ -7853,7 +7853,7 @@ Colligite \* primum zizania, et alligate ea in fasciculos ad comburendum: tritic
 
 [Incipit Epistola beati Pauli Apostoli ad Philemonem.]{.source}
 
-[Lectio i.]{.lesson} [Cap. 1.]{.citation} <!-- print damaged: numeral partly illegible -->
+[Lectio i.]{.lesson} [Cap. 1.]{.citation} <!-- print damaged: numeral partly illegible; "Cap. 1." confirmed by the Breviarium Romanum (Pustet, 1898) -->
 :::
 
 [P]{.lettrine}[aulus]{.smallcaps} vinctus Christi Jesu, et Timotheus frater: Philemoni dilecto, et adjutori nostro, et Appiæ sorori charissimæ, et Archippo commilitoni nostro, et Ecclesiæ, quæ in domo tua est. Gratia vobis, et pax a Deo Patre nostro, et Domino Jesu Christo. Gratias ago Deo meo semper memoriam tui faciens in orationibus meis, audiens charitatem tuam et fidem, quam habes in Domino Jesu, et in omnes sanctos: ut communicatio fidei tuæ evidens fiat in agnitione omnis operis boni, quod est in vobis in Christo Jesu.
@@ -9939,7 +9939,7 @@ Quoniam eripuisti animam meam de morte, et pedes meos de lapsu: \* ut placeam co
 
 [Lectio iv.]{.lesson}
 
-[Serm. 41. de Pass. Domini.]{.citation} <!-- print damaged: numeral partly illegible -->
+[Serm. 41. de Pass. Domini.]{.citation} <!-- print damaged: numeral partly illegible; "Serm. 41." confirmed by the Breviarium Romanum (Pustet, 1898) -->
 :::
 
 [A]{.lettrine}[dmonet]{.smallcaps} nos, fratres charissimi, ad solemnitatem dominicæ Passionis dies ipse, <!-- pdf 0426 = p. 319 -->[]{#pg-319} in quo eam nec muta elementa tacuerunt. Celebret eam lux fidei linguis hominum, quam conclamaverunt etiam silentia tenebrarum. Hodie Dominus noster in statera crucis pretium nostræ salutis appendit, et una morte universum mundum, sicut omnium Conditor, ita omnium Reparator absolvit. Indubitanter enim credamus, quod totum mundum redemit, qui plus dedit, quam totus mundus valeret. Meritum enim redemptæ mercedis dignitas insignis pretii supergressa est. Inter redemptum et redimentem dispensatio fuit, compensatio non fuit. Qui ergo non habebat peccata propria, digne delevit aliena. Solus hic pia victima pro omnibus cécidit, ut omnes levaret; et quia debitum solus non habuit, recte fœnus misericordiæ pro debitoribus erogavit.
@@ -28002,7 +28002,7 @@ Obsecro, Domine, \* aufer iniquitatem servi tui, quia insipienter egi.
 
 [Ex libro sancti Ambrosii Episcopi de Apologia David.]{.source}
 
-[Lectio iv.]{.lesson} [Apolog. 1. c. 2.]{.citation} <!-- rubric faint in scan -->
+[Lectio iv.]{.lesson} [Apolog. 1. c. 2.]{.citation} <!-- rubric faint in scan; "Apolog. 1. c. 2." confirmed by the Breviarium Romanum (Pustet, 1898) -->
 :::
 
 [U]{.lettrine}[nusquisque]{.smallcaps} nostrum per singulas horas, quam multa delinquit, nec tamen unusquisque de plebe peccatum suum confitendum putat. Ille rex tantus, ac potens, ne exiguo quidem momento manere penes se delicti passus est conscientiam: sed præmatura confessione, atque immenso dolore reddidit peccatum suum Domino. Quem mihi nunc facile reperias honoratum, ac divitem qui si arguatur alicujus culpæ reus, non moleste ferat? At ille regio clarus imperio, tot divinis probatus oraculis, cum a privato homine corriperetur, quod graviter deliquisset non indignatus infremuit, sed confessus ingemuit, culpæ dolore.
@@ -28037,7 +28037,7 @@ Obsecro, Domine, \* aufer iniquitatem servi tui, quia insipienter egi.
 
 [De libro secundo Regum.]{.source}
 
-[Lectio i.]{.lesson} [Cap. 13.]{.citation} <!-- rubric largely illegible in scan; chapter supplied from the text -->
+[Lectio i.]{.lesson} [Cap. 13.]{.citation} <!-- rubric largely illegible in scan; "Cap. 13." confirmed by the Breviarium Romanum (Pustet, 1898) -->
 :::
 
 [P]{.lettrine}[orro]{.smallcaps} non est locutus Absalom ad Amnon nec malum, nec bonum: oderat enim Absalom Amnon, eo quod violasset Thamar sororem suam. Factum est autem post tempus biennii, ut tonderentur oves Absalom in Baalhasor, quæ est juxta Ephraim: et vocavit Absalom omnes filios regis, venitque ad regem et ait ad eum: Ecce tondentur oves servi tui: veniat, oro, rex cum servis suis ad servum suum. Dixitque rex ad Absalom: Noli, fili mi, noli rogare ut veniamus omnes, et gravemus te. Cum autem cogeret eum, et noluisset ire, benedixit ei.
