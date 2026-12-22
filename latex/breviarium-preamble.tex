@@ -56,6 +56,10 @@
 \NewDocumentCommand\lab{m}{#1}
 % A label inside a rubric: already red; no further marking.
 \NewDocumentCommand\labinrub{m}{#1}
+% The number of an antiphon (red), and of an item in the front matter's
+% numbered keys (black).
+\NewDocumentCommand\numerus{m}{{\color{rubrum}#1}}
+\NewDocumentCommand\numerusniger{m}{#1}
 % Versicle and response signs, and the editorial signs of the cross:
 % red.
 \NewDocumentCommand\versiculum{}{{\color{rubrum}℣}}
@@ -88,6 +92,9 @@
   \typeout{Lettrine oversize: \DefaultLoversize}}
 \renewcommand\LettrineTextFont{\scshape}
 \setlength\DefaultFindent{.5pt}
+% A paragraph that begins with an initial but sets in one line only
+% (the initial is two lines high): leave the second line free.
+\NewDocumentCommand\lettrineguard{}{\par\ifnum\prevgraf<2 \vspace{\baselineskip}\fi}
 % A large initial that does not begin a paragraph.
 \NewDocumentCommand\initialis{m}{{\fontsize{13pt}{9pt}\selectfont #1}}
 

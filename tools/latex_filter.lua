@@ -344,11 +344,23 @@ end
 ---------------------------------------------------------------- blocks
 local out = {}
 local incols = false
+local mainmatter = false
 local function colsOn()
   if not incols then table.insert(out, rawb('\\brvcolumnson')); incols = true end
 end
 local function colsOff()
   if incols then table.insert(out, rawb('\\brvcolumnsoff')); incols = false end
+end
+
+local function starts_with_lettrine(inlines)
+  for _, el in ipairs(inlines) do
+    if el.t == 'RawInline' and el.text:find('^\\lettrine{') then return true end
+    if not (el.t == 'Space' or el.t == 'SoftBreak' or
+            (el.t == 'RawInline' and (el.text:find('^\\anchor') or el.text:find('^\\versline')))) then
+      return false
+    end
+  end
+  return false
 end
 
 local function split_lines(inlines)
@@ -383,7 +395,7 @@ local function process_block(b, ctx, dest)
   end
   if t == 'RawBlock' then
     if b.format == 'latex' then
-      if b.text:find('brvmainmatter') then colsOff() end
+      if b.text:find('brvmainmatter') then colsOff(); mainmatter = true end
       table.insert(dest, b)
     end
     return
@@ -411,16 +423,31 @@ local function process_block(b, ctx, dest)
     local hasbreak = false
     for _, el in ipairs(b.content) do if el.t == 'LineBreak' then hasbreak = true break end end
     if hasbreak and not ctx.noverse then
+      -- each verse line is a paragraph of its own; but a line that begins
+      -- with a two-line initial is kept in one paragraph with the line
+      -- after it (joined by a line break), so that the initial spans them
       table.insert(dest, rawb('\\begin{versus}'))
-      for _, l in ipairs(split_lines(b.content)) do
+      local lines = split_lines(b.content)
+      local k = 1
+      while k <= #lines do
         local inl = pandoc.Inlines { raw('\\versline ') }
-        inl:extend(lettrines(l))
+        local first = lettrines(lines[k])
+        inl:extend(first)
+        if starts_with_lettrine(first) and lines[k + 1] then
+          inl:insert(raw('\\\\'))
+          inl:extend(lettrines(lines[k + 1]))
+          k = k + 1
+        end
         table.insert(dest, pandoc.Para(inl))
+        k = k + 1
       end
       table.insert(dest, rawb('\\end{versus}'))
     else
       local inl = lettrines(b.content)
       if t == 'Para' then table.insert(dest, pandoc.Para(inl)) else table.insert(dest, pandoc.Plain(inl)) end
+      -- a paragraph with an initial that sets in one line only must not
+      -- let the initial run into what follows
+      if starts_with_lettrine(inl) then table.insert(dest, rawb('\\lettrineguard')) end
     end
     return
   end
@@ -429,7 +456,30 @@ local function process_block(b, ctx, dest)
     return
   end
   if t == 'Figure' then return end
-  if t == 'BulletList' or t == 'OrderedList' then
+  if t == 'OrderedList' then
+    -- numbered antiphons (and, in the front matter, numbered keys of the
+    -- tables): ordinary paragraphs, each beginning with its number, red
+    -- in the body of the book
+    local start = b.listAttributes.start or 1
+    local delim = b.listAttributes.delimiter == 'OneParen' and ')' or '.'
+    local cmd = mainmatter and '\\numerus' or '\\numerusniger'
+    for n, it in ipairs(b.content) do
+      local d = {}
+      process_blocks(it, { top = false, noverse = ctx.noverse }, d)
+      local done = false
+      for _, x in ipairs(d) do
+        if not done and (x.t == 'Para' or x.t == 'Plain') then
+          local inl = pandoc.Inlines { raw(cmd .. '{' .. (start + n - 1) .. delim .. '} ') }
+          inl:extend(x.content)
+          x = pandoc.Para(inl)
+          done = true
+        end
+        table.insert(dest, x)
+      end
+    end
+    return
+  end
+  if t == 'BulletList' then
     local items = {}
     for _, it in ipairs(b.content) do
       local d = {}
