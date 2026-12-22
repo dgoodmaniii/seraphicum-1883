@@ -1073,6 +1073,498 @@ In sempiterna sæcula. Amen.
 
 <!-- END SUPPLIED TEXT -->
 
+<!-- BEGIN SUPPLIED TEXT: Officium Sanctae Familiae Jesu, Mariae, Joseph (Dominica III. post Epiphaniam). The feast was approved by Leo XIII in 1893, ten years after this volume, and so is not in it. The office is supplied editorially from the oldest copy found that is earlier than 1911: the separately paginated insert (pp. 3-13) "Officium Sanctae Familiae Jesu, Mariae, Joseph" bound at the end of a Breviarium Romanum, Pars hiemalis, 1894 (Internet Archive, breviarium_romanum_pars_hiemalis_1894, scan images n530-n535), read from the page images, not from any text layer. Harmonised to the spelling of this volume: no accents; coelum, coelitum, charitas, haereditas, exultare. Evident misprints of the insert are corrected and noted where they occur. The insert gives only the rubric "Ps. ut in Festis B. M. V." for Vespers and "Psalm. trium Nocturnorum ut in Festis B. M. Virginis" for Matins; these point here to the Festa B. Mariae Virginis of this volume. Lect. ix is the homily of the Sunday (Matth. 8), as printed in the insert; the insert adds a proper ninth lesson for use when the office is transferred. -->
+
+::: heading
+[DOMINICA III. POST EPIPH.]{#sanctae-familiae .day}
+
+[OFFICIUM SANCTÆ FAMILIÆ JESU, MARIÆ, JOSEPH.]{.feast}
+
+[Duplex majus.]{.rank}
+:::
+
+* * *
+
+::: heading
+[]{#sanctae-familiae-i-vesperae}[Ad Vesperas.]{.hour}
+
+[Antiphonæ.]{.antiphon}
+:::
+
+1\. Jacob autem genuit Joseph virum Mariæ, de qua natus est Jesus, qui vocatur Christus.
+
+[[Ps.]{.psalm-inrub} ut in Festis B. M. V.]{.rubric} [cxxiv.](04-commune-sanctorum.md#festa-bmv-per-annum-i-vesperae)
+
+2\. Angelus Domini apparuit in somnis Joseph, dicens: Joseph, fili David, noli timere accipere Mariam conjugem tuam: quod enim in ea natum est, de Spiritu sancto est.
+
+3\. Pastores venerunt festinantes, et invenerunt Mariam, et Joseph, et Infantem positum in præsepio.
+
+4\. Magi intrantes domum invenerunt Puerum cum Maria Matre ejus.
+
+5\. Erat Pater ejus et Mater mirantes super his, quæ dicebantur de illo.
+
+::: heading
+[]{#sanctae-familiae-capitulum}[Capitulum.]{.capitulum} [Lucæ 2.]{.citation}
+:::
+
+[D]{.lettrine}[escendit]{.smallcaps} Jesus cum Maria et Joseph, et venit Nazareth, et erat subditus illis.
+
+::: heading
+[]{#hymnus-o-lux-beata-coelitum}[Hymnus.]{.hymn}
+:::
+
+[O]{.lettrine} [lux]{.smallcaps} beata cœlitum \
+Et summa spes mortalium, \
+Jesu, o cui domestica \
+Arrisit orto charitas:
+
+Maria, dives gratia, \
+O sola quæ casto potes \
+Fovere Jesum pectore, \
+Cum lacte donans oscula:
+
+Tuque ex vetustis patribus \
+Delecte custos Virginis, \
+Dulci patris quem nomine \
+Divina proles invocat:
+
+De stirpe Jesse nobili \
+Nati in salutem gentium, \
+Audite nos qui supplices \
+Vestras ad aras sistimus.
+
+Dum sol redux ad vesperum \
+Rebus nitorem detrahit, \
+Nos hic manentes intimo \
+Ex corde vota fundimus.
+
+Qua vestra sedes floruit \
+Virtutis omnis gratia, \
+Hanc detur in domesticis \
+Referre posse moribus.
+
+Jesu, tibi sit gloria, \
+Qui natus es de Virgine, \
+Cum Patre et almo Spiritu \
+In sempiterna sæcula. Amen.
+
+[Sic terminantur [Hymni]{.hymn-inrub} [ad Completorium]{.hour-inrub} et [ad Horas]{.hour-inrub}.]{.rubric}
+
+℣. Verbum caro factum est, alleluja. \
+℟. Et habitavit in nobis, alleluja.
+
+[]{#sanctae-familiae-ad-magnificat-i}[Ad Magnif. Ant.]{.antiphon} Beati qui habitant in domo tua, Domine, in sæcula sæculorum laudabunt te.
+
+::: heading
+[]{#sanctae-familiae-oratio}[Oratio.]{.oration}
+:::
+
+[D]{.lettrine}[omine]{.smallcaps} Jesu Christe, qui Mariæ et Joseph subditus, domesticam vitam ineffabilibus virtutibus consecrasti: fac nos, utriusque auxilio, Familiæ Sanctæ tuæ exemplis instrui, et consortium consequi sempiternum: Qui vivis.
+
+::: center
+[Pro Commemoratione]{.rubric} [[Dominicæ.]{.rubric}](02-proprium-de-tempore.md#dominica-iii-post-epiphaniam)
+:::
+
+[Ant.]{.antiphon} Suscepit Deus Israel puerum suum: sicut locutus est ad Abraham, et semen ejus: exaltare humiles usque in sæculum.
+
+℣. Vespertina oratio ascendat ad te, Domine. \
+℟. Et descendat super nos misericordia tua.
+
+::: heading
+[Oratio.]{.oration}
+:::
+
+[]{#sanctae-familiae-oratio-dominicae}[O]{.lettrine}[mnipotens]{.smallcaps} sempiterne Deus, infirmitatem nostram propitius respice: atque ad protegendum nos dexteram tuæ majestatis extende. Per Dominum.
+
+::: heading
+[]{#sanctae-familiae-matutinum}[Ad Matutinum.]{.hour}
+:::
+
+[Invitatorium.]{.invitatory} Christum Dei Filium, Mariæ et Joseph subditum, \* Venite, adoremus. [[Psalmus]{.psalm-inrub} 94.]{.rubric} [Venite, exultemus. 1.](01-psalterium.md#psalmus-94)
+
+::: heading
+[]{#hymnus-sacra-jam-splendent}[Hymnus.]{.hymn}
+:::
+
+[S]{.lettrine}[acra]{.smallcaps} jam splendent decorata lychnis \
+Templa, jam sertis redimitur ara, \
+Et pio fumant redolentque acerræ \
+Thuris honore.
+
+Num juvet Summo Geniti Parente \
+Regios ortus celebrare cantu? \
+Num domus David, decora et vetustæ \
+Nomina gentis?
+
+Gratius nobis memorare parvum \
+Nazaræ tectum, tenuemque cultum; \
+Gratius Jesu tacitam referre \
+Carmine vitam.
+
+Nili ab extremis peregrinus oris, \
+Angeli ductu, propere remigrat \
+Multa perpessus Puer, et paterno \
+Limine sospes.
+
+Arte, qua Joseph, humili excolendus \
+Abdito Jesus juvenescit ævo, \
+Seque fabrilis socium laboris \
+Adjicit ultro.
+
+Irriget sudor mea membra, dixit, \
+Antequam sparso madeant cruore: \
+Hæc quoque humano generi expiando \
+Pœna luatur.
+
+Assidet Nato pia Mater almo, \
+Assidet Sponso bona nupta; felix \
+Si potest curas relevare fessis \
+Munere amico.
+
+O, neque expertes operæ et laboris, \
+Nec mali ignari, miseros juvate, \
+Quos reluctantes per acuta rerum \
+Urget egestas:
+
+Demite his fastus, quibus ampla splendet \
+Faustitas, mentem date rebus æquam: \
+Quotquot implorant columen, benigno \
+Cernite vultu.
+
+Sit tibi, Jesu, decus atque virtus, \
+Sancta qui vitæ documenta præbes, \
+Quique cum summo Genitore et almo \
+Flamine regnas. Amen.
+
+::: heading
+[]{#sanctae-familiae-i-nocturno}[In primo Nocturno.]{.nocturn}
+:::
+
+[Ant.]{.antiphon} 1. Cum inducerent puerum Jesum parentes ejus: accepit eum Simeon in ulnas suas, et benedixit Deum.
+
+[[Psalm.]{.psalm-inrub} trium Nocturnorum ut in Festis B. M. Virginis.]{.rubric} [cxxvi.](04-commune-sanctorum.md#festa-bmv-per-annum-matutinum)
+
+2\. Ut perfecerunt omnia secundum legem Domini, reversi sunt in Galilæam in civitatem suam Nazareth.
+
+3\. Puer autem crescebat et confortabatur plenus sapientia, et gratia Dei erat in illo.
+
+℣. Propter nos egenus factus est cum esset dives. \
+℟. Ut illius inopia nos divites essemus.
+
+::: heading
+[De Epistola B. Pauli Apostoli ad Colossenses.]{.citation}
+
+[Lectio i.]{.lesson} [Cap. 3.]{.citation}
+:::
+
+[I]{.lettrine}[nduite]{.smallcaps} vos ergo sicut electi Dei, sancti et dilecti, viscera misericordiæ, benignitatem, humilitatem, modestiam, patientiam: supportantes invicem, et donantes vobismetipsis, si quis adversus aliquem habet querelam: sicut et Dominus donavit vobis, ita et vos. Super omnia autem hæc, charitatem habete, quod est vinculum perfectionis: et pax Christi exultet in cordibus vestris, in qua et vocati estis in uno corpore, et grati estote. Verbum Christi habitet in vobis abundanter, in omni sapientia, docentes et commonentes vosmetipsos psalmis, hymnis, et canticis spiritualibus, in gratia cantantes in cordibus vestris Deo.
+
+[]{#sanctae-familiae-r1}℟. In terris visus est \* Et cum hominibus conversatus est. \
+℣. Hic adinvenit omnem viam disciplinæ et tradidit illam Jacob puero suo. Et cum.
+
+::: heading
+[Lectio ii.]{.lesson}
+:::
+
+[O]{.lettrine}[mne]{.smallcaps} quodcumque facitis in verbo aut in opere, omnia in nomine Domini Jesu Christi gratias agentes Deo et Patri per ipsum. Mulieres, subditæ estote viris, sicut oportet, in Domino. Viri, diligite uxores vestras, et nolite amari esse ad illas. Filii, obedite parentibus per omnia: hoc enim placitum est in Domino. Patres, nolite ad indignationem provocare filios vestros, ut non pusillo animo fiant.
+
+[]{#sanctae-familiae-r2}℟. Beati qui habitant \* In domo tua, Domine. \
+℣. In sæcula sæculorum laudabunt te. In domo.
+
+::: heading
+[Lectio iii.]{.lesson}
+:::
+
+[S]{.lettrine}[ervi]{.smallcaps}, obedite per omnia dominis carnalibus, non ad oculum servientes, quasi hominibus placentes; sed in simplicitate cordis, timentes Deum. Quodcumque facitis, ex animo operamini, sicut Domino, et non hominibus: scientes quod a Domino accipietis retributionem hæreditatis. Domino Christo servite. Qui enim injuriam facit, recipiet id quod inique gessit: et non est personarum acceptio apud Deum. Domini, quod justum est et æquum, servis præstate: scientes quod et vos Dominum habetis in cœlo. Orationi instate, vigilantes in ea in gratiarum actione.
+
+[]{#sanctae-familiae-r3}℟. Debuit per omnia fratribus assimilari, \* Ut misericors fieret. <!-- insert: "assimilari. *" --> \
+℣. Cum esset Filius Dei, didicit ex iis quæ passus est, obedientiam. Ut misericors. Gloria Patri. Ut misericors.
+
+::: heading
+[]{#sanctae-familiae-ii-nocturno}[In secundo Nocturno.]{.nocturn}
+:::
+
+[Ant.]{.antiphon} 1. Consurgens Joseph accepit puerum et matrem ejus nocte, et secessit in Ægyptum.
+
+2\. Angelus Domini apparuit in somnis Joseph in Ægypto dicens: Surge et accipe puerum et matrem ejus, et vade in terram Israel.
+
+3\. Et veniens habitavit Nazareth, ut adimpleretur quod dictum est per Prophetas: quoniam Nazaræus vocabitur.
+
+℣. Docebit nos Dominus vias suas. \
+℟. Et ambulabimus in semitis suis.
+
+::: heading
+[Lectio iv.]{.lesson}
+
+[De Sermone S. Ambrosii Episcopi.]{.citation}
+:::
+
+[Exp. in [Ps.]{.psalm-inrub} 36 et 61.]{.rubric}
+
+[S]{.lettrine}[ubditus]{.smallcaps} esto Domino, et obsecra eum. Christus faciendo voluntatem Patris legem implevit. Et ideo finis est legis et plenitudo est charitatis; quia diligens Patrem, affectum omnem ejus adhibuit voluntati. Denique pro pietate erat non pro infirmitate Joseph et Mariæ parentibus subditus. Suscepit itaque compassionem nostram, suscepit et subjectionem. Quod enim subjecit sibi omnia, suum est: quod subjectus est, nostrum est. Anima, inquit, subdita non divinitas, anima subjecta, non Dei virtus. Per ipsam ergo obedientia, per ipsam humilitas: quæ tamen non ad infirmitatem potentiæ suscepta sunt, sed ad magisterium disciplinæ.
+
+[]{#sanctae-familiae-r4}℟. Ego autem mendicus sum et pauper; \* Dominus sollicitus est mei. \
+℣. Labores manuum tuarum quia manducabis, beatus es, et bene tibi erit. Dominus.
+
+::: heading
+[Lectio v.]{.lesson}
+:::
+
+[Q]{.lettrine}[uasi]{.smallcaps} homo ergo ex his, quæ passus est, didicit obedientiam, ut consummaretur in carne et per obedientiæ transfusam in nos successionem causa fieret nobis salutis æternæ, quibus ante per inobedientiæ hæreditatem primus ille Adam causa factus est mortis. Subjectio ergo magisterium virtutis humanæ, non divinæ imminutio potestatis est. Nam si illum minorem Filium et inæqualem Patri dicunt, quia erat subditus Patri Deo; numquid et matre ideo minor, quia subditus erat matri? Lectum est enim de Joseph et Maria: Et erat subditus illis. <!-- insert: "Et. erat" --> Sed pietas omnibus nobis non dispendio, sed incremento est: per quam omnibus nobis Dominus Jesus fidem infudit et gratiam, ut nos spiritu fideli subditos Patri faciat Deo.
+
+[]{#sanctae-familiae-r5}℟. Vulpes foveas habent, et volucres cœli nidos, \* Filius autem hominis non habet ubi caput reclinet. \
+℣. Pauper sum ego, et in laboribus a juventute mea. Filius autem.
+
+::: heading
+[Lectio vi.]{.lesson} [Ibid. in Ps. 65.]{.citation}
+:::
+
+[D]{.lettrine}[enique]{.smallcaps}, si consideremus, in paradiso defecit humilitas, et ideo venit de cœlo. In paradiso orta est inobedientia, et ideo obedientia cum Salvatore descendit. Inflabatur caro, unde subjectio mansuetudinis inveniri non poterat in terris. Veniens Dominus Jesus primum se exinanivit, non rapinam arbitratus esse se æqualem Deo, formam servi sibi accipiens, et specie inventus ut homo, humiliavit semetipsum factus obediens usque ad mortem. Dicat ergo: juvenis sum et despectus: quia Christus in paupere atque despecto mundum redemit, quia Christus humilitate diabolum vicit.
+
+[]{#sanctae-familiae-r6}℟. Cum in forma Dei esset, semetipsum exinanivit \* Formam servi accipiens. \
+℣. Humiliavit semetipsum factus obediens usque ad mortem. Formam. Gloria Patri. Formam.
+
+::: heading
+[]{#sanctae-familiae-iii-nocturno}[In tertio Nocturno.]{.nocturn}
+:::
+
+[Ant.]{.antiphon} 1. Ibant parentes Jesu per omnes annos in Jerusalem in die solemni Paschæ.
+
+2\. Cum redirent, remansit puer Jesus in Jerusalem, et non cognoverunt parentes ejus.
+
+3\. Non invenientes Jesum, regressi sunt in Jerusalem, requirentes eum.
+
+℣. Pauper sum ego et in laboribus a juventute mea. \
+℟. Exaltatus autem humiliatus sum, et conturbatus.
+
+[Pater noster. [Absolutio]{.absolution-inrub}.]{.rubric} A vinculis. [Benedictio.]{.blessing} Evangelica lectio.
+
+::: heading
+[Lectio sancti Evangelii secundum Lucam.]{.source}
+
+[Lectio vii.]{.lesson} [Cap. 2.]{.citation}
+:::
+
+[C]{.lettrine}[um]{.smallcaps} factus esset Jesus annorum duodecim, ascendentibus illis Jerosolymam secundum consuetudinem diei festi, consummatisque diebus, cum redirent, remansit puer Jesus in Jerusalem, et non cognoverunt parentes ejus. Et reliqua.
+
+::: heading
+[Homilia sancti Bernardi Abbatis.]{.source}
+:::
+
+[Homil. 1. supra Missus est.]{.rubric}
+
+[E]{.lettrine}[t]{.smallcaps} erat subditus illis. Quis, quibus? Deus hominibus? Deus, inquam, cui Angeli subditi sunt, cui principatus et potestates obediunt, subditus erat Mariæ, nec tantum Mariæ, sed etiam Joseph propter Mariam. Mirare ergo utrumlibet, et elige quid amplius mireris, sive Filii benignissimam dignationem, sive parentum excellentissimam dignitatem. Utrinque stupor, utrinque miraculum: et quod Deus homini obtemperet, humilitas absque exemplo: et quod Deo homo principetur, sublimitas sine socio. In laudibus virginum singulariter canitur quod sequuntur Agnum quocumque ierit. <!-- insert has no full stop after "ierit" --> Quibus ergo laudibus judicas dignum, qui etiam præit?
+
+[]{#sanctae-familiae-r7}℟. Vere tu es Rex absconditus \* Deus Israel Salvator. \
+℣. Tu doces hominem scientiam. Deus.
+
+[Bened.]{.rubric} Divinum auxilium maneat semper nobiscum.
+
+::: heading
+[Lectio viii.]{.lesson}
+:::
+
+[D]{.lettrine}[isce]{.smallcaps}, homo, obedire, disce, terra, subdi; disce, pulvis, obtemperare. De auctore tuo loquens Evangelista, Et erat, inquit, subditus illis: haud dubium quin Mariæ et Joseph. Erubesce, superbe cinis! Deus se humiliat, et tu te exaltas? Deus se hominibus subdit, et tu, dominari gestiens hominibus, tuo te præponis auctori? Quoties enim hominibus præesse desidero, toties Deum præire contendo: et tunc vere non sapio ea quæ Dei sunt. De ipso namque dictum est: Et erat subditus illis. Si hominis, o homo, imitari dedignaris exemplum, certe non erit tibi indignum sequi auctorem tuum. Si non potes forsitan sequi eum quocumque ierit, dignare vel sequi quo tibi condescendit.
+
+[]{#sanctae-familiae-r8}℟. Sicut per inobedientiam unius hominis peccatores constituti sunt multi: \* Ita et per unius obeditionem justi constituentur multi. \
+℣. Venit Nazareth et erat subditus illis. Ita. Gloria Patri. Ita.
+
+[Bened.]{.rubric} Per evangelica dicta, deleantur nostra delicta.
+
+::: heading
+[Lectio sancti Evangelii secundum Matthæum.]{.source}
+
+[Lectio ix.]{.lesson} [Cap. 8.]{.citation}
+:::
+
+[I]{.lettrine}[n]{.smallcaps} illo tempore: Cum descendisset Jesus de monte, secutæ sunt eum turbæ multæ: et ecce leprosus veniens adorabat eum. Et reliqua.
+
+::: heading
+[Homilia S. Hieronymi Presbyteri.]{.source} <!-- insert: "Heronymi" -->
+:::
+
+[L. 1. Com. in c. 8. Matth.]{.rubric}
+
+[D]{.lettrine}[e]{.smallcaps} monte Domino descendente occurrunt turbæ, quia ab altiora ascendere non valuerunt. Et primus ei occurrit leprosus: necdum enim poterat cum lepra tam multiplicem in monte Salvatoris audire sermonem. Et notandum, quod hic primus specialiter curatus sit: secundo, puer Centurionis: tertio socrus Petri febriens in Capharnaum: quarto loco, qui oblati sunt ei a dæmonio vexati, quorum spiritus verbo ejiciebat, <!-- insert: "eijciebat" --> quando et omnes male habentes curavit.
+
+Te Deum laudamus.
+
+[Benedictio.]{.blessing} Ad societatem civium supernorum, perducat nos rex Angelorum.
+
+[Si vero transferatur, erit sequens:]{.rubric}
+
+::: heading
+[Lectio ix.]{.lesson}
+:::
+
+[S]{.lettrine}[i]{.smallcaps} non potes sublimem incedere semitam virginitatis, sequere vel Deum per tutissimam viam humilitatis: a cujus rectitudine si qui etiam virgines deviaverint, ut verum fatear, nec ipsi sequuntur Agnum quocumque ierit. Sequitur quidem Agnum coinquinatus humilis, sequitur et virgo superbus, sed neuter quocumque ierit; quia nec ille ascendere potest ad munditiam Agni, quia sine macula est; nec is ad ejusdem mansuetudinem descendere dignatur, quia scilicet non coram tondente, sed coram occidente se obmutuit. Attamen salubriorem elegit sequendi partem in humilitate peccator, quam in virginitate superbus: cum et illius immunditiam sua humilis satisfactio purget, et hujus pudicitiam superbia inquinet.
+
+Te Deum.
+
+::: heading
+[]{#sanctae-familiae-laudes}[Ad Laudes]{.hour}
+
+[et per Horas.]{.hour}
+:::
+
+[Ant.]{.antiphon} 1. Post triduum \* invenerunt Jesum in templo sedentem in medio doctorum, audientem illos, et interrogantem eos.
+
+[[Psalmi]{.psalm-inrub} de Dominica.]{.rubric} [15.](01-psalterium.md#psalterium-dominica-laudes)
+
+2\. Dixit mater Jesu \* ad illum: Fili, quid fecisti nobis sic? Ecce pater tuus et ego dolentes quærebamus te.
+
+3\. Descendit Jesus \* cum eis et venit Nazareth, et erat subditus illis.
+
+4\. Et Jesus \* proficiebat sapientia et ætate et gratia apud Deum et homines.
+
+5\. Et dicebant: \* Unde huic sapientia hæc, et virtutes? Nonne hic est fabri filius?
+
+[[Capitulum]{.capitulum-inrub} ut ad]{.rubric} [[[Vesperas]{.hour-inrub}.]{.rubric}](#sanctae-familiae-capitulum)
+
+::: heading
+[]{#hymnus-o-gente-felix-hospita}[Hymnus.]{.hymn}
+:::
+
+[O]{.lettrine} [gente]{.smallcaps} felix hospita \
+Augusta sedes Nazaræ, \
+Quæ fovit alma Ecclesiæ \
+Et protulit primordia.
+
+Sol, qui pererrat aureo \
+Terras jacentes lumine, \
+Nil gratius per sæcula \
+Hac vidit æde, aut sanctius.
+
+Ad hanc frequentes convolant \
+Cœlestis aulæ nuntii, \
+Virtutis hoc sacrarium \
+Visunt, revisunt, excolunt.
+
+Qua mente Jesus, qua manu, \
+Optata patris perficit! \
+Quo Virgo gestit gaudio \
+Materna obire munera!
+
+Adest amoris particeps \
+Curæque Joseph conjugi, \
+Quos mille jungit nexibus \
+Virtutis auctor gratia.
+
+Hi diligentes invicem \
+In Jesu amorem confluunt, \
+Utrique Jesus mutuæ \
+Dat charitatis præmia.
+
+Sic fiat, ut nos charitas \
+Jungat perenni fœdere, \
+Pacemque alens domesticam \
+Amara vitæ temperet!
+
+Jesu, tibi sit gloria, \
+Qui natus es de Virgine, \
+Cum Patre et almo Spiritu \
+In sempiterna sæcula. Amen.
+
+℣. Ponam universos filios tuos doctos a Domino. \
+℟. Et multitudinem pacis filiis tuis.
+
+[]{#sanctae-familiae-ad-benedictus}[Ad Benedictus, Ant.]{.antiphon} Illuminare nos, Domine, exemplis Familiæ tuæ, et dirige pedes nostros in viam pacis.
+
+::: heading
+[Oratio.]{.oration}
+:::
+
+[D]{.lettrine}[omine]{.smallcaps} Jesu Christe, qui Mariæ et Joseph subditus, domesticam vitam ineffabilibus virtutibus consecrasti: fac nos, utriusque auxilio, Familiæ Sanctæ tuæ exemplis instrui, et consortium consequi sempiternum: Qui vivis.
+
+::: center
+[Pro commemoratione]{.rubric} [[Dominicæ.]{.rubric}](02-proprium-de-tempore.md#dominica-iii-post-epiphaniam)
+:::
+
+[Ant.]{.antiphon} Cum descendisset Jesus de monte, ecce leprosus veniens adorabat eum, dicens: Domine, si vis, potes me mundare: et extendens manum, tetigit eum, dicens: Volo, mundare.
+
+℣. Dominus regnavit decorem induit. \
+℟. Induit Dominus fortitudinem, et præcinxit se virtute.
+
+::: heading
+[Oratio.]{.oration}
+:::
+
+[O]{.lettrine}[mnipotens]{.smallcaps} sempiterne Deus, infirmitatem nostram propitius respice: atque ad protegendum nos dexteram tuæ majestatis extende. Per Dominum.
+
+::: heading
+[]{#sanctae-familiae-prima}[Ad Primam.]{.hour}
+:::
+
+[In]{.rubric} [℟. br.](01-psalterium.md#responsorium-breve-primae) [℣.]{.versicle} Qui natus es de Maria Virgine.
+
+::: heading
+[]{#sanctae-familiae-tertia}[Ad Tertiam.]{.hour}
+:::
+
+[[Capit.]{.capitulum-inrub} de]{.rubric} [[[Laudibus]{.hour-inrub}.]{.rubric}](#sanctae-familiae-capitulum)
+
+℟. br. Propter nos egenus factus est; \* Cum esset dives. Propter. \
+℣. Ut illius inopia nos divites essemus. Cum esset. Gloria Patri. Propter.
+
+℣. Docebit nos Dominus vias suas. \
+℟. Et ambulabimus in semitis ejus.
+
+::: heading
+[]{#sanctae-familiae-sexta}[Ad Sextam.]{.hour}
+
+[Capitulum.]{.capitulum} [Rom. 5.]{.citation}
+:::
+
+[S]{.lettrine}[icut]{.smallcaps} per inobedientiam unius hominis peccatores constituti sunt multi, ita et per unius obeditionem justi constituentur multi.
+
+℟. br. Docebit nos Dominus \* Vias suas. Docebit. \
+℣. Et ambulabimus in semitis ejus. Vias suas. Gloria Patri. Docebit.
+
+℣. Pauper sum ego et in laboribus a juventute mea. \
+℟. Exaltatus autem, humiliatus sum, et conturbatus.
+
+::: heading
+[]{#sanctae-familiae-nona}[Ad Nonam.]{.hour}
+
+[Capit.]{.capitulum} [Philipp. 2.]{.citation}
+:::
+
+[S]{.lettrine}[emetipsum]{.smallcaps} exinanivit formam servi accipiens, in similitudinem hominum factus, et habitu inventus ut homo.
+
+℟. br. Pauper sum ego et in laboribus \* A juventute mea. Pauper. \
+℣. Exaltatus autem, humiliatus sum, et conturbatus. A juventute. Gloria Patri. Pauper.
+
+℣. Ponam universos filios tuos doctos a Domino. \
+℟. Et multitudinem pacis filiis tuis.
+
+::: heading
+[]{#sanctae-familiae-ii-vesperae}[In II. Vesperis.]{.hour}
+:::
+
+[[Ant.]{.antiphon-inrub} de [Laud.]{.hour-inrub}, [Psal.]{.psalm-inrub}, Cap. et [Hymn.]{.hymn-inrub} ut in]{.rubric} [[[primis Vesperis]{.hour-inrub}.]{.rubric}](#sanctae-familiae-i-vesperae)
+
+℣. Ponam universos filios tuos doctos a Domino. \
+℟. Et multitudinem pacis filiis tuis.
+
+[]{#sanctae-familiae-ad-magnificat-ii}[Ad Magnificat, Antiph.]{.antiphon} Maria autem conservabat omnia verba hæc, conferens in corde suo.
+
+::: center
+[Pro Commemoratione]{.rubric} [[Dominicæ.]{.rubric}](02-proprium-de-tempore.md#dominica-iii-post-epiphaniam)
+:::
+
+[Ant.]{.antiphon} Domine, si vis, potes me mundare; et ait Jesus: Volo, mundare.
+
+℣. Dirigatur, Domine, oratio mea. \
+℟. Sicut incensum in conspectu tuo.
+
+::: heading
+[Oratio.]{.oration}
+:::
+
+[O]{.lettrine}[mnipotens]{.smallcaps} sempiterne Deus, infirmitatem nostram propitius respice: atque ad protegendum nos dexteram tuæ majestatis extende. Per Dominum.
+
+<!-- END SUPPLIED TEXT -->
+
 <!-- pdf 1967-1972: blank leaves (1967 shows only offset from the facing page), marbled endpapers and back cover (not transcribed) -->
 
 [← 06-indices.md](06-indices.md) | [Contents](README.md)
