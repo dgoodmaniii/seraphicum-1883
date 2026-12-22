@@ -142,7 +142,7 @@
 \NewDocumentCommand\indexitem{}{\hangindent=1em\hangafter=1\relax}
 
 % Tables (calendar and tables of the front matter): full width, small.
-\usepackage{longtable,booktabs,array,calc}
+\usepackage{longtable,booktabs,array,calc,graphicx}
 \NewDocumentEnvironment{brvtable}{}{\par\footnotesize\setlength\tabcolsep{2pt}}{\par}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% running heads
@@ -152,8 +152,17 @@
 % A running head longer than three quarters of the line is cut at the
 % last whole word that fits and ends with an ellipsis.
 \usepackage{truncate}
-\fancyhead[C]{\footnotesize\scshape
-  \truncate[\,…]{.75\headwidth}{\FirstMark{brv}}}
+% \truncate sets its text in a box of the full width, flush left; use it
+% only for a head that is too long, so that a shorter one stays centred
+\newsavebox\brvheadbox
+\NewDocumentCommand\brvrunninghead{}{%
+  \sbox\brvheadbox{\FirstMark{brv}}%
+  \ifdim\wd\brvheadbox>.75\headwidth
+    \truncate[\,…]{.75\headwidth}{\FirstMark{brv}}%
+  \else
+    \usebox\brvheadbox
+  \fi}
+\fancyhead[C]{\footnotesize\scshape\brvrunninghead}
 \fancyhead[LE,RO]{\footnotesize\thepage}
 \renewcommand\headrulewidth{0pt}
 \pagestyle{fancy}

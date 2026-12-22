@@ -619,6 +619,7 @@ end
 ---------------------------------------------------------------- blocks
 local out = {}
 local incols = false
+local seen_kalendarium = false
 -- (mainmatter is declared above, before the headings)
 local function colsOn()
   if not incols then table.insert(out, rawb('\\brvcolumnson')); incols = true end
@@ -661,6 +662,14 @@ end
 -- In the Kalendarium only the last column (the feasts) needs to wrap:
 -- the other columns get the width of their longest entry (or of the
 -- longest word of their heading), the last column the rest.
+local function table_key(tbl)
+  local ks = {}
+  for _, row in ipairs(tbl.head.rows) do
+    for _, cell in ipairs(row.cells) do table.insert(ks, stringify(cell.contents)) end
+  end
+  return table.concat(ks, '|')
+end
+
 function kalendarium_widths(tbl)
   local head = ''
   for _, row in ipairs(tbl.head.rows) do
@@ -695,6 +704,64 @@ function kalendarium_widths(tbl)
     specs[c] = { tbl.colspecs[c][1], w }
   end
   specs[n] = { tbl.colspecs[n][1], math.max(0.4, 1 - used) }
+  tbl.colspecs = specs
+end
+
+-- The tables after the Kalendarium (Index Rubricarum, the tables of
+-- occurrence and concurrence): each column as wide as its longest entry,
+-- the widest taking what is left, so that a table needing less than the
+-- line is narrower and centred.  In a table whose cells are single
+-- figures, the long column headings are turned upright, so that the
+-- columns can be narrow.
+local function tex_escape(x)
+  return (x:gsub('([&%%#_%$])', '\\%1'))
+end
+local function fit_table(tbl)
+  local n = #tbl.colspecs
+  local maxlen, shortcells = {}, {}
+  for c = 1, n do maxlen[c] = 1; shortcells[c] = true end
+  for _, body in ipairs(tbl.bodies) do
+    for _, row in ipairs(body.body) do
+      for c, cell in ipairs(row.cells) do
+        local l = pandoc.text.len(stringify(cell.contents))
+        if c <= n then
+          maxlen[c] = math.max(maxlen[c], l)
+          if l > 3 then shortcells[c] = false end
+        end
+      end
+    end
+  end
+  local matrix = n >= 6
+  for c = 2, n do if not shortcells[c] then matrix = false end end
+  for _, row in ipairs(tbl.head.rows) do
+    for c, cell in ipairs(row.cells) do
+      local txt = stringify(cell.contents)
+      if matrix and c >= 2 and txt ~= '' then
+        cell.contents = pandoc.Blocks { pandoc.Plain { pandoc.RawInline('latex',
+          '\\rotatebox{90}{' .. tex_escape(txt) .. '}') } }
+        maxlen[c] = math.max(maxlen[c], 2)
+      elseif c <= n then
+        local l = 0
+        for w in txt:gmatch('%S+') do l = math.max(l, pandoc.text.len(w)) end
+        maxlen[c] = math.max(maxlen[c], l)
+      end
+    end
+  end
+  local CHARS = 70
+  local w, total, widest = {}, 0, 1
+  for c = 1, n do
+    w[c] = (math.min(maxlen[c], 60) + 1.5) / CHARS
+    total = total + w[c]
+    if w[c] > w[widest] then widest = c end
+  end
+  if total > 1 then
+    local rest = total - w[widest]
+    w[widest] = math.max(0.2, 1 - rest)
+    total = rest + w[widest]
+    if total > 1 then for c = 1, n do w[c] = w[c] / total end end
+  end
+  local specs = {}
+  for c = 1, n do specs[c] = { tbl.colspecs[c][1], w[c] } end
   tbl.colspecs = specs
 end
 
@@ -761,6 +828,12 @@ local process_blocks
 
 local function process_block(b, ctx, dest)
   local t = b.t
+  -- the line under the opening title: full width, centred, italic
+  if (t == 'Para' or t == 'Plain') and pandoc.utils.stringify(b):match('^Ab Apostolica S%. Sede Approbati') then
+    colsOff()
+    table.insert(dest, rawb('\\begin{center}\\itshape ' .. pandoc.utils.stringify(b) .. '\\end{center}'))
+    return
+  end
   if t == 'Div' and has(b, 'heading') then
     for _, g in ipairs(heading_groups(b)) do
       if SPANNING[g.cls] or ctx.span then colsOff() else colsOn() end
@@ -779,7 +852,12 @@ local function process_block(b, ctx, dest)
   end
   if t == 'Table' then
     colsOff()
-    kalendarium_widths(b)
+    if table_key(b):find('Dies mens') then
+      seen_kalendarium = true
+      kalendarium_widths(b)
+    elseif seen_kalendarium then
+      fit_table(b)
+    end
     table.insert(dest, rawb('\\begin{brvtable}'))
     table.insert(dest, b)
     table.insert(dest, rawb('\\end{brvtable}'))
@@ -904,7 +982,7 @@ local function before_table(blocks)
       local j = i - 1
       while j >= 1 do
         local x = blocks[j]
-        local ok = (x.t == 'Div' and has(x, 'heading')) or x.t == 'RawBlock'
+        local ok = (x.t == 'Div' and has(x, 'heading')) or x.t == 'RawBlock' or x.t == 'HorizontalRule'
                    or ((x.t == 'Para' or x.t == 'Plain') and plain_len(x) < 160)
         if not ok then break end
         mark[j] = true
@@ -971,8 +1049,78 @@ local function jblocks(blocks, on)
   }
 end
 
+-- A table that the print breaks at a page turn (the Kalendarium) is
+-- printed as two tables with the same header, with only the page's
+-- anchor or a comment between them: join them into one.
+local function filler(b)
+  if b.t == 'RawBlock' then return b.format == 'html' end
+  if b.t == 'Para' or b.t == 'Plain' then
+    for _, el in ipairs(b.content) do
+      if not ((el.t == 'Span' and #el.content == 0) or el.t == 'Space' or el.t == 'SoftBreak'
+              or (el.t == 'RawInline' and el.format == 'html')) then return false end
+    end
+    return true
+  end
+  return false
+end
+local function merge_tables(blocks)
+  local res = pandoc.Blocks {}
+  local i = 1
+  while i <= #blocks do
+    local b = blocks[i]
+    if b.t == 'Div' then b.content = merge_tables(b.content) end
+    if b.t == 'Table' then
+      local key = table_key(b)
+      while true do
+        local j = i + 1
+        while j <= #blocks and filler(blocks[j]) do j = j + 1 end
+        local nxt = blocks[j]
+        if nxt and nxt.t == 'Table' and table_key(nxt) == key and key:find('%S') then
+          for _, body in ipairs(nxt.bodies) do b.bodies:insert(body) end
+          stats.merged = (stats.merged or 0) + 1
+          i = j
+        else
+          break
+        end
+      end
+    end
+    res:insert(b)
+    i = i + 1
+  end
+  return res
+end
+
+-- No rule under a part heading ("Proprium de Tempore"), nor before the
+-- heading of the Rubricæ generales.
+local function heading_has(b, pred)
+  if not (b and b.t == 'Div' and has(b, 'heading')) then return false end
+  local found = false
+  b:walk { Span = function(sp)
+    if pred(sp) then found = true end
+  end }
+  return found
+end
+local function drop_rules(blocks)
+  local res = pandoc.Blocks {}
+  for i, b in ipairs(blocks) do
+    if b.t == 'Div' then b.content = drop_rules(b.content) end
+    local drop = false
+    if b.t == 'HorizontalRule' then
+      local function near(k, d)
+        while blocks[k] and blocks[k].t == 'RawBlock' and blocks[k].format == 'html' do k = k + d end
+        return blocks[k]
+      end
+      drop = heading_has(near(i - 1, -1), function(sp) return has(sp, 'part') end)
+          or heading_has(near(i + 1, 1), function(sp) return sp.identifier == 'rubricae-generales' end)
+    end
+    if not drop then res:insert(b) end
+  end
+  return res
+end
+
 function Pandoc(doc)
   collect_bare(doc)
+  doc.blocks = drop_rules(merge_tables(doc.blocks))
   doc = doc:walk {
     Div = function(d) if d.classes:includes('heading') then d.content = jblocks(d.content, true); return d end end,
   }
@@ -995,5 +1143,6 @@ function Pandoc(doc)
   for k, v in pairs(stats.headings) do table.insert(hs, k .. '=' .. v) end
   table.sort(hs)
   io.stderr:write('headings: ' .. table.concat(hs, ' ') .. '\n')
+  io.stderr:write('tables merged: ' .. (stats.merged or 0) .. '\n')
   return d
 end

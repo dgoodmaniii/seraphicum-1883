@@ -71,6 +71,35 @@ def psalm_118_parts(s):
     return s
 
 
+# The crosses of the opening versicles stand after their word, with a
+# space on each side: "Domine, ✠ labia", "Deus, ✚ in adjutorium",
+# "Adjutorium nostrum ✚ in nomine Domini", "Converte ☨ nos" (the print
+# sets them before it).  A comma after the word goes before the cross;
+# a full stop (an abbreviated incipit, "Adjutorium.") after it.
+CROSS_WORD = re.compile(
+    r'(?P<x>[✠✚☨]) (?P<open>\[?)'
+    r'(?P<word>(?:\[[A-Z]\]\{\.lettrine\}(?:\[[a-z]+\]\{\.smallcaps\}|[a-z]+))'
+    r'|Domine|Deus|Adjutorium nostrum|Adjutorium|Converte)(?P<punct>[,;:]?)')
+CROSS_TARGET = {'✠': ('Domine',), '✚': ('Deus', 'Adjutorium nostrum', 'Adjutorium'),
+                '☨': ('Converte',)}
+
+
+def move_crosses(s, stats):
+    def rep(m):
+        word = m.group('word')
+        plain = re.sub(r'\[([A-Za-z]+)\]\{\.(?:lettrine|smallcaps)\}', r'\1', word)
+        if plain not in CROSS_TARGET[m.group('x')]:
+            return m.group(0)
+        if plain == 'Adjutorium' and s[m.end():m.end() + 9] == ' nostrum':
+            return m.group(0)
+        stats['crosses'] = stats.get('crosses', 0) + 1
+        nxt = s[m.end():m.end() + 1]
+        if nxt == '.' and not m.group('punct'):
+            return m.group('open') + word + ' ' + m.group('x')
+        return m.group('open') + word + m.group('punct') + ' ' + m.group('x')
+    return CROSS_WORD.sub(rep, s)
+
+
 def read_all():
     parts = []
     for f in FILES:
@@ -85,7 +114,10 @@ def read_all():
             s = ('```{=latex}\n\\brvmainmatter\n%brv-psalterium-begin\n```\n\n' + s
                  + '\n\n```{=latex}\n%brv-psalterium-end\n```\n')
         parts.append(s)
-    return '\n\n'.join(parts)
+    st = {}
+    s = move_crosses('\n\n'.join(parts), st)
+    print('crosses moved:', st.get('crosses', 0), file=sys.stderr)
+    return s
 
 
 def page_map(s):
