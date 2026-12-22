@@ -144,7 +144,11 @@
 \NewMarkClass{brv}
 \usepackage{fancyhdr}
 \fancyhf{}
-\fancyhead[C]{\footnotesize\scshape\FirstMark{brv}}
+% A running head longer than three quarters of the line is cut at the
+% last whole word that fits and ends with an ellipsis.
+\usepackage{truncate}
+\fancyhead[C]{\footnotesize\scshape
+  \truncate[\,…]{.75\headwidth}{\FirstMark{brv}}}
 \fancyhead[LE,RO]{\footnotesize\thepage}
 \renewcommand\headrulewidth{0pt}
 \pagestyle{fancy}
