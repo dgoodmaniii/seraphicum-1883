@@ -837,7 +837,10 @@ local function process_block(b, ctx, dest)
   if t == 'Div' and has(b, 'heading') then
     for _, g in ipairs(heading_groups(b)) do
       if SPANNING[g.cls] or ctx.span then colsOff() else colsOn() end
-      table.insert(dest, rawb(make_heading(g)))
+      local h = make_heading(g)
+      -- the Kalendarium begins a page, as in the print
+      if h:find('bookmark={Kalendarium}', 1, true) then table.insert(dest, rawb('\\clearpage')) end
+      table.insert(dest, rawb(h))
     end
     return
   end

@@ -80,9 +80,9 @@
 % target; \pgref prints the page of the target (replacing the page
 % number of the original edition); \refer is the pointer of a reference
 % heading ("ut ad Laudes").
-\NewDocumentCommand\xref{mm}{{\color{black}\hyperref[#1]{#2}}}
+\NewDocumentCommand\xref{mm}{\leavevmode{\color{black}\hyperref[#1]{#2}}}
 \NewDocumentCommand\pgref{m}{\pageref*{#1}}
-\NewDocumentCommand\refer{m}{{\color{black}#1}}
+\NewDocumentCommand\refer{m}{\leavevmode{\color{black}#1}}
 % A link target.
 \NewDocumentCommand\anchor{m}{\phantomsection\label{#1}}
 
