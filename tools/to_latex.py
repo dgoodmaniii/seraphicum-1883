@@ -204,7 +204,10 @@ TABLE_CAPTIONS = [
     '« Tabella altera litterarum Dominical. ab anno 1800 inclusive usque ad annum 1900 exclusive. »',
     'Tabella Indictionis ab anno correctionis 1582.',
 ]
-BRACE_ITEM = re.compile(r'^- (Desponsationis, .*?) \} (B\. Mariæ Virg\.) <!--.*?-->$', re.M)
+# items bracketed together in the print, transcribed "- A, B, C } words"
+# (a brace on the right of the items) or "- Word } a, b, c" (one word with
+# a brace opening on the items after it)
+BRACE_ITEM = re.compile(r'^- ([^\n{}]+?) \} ([^\n{}]+?)(?: <!--[^\n]*?-->)?$', re.M)
 
 
 def front_layout(s):
@@ -217,11 +220,19 @@ def front_layout(s):
         a = s.index(old)
         end = s.index('\n\n', a + len(old))
         s = s[:a] + '\n|' + s[a + len(old):end] + '\n\nTable: ' + cap + s[end:]
-    m = BRACE_ITEM.search(s)
-    assert m, 'bracketed feasts of p. XCIII'
-    items = '\\\\'.join(x.strip() for x in m.group(1).split(','))
-    s = (s[:m.start()] + '\n```{=latex}\n\\brvbrace{' + items + '}{B. Mariæ\\\\Virg.}\n```\n\n'
-         + s[m.end():])
+    def brace(m):
+        left, right = m.group(1), m.group(2)
+        lines = lambda t: '\\\\'.join(x.strip() for x in t.split(','))
+        if ',' in left:
+            words = right
+            if left.count(',') > 8:          # a tall brace: its words on two lines
+                words = words.replace('Mariæ ', 'Mariæ\\\\')
+            tex = '\\brvbrace{' + lines(left) + '}{' + words + '}'
+        else:
+            tex = '\\brvbraceleft{' + left + '}{' + lines(right) + '}'
+        return '\n```{=latex}\n' + tex + '\n```\n'
+    s, n = BRACE_ITEM.subn(brace, s)
+    assert n == 5, 'bracketed items of pp. XCII-XCIII: %d' % n
     return s
 
 

@@ -146,10 +146,15 @@
 % Items bracketed together in the print, with a large brace and the words
 % that apply to all of them (#1 the items, #2 the words, lines split by \\)
 \NewDocumentCommand\brvbrace{mm}{%
-  \par\noindent
+  \par\addvspace{.3\baselineskip}\noindent
   \begin{tabular}[c]{@{}l@{}}#1\end{tabular}\,%
   $\left.\vphantom{\begin{tabular}[c]{@{}l@{}}#1\end{tabular}}\right\}$\,%
-  \begin{tabular}[c]{@{}l@{}}#2\end{tabular}\par}
+  \begin{tabular}[c]{@{}l@{}}#2\end{tabular}\par\addvspace{.3\baselineskip}}
+% one word (#1) with a brace opening on the items after it (#2)
+\NewDocumentCommand\brvbraceleft{mm}{%
+  \par\addvspace{.3\baselineskip}\noindent
+  #1\,$\left\{\vphantom{\begin{tabular}[c]{@{}l@{}}#2\end{tabular}}\right.$\,%
+  \begin{tabular}[c]{@{}l@{}}#2\end{tabular}\par\addvspace{.3\baselineskip}}
 
 % Tables (calendar and tables of the front matter): full width, small.
 \usepackage{longtable,booktabs,array,calc,graphicx}
