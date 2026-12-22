@@ -17,10 +17,7 @@ The Markdown is not changed.  Steps:
    the same kind (Arabic or Roman) as that page, is not preceded by
    "℟.", "in" or "ad" (an ordinal, as in "ut in i."), and the target is
    not a numbered rule or table entry (ids rg-, rp-, tabula-).
-4. Each psalm text is printed once: a later psalm whose verses are
-   identical, letter for letter, to a psalm printed before keeps its
-   heading, and its verses give way to the rubric "Ut supra, <page>."
-5. Pandoc, with tools/latex_filter.lua, writes the body; the result is
+4. Pandoc, with tools/latex_filter.lua, writes the body; the result is
    wrapped with \\DocumentMetadata, the class and \\input of the preamble
    (latex/breviarium-preamble.tex, which is written by hand).
 
@@ -55,99 +52,6 @@ def read_all():
             s = '```{=latex}\n\\brvmainmatter\n```\n\n' + s
         parts.append(s)
     return '\n\n'.join(parts)
-
-
-PSALM_LINE = re.compile(r'\{(?:#\S+ )?\.psalm\}')
-ANCHOR = re.compile(r'\[\]\{#([^\s}]+)\}')
-COMMENT = re.compile(r'<!--.*?-->', re.S)
-
-
-def split_blocks(s):
-    """Markdown -> list of blocks (fenced divs whole, paragraphs)."""
-    lines = s.split('\n')
-    blocks, cur, i = [], [], 0
-    while i < len(lines):
-        ln = lines[i]
-        if not cur and re.match(r'^:::+ *\S', ln):
-            j = i + 1
-            while j < len(lines) and not re.match(r'^:::+ *$', lines[j]):
-                j += 1
-            blocks.append('\n'.join(lines[i:j + 1]))
-            i = j + 1
-            continue
-        if ln.strip() == '':
-            if cur:
-                blocks.append('\n'.join(cur))
-                cur = []
-        else:
-            cur.append(ln)
-        i += 1
-    if cur:
-        blocks.append('\n'.join(cur))
-    return blocks
-
-
-def is_verse(b):
-    t = ANCHOR.sub('', COMMENT.sub('', b)).strip()
-    if t == '':
-        return None          # a comment or anchor only: neutral
-    if t.startswith(('[', ':::', '|', '```', '℣', '℟')) and not re.match(r'\[[^\]]\]\{\.lettrine\}', t):
-        return False
-    return True
-
-
-def plain_verse(b):
-    t = ANCHOR.sub('', COMMENT.sub('', b))
-    t = plain(t)
-    t = re.sub(r'\\(.)', r'\1', t)
-    return ' '.join(t.split())
-
-
-def dedupe_psalms(s, targets):
-    """Print each psalm text once.  A later psalm whose text is identical,
-    letter for letter, to one printed before keeps its heading, and its
-    verses are replaced by the rubric "Ut supra, <page>."  A text that
-    differs in anything (a word, a spelling, punctuation, the closing
-    verses) is printed in full, and later identical copies refer to it."""
-    blocks = split_blocks(s)
-    out, seen = [], {}
-    stats = {'psalms': 0, 'replaced': 0}
-    i = 0
-    while i < len(blocks):
-        b = blocks[i]
-        lines = [l for l in b.split('\n') if l.strip() and not l.startswith(':::')]
-        if b.startswith('::: heading') and lines and PSALM_LINE.search(lines[-1]):
-            j, body = i + 1, []
-            while j < len(blocks):
-                v = is_verse(blocks[j])
-                if v is False:
-                    break
-                body.append(blocks[j])
-                j += 1
-            while body and is_verse(body[-1]) is None:
-                body.pop(); j -= 1
-            verses = [plain_verse(x) for x in body if is_verse(x)]
-            if not verses:
-                out.append(b); i += 1
-                continue
-            stats['psalms'] += 1
-            key = '\n'.join(verses)
-            if key in seen:
-                keep = ''.join('[]{#%s}' % a for x in body for a in ANCHOR.findall(x) if a in targets)
-                out.append(b)
-                out.append(keep + '[Ut supra, [[0]{.pgref}](#%s).]{.rubric}' % seen[key])
-                stats['replaced'] += 1
-            else:
-                aid = 'brv-psalmus-%d' % (len(seen) + 1)
-                seen[key] = aid
-                last = lines[-1]
-                out.append(b.replace(last, '[]{#%s}' % aid + last, 1))
-                out.extend(body)
-            i = j
-            continue
-        out.append(b)
-        i += 1
-    return '\n\n'.join(out), stats
 
 
 def page_map(s):
@@ -217,9 +121,6 @@ def fix_links(s, pages):
 
 def main():
     s = read_all()
-    linked = set(re.findall(r'\]\([^)\s]*#([^)\s]+)\)', s))
-    s, pstats = dedupe_psalms(s, linked)
-    print('psalms %(psalms)d, replaced by "Ut supra" %(replaced)d' % pstats)
     pages = page_map(s)
     s, targets, stats = fix_links(s, pages)
     ids = set(re.findall(r'\{#([^\s}]+)', s))
