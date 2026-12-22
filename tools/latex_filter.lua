@@ -292,7 +292,7 @@ local bare, dotted = {}, {}
 local function collect_bare(doc)
   doc:walk { Str = function(el)
     for w in el.text:gmatch('[^%s]+') do
-      local core = pandoc.text.lower((w:gsub('[,;:%?!%)%(%*»«%.]', '')))
+      local core = pandoc.text.lower((w:gsub('»', ''):gsub('«', ''):gsub('[,;:%?!%)%(%*%.]', '')))
       if core ~= '' then
         if w:find('%.$') then dotted[core] = (dotted[core] or 0) + 1
         else bare[core] = (bare[core] or 0) + 1 end
@@ -1076,7 +1076,9 @@ end
 -- of two letters or more, and never the Latin words "vi", "li", "ci".
 local function jform(w, on)
   local out, changed = {}, false
-  for piece, sep in (w .. '\0'):gmatch('([^%-–\0]*)([%-–\0])') do
+  -- the en dash is three bytes: mark it with \1 so that the byte set
+  -- below does not also split letters such as "œ" that share a byte with it
+  for piece, sep in (w:gsub('–', '\1') .. '\0'):gmatch('([^%-\1\0]*)([%-\1\0])') do
     local pre, core, post = piece:match('^([%(%[«]*)([ivxlc]+)([%.,;:%)%]»]*)$')
     if core and core:sub(-1) == 'i' and is_roman(core:upper())
        and (on or (#core >= 2 and core ~= 'vi' and core ~= 'li' and core ~= 'ci')) then
@@ -1084,6 +1086,7 @@ local function jform(w, on)
       changed = true
     end
     table.insert(out, piece)
+    if sep == '\1' then sep = '–' end
     if sep ~= '\0' then table.insert(out, sep) end
   end
   if changed then return table.concat(out) end
