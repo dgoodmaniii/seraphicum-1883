@@ -535,11 +535,40 @@ local function make_heading(group)
 end
 
 -- Split the lines of a heading block into headings.
+-- "Ad Vesperas, Capitulum. Rom. 13. 11" in one heading line: split into
+-- the hour heading and a capitulum heading of its own.
+local function split_hour_capitulum(para)
+  local inl = para.content
+  local first, cap
+  for i, el in ipairs(inl) do
+    if el.t == 'Span' and #el.content > 0 then
+      if not first then first = el end
+      if first and has(first, 'hour') and (has(el, 'capitulum') or has(el, 'capitulum-ref')) then
+        cap = i
+        break
+      end
+    end
+  end
+  if not cap then return { para } end
+  local a = pandoc.Inlines {}
+  for i = 1, cap - 1 do a:insert(inl[i]) end
+  -- drop the comma and space between the hour and the capitulum
+  while #a > 0 and (a[#a].t == 'Space' or (a[#a].t == 'Str' and a[#a].text:match('^[,.]$'))) do
+    a:remove(#a)
+  end
+  if #a > 0 and a[#a].t == 'Str' then a[#a] = pandoc.Str((a[#a].text:gsub(',$', ''))) end
+  local b = pandoc.Inlines {}
+  for i = cap, #inl do b:insert(inl[i]) end
+  return { pandoc.Para(a), pandoc.Para(b) }
+end
+
 local function heading_groups(div)
   local lines = {}
-  for _, b in ipairs(div.content) do
-    if b.t == 'Para' or b.t == 'Plain' then
-      table.insert(lines, { cls = line_class(b), para = b })
+  for _, b0 in ipairs(div.content) do
+    if b0.t == 'Para' or b0.t == 'Plain' then
+      for _, b in ipairs(split_hour_capitulum(b0)) do
+        table.insert(lines, { cls = line_class(b), para = b })
+      end
     end
   end
   local groups = {}
