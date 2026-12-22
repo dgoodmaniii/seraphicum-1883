@@ -444,6 +444,108 @@ def mark_labels(line):
     return INLINE_RUB.sub(rep, line)
 
 
+# label words nested inside instruction rubrics
+_NUM = r'(?:(?:[ivx]+|primis|secundis|utrisque)\.?\s+)'
+NEST = [
+    ('antiphon', r'Antiph\.|Ant\.|Antiphon(?:a|æ|ae|am|as|is)\b'),
+    ('psalm', r'Ps\.|Psal\.|Psalm\.|Psalm(?:us|i|um|o|os|is)\b'),
+    ('hymn', r'Hymn\.|Hymn(?:us|o|um|i|is)\b'),
+    ('capitulum', r'Capit\.|Capitul(?:um|o|a|is)\b'),
+    ('oration', r'Orat\.(?!\s*\d)|Oratio\b|Oratio(?:nes|nibus)\b|Oratio(?:nem|ne)\b(?!\s+Dominic)'),
+    ('invitatory', r'Invitat\.|Invitatori(?:um|o)\b'),
+    ('responsory', r'℟℟\.(?:\s*br\.)?|℟\.\s*br\.|Responsori(?:um|a|o|is)\b(?:\s+brev(?:e|ia|ibus)\b)?'),
+    ('versicle', r'℣℣\.|℣\.|Versic\.|Versicul(?:us|um|o|i|is)\b|Vers(?:us|um|ibus)\b'),
+    ('lesson', r'Lect\.|Lectio(?:nes|nem|ne|nibus|num)?\b(?:\s+(?:[ivx]+\b\.?|brevis|br\.))?'),
+    ('blessing', r'Benedictio(?:nes|nem|ne|nibus)?\b'),
+    ('absolution', r'Absolutio(?:nem|ne)?\b'),
+    ('preces', r'Preces\b|Precibus\b'),
+    ('canticle', r'Cantic(?:um|o|a|is)\b'),
+    ('nocturn', rf'(?:[Ii]n\s+)?(?:{_NUM}|(?:primo|secundo|tertio)\s+)?(?:Nocturn(?:o|um|us|i|is)\b|Noct\.)'),
+    ('hour', rf'(?:[AaIi][dn]\s+)?(?:{_NUM}?(?:Vesp(?:eræ|erae|eras|eris|era)\b|Vesp\.)|Laudes\b|Laudibus\b|Laud\.|Matutin(?:um|o|i)\b|Matut\.'
+             r'|Primam\b|Tertiam\b|Sextam\b|Nonam\b|Complet(?:orium|orio|orii)\b|Horas\b|Horis\b)'),
+]
+NEST_RE = re.compile('|'.join(f'(?P<{c}>{p})' for c, p in NEST))
+
+
+def _nest_text(t):
+    out, pos = [], 0
+    for m in re.finditer(r'<!--(?:(?!-->).)*-->', t, re.S):
+        out.append(NEST_RE.sub(lambda mm: f'[{mm.group(0)}]{{.{mm.lastgroup}}}', t[pos:m.start()]))
+        out.append(m.group(0))
+        pos = m.end()
+    out.append(NEST_RE.sub(lambda mm: f'[{mm.group(0)}]{{.{mm.lastgroup}}}', t[pos:]))
+    return ''.join(out)
+
+
+def _match_bracket(s, i):
+    depth = 0
+    for j in range(i, len(s)):
+        c = s[j]
+        if c == '\\':
+            continue
+        if c == '[' and (j == 0 or s[j - 1] != '\\'):
+            depth += 1
+        elif c == ']' and s[j - 1] != '\\':
+            depth -= 1
+            if depth == 0:
+                return j
+    return -1
+
+
+def nest_labels(s, in_rubric=False):
+    """Walk the inline markup; inside .rubric text, wrap label words in their classes."""
+    out, buf, i = [], [], 0
+    def flush():
+        if buf:
+            t = ''.join(buf)
+            out.append(_nest_text(t) if in_rubric else t)
+            buf.clear()
+    while i < len(s):
+        if s[i] == '<' and s.startswith('<!--', i):
+            j = s.find('-->', i)
+            j = len(s) if j < 0 else j + 3
+            flush(); out.append(s[i:j]); i = j; continue
+        if s[i] == '[' and (i == 0 or s[i - 1] != '\\'):
+            j = _match_bracket(s, i)
+            if j < 0:
+                buf.append(s[i]); i += 1; continue
+            inner = s[i + 1:j]
+            rest = s[j + 1:]
+            ma = re.match(r'\{[^}]*\}', rest)
+            ml = re.match(r'\([^)\s]*\)', rest)
+            flush()
+            if ma:
+                attrs = ma.group(0)
+                if '.rubric' in attrs:
+                    out.append('[' + nest_labels(inner, True) + ']' + attrs)
+                else:
+                    out.append(s[i:j + 1] + attrs)       # already classed: leave alone
+                i = j + 1 + len(attrs)
+            elif ml:
+                out.append('[' + nest_labels(inner, in_rubric) + ']' + ml.group(0))
+                i = j + 1 + len(ml.group(0))
+            else:
+                out.append('[' + nest_labels(inner, in_rubric) + ']')
+                i = j + 1
+            continue
+        buf.append(s[i]); i += 1
+    flush()
+    return ''.join(out)
+
+
+def nest_all(buf):
+    lines = buf.split('\n')
+    in_div = False
+    for k, l in enumerate(lines):
+        if l.startswith(':::: rubric'):
+            in_div = True; continue
+        if in_div and l.startswith('::::'):
+            in_div = False; continue
+        if '{.rubric}' in l or (in_div and l.strip()):
+            lines[k] = nest_labels(l, in_div)
+    return '\n'.join(lines)
+
+
 def convert(text):
     lines = text.split('\n')
     out = []
@@ -499,6 +601,7 @@ def convert(text):
                   '\n'.join(l if l.lstrip().startswith('<!--') and l.rstrip().endswith('-->') else mark_labels(l)
                             for l in p.split('\n'))
                   for p in parts)
+    buf = nest_all(buf)
     buf = smallcaps(buf)
     # fenced divs need blank lines around them
     buf = re.sub(r'([^\n])\n(::: (?:heading|center)\n)', r'\1\n\n\2', buf)

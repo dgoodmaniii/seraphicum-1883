@@ -33,7 +33,7 @@
 [D]{.lettrine}[eus]{.smallcaps}, qui cum simplicibus loqueris et humilibus gratiam praebes: da nobis, quaesumus, suffragantibus meritis et exemplis beati Ægidii Mariae Confessoris tui; ut abjicientes omnem malitiam, tibi in simplicitate cordis et humilitate placeamus. Per Dominum.
 
 ::: center
-[Lectiones i. Noct. de Scriptura occurrente.]{.rubric}
+[[Lectiones i.]{.lesson} [Noct.]{.nocturn} de Scriptura occurrente.]{.rubric}
 
 [In Quadrag.]{.rubric} [Beatus vir, [de Com. ii. loco.]{.rubric}](04-commune-sanctorum.md#commune-confessoris-non-pontificis-i-nocturno-ii)
 :::
@@ -64,7 +64,7 @@
 
 ℟. [Iste homo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis-r6)
 
-[In iii. Nocturno Homilia in Evang.]{.rubric} [Nolite timere, [de Communi ii. loco.]{.rubric}](04-commune-sanctorum.md#commune-confessoris-non-pontificis-iii-nocturno-ii) [Extra Quadragesimam nona lectio ex duabus de]{.rubric} [[S. Apollonia V. et M.]{.rubric}](03-proprium-sanctorum.md#p962-s-apolloniae)
+[[In iii. Nocturno]{.nocturn} Homilia in Evang.]{.rubric} [Nolite timere, [de Communi ii. loco.]{.rubric}](04-commune-sanctorum.md#commune-confessoris-non-pontificis-iii-nocturno-ii) [Extra Quadragesimam nona lectio ex duabus de]{.rubric} [[S. Apollonia V. et M.]{.rubric}](03-proprium-sanctorum.md#p962-s-apolloniae)
 
 * * *
 
@@ -249,7 +249,7 @@ Qui natus es de Vírgine, \
 Cum Patre et almo Spíritu \
 In sempitérna saecula. Amen.
 
-[Sic terminantur Hymni ad Complet. et ad Horas.]{.rubric}
+[Sic terminantur [Hymni]{.hymn} ad Complet. et [ad Horas]{.hour}.]{.rubric}
 
 ℣. Regína sacratíssimi Rosárii, ora pro nobis. \
 ℟. Ut digni efficiámur promissiónibus Christi.
@@ -312,7 +312,7 @@ In sempitérna saecula. Amen
 
 [Ant.]{.antiphon} Angelus Gábriel \* nuntiávit Maríae: et concépit de Spíritu Sancto.
 
-[Psalmi trium Nocturnorum]{.rubric} [[ut in Festis B. M. V.]{.rubric}](04-commune-sanctorum.md#festa-bmv-per-annum-i-nocturno-psalmi)
+[[Psalmi]{.psalm} trium Nocturnorum]{.rubric} [[ut in Festis B. M. V.]{.rubric}](04-commune-sanctorum.md#festa-bmv-per-annum-i-nocturno-psalmi)
 
 [Ant.]{.antiphon} Intrávit María \* in domum Zacharíae, et salutávit Elísabeth.
 
@@ -498,11 +498,11 @@ In sempitérna saecula. Amen.
 
 Solemnitátem \* hodiérnam sanctíssimi Rosárii Genitrícis Dei Maríae devóte celebrémus, ut ipsa pro nobis intercédat ad Dóminum Jesum Christum.
 
-[Oratio.]{.oration-ref} [Deus, cujus, [ut ad Vesperas.]{.rubric}](#supplementum-ssmi-rosarii-oratio)
+[Oratio.]{.oration-ref} [Deus, cujus, [ut [ad Vesperas]{.hour}.]{.rubric}](#supplementum-ssmi-rosarii-oratio)
 
 [Deinde fit com. Dominicae.]{.rubric}
 
-[Ad Primam, in ℟. br. dicitur]{.rubric} ℣. Qui natus es.
+[[Ad Primam]{.hour}, in [℟. br.]{.responsory} dicitur]{.rubric} ℣. Qui natus es.
 
 ::: heading
 [Ad Tertiam]{.hour}, [Antiph.]{.antiphon}
