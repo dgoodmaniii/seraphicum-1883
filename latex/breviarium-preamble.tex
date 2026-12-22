@@ -29,9 +29,16 @@
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% fonts
 \usepackage{fontspec}
-% Signs that EB Garamond lacks (the crosses) come from FreeSerif.
+% The signs of the cross (✚ ✠ ☨) are set in Symbola (George Douros; free
+% for any use; not part of TeX Live: install Symbola.ttf or
+% Symbola_hint.ttf, e.g. Debian/Ubuntu fonts-symbola, where luaotfload
+% finds it).  Symbola is also the fallback for any sign that EB Garamond
+% lacks; letters that the Gothic font lacks (Œ, é, ÿ...) come from EB
+% Garamond.
 \directlua{
-  luaotfload.add_fallback("brvfallback", {"FreeSerif:mode=node;"})
+  luaotfload.add_fallback("brvfallback", {"Symbola:mode=node;"})
+  luaotfload.add_fallback("brvgothfallback",
+    {"file:EBGaramond-Regular.otf:mode=node;", "Symbola:mode=node;"})
 }
 \setmainfont{EBGaramond}[
   Extension      = .otf,
@@ -42,7 +49,8 @@
   Ligatures      = {Common},
   RawFeature     = {fallback=brvfallback}]
 % Gothic (blackletter) for the large headings: yfonts' Gothisch, OTF.
-\newfontfamily\gothfamily{ygoth.otf}[RawFeature={fallback=brvfallback}]
+\newfontfamily\gothfamily{ygoth.otf}[RawFeature={fallback=brvgothfallback}]
+\newfontfamily\symbolafamily{Symbola}
 
 \usepackage[latin]{babel}
 
@@ -64,7 +72,7 @@
 % red.
 \NewDocumentCommand\versiculum{}{{\color{rubrum}℣}}
 \NewDocumentCommand\responsum{}{{\color{rubrum}℟}}
-\NewDocumentCommand\crux{m}{{\color{rubrum}#1}}
+\NewDocumentCommand\crux{m}{{\symbolafamily\color{rubrum}#1}}
 % References: black, even inside a rubric.  \xref links its text to its
 % target; \pgref prints the page of the target (replacing the page
 % number of the original edition); \refer is the pointer of a reference
@@ -80,7 +88,8 @@
 \setcounter{DefaultLines}{2}
 \setlength\DefaultNindent{0pt}
 \setlength\DefaultSlope{0pt}
-\renewcommand\LettrineFontHook{\color{rubrum}}
+% Initials: red, in the Gothic font.
+\renewcommand\LettrineFontHook{\gothfamily\color{rubrum}}
 % Initials are slightly oversized so that their tops line up with the
 % ascenders of the first line (EB Garamond: cap height .650 em,
 % ascenders .705 em), not merely with its capitals.  Unscaled, an
@@ -96,12 +105,15 @@
 % (the initial is two lines high): leave the second line free.
 \NewDocumentCommand\lettrineguard{}{\par\ifnum\prevgraf<2 \vspace{\baselineskip}\fi}
 % A large initial that does not begin a paragraph.
-\NewDocumentCommand\initialis{m}{{\fontsize{13pt}{9pt}\selectfont #1}}
+\NewDocumentCommand\initialis{m}{{\gothfamily\fontsize{13pt}{9pt}\selectfont #1}}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% verses
-% Psalm verses, hymn lines, preces: each line its own paragraph, with
-% its continuation lines indented.
-\NewDocumentEnvironment{versus}{}{\par}{\par}
+% Hymn stanzas (and other verse): each line its own paragraph, with its
+% continuation lines indented; the stanza is a block, with space before
+% and after it and (the filter puts \nopagebreak between its lines) not
+% broken across columns or pages.
+\NewDocumentEnvironment{versus}{}
+  {\par\addvspace{.5\baselineskip}}{\par\addvspace{.5\baselineskip}}
 \NewDocumentCommand\versline{}{\hangindent=1em\hangafter=1\relax}
 \NewDocumentEnvironment{brvcenter}{}{\par\begin{center}\setlength\parskip{0pt}}{\end{center}}
 \NewDocumentEnvironment{brvright}{}{\par\begin{flushright}}{\end{flushright}}
@@ -118,6 +130,8 @@
 
 % Lists (Pandoc's compact lists)
 \providecommand\tightlist{\setlength\itemsep{0pt}\setlength\parskip{0pt}}
+% An entry of the indices: a paragraph with a hanging indent, no bullet.
+\NewDocumentCommand\indexitem{}{\hangindent=1em\hangafter=1\relax}
 
 % Tables (calendar and tables of the front matter): full width, small.
 \usepackage{longtable,booktabs,array,calc}
@@ -127,7 +141,7 @@
 \NewMarkClass{brv}
 \usepackage{fancyhdr}
 \fancyhf{}
-\fancyhead[C]{\footnotesize\itshape\FirstMark{brv}}
+\fancyhead[C]{\footnotesize\scshape\FirstMark{brv}}
 \fancyhead[LE,RO]{\footnotesize\thepage}
 \renewcommand\headrulewidth{0pt}
 \pagestyle{fancy}
@@ -145,6 +159,8 @@
 %    2 feast                      In Festo Pretiosissimi Sanguinis...
 %    3 hour                       Ad Laudes; In i. Vesperis
 %    4 nocturn                    In ii. Nocturno
+%      (headings of levels 1 to 5 are in small capitals, except the
+%      psalm headings, which are Gothic)
 %    5 lesson, capitulum, hymn, oration, antiphon, invitatory, psalm,
 %      canticle, absolution, blessing, responsory, versicle, preces,
 %      and their -ref forms ("Oratio ut ad Laudes"), generic
@@ -172,10 +188,12 @@
   { lesson, capitulum, hymn, oration, antiphon, invitatory, psalm,
     canticle, absolution, blessing, responsory, versicle, preces }
   { \__brv_linestyle:nn {#1-ref} { } }
-\__brv_linestyle:nn { rank }     { \itshape \small }
-\__brv_linestyle:nn { source }   { \upshape }
-\__brv_linestyle:nn { citation } { \itshape }
-\__brv_linestyle:nn { variant }  { \itshape }
+% lines of a Gothic heading other than its own (e.g. a citation) and the
+% qualifying lines: small capitals in the text font
+\__brv_linestyle:nn { rank }     { \normalfont \scshape \small }
+\__brv_linestyle:nn { source }   { \normalfont \scshape }
+\__brv_linestyle:nn { citation } { \normalfont \scshape }
+\__brv_linestyle:nn { variant }  { \normalfont \scshape }
 
 % all headings are centred, with the "headformat" below
 \DeclareInstance{headformat}{brv-centred}{hang}{ heading-indent = 0pt }
@@ -206,27 +224,32 @@
   { \gothfamily \fontsize{15pt}{17pt}\selectfont } { 1 }
 \__brv_heading:nnnnnn { season } { 0 } { 4mm plus 2mm minus 1mm } { 2mm plus 1mm }
   { \gothfamily \fontsize{13pt}{15pt}\selectfont } { 1 }
-% Other headings
+% Other headings: small capitals
 \__brv_heading:nnnnnn { date }   { 1 } { 3mm plus 1mm minus 1mm } { .5mm }
-  { \small } { 2 }
+  { \scshape \small } { 2 }
 \__brv_heading:nnnnnn { day }    { 1 } { 3mm plus 1mm minus 1mm } { 1mm }
-  { \large } { 2 }
+  { \scshape \large } { 2 }
 \__brv_heading:nnnnnn { feast }  { 2 } { 2mm plus 1mm minus .5mm } { 1mm }
-  { } { 3 }
+  { \scshape } { 3 }
 \__brv_heading:nnnnnn { hour }   { 3 } { 2mm plus 1mm minus .5mm } { .5mm }
-  { \itshape } { 4 }
+  { \scshape } { 4 }
 \__brv_heading:nnnnnn { nocturn } { 4 } { 1.5mm plus .5mm } { .5mm }
-  { \itshape } { 5 }
+  { \scshape } { 5 }
 \clist_map_inline:nn
-  { lesson, capitulum, hymn, oration, antiphon, invitatory, psalm,
+  { lesson, capitulum, hymn, oration, antiphon, invitatory,
     canticle, absolution, blessing, responsory, versicle, preces, generic,
     source, citation, rank, variant, plain }
   {
     \__brv_heading:nnnnnn {#1} { 5 } { 1mm plus .5mm } { .3mm }
-      { \itshape } { 6 }
+      { \scshape } { 6 }
     \__brv_heading:nnnnnn {#1-ref} { 5 } { 1mm plus .5mm } { .3mm }
-      { \itshape } { 6 }
+      { \scshape } { 6 }
   }
+% psalm headings: Gothic
+\__brv_heading:nnnnnn { psalm } { 5 } { 1.5mm plus .5mm } { .5mm }
+  { \gothfamily \fontsize{11pt}{13pt}\selectfont } { 6 }
+\__brv_heading:nnnnnn { psalm-ref } { 5 } { 1.5mm plus .5mm } { .5mm }
+  { \gothfamily \fontsize{11pt}{13pt}\selectfont } { 6 }
 % part headings begin a new page
 \DeclareInstance{heading}{brv-part}{display}
   {

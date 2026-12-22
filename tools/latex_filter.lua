@@ -26,7 +26,6 @@ for _, c in ipairs(ITEMS) do LEVEL[c] = 5; LEVEL[c .. '-ref'] = 5 end
 -- lines that belong to a neighbouring heading rather than being one
 local ATTACH_PREV = set { 'rank', 'citation' }
 local ATTACH_NEXT = set { 'source', 'variant' }
-local GOTHIC = set { 'part', 'title', 'month', 'season' }
 -- headings that run across both columns (the others stand in a column)
 local SPANNING = set { 'part', 'month', 'season' }
 local BOOKMARK = set { 'part', 'title', 'month', 'season', 'date', 'day', 'feast' }
@@ -199,17 +198,17 @@ local function line_ids(para)
   return ids
 end
 
--- Title case for the Gothic headings: all-capital words become
--- capitalised (blackletter capitals are not set in runs); Roman numerals
--- stay in capitals.
-local ROMAN = '^M?M?M?C?[MD]?C?C?C?X?[CL]?X?X?X?I?[XV]?I?I?I?$'
+-- Titling capitals: words printed in capitals throughout become
+-- capitalised words ("DOMINICA I. ADVENTUS" -> "Dominica I. Adventus").
+-- Kept as printed: Roman numerals, single letters, dotted initials
+-- (B.M.V.) and the doubled-letter plural abbreviations (SS., PP., BB.,
+-- FF., OO.).  Within a run of capitals, minor words (et, de, in, ad...)
+-- become lower case except at the start of a line or paragraph.
 local function is_roman(w)
   if w == '' then return false end
-  -- validate with a stricter pattern
-  local p = { 'M*', '(CM|CD|D?C?C?C?)', '(XC|XL|L?X?X?X?)', '(IX|IV|V?I?I?I?)' }
   local function strip(s, alts)
     for _, a in ipairs(alts) do
-      if a ~= '' and s:sub(1, #a) == a then return s:sub(#a + 1) end
+      if s:sub(1, #a) == a then return s:sub(#a + 1) end
     end
     return s
   end
@@ -222,33 +221,126 @@ end
 
 local MINOR = set { 'et', 'ac', 'atque', 'de', 'in', 'ad', 'pro', 'ex', 'e', 'a',
                     'ab', 'cum', 'per', 'sub', 'post', 'ante', 'super', 'inter',
-                    'infra', 'extra', 'ut', 'vel', 'seu', 'sive', 'que', 'usque' }
-local function titlecase_word(w, notfirst)
-  if notfirst and MINOR[pandoc.text.lower(w)] then return pandoc.text.lower(w) end
-  local up = pandoc.text.upper(w)
-  local low = pandoc.text.lower(w)
-  if w ~= up or w == low then return w end
-  local letters = w:gsub('[^%a\128-\255]', '')
-  if is_roman(letters) then return w end
-  if pandoc.text.len(letters) < 2 then return w end
-  local first = pandoc.text.sub(w, 1, 1)
-  local rest = pandoc.text.sub(w, 2)
-  -- keep a leading punctuation mark with the first letter
-  if not first:match('[%a\128-\255]') then
-    return first .. titlecase_word(rest)
-  end
-  return first .. pandoc.text.lower(rest)
+                    'infra', 'extra', 'ut', 'vel', 'seu', 'sive', 'usque', 'tum',
+                    'nec', 'non', 'si', 'ubi', 'quo', 'qui', 'quæ', 'est' }
+
+local function letters_of(w) return (w:gsub('[^%a\128-\255]', '')) end
+local function is_caps(w)
+  local l = letters_of(w)
+  return l ~= '' and l == pandoc.text.upper(l) and l ~= pandoc.text.lower(l)
 end
 
-local function titlecase(inlines)
-  local n = 0
-  return pandoc.Inlines(inlines):walk {
-    Str = function(el)
-      local parts = {}
-      n = n + 1
-      for seg in (el.text .. '-'):gmatch('([^-]*)-') do table.insert(parts, titlecase_word(seg, n > 1)) end
-      return pandoc.Str(table.concat(parts, '-'))
+-- is this segment (a word without hyphens) one to convert?
+local function convertible(seg)
+  local l = letters_of(seg)
+  if pandoc.text.len(l) < 2 or not is_caps(seg) then return false end
+  if is_roman(l) then return false end
+  if seg:find('%a%.%a') then return false end                -- B.M.V.
+  if pandoc.text.len(l) == 2 and pandoc.text.sub(l, 1, 1) == pandoc.text.sub(l, 2, 2)
+     and seg:find('%.') then return false end                -- SS. PP. BB.
+  return true
+end
+
+local function cap_segment(seg)
+  -- capitalise the first letter, lower the rest (keep leading punctuation)
+  local i = 1
+  local n = pandoc.text.len(seg)
+  while i <= n and not pandoc.text.sub(seg, i, i):match('[%a\128-\255]') do i = i + 1 end
+  return pandoc.text.sub(seg, 1, i) .. pandoc.text.lower(pandoc.text.sub(seg, i + 1))
+end
+
+local function retitle_word(w, first, caps_context)
+  local parts = {}
+  for seg in (w .. '-'):gmatch('([^-]*)-') do
+    local l = pandoc.text.lower(letters_of(seg))
+    if convertible(seg) then
+      if not first and MINOR[l] then seg = pandoc.text.lower(seg) else seg = cap_segment(seg) end
+    elseif caps_context and not first and MINOR[l] and pandoc.text.len(l) == 1
+           and not seg:find('%.') and is_caps(seg) then
+      seg = pandoc.text.lower(seg)                          -- "A" in "MARIÆ A S. JOSEPHO"
     end
+    table.insert(parts, seg)
+    first = false
+  end
+  return table.concat(parts, '-')
+end
+
+-- apply to the words of one paragraph or heading line
+local function titling(inlines)
+  local strs = {}
+  pandoc.Inlines(inlines):walk { Str = function(el) table.insert(strs, el.text) end }
+  if #strs == 0 then return inlines end
+  local new = {}
+  for k, w in ipairs(strs) do
+    local prev_caps = k > 1 and convertible(strs[k - 1])
+    local next_caps = k < #strs and is_caps(strs[k + 1])
+    new[k] = retitle_word(w, k == 1, prev_caps and next_caps)
+  end
+  local k = 0
+  return pandoc.Inlines(inlines):walk {
+    Str = function(el) k = k + 1; if new[k] ~= el.text then return pandoc.Str(new[k]) end end
+  }
+end
+
+-- Terminal periods of heading lines are removed, but not the period of
+-- an abbreviation ("Antiph.", "Conf.", "Novembr.", "SS.").  The period
+-- goes after a number, a Roman numeral (also with final j: iij.), a
+-- section letter (Cap. 1. b.), a Hebrew letter (Ps. 118: Aleph.), and a
+-- full word.  A word counts as full if it occurs often enough in the
+-- book without a period, or else if it has a Latin inflectional ending.
+local bare, dotted = {}, {}
+local function collect_bare(doc)
+  doc:walk { Str = function(el)
+    for w in el.text:gmatch('[^%s]+') do
+      local core = pandoc.text.lower((w:gsub('[,;:%?!%)%(%*»«%.]', '')))
+      if core ~= '' then
+        if w:find('%.$') then dotted[core] = (dotted[core] or 0) + 1
+        else bare[core] = (bare[core] or 0) + 1 end
+      end
+    end
+  end }
+end
+
+local HEBREW = set { 'aleph', 'beth', 'ghimel', 'gimel', 'daleth', 'he', 'vau', 'zain',
+                     'heth', 'teth', 'jod', 'caph', 'lamed', 'mem', 'nun', 'samech',
+                     'ain', 'phe', 'sade', 'coph', 'res', 'sin', 'schin', 'tau' }
+local ENDINGS = { 'a', 'e', 'i', 'o', 'u', 'y', 'æ', 'œ', 'us', 'um', 'is', 'es', 'as',
+                  'os', 'am', 'ur', 'or', 'er', 'it', 'et', 'at', 'unt', 'ent', 'ix', 'ex' }
+
+-- abbreviations that look like full words by their ending
+local ABBREV = set { 'annunt', 'invitat', 'invitator', 'genit', 'init', 'ini', 'pent',
+                     'bapt', 'mor', 'ant', 'temp', 'conf', 'pont' }
+local function full_word(core)
+  local l = pandoc.text.lower(core)
+  if ABBREV[l] then return false end
+  local b, d = bare[l] or 0, dotted[l] or 0
+  if b > 0 and b >= 0.2 * (b + d) then return true end
+  if pandoc.text.len(l) < 4 then return false end
+  for _, e in ipairs(ENDINGS) do
+    if l:sub(-#e) == e then return true end
+  end
+  return false
+end
+
+local function strip_terminal_period(inlines)
+  local strs = {}
+  pandoc.Inlines(inlines):walk { Str = function(el) table.insert(strs, el.text) end }
+  if #strs == 0 then return inlines end
+  local last = strs[#strs]
+  if not last:find('%.$') then return inlines end
+  local core = last:gsub('%.$', '')
+  local l = letters_of(core)
+  local lower = pandoc.text.lower(l)
+  local strip = core:match('^%d+$')
+     or (l ~= '' and l == lower and is_roman(pandoc.text.upper((lower:gsub('j$', 'i')))))
+     or (l ~= '' and l == pandoc.text.upper(l) and pandoc.text.len(l) > 1 and is_roman(l))
+     or core:match('^[a-h]$') or core:match('^[IVX]$')
+     or HEBREW[lower]
+     or (pandoc.text.len(l) > 1 and l ~= pandoc.text.upper(l) and full_word(core))
+  if not strip then return inlines end
+  local k = 0
+  return pandoc.Inlines(inlines):walk {
+    Str = function(el) k = k + 1; if k == #strs then return pandoc.Str(core) end end
   }
 end
 
@@ -280,11 +372,10 @@ local function make_heading(group)
   local ids, linesTex, plainMain = {}, {}, {}
   for _, ln in ipairs(group.lines) do
     for _, id in ipairs(line_ids(ln.para)) do table.insert(ids, id) end
-    local inl = unwrap_heading_spans(ln.para.content)
-    if GOTHIC[ln.cls] then inl = titlecase(inl) end
+    local inl = strip_terminal_period(unwrap_heading_spans(ln.para.content))
+    if ln.cls == main then table.insert(plainMain, stringify(inl)) end
     inl = conv(lettrines(inl))
     table.insert(linesTex, '\\brvline{' .. ln.cls .. '}{' .. to_latex(inl) .. '}')
-    if ln.cls == main then table.insert(plainMain, stringify(ln.para)) end
   end
   local keys = {}
   local ptxt = texescape(table.concat(plainMain, ' '):gsub('%s+', ' '))
@@ -382,13 +473,53 @@ local function split_lines(inlines)
   return res
 end
 
+-- In the Kalendarium only the last column (the feasts) needs to wrap:
+-- the other columns get the width of their longest entry (or of the
+-- longest word of their heading), the last column the rest.
+function kalendarium_widths(tbl)
+  local head = ''
+  for _, row in ipairs(tbl.head.rows) do
+    for _, cell in ipairs(row.cells) do head = head .. ' ' .. stringify(cell.contents) end
+  end
+  if not head:find('Cyclus Epactar') then return end
+  local n = #tbl.colspecs
+  local maxlen = {}
+  for c = 1, n do maxlen[c] = 1 end
+  local function scan(rows, words)
+    for _, row in ipairs(rows) do
+      for c, cell in ipairs(row.cells) do
+        local txt = stringify(cell.contents)
+        local l = 0
+        if words then
+          for w in txt:gmatch('%S+') do l = math.max(l, pandoc.text.len(w)) end
+        else
+          l = pandoc.text.len(txt)
+        end
+        if c <= n then maxlen[c] = math.max(maxlen[c], l) end
+      end
+    end
+  end
+  scan(tbl.head.rows, true)
+  for _, body in ipairs(tbl.bodies) do scan(body.body, false) end
+  local CHARS = 70            -- characters of footnote size in the text width
+  local used = 0
+  local specs = {}
+  for c = 1, n - 1 do
+    local w = (maxlen[c] + 1.5) / CHARS
+    used = used + w
+    specs[c] = { tbl.colspecs[c][1], w }
+  end
+  specs[n] = { tbl.colspecs[n][1], math.max(0.4, 1 - used) }
+  tbl.colspecs = specs
+end
+
 local process_blocks
 
 local function process_block(b, ctx, dest)
   local t = b.t
   if t == 'Div' and has(b, 'heading') then
     for _, g in ipairs(heading_groups(b)) do
-      if SPANNING[g.cls] then colsOff() else colsOn() end
+      if SPANNING[g.cls] or ctx.span then colsOff() else colsOn() end
       table.insert(dest, rawb(make_heading(g)))
     end
     return
@@ -402,12 +533,15 @@ local function process_block(b, ctx, dest)
   end
   if t == 'Table' then
     colsOff()
+    kalendarium_widths(b)
     table.insert(dest, rawb('\\begin{brvtable}'))
     table.insert(dest, b)
     table.insert(dest, rawb('\\end{brvtable}'))
     return
   end
-  if t ~= 'Div' or has(b, 'center') or has(b, 'right') then colsOn() end
+  if t ~= 'Div' or has(b, 'center') or has(b, 'right') then
+    if ctx.span then colsOff() else colsOn() end
+  end
   if t == 'Div' and (has(b, 'center') or has(b, 'right')) then
     local env = has(b, 'center') and 'brvcenter' or 'brvright'
     table.insert(dest, rawb('\\begin{' .. env .. '}'))
@@ -426,8 +560,11 @@ local function process_block(b, ctx, dest)
       -- each verse line is a paragraph of its own; but a line that begins
       -- with a two-line initial is kept in one paragraph with the line
       -- after it (joined by a line break), so that the initial spans them
-      table.insert(dest, rawb('\\begin{versus}'))
+      -- a stanza is set as a block: space before and after it, and (if it
+      -- is not too long to fit a column) no column break inside it
       local lines = split_lines(b.content)
+      local keep = #lines <= 10
+      table.insert(dest, rawb('\\begin{versus}'))
       local k = 1
       while k <= #lines do
         local inl = pandoc.Inlines { raw('\\versline ') }
@@ -440,6 +577,7 @@ local function process_block(b, ctx, dest)
         end
         table.insert(dest, pandoc.Para(inl))
         k = k + 1
+        if keep and k <= #lines then table.insert(dest, rawb('\\nopagebreak')) end
       end
       table.insert(dest, rawb('\\end{versus}'))
     else
@@ -480,14 +618,22 @@ local function process_block(b, ctx, dest)
     return
   end
   if t == 'BulletList' then
-    local items = {}
+    -- the indices (and a list in the front matter): ordinary paragraphs
+    -- with a hanging indent, no bullets
     for _, it in ipairs(b.content) do
       local d = {}
       process_blocks(it, { top = false, noverse = ctx.noverse }, d)
-      table.insert(items, d)
+      local done = false
+      for _, x in ipairs(d) do
+        if not done and (x.t == 'Para' or x.t == 'Plain') then
+          local inl = pandoc.Inlines { raw('\\indexitem ') }
+          inl:extend(x.content)
+          x = pandoc.Para(inl)
+          done = true
+        end
+        table.insert(dest, x)
+      end
     end
-    b.content = items
-    table.insert(dest, b)
     return
   end
   if t == 'BlockQuote' then
@@ -500,11 +646,46 @@ local function process_block(b, ctx, dest)
   table.insert(dest, b)
 end
 
+-- Headings and short lines (captions) that stand directly before a
+-- table run across both columns, like the table itself.
+local function plain_len(b)
+  return pandoc.text.len(stringify(b))
+end
+local function before_table(blocks)
+  local mark = {}
+  for i, b in ipairs(blocks) do
+    if b.t == 'Table' then
+      local j = i - 1
+      while j >= 1 do
+        local x = blocks[j]
+        local ok = (x.t == 'Div' and has(x, 'heading')) or x.t == 'RawBlock'
+                   or ((x.t == 'Para' or x.t == 'Plain') and plain_len(x) < 160)
+        if not ok then break end
+        mark[j] = true
+        j = j - 1
+      end
+    end
+  end
+  return mark
+end
+
 process_blocks = function(blocks, ctx, dest)
-  for _, b in ipairs(blocks) do process_block(b, ctx, dest) end
+  local mark = ctx.top and before_table(blocks) or {}
+  for i, b in ipairs(blocks) do
+    if mark[i] then
+      process_block(b, { top = ctx.top, noverse = ctx.noverse, span = true }, dest)
+    else
+      process_block(b, ctx, dest)
+    end
+  end
 end
 
 function Pandoc(doc)
+  collect_bare(doc)
+  doc = doc:walk {
+    Para = function(b) return pandoc.Para(titling(b.content)) end,
+    Plain = function(b) return pandoc.Plain(titling(b.content)) end,
+  }
   process_blocks(doc.blocks, { top = true, noverse = false }, out)
   colsOff()
   local d = pandoc.Pandoc(out, doc.meta)
