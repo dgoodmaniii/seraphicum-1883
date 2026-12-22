@@ -16,7 +16,7 @@
 
 []{#officium-parvum-bmv-vesperae}[[Ad Vesperas]{.hour-inrub}.]{.rubric} Ave Maria, [secreto, quæ dicitur semper in principio omnium Horarum Beatæ Mariæ, quando non conjunguntur cum Officio diei.]{.rubric}
 
-℣. Deus, in adjutorium meum intende. \
+℣. ✚ Deus, in adjutorium meum intende. \
 ℟. Domine, ad adjuvandum me festina. Gloria Patri. Sicut erat.
 
 [In fine]{.rubric} Alleluja [ad omnes [Horas]{.hour-inrub} per totum annum, præterquam a Septuagesima usque ad Sabbatum sanctum, cujus loco tunc dicitur,]{.rubric} Laus tibi, Domine, Rex æternæ gloriæ.
@@ -58,7 +58,7 @@ Kyrie eleison. Christe, eleison. Kyrie, eleison. ℣. Dominus vobiscum. ℟. Et 
 
 [Ave, Maria, [ut supra.]{.rubric}](#officium-parvum-bmv-vesperae)
 
-℣. Converte nos, Deus salutaris noster. ℟. Et averte iram tuam a nobis. ℣. Deus, in adjutorium. Gloria Patri. Alleluja, [vel]{.rubric} Laus tibi, Domine.
+℣. ☨ Converte nos, Deus salutaris noster. ℟. Et averte iram tuam a nobis. ℣. ✚ Deus, in adjutorium. Gloria Patri. Alleluja, [vel]{.rubric} Laus tibi, Domine.
 
 [Psalmi]{.psalm-ref} [Sæpe expugnaverunt me.](01-psalterium.md#psalmus-128) [De profundis,](01-psalterium.md#psalmus-129) [et]{.rubric} [Domine, non est exaltatum,](01-psalterium.md#psalmus-130) [ut [in Vesperis]{.hour-inrub} Feriæ quartæ.]{.rubric} [112.](01-psalterium.md#psalterium-feria-iv-vesperae)
 
@@ -110,7 +110,7 @@ Kyrie, eleison. Christe, eleison. Kyrie, eleison. ℣. Dominus vobiscum. ℟. Et
 
 [Ave, Maria, [ut supra.]{.rubric}](#officium-parvum-bmv-vesperae)
 
-℣. Domine, labia mea aperies. ℟. Et os meum annuntiabit laudem tuam. ℣. Deus, in adjutorium. Gloria Patri. Alleluja, [vel]{.rubric} Laus tibi, Domine.
+℣. ✠ Domine, labia mea aperies. ℟. Et os meum annuntiabit laudem tuam. ℣. ✚ Deus, in adjutorium. Gloria Patri. Alleluja, [vel]{.rubric} Laus tibi, Domine.
 
 [Invitatorium.]{.invitatory} Ave Maria, gratia plena: Dominus tecum. [Psalm.]{.psalm-ref} [Venite. 1.](01-psalterium.md#invitatorium-venite)
 
@@ -209,7 +209,7 @@ Kyrie, eleison. Christe, eleison. Kyrie, eleison. ℣. Dominus vobiscum. ℟. Et
 [AD PRIMAM.]{#officium-parvum-bmv-prima .hour}
 :::
 
-[Ave, Maria, [etc.]{.rubric}](#officium-parvum-bmv-vesperae) ℣. Deus, in adjutorium.
+[Ave, Maria, [etc.]{.rubric}](#officium-parvum-bmv-vesperae) ℣. ✚ Deus, in adjutorium.
 
 [Hymnus.]{.hymn-ref} [Memento, [ut supra]{.rubric} cxxxvii.](#hymnus-memento-rerum-conditor-officium-parvum)
 
@@ -237,7 +237,7 @@ Kyrie, eleison. Christe, eleison. Kyrie, eleison. ℣. Dominus vobiscum. ℟. Et
 [AD TERTIAM]{#officium-parvum-bmv-tertia .hour}
 :::
 
-[Ave, Maria, [etc.]{.rubric}](#officium-parvum-bmv-vesperae) ℣. Deus, in adjutorium.
+[Ave, Maria, [etc.]{.rubric}](#officium-parvum-bmv-vesperae) ℣. ✚ Deus, in adjutorium.
 
 [Hymnus.]{.hymn-ref} [Memento, [ut supra.]{.rubric} cxxxvii.](#hymnus-memento-rerum-conditor-officium-parvum)
 
@@ -265,7 +265,7 @@ Kyrie, eleison. Christe, eleison. Kyrie, eleison. ℣. Dominus vobiscum. ℟. Et
 [AD SEXTAM.]{#officium-parvum-bmv-sexta .hour}
 :::
 
-[Ave Maria, [etc.]{.rubric}](#officium-parvum-bmv-vesperae) ℣. Deus, in adjutorium.
+[Ave Maria, [etc.]{.rubric}](#officium-parvum-bmv-vesperae) ℣. ✚ Deus, in adjutorium.
 
 [Hymnus.]{.hymn-ref} [Memento, [ut supra.]{.rubric} cvi.](#hymnus-memento-rerum-conditor-officium-parvum)<!-- sic: cvi. for cxxxvii. -->
 
@@ -296,7 +296,7 @@ Kyrie, eleison. Christe, eleison. Kyrie eleison. ℣. Dominus vobiscum. ℟. Et 
 [AD NONAM.]{#officium-parvum-bmv-nona .hour}
 :::
 
-[Ave, Maria, [etc.]{.rubric}](#officium-parvum-bmv-vesperae) ℣. Deus, in adjutorium.
+[Ave, Maria, [etc.]{.rubric}](#officium-parvum-bmv-vesperae) ℣. ✚ Deus, in adjutorium.
 
 [Hymnus.]{.hymn-ref} [Memento, [ut supra.]{.rubric} cvi.](#hymnus-memento-rerum-conditor-officium-parvum)<!-- sic: cvi. for cxxxvii. -->
 
@@ -2091,7 +2091,7 @@ Oremus. [Oratio.]{.oration}
 
 [[C]{.lettrine}[lericus]{.smallcaps} in ipso itineris ingressu, si solus fuerit, dicat quæ sequuntur in singulari; si cum sociis, in plurali [Ant.]{.antiphon-inrub}]{.rubric} In viam pacis.
 
-[Canticum.]{.canticle-ref} [Benedictus Dominus Deus Israel. 20.](01-psalterium.md#canticum-benedictus)
+[Canticum.]{.canticle} ✚ [Benedictus Dominus Deus Israel. 20.](01-psalterium.md#canticum-benedictus)
 
 [In fine]{.rubric} Gloria Patri.
 
@@ -2492,7 +2492,7 @@ Confiteor etc. Misereatur etc. Indulgentiam etc.
 
 Dominus Noster Jesus Christus, qui Beato Petro Apostolo dedit potestatem ligandi atque solvendi, Ille vos absolvat ab omni vinculo delictorum, ut habeatis vitam æternam, et vivatis in sæcula sæculorum. Amen.
 
-Per sacratissimam Passionem et Mortem Domini Nostri Jesu Christi; precibus et meritis Beatissimæ semper Virginis Mariæ, Beatorum Apostolorum Petri et Pauli, Beati <!-- pdf 1941 = p. clxxx -->[]{#pg-clxxx} Patris Nostri N. et omnium Sanctorum, auctoritate a Summis Pontificibus mihi concessa, plenariam Indulgentiam omnium peccatorum vestrorum vobis impertior. In nomine Patris, ✠ et Filii, et Spiritus Sancti. Amen.
+Per sacratissimam Passionem et Mortem Domini Nostri Jesu Christi; precibus et meritis Beatissimæ semper Virginis Mariæ, Beatorum Apostolorum Petri et Pauli, Beati <!-- pdf 1941 = p. clxxx -->[]{#pg-clxxx} Patris Nostri N. et omnium Sanctorum, auctoritate a Summis Pontificibus mihi concessa, plenariam Indulgentiam omnium peccatorum vestrorum vobis impertior. In nomine Patris, ✚<!-- the original prints ✠ here; changed to the Greek cross, which this edition uses for the sign of the cross (the Maltese cross marks the cross on the lips) --> et Filii, et Spiritus Sancti. Amen.
 
 [Si hæc Indulgentia immediate post Sacramentalem absolutionem impertiatur, reliquis omissis, Sacerdos absolute incipiat a verbis:]{.rubric} Dominus Noster Jesus Christus etc., [et ita prosequatur usque ad finem, plurali tantum numero in singularem immutato.]{.rubric}
 

@@ -28,10 +28,10 @@
 
 [Deinde clara voce dicitur [℣.]{.versicle-inrub}]{.rubric}
 
-[]{#domine-labia-mea}[D]{.lettrine}omine, labia mea aperies.\
+[]{#domine-labia-mea}✠ [D]{.lettrine}omine, labia mea aperies.\
 ℟. Et os meum annuntiabit laudem tuam.
 
-[]{#deus-in-adjutorium}℣. Deus, in adjutorium meum intende.\
+[]{#deus-in-adjutorium}℣. ✚ Deus, in adjutorium meum intende.\
 ℟. Domine, ad adjuvandum me festina.
 
 Gloria Patri, et Filio, et Spiritui sancto.\
@@ -1096,7 +1096,7 @@ In te, Domine, speravi: non confundar in æternum.
 [AD LAUDES.]{#psalterium-dominica-laudes .hour}
 :::
 
-[D]{.lettrine}eus, in adjutorium meum intende.
+✚ [D]{.lettrine}eus, in adjutorium meum intende.
 
 <!-- pdf 0123 = p. 16 -->
 []{#pg-16}℟. Domine, ad adjuvandum me festina.
@@ -1511,7 +1511,7 @@ In sempiterna sæcula. Amen.
 []{#canticum-benedictus}[Canticum Zachariæ. Lucæ 1. 68.]{.canticle}
 :::
 
-[B]{.lettrine}enedictus Dominus Deus Israel, \* quia visitavit, et fecit redemptionem plebis suæ:
+✚ [B]{.lettrine}enedictus Dominus Deus Israel, \* quia visitavit, et fecit redemptionem plebis suæ:
 
 Et erexit cornu salutis nobis: \* in domo David pueri sui.
 
@@ -1545,7 +1545,7 @@ Gloria Patri.
 
 Pater. Ave Maria. Credo.
 
-℣. [Deus, in adjutorium,](#psalterium-dominica-laudes) [ut supra 15.]{.rubric}
+℣. ✚ [Deus, in adjutorium,](#psalterium-dominica-laudes) [ut supra 15.]{.rubric}
 
 ::: heading
 []{#hymnus-jam-lucis}[Hymnus.]{.hymn}
@@ -1881,7 +1881,7 @@ Hæc est fides catholica: \* quam nisi quisque fideliter, firmiterque crediderit
 
 ℟. Et spiritu principali confirma me.
 
-℣. Adjutorium nostrum in nomine Domini.
+℣. ✚ Adjutorium nostrum in nomine Domini.
 
 ℟. Qui fecit cœlum, et terram.
 
@@ -1905,7 +1905,7 @@ Hæc est fides catholica: \* quam nisi quisque fideliter, firmiterque crediderit
 
 [M]{.lettrine}[isereatur]{.smallcaps} vestri omnipotens Deus, et dimissis peccatis vestris, perducat vos ad vitam æternam. ℟. Amen.
 
-[]{#indulgentiam}[I]{.lettrine}[ndulgentiam]{.smallcaps}, absolutionem, et remissionem peccatorum nostrorum tribuat nobis omnipotens, et misericors Dominus. ℟. Amen.
+[]{#indulgentiam}✚ [I]{.lettrine}[ndulgentiam]{.smallcaps}, absolutionem, et remissionem peccatorum nostrorum tribuat nobis omnipotens, et misericors Dominus. ℟. Amen.
 
 [Et prosequitur]{.rubric} ℣. Dignare, Domine, die isto. ℟. Sine peccato nos custodire.
 
@@ -2013,7 +2013,7 @@ Oremus. [Oratio.]{.oration}
 
 ℣. Benedicite.
 
-℟. Deus. [Benedictio.]{.blessing} Dominus nos benedicat, et ab omni malo defendat, et ad vitam perducat æternam: et fidelium animæ per misericordiam Dei requiescant in pace.
+℟. Deus. [Benedictio.]{.blessing} ✚ Dominus nos benedicat, et ab omni malo defendat, et ad vitam perducat æternam: et fidelium animæ per misericordiam Dei requiescant in pace.
 
 ℟. Amen.
 
@@ -2021,7 +2021,7 @@ Oremus. [Oratio.]{.oration}
 [IN FERIALI OFFICIO EXTRA TEMPUS PASCHALE, AD PRIMAM.]{#psalterium-feria-prima .title}
 :::
 
-Pater. Ave. Credo. ℣. [Deus in adjutorium. 15.](#psalterium-dominica-laudes)
+Pater. Ave. Credo. ℣. ✚ [Deus in adjutorium. 15.](#psalterium-dominica-laudes)
 
 [Hymnus.]{.hymn-ref} [Jam lucis orto sidere. 21.](#hymnus-jam-lucis)
 
@@ -2272,7 +2272,7 @@ Annuntiabitur Domino generatio ventura: \* et annuntiabunt cœli justitiam ejus 
 
 ℟. Et spiritu principali confirma me.
 
-[Quando [ad Laudes]{.hour-inrub} non sunt dictæ [Preces]{.preces-inrub} feriales, statim dicit.]{.rubric} Adjutorium nostrum, [et]{.rubric} [Confiteor Deo, etc.](#confiteor) [ut sup. [25](#confiteor).]{.rubric}
+[Quando [ad Laudes]{.hour-inrub} non sunt dictæ [Preces]{.preces-inrub} feriales, statim dicit.]{.rubric} ✚ Adjutorium nostrum, [et]{.rubric} [Confiteor Deo, etc.](#confiteor) [ut sup. [25](#confiteor).]{.rubric}
 
 [Quando autem [ad Laudes]{.hour-inrub} dictæ sunt [Preces]{.preces-inrub} feriales inferius positæ [post [Laud.]{.hour-inrub} Feriæ ii.](#preces-feriales-laudes), tunc [ad Primam]{.hour-inrub} prædictæ Præces, et sequentes dicuntur flexis genibus.]{.rubric}
 
@@ -2325,7 +2325,7 @@ Annuntiabitur Domino generatio ventura: \* et annuntiabunt cœli justitiam ejus 
 
 ℟. Renovabitur ut aquilæ juventus tua.
 
-℣. Adjutorium nostrum in nomine Domini.
+℣. ✚ Adjutorium nostrum in nomine Domini.
 
 ℟. Qui fecit cœlum, et terram.
 
@@ -2345,7 +2345,7 @@ Annuntiabitur Domino generatio ventura: \* et annuntiabunt cœli justitiam ejus 
 [AD TERTIAM.]{#psalterium-tertia .hour}
 :::
 
-Pater. Ave. Deus, in adjutorium.
+Pater. Ave. ✚ Deus, in adjutorium.
 
 ::: heading
 []{#hymnus-nunc-sancte}[Hymnus.]{.hymn}
@@ -2568,7 +2568,7 @@ Oremus. [[Oratio]{.oration-inrub} conveniens.]{.rubric}
 [AD SEXTAM.]{#psalterium-sexta .hour}
 :::
 
-Pater. Ave. Deus, in adjutorium.
+Pater. Ave. ✚ Deus, in adjutorium.
 
 ::: heading
 []{#hymnus-rector-potens}[Hymnus.]{.hymn}
@@ -2784,7 +2784,7 @@ Propterea ad omnia mandata tua dirigebar: \* omnem viam iniquam odio habui. [Ant
 [AD NONAM.]{#psalterium-nona .hour}
 :::
 
-Pater noster. Ave Maria. Deus, in adjutorium.
+Pater noster. Ave Maria. ✚ Deus, in adjutorium.
 
 ::: heading
 []{#hymnus-rerum-deus-tenax}[Hymnus.]{.hymn}
@@ -3000,7 +3000,7 @@ Erravi sicut ovis, quæ periit: \* quære servum tuum, quia mandata tua non sum 
 [FERIA SECUNDA]{#psalterium-feria-ii-matutinum .day} [AD MATUTINUM.]{.hour}
 :::
 
-Pater noster. Ave Maria. Credo. ℣. [Domine labia mea, ut sup. 1.](#domine-labia-mea)
+Pater noster. Ave Maria. Credo. ℣. ✠ [Domine labia mea, ut sup. 1.](#domine-labia-mea)
 
 [Invitatorium]{.invitatory} Venite, \* Exultemus Domino.
 
@@ -3653,7 +3653,7 @@ Intende in adjutorium meum, \* Domine Deus salutis meæ.
 [AD LAUDES.]{#psalterium-feria-ii-laudes .hour}
 :::
 
-[Deus, in adjutorium meum, ut supra 15.](#psalterium-dominica-laudes)
+✚ [Deus, in adjutorium meum, ut supra 15.](#psalterium-dominica-laudes)
 
 []{#rubrica-laudes-feriales}[Tempore Paschali dicuntur [Psalmi]{.psalm-inrub}, et [Antiphonæ]{.antiphon-inrub} de Dominica ii. Capitul. vero, [Hymn.]{.hymn-inrub} [℣.]{.versicle-inrub} et [Antiph.]{.antiphon-inrub} ad Benedictus, ut in Proprio de Tempore. Aliis temporibus per Annum, quando non assignantur propriæ [Antiphonæ]{.antiphon-inrub}, dicitur [Antiphona]{.antiphon-inrub}]{.rubric} Miserere.
 
@@ -7897,7 +7897,7 @@ Amen.
 [DOMINICA]{#psalterium-vesperae .day} [AD VESPERAS.]{.hour}
 :::
 
-Pater noster. Ave, Maria. ℣. [Deus in adjutorium. 15.](#psalterium-dominica-laudes)
+Pater noster. Ave, Maria. ℣. ✚ [Deus in adjutorium. 15.](#psalterium-dominica-laudes)
 
 [Antiph.]{.antiphon} Dixit Dominus.
 
@@ -8116,7 +8116,7 @@ Amen.
 []{#canticum-magnificat}[Canticum B. Mariæ Virginis. Luc. 1. c.]{.canticle}
 :::
 
-[M]{.lettrine}[agnificat]{.smallcaps} \* anima mea Dominum.
+✚ [M]{.lettrine}[agnificat]{.smallcaps} \* anima mea Dominum.
 
 Et exultavit spiritus meus \* in Deo salutari meo.
 
@@ -9504,11 +9504,11 @@ Amen.
 
 [F]{.lettrine}[ratres]{.smallcaps}, sobrii estote, et vigilate: quia adversarius vester diabolus tamquam leo rugiens circuit, quærens quem devoret: cui resistite fortes in fide. Tu autem, Domine, miserere nobis. ℟. Deo gratias.
 
-℣. Adjutorium nostrum in nomine <!-- pdf 0232 = p. 125 -->[]{#pg-125} Domini. ℟. Qui fecit cœlum et terram. Pater noster, [dicitur totum secreto.]{.rubric}
+℣. ✚ Adjutorium nostrum in nomine <!-- pdf 0232 = p. 125 -->[]{#pg-125} Domini. ℟. Qui fecit cœlum et terram. Pater noster, [dicitur totum secreto.]{.rubric}
 
 [Deinde Hebdomadarius facit Confessionem, et alia, ut habetur in [Psalterio [ad Primam]{.hour-inrub}. 25](#confiteor) Et facta [Absolutione]{.absolution-inrub}, dicitur [℣.]{.versicle-inrub}]{.rubric}
 
-[]{#versus-converte-nos-completorii}[C]{.lettrine}[onverte]{.smallcaps} nos, Deus salutaris noster ℟. Et averte iram tuam a nobis. ℣. Deus, in adjutorium meum intende. ℟. Domine, ad adjuvandum me festina. Gloria Patri. Sicut erat.
+[]{#versus-converte-nos-completorii}☨ [C]{.lettrine}[onverte]{.smallcaps} nos, Deus salutaris noster ℟. Et averte iram tuam a nobis. ℣. ✚ Deus, in adjutorium meum intende. ℟. Domine, ad adjuvandum me festina. Gloria Patri. Sicut erat.
 
 [Antiph.]{.antiphon} Miserere.
 
@@ -9650,7 +9650,7 @@ Amen.
 []{#canticum-nunc-dimittis}[Canticum Simeonis. Luc. 2. c.]{.canticle}
 :::
 
-[N]{.lettrine}[unc]{.smallcaps} dimittis servum tuum Domine, \* secundum verbum tuum in pace.
+✚ [N]{.lettrine}[unc]{.smallcaps} dimittis servum tuum Domine, \* secundum verbum tuum in pace.
 
 Quia viderunt oculi mei \* salutare tuum.
 
@@ -9676,7 +9676,7 @@ Gloria Patri.
 
 ℣. Dominus vobiscum. ℟. Et cum spiritu tuo. ℣. Benedicamus Domino. ℟. Deo gratias.
 
-[Benedictio.]{.blessing} Benedicat, et custodiat nos omnipotens, et misericors Dominus, Pater, et Filius, et Spiritus sanctus. ℟. Amen. [Et non dicitur,]{.rubric} Fidelium animæ, [sed immediate dicitur una ex infrascriptis [Antiph.]{.antiphon-inrub} pro tempore.]{.rubric}
+[Benedictio.]{.blessing} Benedicat, et custodiat nos omnipotens, et misericors Dominus, ✚ Pater, et Filius, et Spiritus sanctus. ℟. Amen. [Et non dicitur,]{.rubric} Fidelium animæ, [sed immediate dicitur una ex infrascriptis [Antiph.]{.antiphon-inrub} pro tempore.]{.rubric}
 
 []{#antiphonae-finales-bmv}[]{#alma-redemptoris-mater}[A [Vesperis]{.hour-inrub} Sabbati ante Dominicam j. Adventus usque ad Purificationem inclusive, [Ant.]{.antiphon-inrub}]{.rubric}
 

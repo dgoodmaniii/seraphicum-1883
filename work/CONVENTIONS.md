@@ -46,3 +46,5 @@ are rejoined with the page marker inline; links to ids in another section file b
 Checks: `python3 tools/linkcheck.py work/pages` must report 0 missing, 0 dups.
 Unresolvable references (texts not printed in this volume) are left as plain text, or linked to the nearest
 real related text, with an HTML comment saying so. Editorial additions are in `<span class="editorial">[ed.: ...]</span>`.
+
+Signs of the cross (editorial): ✚ sign of the cross, ✠ cross on the lips (Domine, labia), ☨ cross over the heart (Converte nos at Compline); placed immediately before the words, as listed in README ("Signs of the cross"). Do not use ✠ for anything else except the printed "Loco ✠ Sigilli".

@@ -5037,7 +5037,7 @@ Magi videntes stellam, dixerunt ad invicem: Hoc signum magni Regis est: eamus, e
 
 [Dicto]{.rubric} Pater noster, Ave Maria, [et]{.rubric} Credo, [omissis [℣.]{.versicle-inrub}]{.rubric} Domine, labia, [[Invitatorio]{.invitatory-inrub} cum [Ps.]{.psalm-inrub}]{.rubric} Venite, [et [Hymno]{.hymn-inrub}, incipitur ab [Antiph.]{.antiphon-inrub}]{.rubric} Afferte Domino.
 
-[Infra Octavam vero dicitur [℣.]{.versicle-inrub}]{.rubric} Domine, labia. [Invitatorium.]{.invitatory}
+[Infra Octavam vero dicitur [℣.]{.versicle-inrub}]{.rubric} ✠ Domine, labia. [Invitatorium.]{.invitatory}
 
 Christus apparuit nobis, \* Venite, adoremus. [Psalm.]{.psalm-ref} [Venite. 1.](01-psalterium.md#psalmus-94)
 
@@ -5047,7 +5047,7 @@ Christus apparuit nobis, \* Venite, adoremus. [Psalm.]{.psalm-ref} [Venite. 1.](
 []{#epiphania-nocturnus-1}[In primo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.antiphon} Afferte Domino \* filii Dei, adorate Dominum in aula sancta ejus.
+[Antiph.]{.antiphon} ✚ Afferte Domino \* filii Dei, adorate Dominum in aula sancta ejus.
 
 ::: heading
 []{#psalmus-28-epiphania}[Psalmus 28.]{.psalm}
@@ -5621,7 +5621,7 @@ Tribus miraculis ornatum diem sanctum colimus: hodie stella Magos duxit ad præs
 
 [Infra Oct. Epiph. si occurrat Festum Duplex vel Semiduplex, transfertur post Oct., nisi fuerit Patroni, vel Titularis Ecclesiæ, vel Dedicatio ejusdem, ut dicitur in Rubricis de Octavis: de Simplicibus vero fit com.]{.rubric}
 
-[Ad Matutinum]{.hour}, [℣.]{.versicle} Domine, labia mea. [[[Invitatorium]{.invitatory-inrub} et [Hymnus]{.hymn-inrub} ut supra in Rubrica Festi ponitur,]{.rubric} 225.](#epiphania-matutinum) [reliqua omnia ut in die Festi, præter [Lectiones]{.lesson-inrub}, et [Antiph.]{.antiphon-inrub} ad Benedictus et Magnificat, quæ singulis diebus habentur propriæ, ut sequitur.]{.rubric}
+[Ad Matutinum]{.hour}, [℣.]{.versicle} ✠ Domine, labia mea. [[[Invitatorium]{.invitatory-inrub} et [Hymnus]{.hymn-inrub} ut supra in Rubrica Festi ponitur,]{.rubric} 225.](#epiphania-matutinum) [reliqua omnia ut in die Festi, præter [Lectiones]{.lesson-inrub}, et [Antiph.]{.antiphon-inrub} ad Benedictus et Magnificat, quæ singulis diebus habentur propriæ, ut sequitur.]{.rubric}
 
 [De Dominica infra Octavam in quamcumque diem Octavæ inciderit, fit Officium, ut infra ordinatur,]{.rubric} [246.](#p246-dominica-infra-octavam-epiphaniae) [et in ea ponitur Epistola i. ad Corinthios, omissis [Lectionibus]{.lesson-inrub} de Epistola ad Romanos.]{.rubric}
 
@@ -17638,7 +17638,7 @@ Ancilla dixit Petro: \* Vere tu ex illis es: nam et loquela tua manifestum te fa
 [In primo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.antiphon} Zelus domus tuæ comédit me, et opprobria exprobrantium tibi ceciderunt super me.
+[Antiph.]{.antiphon} ✚ Zelus domus tuæ comédit me, et opprobria exprobrantium tibi ceciderunt super me.
 
 ::: heading
 [Psalmus 68.]{.psalm}
@@ -18226,7 +18226,7 @@ Deduxisti sicut oves populum tuum, \* in manu Moysi et Aaron.
 [AD LAUDES.]{#feria-v-in-coena-domini-laudes .hour}
 :::
 
-[Antiph.]{.antiphon} Justificeris, Domine, in sermonibus tuis, et vincas cum judicaris.
+[Antiph.]{.antiphon} ✚ Justificeris, Domine, in sermonibus tuis, et vincas cum judicaris.
 
 ::: heading
 []{#feria-v-in-coena-domini-psalmus-50}[Psalmus 50.]{.psalm}
@@ -18524,7 +18524,7 @@ Traditor autem dedit eis signum, dicens: Quem osculatus fuero, ipse est, tenete 
 
 [Dicto secreto]{.rubric} Pater noster, Ave Maria, [[Vesperæ]{.hour-inrub} inchoantur absolute a prima [Antiph.]{.antiphon-inrub} sine cantu.]{.rubric}
 
-[Antiph.]{.antiphon} Calicem salutaris accipiam, et nomen Domini invocabo.
+[Antiph.]{.antiphon} ✚ Calicem salutaris accipiam, et nomen Domini invocabo.
 
 ::: heading
 [Psalmus 115.]{.psalm}
@@ -18673,7 +18673,7 @@ Cœnantibus autem illis, accepit Jesus panem, et benedixit, ac fregit, deditque 
 
 ℣. Christus factus est, [[cum reliquis ut supra [in Laudibus]{.hour-inrub}.]{.rubric} 468.](#rubrica-christus-factus-est)
 
-[]{#feria-v-in-coena-domini-completorium}[[Ad Completorium]{.hour-inrub} non dicitur]{.rubric} Jube, domne, [nec [Lectio brevis]{.lesson-inrub}, nec]{.rubric} Adjutorium, [neque [Oratio]{.oration-inrub} Dominica, sed facta Confessione et [Absolutione]{.absolution-inrub}, incipitur a [Psalmo]{.psalm-inrub},]{.rubric} [Cum invocarem.](01-psalterium.md#psalmus-4) [Dictis [Psalmis]{.psalm-inrub}, dicitur]{.rubric} [Nunc dimittis.](01-psalterium.md#canticum-nunc-dimittis)
+[]{#feria-v-in-coena-domini-completorium}[[Ad Completorium]{.hour-inrub} non dicitur]{.rubric} Jube, domne, [nec [Lectio brevis]{.lesson-inrub}, nec]{.rubric} Adjutorium, [neque [Oratio]{.oration-inrub} Dominica, sed facta Confessione et [Absolutione]{.absolution-inrub}, incipitur a [Psalmo]{.psalm-inrub},]{.rubric} ✚ [Cum invocarem.](01-psalterium.md#psalmus-4) [Dictis [Psalmis]{.psalm-inrub}, dicitur]{.rubric} [Nunc dimittis.](01-psalterium.md#canticum-nunc-dimittis)
 
 <!-- pdf 0576 = p. 471 -->
 []{#pg-471}[Deinde]{.rubric} ℣. Christus factus est, [[cum reliquis, ut supra [ad Laudes]{.hour-inrub}.]{.rubric} 468.](#rubrica-christus-factus-est)
@@ -18688,7 +18688,7 @@ Cœnantibus autem illis, accepit Jesus panem, et benedixit, ac fregit, deditque 
 [In primo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.antiphon} Astiterunt reges terræ, et principes convenerunt in unum adversus Dominum, et adversus Christum ejus.
+[Antiph.]{.antiphon} ✚ Astiterunt reges terræ, et principes convenerunt in unum adversus Dominum, et adversus Christum ejus.
 
 ::: heading
 [Psalmus 2.]{.psalm}
@@ -19264,7 +19264,7 @@ Et reddet illis iniquitatem ipsorum, <!-- pdf 0585 = p. 480 -->[]{#pg-480} et in
 [AD LAUDES.]{#feria-vi-in-parasceve-laudes .hour}
 :::
 
-[Antiph.]{.antiphon} Proprio Filio suo non pepercit Deus, sed pro nobis omnibus tradidit illum. [Ps.]{.psalm-ref} [Miserere. 464.](#feria-v-in-coena-domini-psalmus-50)
+[Antiph.]{.antiphon} ✚ Proprio Filio suo non pepercit Deus, sed pro nobis omnibus tradidit illum. [Ps.]{.psalm-ref} [Miserere. 464.](#feria-v-in-coena-domini-psalmus-50)
 
 [Antiph.]{.antiphon} Anxiatus est super me spiritus meus, in me turbatum est cor meum.
 
@@ -19415,7 +19415,7 @@ Cum accepisset acetum, dixit: Consummatum est: et inclinato capite emisit spirit
 [In primo Nocturno.]{.nocturn}
 :::
 
-[Antiph.]{.antiphon} In pace in idipsum dormiam et requiescam.
+[Antiph.]{.antiphon} ✚ In pace in idipsum dormiam et requiescam.
 
 ::: heading
 [Psalmus 4.]{.psalm}
@@ -19843,7 +19843,7 @@ Elongasti a me amicum, et proximum: \* et notos meos a miseria.
 [AD LAUDES.]{#sabbato-sancto-laudes .hour}
 :::
 
-[Antiph.]{.antiphon} O mors, ero mors tua, morsus tuus ero, inferne. [Psalm.]{.psalm-ref} [Miserere. 464.](#feria-v-in-coena-domini-psalmus-50)
+[Antiph.]{.antiphon} ✚ O mors, ero mors tua, morsus tuus ero, inferne. [Psalm.]{.psalm-ref} [Miserere. 464.](#feria-v-in-coena-domini-psalmus-50)
 
 [Antiph.]{.antiphon} Plangent eum quasi unigenitum, quia innocens Dóminus occisus est.
 
@@ -19926,7 +19926,7 @@ Mulieres sedentes ad monumentum lamentabantur, flentes Dominum.
 
 [Et sic dicitur usque [ad Nonam]{.hour-inrub}.]{.rubric}
 
-[]{#sabbato-sancto-vesperae}[Dictis [Horis]{.hour-inrub}]{.rubric} [[ut supra]{.rubric} 468.](#feria-v-in-coena-domini-horae) [dicitur Missa ut in Ordinario: et facta Communione Sacerdotis, statim pro [Vesperis]{.hour-inrub} dicitur [Antiph.]{.antiphon-inrub}]{.rubric} Alleluja, alleluja, alleluja.
+[]{#sabbato-sancto-vesperae}[Dictis [Horis]{.hour-inrub}]{.rubric} [[ut supra]{.rubric} 468.](#feria-v-in-coena-domini-horae) [dicitur Missa ut in Ordinario: et facta Communione Sacerdotis, statim pro [Vesperis]{.hour-inrub} dicitur [Antiph.]{.antiphon-inrub}]{.rubric} ✚ Alleluja, alleluja, alleluja.
 
 [Ps.]{.psalm-ref} [Laudate Dominum, omnes gentes. 109.](01-psalterium.md#psalmus-116) [Et in fine]{.rubric} Gloria Patri. Sicut erat.
 
@@ -19952,7 +19952,7 @@ Oremus. [Oratio.]{.oration}
 
 [Deinde additur]{.rubric} Pater noster, [et nihil aliud.]{.rubric}
 
-[]{#sabbato-sancto-completorium}[[Ad Completorium]{.hour-inrub}]{.rubric} ℣. Jube, domne. [Lectio brevis]{.lesson-ref}, [Fratres, Sobrii estote.](01-psalterium.md#lectio-brevis-completorii) ℣. Adjutorium nostrum. Pater noster, [et facta Confessione et [Absolutione]{.absolution-inrub} dicitur.]{.rubric} [℣. Converte nos, Deus. ℣. Deus, in adjutorium.](01-psalterium.md#versus-converte-nos-completorii) Gloria Patri, [et amplius non dicitur]{.rubric} Laus tibi, Domine, Rex æternæ gloriæ; [sed ejus loco deinceps dicitur]{.rubric} Alleluja.
+[]{#sabbato-sancto-completorium}[[Ad Completorium]{.hour-inrub}]{.rubric} ℣. Jube, domne. [Lectio brevis]{.lesson-ref}, [Fratres, Sobrii estote.](01-psalterium.md#lectio-brevis-completorii) ℣. ✚ Adjutorium nostrum. Pater noster, [et facta Confessione et [Absolutione]{.absolution-inrub} dicitur.]{.rubric} [℣. ☨ Converte nos, Deus. ℣. ✚ Deus, in adjutorium.](01-psalterium.md#versus-converte-nos-completorii) Gloria Patri, [et amplius non dicitur]{.rubric} Laus tibi, Domine, Rex æternæ gloriæ; [sed ejus loco deinceps dicitur]{.rubric} Alleluja.
 
 [Deinde sine [Antiph.]{.antiphon-inrub} dicuntur [Psalmi]{.psalm-inrub} consueti.]{.rubric}
 
@@ -19981,7 +19981,7 @@ Oremus. [Oratio.]{.oration}
 [AD MATUTINUM.]{#dominica-resurrectionis-matutinum .hour}
 :::
 
-Pater noster. Ave Maria. Credo. ℣. Domine, labia mea aperies. Deus, in adjutorium. Gloria Patri. Alleluja.
+Pater noster. Ave Maria. Credo. ℣. ✠ Domine, labia mea aperies. ✚ Deus, in adjutorium. Gloria Patri. Alleluja.
 
 []{#invitatorium-surrexit-dominus-vere}[Invitatorium.]{.invitatory} Surrexit Dominus vere, \* Alleluja. [Ps.]{.psalm-ref} [Venite. 1.](01-psalterium.md#psalmus-94)
 
@@ -20158,7 +20158,7 @@ Et respicientes viderunt revolutum lapidem: erat quippe magnus valde, alleluja.
 
 [Oratio.]{.oration-ref} [Deus qui hodierna, [ut supra.]{.rubric}](#dominica-resurrectionis-oratio)
 
-[]{#dominica-resurrectionis-completorium}[[Ad Completorium]{.hour-inrub}, dicto]{.rubric} ℣. Jube domne. [Fratres: Sobrii.](01-psalterium.md#lectio-brevis-completorii) ℣. Adjutorium. Pater noster, [et facta Confessione et [Absolutione]{.absolution-inrub} post]{.rubric} [℣. Converte nos, Deus. ℣. Deus, in adjutorium.](01-psalterium.md#versus-converte-nos-completorii) Gloria Patri. Alleluja, [dicuntur [Psalmi]{.psalm-inrub} consueti, quibus finitis dicitur:]{.rubric} Alleluja, alleluja, alleluja, alleluja.
+[]{#dominica-resurrectionis-completorium}[[Ad Completorium]{.hour-inrub}, dicto]{.rubric} ℣. Jube domne. [Fratres: Sobrii.](01-psalterium.md#lectio-brevis-completorii) ℣. ✚ Adjutorium. Pater noster, [et facta Confessione et [Absolutione]{.absolution-inrub} post]{.rubric} [℣. ☨ Converte nos, Deus. ℣. ✚ Deus, in adjutorium.](01-psalterium.md#versus-converte-nos-completorii) Gloria Patri. Alleluja, [dicuntur [Psalmi]{.psalm-inrub} consueti, quibus finitis dicitur:]{.rubric} Alleluja, alleluja, alleluja, alleluja.
 
 [Deinde [Canticum]{.canticle-inrub} Simeonis,]{.rubric} [Nunc dimittis 126.](01-psalterium.md#canticum-nunc-dimittis) [Postea [Antiph.]{.antiphon-inrub}]{.rubric} Hæc dies, [et [Oratio]{.oration-inrub}.]{.rubric} [Visita. 127.](01-psalterium.md#oratio-visita-quaesumus)
 
