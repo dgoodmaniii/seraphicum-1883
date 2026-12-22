@@ -571,7 +571,7 @@ function kalendarium_widths(tbl)
   for _, row in ipairs(tbl.head.rows) do
     for _, cell in ipairs(row.cells) do head = head .. ' ' .. stringify(cell.contents) end
   end
-  if not head:find('Cyclus Epactar') then return end
+  if not (head:find('Cyclus Epactar%.') and head:find('Dies mens')) then return end
   local n = #tbl.colspecs
   local maxlen = {}
   for c = 1, n do maxlen[c] = 1 end
