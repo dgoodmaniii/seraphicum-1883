@@ -536,7 +536,8 @@ end
 
 -- Split the lines of a heading block into headings.
 -- "Ad Vesperas, Capitulum. Rom. 13. 11" in one heading line: split into
--- the hour heading and a capitulum heading of its own.
+-- the hour heading and a capitulum heading of its own.  Likewise a rank
+-- printed on the same line as the feast name.
 local function split_hour_capitulum(para)
   local inl = para.content
   local first, cap
@@ -544,6 +545,11 @@ local function split_hour_capitulum(para)
     if el.t == 'Span' and #el.content > 0 then
       if not first then first = el end
       if first and has(first, 'hour') and (has(el, 'capitulum') or has(el, 'capitulum-ref')) then
+        cap = i
+        break
+      end
+      -- "De Passione D. N. J. C. Duplex majus.": the rank on a line of its own
+      if first and el ~= first and has(el, 'rank') then
         cap = i
         break
       end
@@ -916,8 +922,63 @@ process_blocks = function(blocks, ctx, dest)
   end
 end
 
+-- Lower-case Roman numerals take a final j throughout (j, ij, iij, vj,
+-- viij, lxxvj), as part of the print already does.  In headings, rubrics,
+-- links and tables every numeral is changed; in running text only numerals
+-- of two letters or more, and never the Latin words "vi", "li", "ci".
+local function jform(w, on)
+  local out, changed = {}, false
+  for piece, sep in (w .. '\0'):gmatch('([^%-–\0]*)([%-–\0])') do
+    local pre, core, post = piece:match('^([%(%[«]*)([ivxlc]+)([%.,;:%)%]»]*)$')
+    if core and core:sub(-1) == 'i' and is_roman(core:upper())
+       and (on or (#core >= 2 and core ~= 'vi' and core ~= 'li' and core ~= 'ci')) then
+      piece = pre .. core:sub(1, -2) .. 'j' .. post
+      changed = true
+    end
+    table.insert(out, piece)
+    if sep ~= '\0' then table.insert(out, sep) end
+  end
+  if changed then return table.concat(out) end
+end
+
+local NOJ = set { 'lettrine', 'smallcaps', 'editorial' }
+local function jwalk(inlines, on)
+  for i, el in ipairs(inlines) do
+    if el.t == 'Str' then
+      local n = jform(el.text, on)
+      if n then inlines[i] = pandoc.Str(n); stats.jroman = (stats.jroman or 0) + 1 end
+    elseif el.t == 'Link' then
+      jwalk(el.content, true)
+    elseif el.t == 'Span' then
+      local o = on
+      if #el.classes > 0 and not NOJ[el.classes[1]] then o = true end
+      jwalk(el.content, o)
+    elseif el.t ~= 'Note' and type(el.content) == 'table' and el.t ~= 'Code' then
+      jwalk(el.content, on)
+    end
+  end
+  return inlines
+end
+
+local function jblocks(blocks, on)
+  return pandoc.Blocks(blocks):walk {
+    Para = function(b) b.content = jwalk(b.content, on); return b end,
+    Plain = function(b) b.content = jwalk(b.content, on); return b end,
+  }
+end
+
 function Pandoc(doc)
   collect_bare(doc)
+  doc = doc:walk {
+    Div = function(d) if d.classes:includes('heading') then d.content = jblocks(d.content, true); return d end end,
+  }
+  doc.blocks = doc.blocks:walk {
+    Table = function(t)
+      return t:walk { Plain = function(b) b.content = jwalk(b.content, true); return b end,
+                      Para = function(b) b.content = jwalk(b.content, true); return b end }
+    end,
+  }
+  doc.blocks = jblocks(doc.blocks, false)
   doc = doc:walk {
     Para = function(b) return pandoc.Para(titling(b.content)) end,
     Plain = function(b) return pandoc.Plain(titling(b.content)) end,

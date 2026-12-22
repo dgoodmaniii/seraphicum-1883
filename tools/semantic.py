@@ -29,7 +29,7 @@ PART = {
     'antiphon': r'(?:Alia\s+)?(?:Antiph|Ant|Antiphona|Antiphonæ|Antiphonae)[.,]?',
     'invitatory': r'(?:Invitatorium|Invitator|Invitat)[.,]?',
     'hymn': r'Hymnus\.?',
-    'capitulum': r'Capit(?:ulum)?\.?',
+    'capitulum': r'Capit(?:ulum)?(?![a-z])[.,]?',
     'oration': r'(?:Oremus\.?\s+)?(?:Alia\s+)?Oratio[.,]?',
     'psalm': r'Psalm(?:us|i)\.?',
     'responsory': r'(?:Responsorium(?:\s+breve)?|℟\.\s*br\.)\.?',
@@ -394,7 +394,7 @@ LABELS = [
     ('antiphon', r'(?:Alia\s+)?(?:Antiph|Ant|Antiphona|Antiphonæ|Antiphonae)\.?'),
     ('psalm', r'(?:Ps|Psal|Psalm|Psalmus|Psalmi)\.?'),
     ('hymn', r'(?:Hymnus|Hymn)\.?'),
-    ('capitulum', r'(?:Capitulum|Capit|Cap)\.?'),
+    ('capitulum', r'(?:Capitulum|Capit|Cap)(?![a-z])\.?'),
     ('oration', r'(?:Oremus\.?\s+)?(?:Alia\s+)?Oratio\.?|Oremus\.?'),
     ('blessing', r'Benedictio\.?'),
     ('absolution', r'Absolutio\.?'),
@@ -607,7 +607,24 @@ def convert(text):
     buf = re.sub(r'([^\n])\n(::: (?:heading|center)\n)', r'\1\n\n\2', buf)
     buf = re.sub(r'\n:::\n(?=[^\n])', '\n:::\n\n', buf)
     buf = re.sub(r'\n{3,}', '\n\n', buf)
+    for pat, rep in FEAST_FIXES:
+        buf = re.sub(pat, rep, buf)
     return buf
+
+
+# feasts whose heading lines the line-by-line rules take for a day or a title
+FEAST_FIXES = [
+    # Easter: "DOMINICA / RESURRECTIONIS." is one feast name on two lines
+    (r'(\[\]\{#dominica-resurrectionis\}\[DOMINICA\]\{)\.day(\}\n\n\[RESURRECTIONIS\.\]\{)\.title\}',
+     r'\1.feast\2.feast}'),
+    # Pentecost Sunday (Matins onward), after "IN FESTO PENTECOSTES" at first Vespers
+    (r'\{#dominica-pentecostes \.day\}', '{#dominica-pentecostes .feast}'),
+    # 8 Dec.: "IN SOLEMNITATE / IMMACULATÆ CONCEPTIONIS / BEATÆ MARIÆ VIRGINIS / NOSTRI ... PATRONÆ."
+    (r'\[IMMACULATÆ CONCEPTIONIS\]\{\.title\}', '[IMMACULATÆ CONCEPTIONIS]{.feast}'),
+    (r'\[NOSTRI SERAPHICI ORDINIS PATRONÆ\.\]\{\.title\}', '[NOSTRI SERAPHICI ORDINIS PATRONÆ.]{.feast}'),
+    # the octave day of Corpus Christi, like "IN OCT. ASCENSIONIS"
+    (r'\[OCTAVA CORPORIS CHRISTI\.\]\{\.title\}', '[OCTAVA CORPORIS CHRISTI.]{.feast}'),
+]
 
 
 if __name__ == '__main__':

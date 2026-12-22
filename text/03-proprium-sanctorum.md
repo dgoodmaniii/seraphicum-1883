@@ -972,11 +972,11 @@ Cum pervenisset beatus Andreas ad locum, ubi crux parata erat, exclamavit et dix
 
 [IN SOLEMNITATE]{.feast}
 
-[IMMACULATÆ CONCEPTIONIS]{.title}
+[IMMACULATÆ CONCEPTIONIS]{.feast}
 
 [BEATÆ MARIÆ VIRGINIS]{.feast}
 
-[NOSTRI SERAPHICI ORDINIS PATRONÆ.]{.title}
+[NOSTRI SERAPHICI ORDINIS PATRONÆ.]{.feast}
 
 [Duplex i. classis cum Octava.]{.rank}
 :::

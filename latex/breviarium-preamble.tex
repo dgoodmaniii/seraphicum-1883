@@ -202,7 +202,7 @@
   { \__brv_linestyle:nn {#1-ref} { } }
 % lines of a Gothic heading other than its own (e.g. a citation) and the
 % qualifying lines: small capitals in the text font
-\__brv_linestyle:nn { rank }     { \normalfont \scshape \small }
+\__brv_linestyle:nn { rank }     { \normalfont \scshape \small \color{rubrum} }
 \__brv_linestyle:nn { source }   { \normalfont \scshape }
 \__brv_linestyle:nn { citation } { \normalfont \scshape }
 \__brv_linestyle:nn { variant }  { \normalfont \scshape }
@@ -236,13 +236,14 @@
   { \gothfamily \fontsize{13.3pt}{15.1pt}\selectfont } { 1 }
 \__brv_heading:nnnnnn { season } { 0 } { 4mm plus 2mm minus 1mm } { 2mm plus 1mm }
   { \gothfamily \fontsize{11.6pt}{13.3pt}\selectfont } { 1 }
-% Day and hour headings: Gothic (above).  Other headings: small capitals
+% Day, feast and hour headings: Gothic (a feast a little larger than an
+% hour).  Other headings: small capitals; rank lines red
 \__brv_heading:nnnnnn { date }   { 1 } { 3mm plus 1mm minus 1mm } { .5mm }
   { \scshape \small } { 2 }
 \__brv_heading:nnnnnn { day }    { 1 } { 3mm plus 1mm minus 1mm } { 1mm }
   { \gothfamily \fontsize{11.6pt}{13.3pt}\selectfont } { 2 }
-\__brv_heading:nnnnnn { feast }  { 2 } { 2mm plus 1mm minus .5mm } { 1mm }
-  { \scshape } { 3 }
+\__brv_heading:nnnnnn { feast }  { 2 } { 2.5mm plus 1mm minus .5mm } { 1mm }
+  { \gothfamily \fontsize{11.6pt}{13.3pt}\selectfont } { 3 }
 \__brv_heading:nnnnnn { hour }   { 3 } { 2mm plus 1mm minus .5mm } { .8mm }
   { \gothfamily \fontsize{10.7pt}{12.4pt}\selectfont } { 4 }
 \__brv_heading:nnnnnn { nocturn } { 4 } { 1.5mm plus .5mm } { .5mm }

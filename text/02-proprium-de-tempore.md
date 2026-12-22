@@ -2003,7 +2003,7 @@ In sæculorum sæcula. Amen.
 [Ad Nonam]{.hour}, [Antiph.]{.antiphon} Crastina erit.
 
 ::: heading
-[]{#capitulum-per-quem-accepimus}[Capit]{.capitulum}[ulum, Rom. 1.]{.citation}
+[]{#capitulum-per-quem-accepimus}[Capitulum,]{.capitulum} [Rom. 1.]{.citation}
 :::
 
 [P]{.lettrine}[er]{.smallcaps} quem accepimus gratiam, et Apostolatum ad obediendum fidei in omnibus gentibus pro nomine ejus: in quibus estis et vos vocati Jesu Christi Domini nostri.
@@ -19970,9 +19970,9 @@ Oremus. [Oratio.]{.oration}
 []{#pg-492}
 
 ::: heading
-[]{#dominica-resurrectionis}[DOMINICA]{.day}
+[]{#dominica-resurrectionis}[DOMINICA]{.feast}
 
-[RESURRECTIONIS.]{.title}
+[RESURRECTIONIS.]{.feast}
 :::
 
 * * *
@@ -24348,7 +24348,7 @@ Non vos relinquam orphanos, alleluja: vado et venio ad vos, alleluja, et gaudebi
 [[[Oratio]{.oration-inrub} ut [ad Laudes]{.hour-inrub}.]{.rubric}](#dominica-pentecostes-oratio)
 
 ::: heading
-[DOMIN. PENTECOSTES.]{#dominica-pentecostes .day}
+[DOMIN. PENTECOSTES.]{#dominica-pentecostes .feast}
 
 []{#dominica-pentecostes-matutinum}[Ad Matutinum]{.hour}, [Invitatorium.]{.invitatory}
 :::
@@ -27087,7 +27087,7 @@ Exi cito in plateas, \* et vicos civitatis: et pauperes ac debiles, cæcos et cl
 ::: heading
 [FERIA QUINTA]{#in-octava-corporis-christi .day}
 
-[OCTAVA CORPORIS CHRISTI.]{.title}
+[OCTAVA CORPORIS CHRISTI.]{.feast}
 :::
 
 [[Lectiones i.]{.lesson-inrub} [Nocturni]{.nocturn-inrub} leguntur de Epistola ad Corinthios.]{.rubric} [Convenientibus vobis in unum, [ut supra in die Festi.]{.rubric} 611.](#in-festo-corporis-christi-lectio-i)
