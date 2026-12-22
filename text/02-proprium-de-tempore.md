@@ -446,7 +446,7 @@ In sæculorum sæcula. Amen.
 ℟. [Suscipe verbum 138.](#feria-ii-hebd-i-adventus-r1)
 
 ::: heading
-[Lectio i]{.lesson}[j. Cap. 5.]{.citation}
+[Lectio ij.]{.lesson} [Cap. 5.]{.citation}
 :::
 
 [C]{.lettrine}[antabo]{.smallcaps} dilecto meo canticum patruelis mei vineæ suæ. Vinea facta est dilecto meo in cornu filio olei. Et sepivit eam, et lapides elegit ex illa, et plantavit eam electam, et ædificavit turrim in medio ejus, et torcular extruxit in ea: et expectavit ut faceret uvas, et fecit labruscas. Nunc ergo habitatores Jerusalem, et viri Juda, judicate inter me, et vineam meam. Quid est quod debui ultra facere vineæ meæ, et non feci ei? an quod expectavi, ut faceret uvas, et fecit labruscas?

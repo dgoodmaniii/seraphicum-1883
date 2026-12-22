@@ -74,11 +74,10 @@ Every printed cross-reference is a link to the text it actually refers to, not j
 - This covers bare page numbers such as `Te Deum laudamus. 15.`, forms such as `ut supra`, `ut in Psalterio`, `vide …`, `num. 7`, and references to rubrics by title and paragraph.
 - When a reference names a page, the link goes to the item on that page (the hymn, responsory, oration, lesson, rubric paragraph, etc.).
 - A reference that crosses section files points to `file.md#id`.
-- All 8,757 links resolve, and no id is used twice (checked by `tools/linkcheck.py` on the page files, and again on the assembled files).
+- All 8,586 links in the section files resolve, and no id is used twice (checked by `tools/linkcheck.py` on the page files, and again on the assembled files).
 
 A few references point to texts that are not printed in this volume. Each case is noted in an HTML comment:
 - **Octave of S. Elisabeth.** The calendar says its office is "in fine Proprii Sanctorum", but it is not printed there. The links go to the only related rubric, on p. 1643.
-- **"Officium S. Mariæ in Sabbato".** Rubricæ generales viii and xxv send the reader to this office "circa finem Breviarii". It is not printed separately in this edition. The links go to the *Officium parvum B. M. V.*, which supplies its parts.
 - **Renewal of Profession.** The rubric for 16 April refers to "in fine Rubricarum" for the renewal of Profession, but nothing on it is printed there. This reference is left unlinked.
 - **References that name several texts at once.** "Rubricæ circa finem Breviarii" (Rubricæ generales xxxvii) and the Lenten rubric on p. 333 each refer to several rubrics. An editorial list of links has been added after each, marked `<span class="editorial">[ed.: …]</span>`.
 
@@ -90,6 +89,13 @@ The rest of the book was checked automatically for other non-text graphics, and 
 
 ## Defects of the source scan and of this copy
 
+- **Officium B. Mariæ in Sabbato.** Rubricæ generales viii and xxv send the reader to this office "circa finem Breviarii", but it is not printed in this edition. It is **supplied editorially** after the Festa B. M. V. per annum (end of `work/pages/1896.md`, between `BEGIN SUPPLIED TEXT` and `END SUPPLIED TEXT` comments). The source is the *Breviarium Romanum* (Pustet, 1898), read from its page images:
+  - *Pars hiemalis*, pp. 158\*–161\*: the office per annum, the variants from Christmas to the Purification, and the third lessons for January to March;
+  - *Pars verna*, pp. 172\*–174\*: the Paschaltide form, and the lessons for April and May;
+  - *Pars æstiva*, pp. 160\*–161\*: the lessons for June to September;
+  - *Pars autumnalis*, pp. 160\*–161\*: the lessons for October to December.
+
+  The text follows this book's orthography: no accents, and "alleluja". The source's page references are replaced by links to the same texts here. The Roman rubric names the suffrages of S. Joseph, the Apostles and Peace. In this book the usual commemorations (p. 122) also include S. Francis and the Saints of the Order. The links from the Rubricæ generales now go to this office.
 - **Missing leaf.** One leaf, pp. 420–421 (*De Pretiosissimo Sanguine*, Feria vi. post Dom. iv. Quadragesimæ: the end of the first Nocturn and the start of the second), is missing from the scan. Its text is **supplied editorially**, between `BEGIN SUPPLIED TEXT` and `END SUPPLIED TEXT` comments in `work/pages/0526.md`. The supplied text follows the July office of the Precious Blood in this same book (pp. 1278–1279), which agrees with every surviving part of the Lenten office. The psalms are taken from the Psalterium of this book. The same Matins, with the psalms in full, is printed in the *Breviarium Romanum, Pars æstiva* (1898) and in a Franciscan *Officia* of 1851. Where p. 420 ends and p. 421 begins is not known. See `work/gaps.txt`.
 - **Pages out of order.** The scan has pp. 151–152 after pp. 153–154. The assembled text follows the printed order. See `work/page-order.txt`.
 - **Manuscript note.** One marginal manuscript correction, on p. 1580, is recorded in a comment.

@@ -5263,7 +5263,7 @@ Amen.
 [FERIA QUINTA]{#psalterium-feria-v-matutinum .day} [AD MATUTINUM.]{.hour}
 :::
 
-[Invit.]{.rubric} Dominum, qui fecit nos, \* Venite, adoremus. [Ps.]{.psalm-ref} [Venite, exultemus. 1.](#psalmus-94)
+[Invit.]{.invitatory} Dominum, qui fecit nos, \* Venite, adoremus. [Ps.]{.psalm-ref} [Venite, exultemus. 1.](#psalmus-94)
 
 ::: heading
 []{#hymnus-nox-atra}[Hymnus.]{.hymn}

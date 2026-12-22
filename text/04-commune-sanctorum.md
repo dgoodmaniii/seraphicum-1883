@@ -1096,7 +1096,7 @@ Et vide, si via iniquitatis in me est: \* et deduc me in via æterna.
 
 [Lectio sancti Evangelii secundum Lucam.]{.source}
 
-[Lectio vi]{.lesson}[j. Cap. 10.]{.citation}
+[Lectio vij.]{.lesson} [Cap. 10.]{.citation}
 :::
 
 [I]{.lettrine}[n]{.smallcaps} illo tempore: Designavit Dominus et alios septuaginta duos: et misit illos binos ante faciem suam, in omnem civitatem, et locum, quo erat ipse venturus. Et reliqua.
@@ -8381,5 +8381,384 @@ Speciosa.
 :::
 
 Beatam me dicent omnes generationes, quia ancillam humilem respexit Deus.
+
+<!-- BEGIN SUPPLIED TEXT: Officium B. Mariæ in Sabbato. This Office is not printed in this volume, although the Rubricæ generales (viii. and xxv.) refer the reader to it "circa finem Breviarii". It is supplied editorially, read from the page images of the Breviarium Romanum (Ratisbonæ etc.: Pustet, 1898): Pars hiemalis pp. 158*-161* (archive.org breviariumro011898cath) for the Office per annum and the Lessons of January to March; Pars verna pp. 172*-174* (breviariumromanu21898cath) for the Office in Paschal time and the Lessons of April and May; Pars æstiva pp. 160*-161* (breviariumro031898cath) for June to September; Pars autumnalis pp. 160*-161* (breviariumromanu18984cath) for October to December. As in the rest of this book, accents are omitted and "alleluia" is written "alleluja"; otherwise wording, spelling, abbreviations and punctuation follow the source. The source's page references are replaced by links to the same texts in this book, with this book's page numbers. The heading of the Paschal-time Office is editorial. In this book the usual commemorations ("Commemorationes consuetæ") also include S. Francis and the Saints of the Order (p. 122). -->
+
+::: heading
+[OFFICIUM B. MARIÆ IN SABBATO.]{#officium-s-mariae-in-sabbato .part}
+:::
+
+[]{#officium-s-mariae-in-sabbato-rubrica}[Omnibus Sabbatis per annum, præterquam in Adventu, Quadragesima, Quatuor Temporibus et Vigiliis, et nisi Officium fieri debeat de Feria, propter Officium alicujus Dominicæ infra Hebdomadam ponendum, ut dicitur in]{.rubric} [[Rubrica de Dominicis;]{.rubric}](00-praefatio.md#rg-de-dominicis) [ac nisi Festum novem [Lectionum]{.lesson-inrub} occurrat, fit Officium de S. Maria, modo infrascripto.]{.rubric}
+
+[]{#officium-s-mariae-in-sabbato-vesperae}[[In Vesperis]{.hour-inrub} Feriæ VI. dicuntur [Psalmi]{.psalm-inrub} feriales in Psalterio positi,]{.rubric} [116.](01-psalterium.md#psalterium-feria-vi-vesperae) [nisi fuerit Festum novem [Lect.]{.lesson-inrub}: quia tunc de S. Maria fit tantum Commem. in dictis [Vesperis]{.hour-inrub} cum [Ant.]{.antiphon-inrub}, [℣.]{.versicle-inrub} et [Oratione]{.oration-inrub}, ut infra: quæ Commem. omittitur, quando Feria VI. occurrit Festum Purificationis, vel aliud ejusdem B. Mariæ Officium.]{.rubric}
+
+[[Capitulum]{.capitulum-inrub} et [Hymnus]{.hymn-inrub} ut in Festis B. M. V.]{.rubric} [cxxv.](#festa-bmv-per-annum-capitulum)
+
+℣. Diffusa est gratia in labiis tuis. \
+℟. Propterea benedixit te Deus in æternum.
+
+[]{#officium-s-mariae-in-sabbato-ad-magnificat}[Ad Magnif. Ant.]{.antiphon} Beata Mater, \* et intacta Virgo, gloriosa Regina mundi, intercede pro nobis ad Dominum.
+
+℣. Dominus vobiscum. \
+℟. Et cum spiritu tuo.
+
+::: heading
+[]{#officium-s-mariae-in-sabbato-oratio}[Oratio.]{.oration}
+:::
+
+[C]{.lettrine}[oncede]{.smallcaps} nos famulos tuos, quæsumus Domine Deus, perpetua mentis et corporis sanitate gaudere: et gloriosa beatæ Mariæ semper Virginis intercessione, a præsenti liberari tristitia, et æterna perfrui lætitia. Per Dñum.
+
+[]{#officium-s-mariae-in-sabbato-post-nativitatem}[¶ Post Nativitatem usque ad Purificationem.]{.rubric}
+
+[Ad Magnif. Ant.]{.antiphon} Magnum hereditatis mysterium: \* templum Dei factus est uterus nescientis virum: non est pollutus ex ea carnem assumens: omnes gentes venient dicentes: Gloria tibi Domine.
+
+::: heading
+[Oratio.]{.oration}
+:::
+
+[D]{.lettrine}[eus]{.smallcaps}, qui salutis æternæ, beatæ Mariæ virginitate fecunda, humano generi præmia præstitisti: tribue, quæsumus; ut ipsam pro nobis intercedere sentiamus, per quam meruimus auctorem vitæ suscipere, Dominum nostrum Jesum Christum Filium tuum: Qui tecum vivit et regnat.
+
+[Post [Orationem]{.oration-inrub} fiunt Commemorationes consuetæ de sancto Joseph, de Apostolis et de Pace, ut in Psalterio post [Vesp.]{.hour-inrub} Sabbati.]{.rubric} [122.](01-psalterium.md#commemorationes-communes) [Si autem occurrat Festum Simplex, de eo fit Commem. ante ipsa Suffragia.]{.rubric}
+
+[]{#officium-s-mariae-in-sabbato-completorium}[[Completorium]{.hour-inrub} ut in Psalt.]{.rubric} [124.](01-psalterium.md#completorium-psalterii) [Et in fine [Hymni]{.hymn-inrub}]{.rubric} Te lucis ante terminum. [dicitur:]{.rubric}
+
+Jesu tibi sit gloria, \
+Qui natus es de Virgine.
+
+[etiamsi [in Vesperis]{.hour-inrub} facta sit tantum Commem. de B. Maria, nisi [Hymni]{.hymn-inrub} illius Festi, quod Feria VI. celebratum est, aliter concludendi sint, ut in]{.rubric} [[Transfiguratione Domini.]{.rubric}](03-proprium-sanctorum.md#festum-transfiguratio-d-n-jesu-christi)
+
+::: heading
+[AD MATUTINUM.]{#officium-s-mariae-in-sabbato-matutinum .hour}
+:::
+
+[Invit.]{.invitatory} Ave Maria, gratia plena: \* Dominus tecum.
+
+[Ps.]{.psalm-ref} [Venite, exsultemus. 1.](01-psalterium.md#invitatorium-venite) [Hymn.]{.hymn-ref} [Quem terra. cxxvi.](#hymnus-quem-terra-pontus)
+
+[[Nocturnum]{.nocturn-inrub} Sabbati, ut in Psalt.]{.rubric} [92,](01-psalterium.md#psalterium-sabbato-matutinum) [et in fine]{.rubric}
+
+℣. Diffusa est gratia in labiis tuis. \
+℟. Propterea benedixit te Deus in æternum.
+
+Pater noster.
+
+::: heading
+[Absolutio.]{.absolution}
+:::
+
+[P]{.lettrine}[recibus]{.smallcaps} et meritis beatæ Mariæ semper Virginis, et omnium Sanctorum, perducat nos Dominus ad regna cælorum. ℟. Amen.
+
+℣. Jube domne benedicere.
+
+[Pro j. [Lect.]{.lesson-inrub} Bened.]{.rubric} Nos cum prole pia benedicat Virgo Maria. ℟. Amen.
+
+[Primæ duæ [Lectiones]{.lesson-inrub} de Script. libri currentis: tertia, una ex inferius positis per ordinem.]{.rubric}
+
+[]{#officium-s-mariae-in-sabbato-r1}℟. j. Sancta et immaculata virginitas, quibus te laudibus efferam, nescio: \* Quia quem cæli capere non poterant, tuo gremio contulisti. \
+℣. Benedicta tu in mulieribus, et benedictus fructus ventris tui. Quia.
+
+[Pro ij. [Lect.]{.lesson-inrub} Bened.]{.rubric} Ipsa Virgo virginum intercedat pro nobis ad Dominum. ℟. Amen.
+
+[]{#officium-s-mariae-in-sabbato-r2}℟. ij. Felix namque es, sacra Virgo Maria, et omni laude dignissima: \* Quia ex te ortus est sol justitiæ, \* Christus Deus noster. \
+℣. Ora pro populo, interveni pro clero, intercede pro devoto femineo sexu: sentiant omnes tuum juvamen, quicumque celebrant tuam sanctam commemorationem. Quia. Gloria Patri. Christus.
+
+[Pro iij. [Lect.]{.lesson-inrub} Bened.]{.rubric} Per Virginem matrem concedat nobis Dominus salutem et pacem. ℟. Amen.
+
+[Post iij. [Lect.]{.lesson-inrub} dicitur]{.rubric} [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
+
+::: heading
+[AD LAUDES ET PER HORAS.]{#officium-s-mariae-in-sabbato-laudes .hour}
+:::
+
+[Omnia ut in Festis B. M. V.]{.rubric} [cxxxiv,](#festa-bmv-per-annum-laudes) [præter seq.]{.rubric}
+
+℣. Benedicta tu in mulieribus. \
+℟. Et benedictus fructus ventris tui.
+
+[]{#officium-s-mariae-in-sabbato-ad-benedictus}[Ad Bened. Ant.]{.antiphon} Beata Dei Genitrix Maria, \* Virgo perpetua, templum Domini, sacrarium Spiritus sancti: sola sine exemplo placuisti Domino nostro Jesu Christo: ora pro populo, interveni pro clero, intercede pro devoto femineo sexu.
+
+[Oratio.]{.oration-ref} [Concede.](#officium-s-mariae-in-sabbato-oratio)
+
+[¶ Sed post Nativitatem usque ad Purificationem, [Ant.]{.antiphon-inrub} [ad Laudes]{.hour-inrub} et per [Horas]{.hour-inrub}, [Ant.]{.antiphon-inrub} ad Benedictus necnon [Oratio]{.oration-inrub} dicuntur ut in Officio parvo B. M. V. post Nativitatem, ut infra.]{.rubric} [cxliii.](05-officia-et-preces.md#officium-parvum-bmv-post-nativitatem-laudes)
+
+[Deinde fiunt Commem. ut supra.]{.rubric}
+
+::: heading
+[AD VESPERAS.]{#officium-s-mariae-in-sabbato-ad-vesperas .hour}
+:::
+
+[[Ant.]{.antiphon-inrub} et Pss. feriales: [Capit.]{.capitulum-inrub} et reliq. omnia, si non occurrat Fest. Duplex, de Dom. In fine, Commem. consuetæ, ut in Psalt.]{.rubric} [122.](01-psalterium.md#commemorationes-communes)
+
+::: heading
+[OFFICIUM B. MARIÆ IN SABBATO TEMPORE PASCHALI.]{#officium-s-mariae-in-sabbato-tp .title}
+:::
+
+[Omnibus Sabbatis per annum, a Dominica in Albis, nisi Festum novem [Lectionum]{.lesson-inrub} occurrat, fit Officium de S. Maria, modo infrascripto.]{.rubric}
+
+[[In Vesperis]{.hour-inrub} Feriæ VI. dicuntur [Psalmi]{.psalm-inrub} feriales in Psalterio positi,]{.rubric} [116.](01-psalterium.md#psalterium-feria-vi-vesperae) [nisi fuerit Festum novem [Lect.]{.lesson-inrub}: quia tunc de S. Maria fit tantum Commem. in dictis [Vesperis]{.hour-inrub} cum [Ant.]{.antiphon-inrub}, [℣.]{.versicle-inrub} et [Oratione]{.oration-inrub}, ut infra: quæ Commem. omittitur, quando Feria VI. occurrit aliud ejusdem B. Mariæ Officium.]{.rubric}
+
+[[Capitulum]{.capitulum-inrub} et [Hymnus]{.hymn-inrub} ut in Festis B. Mariæ Virginis.]{.rubric} [cxxv.](#festa-bmv-per-annum-capitulum)
+
+℣. Diffusa est gratia in labiis tuis, alleluja. \
+℟. Propterea benedixit te Deus in æternum, alleluja.
+
+[]{#officium-s-mariae-in-sabbato-tp-ad-magnificat}[Ad Magnif. Ant.]{.antiphon} Regina cæli \* lætare, alleluja: quia quem meruisti portare, alleluja: resurrexit sicut dixit, alleluja: ora pro nobis Deum, alleluja.
+
+℣. Dominus vobiscum. \
+℟. Et cum spiritu tuo.
+
+::: heading
+[Oratio.]{.oration}
+:::
+
+[C]{.lettrine}[oncede]{.smallcaps} nos famulos tuos, quæsumus Domine Deus, perpetua mentis et corporis sanitate gaudere: et gloriosa beatæ Mariæ semper Virginis intercessione, a præsenti liberari tristitia, et æterna perfrui lætitia. Per Dominum nostrum.
+
+[Non fiunt Commem. consuetæ, sed tantum de Cruce.]{.rubric} [122.](01-psalterium.md#suffragium-de-cruce-tp) [Si autem occurrat Festum Simplex, de eo fit Commem. ante ipsam Commem. de Cruce.]{.rubric}
+
+[[Completorium]{.hour-inrub} ut in Psalt.]{.rubric} [124.](01-psalterium.md#completorium-psalterii) [Et in fine [Hymni]{.hymn-inrub}]{.rubric} Te lucis ante terminum. [dicitur:]{.rubric}
+
+Jesu tibi sit gloria, \
+Qui natus es de Virgine.
+
+[etiamsi [in Vesperis]{.hour-inrub} facta sit tantum Commem. de B. Maria, nisi [Hymni]{.hymn-inrub} illius Festi, quod Feria VI. celebratum est, aliter concludendi sint.]{.rubric}
+
+::: heading
+[AD MATUTINUM.]{#officium-s-mariae-in-sabbato-tp-matutinum .hour}
+:::
+
+[Invit.]{.invitatory} Ave Maria, gratia plena: \* Dominus tecum, alleluja.
+
+[Ps.]{.psalm-ref} [Venite, exsultemus. 1.](01-psalterium.md#invitatorium-venite) [Hymn.]{.hymn-ref} [Quem terra. cxxvi.](#hymnus-quem-terra-pontus)
+
+[[Nocturnum]{.nocturn-inrub} Sabbati, ut in Psalt.]{.rubric} [92,](01-psalterium.md#psalterium-sabbato-matutinum) [et in fine]{.rubric}
+
+℣. Diffusa est gratia in labiis tuis, alleluja. \
+℟. Propterea benedixit te Deus in æternum, alleluja.
+
+Pater noster.
+
+::: heading
+[Absolutio.]{.absolution}
+:::
+
+[P]{.lettrine}[recibus]{.smallcaps} et meritis beatæ Mariæ semper Virginis, et omnium Sanctorum, perducat nos Dominus ad regna cælorum. ℟. Amen.
+
+℣. Jube domne benedicere.
+
+[Pro j. [Lect.]{.lesson-inrub} Bened.]{.rubric} Nos cum prole pia benedicat Virgo Maria. ℟. Amen.
+
+[Primæ duæ [Lectiones]{.lesson-inrub} de Script. libri currentis: tertia, una ex inferius positis per ordinem.]{.rubric}
+
+℟. j. Sancta et immaculata virginitas, quibus te laudibus efferam, nescio: \* Quia quem cæli capere non poterant, tuo gremio contulisti, alleluja. \
+℣. Benedicta tu in mulieribus, et benedictus fructus ventris tui. Quia.
+
+[Pro ij. [Lect.]{.lesson-inrub} Bened.]{.rubric} Ipsa Virgo virginum intercedat pro nobis ad Dominum. ℟. Amen.
+
+℟. ij. Felix namque es, sacra Virgo Maria, et omni laude dignissima: \* Quia ex te ortus est sol justitiæ, \* Christus Deus noster, alleluja. \
+℣. Ora pro populo, interveni pro clero, intercede pro devoto femineo sexu: sentiant omnes tuum juvamen, quicumque celebrant tuam sanctam commemorationem. Quia. Gloria Patri. Christus.
+
+[Pro iij. [Lect.]{.lesson-inrub} Bened.]{.rubric} Per Virginem matrem concedat nobis Dominus salutem et pacem. ℟. Amen.
+
+[Post iij. [Lect.]{.lesson-inrub} dicitur]{.rubric} [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
+
+::: heading
+[AD LAUDES ET PER HORAS.]{#officium-s-mariae-in-sabbato-tp-laudes .hour}
+:::
+
+[Omnia ut in Festis B. M. V.]{.rubric} [cxxxiv,](#festa-bmv-per-annum-laudes) [præter seq.]{.rubric}
+
+℣. Benedicta tu in mulieribus, alleluja. \
+℟. Et benedictus fructus ventris tui, alleluja.
+
+[Ad Bened. Ant.]{.antiphon} Regina cæli \* lætare, alleluja: quia quem meruisti portare, alleluja: resurrexit, sicut dixit, alleluja: ora pro nobis Deum, alleluja.
+
+[Oratio.]{.oration-ref} [Concede.](#officium-s-mariae-in-sabbato-oratio) [Deinde fit Commem. de Cruce.]{.rubric}
+
+::: heading
+[AD VESPERAS.]{.hour}
+:::
+
+[[Ant.]{.antiphon-inrub} et Pss. feriales: [Capit.]{.capitulum-inrub} et reliq. omnia, si non occurrat Fest. Duplex, de Dom. In fine Commem. de Cruce.]{.rubric} [122.](01-psalterium.md#suffragium-de-cruce-tp)
+
+[]{#officium-s-mariae-in-sabbato-lectiones}[[Lectiones]{.lesson-inrub} sequentes dicuntur singulis mensibus in Officio B. M. V. in Sabbato, ordine subscripto.]{.rubric}
+
+::: heading
+[MENSE JANUARIO.]{#officium-s-mariae-in-sabbato-januario .month}
+
+[Ex Epistola sancti Ambrosii Episcopi ad Siricium Papam.]{.source}
+
+[Epist. 81. al. 7. post initium.]{.citation}
+
+[Lectio iij.]{.lesson}
+:::
+
+[D]{.lettrine}[e]{.smallcaps} via perversitatis produntur dicere: Virgo concepit, sed non virgo generavit. Potuit ergo virgo concipere, non potuit virgo generare, cum semper conceptus præcedat, partus sequatur? Sed si doctrinis non creditur sacerdotum, credatur oraculis Christi, credatur monitis Angelorum dicentium: Quia non est impossibile Deo omne verbum. Credatur symbolo Apostolorum, quod Ecclesia Romana intemeratum semper custodit et servat. Audivit Maria vocem Angeli, et quæ ante dixerat: Quomodo fiet istud? non de fide generationis interrogans, respondit postea: Ecce ancilla Domini, contingat mihi secundum verbum tuum.
+
+[Te Deum laudamus. 15.](01-psalterium.md#te-deum)
+
+::: heading
+[MENSE FEBRUARIO.]{#officium-s-mariae-in-sabbato-februario .month}
+
+[Ex libro sancti Hieronymi Presbyteri adversus Jovinianum.]{.source}
+
+[Ex Apol. ad Pammach. pro lib. adv. Jovin. in fine.]{.citation}
+
+[Lectio iij.]{.lesson}
+:::
+
+[C]{.lettrine}[hristus]{.smallcaps} virgo, mater virginis nostri virgo perpetua, mater et virgo. Jesus enim clausis ingressus est ostiis: et in sepulcro ejus, quod novum et in petra durissima fuerat excisum, nec antea quis, nec postea positus est. Hortus conclusus, fons signatus: de quo fonte ille fluvius manat, juxta Joël, qui irrigat torrentem vel funium, vel spinarum: funium, peccatorum, quibus ante alligabamur: spinarum, quæ suffocant sementem patrisfamilias. Hæc est porta Orientalis, ut ait Ezechiel, semper clausa et lucida, operiens in se, vel ex se proferens Sancta sanctorum: per quam sol justitiæ, et Pontifex noster secundum ordinem Melchisedech ingreditur, et egreditur.
+
+[Te Deum laudamus. 15.](01-psalterium.md#te-deum)
+
+::: heading
+[MENSE MARTIO.]{#officium-s-mariae-in-sabbato-martio .month}
+:::
+
+::: center
+[Ante Quadragesimam.]{.rubric}
+:::
+
+::: heading
+[Ex libro sancti Irenæi Episcopi et Martyris adversus hæreses.]{.source}
+
+[Lib. 5. c. 19.]{.citation}
+
+[Lectio iij.]{.lesson}
+:::
+
+[I]{.lettrine}[n]{.smallcaps} sua propria veniente Domino, et sua propria eum bajulante conditione, quæ bajulatur ab ipso, et recapitulationem ejus quæ in ligno fuit inobedientiæ, per eam quæ in ligno est, obedientiam faciente, et seductione illa soluta, qua seducta est male illa, quæ jam viro destinata erat virgo Heva; per veritatem evangelizata est bene ab Angelo jam sub viro Virgo Maria. Quemadmodum enim illa per angelicum sermonem seducta est, ut effugeret Deum, prævaricata verbum ejus: ita et hæc per angelicum sermonem evangelizata est, ut portaret Deum, obediens ejus verbo. Et sicut illa seducta est, ut effugeret Deum; sic hæc suasa est obedire Deo, ut virginis Hevæ Virgo Maria fieret advocata. Et quemadmodum adstrictum est morte genus humanum per virginem, solvatur per virginem: æqua lance disposita virginalis inobedientia, per virginalem obedientiam.
+
+[Te Deum laudamus. 15.](01-psalterium.md#te-deum)
+
+::: heading
+[MENSE APRILI.]{#officium-s-mariae-in-sabbato-aprili .month}
+
+[De Expositione sancti Hieronymi Presbyteri in Ezechielem Prophetam.]{.source}
+
+[Lib. 13. in cap. 44.]{.citation}
+
+[Lectio iij.]{.lesson}
+:::
+
+[P]{.lettrine}[orta]{.smallcaps} hæc clausa erit, et non aperietur. Pulchre quidam portam clausam, per quam solus Dominus Deus Israël ingreditur, et dux cui porta clausa est, Mariam Virginem intelligunt: quæ et ante partum, et post partum virgo permansit. Etenim tempore, quo Angelus loquebatur: Spiritus sanctus veniet super te, et virtus Altissimi obumbrabit te: quod autem nascetur ex te Sanctum, vocabitur Filius Dei: et quando natus est, virgo permansit æterna: ad confundendos eos, qui arbitrantur eam post nativitatem Salvatoris habuisse de Joseph filios, ex occasione fratrum ejus, qui vocantur in Evangelio.
+
+[Te Deum laudamus. 15.](01-psalterium.md#te-deum)
+
+::: heading
+[MENSE MAIO.]{#officium-s-mariae-in-sabbato-maio .month}
+
+[Ex Tractatu sancti Augustini Episcopi de Symbolo ad Catechumenos.]{.source}
+
+[Lib. 3. cap. 4. in fine tom. 9.]{.citation}
+
+[Lectio iij.]{.lesson}
+:::
+
+[P]{.lettrine}[er]{.smallcaps} feminam mors, per feminam vita: per Hevam interitus, per Mariam salus. Illa corrupta secuta est seductorem: hæc integra peperit Salvatorem. Illa poculum a serpente propinatum libenter accepit, et viro tradidit, ex quo simul mererentur occidi: hæc, gratia cælesti desuper infusa, vitam protulit, per quam caro mortua possit resuscitari. Quis est, qui hæc operatus est, nisi Virginis Filius, et virginum sponsus; qui attulit matri fecunditatem, sed non abstulit integritatem?
+
+[Te Deum laudamus. 15.](01-psalterium.md#te-deum)
+
+::: heading
+[MENSE JUNIO.]{#officium-s-mariae-in-sabbato-junio .month}
+
+[Sermo sancti Bernardi Abbatis.]{.source}
+
+[De Verbis Apoc. cap. 12. Signum magnum.]{.citation}
+
+[Lectio iij.]{.lesson}
+:::
+
+[V]{.lettrine}[ehementer]{.smallcaps} quidem nobis, dilectissimi, vir unus et mulier una nocuere: sed gratias Deo, per unum nihilominus virum et mulierem unam omnia restaurantur, nec sine magno fœnore gratiarum. Neque enim sicut delictum, ita et donum: sed excedit damni æstimationem beneficii magnitudo. Sic nimirum prudentissimus et clementissimus artifex, quod quassatum fuerat, non confregit, sed utilius omnino refecit, ut videlicet nobis novum formaret Adam ex veteri, Hevam transfunderet in Mariam.
+
+[Te Deum laudamus. 15.](01-psalterium.md#te-deum)
+
+::: heading
+[MENSE JULIO.]{#officium-s-mariae-in-sabbato-julio .month}
+
+[Ex Epistola sancti Ambrosii Episcopi ad Siricium Papam.]{.source}
+
+[Epist. 81. alias 7. circa med.]{.citation}
+
+[Lectio iij.]{.lesson}
+:::
+
+[N]{.lettrine}[on]{.smallcaps} excedit fidem, quod homo exivit de virgine, quando petra fontem profluum scaturivit, ferrum super aquas natavit, ambulavit homo super aquas. Ergo si hominem unda portavit, non potuit hominem virgo generare, atque hominem, de quo legimus: Et mittet illis Dominus hominem, qui salvos faciet eos, et notus erit Dominus Ægyptiis? In veteri itaque Testamento virgo Hebræorum per mare duxit exercitum: in novo Testamento virgo generis aula cælestis, electa est ad salutem.
+
+[Te Deum laudamus. 15.](01-psalterium.md#te-deum)
+
+::: heading
+[MENSE AUGUSTO.]{#officium-s-mariae-in-sabbato-augusto .month}
+
+[De Expositione sancti Gregorii Papæ in libros Regum.]{.source}
+
+[Lectio iij.]{.lesson} [In I. Reg. 1.]{.citation}
+:::
+
+[F]{.lettrine}[uit]{.smallcaps} vir unus de Ramathaim Sophim, de monte Ephraïm. Potest hujus montis nomine, beatissima semper Virgo Maria, Dei Genitrix, designari. Mons quippe fuit, quæ omnem electæ creaturæ altitudinem, electionis suæ dignitate transcendit. An non mons sublimis Maria, quæ ut ad conceptionem æterni Verbi pertingeret, meritorum verticem supra omnes Angelorum choros, usque ad solium Deitatis erexit? Hujus enim montis præcellentissimam dignitatem Isaias vaticinans, ait: Erit in novissimis diebus præparatus mons domus Domini in vertice montium. Mons quippe in vertice montium fuit, quia altitudo Mariæ supra omnes Sanctos refulsit.
+
+[Te Deum laudamus. 15.](01-psalterium.md#te-deum)
+
+::: heading
+[MENSE SEPTEMBRI.]{#officium-s-mariae-in-sabbato-septembri .month}
+
+[Ex Epistola sancti Leonis Papæ ad Pulcheriam Augustam.]{.source}
+
+[Epistola 13. ante med.]{.citation}
+
+[Lectio iij.]{.lesson}
+:::
+
+[S]{.lettrine}[acramentum]{.smallcaps} reconciliationis nostræ ante tempora æterna dispositum, nullæ implebant figuræ: quia nondum supervenerat Spiritus sanctus in Virginem, nec virtus Altissimi obumbraverat ei, ut et intra intemerata viscera, ædificante sibi Sapientia domum, Verbum caro fieret, et forma Dei ac forma servi in unam conveniente personam, Creator temporum nasceretur in tempore, et per quem facta sunt omnia, ipse inter omnia gigneretur. Nisi enim novus homo factus in similitudinem carnis peccati nostram susciperet vetustatem, et consubstantialis Patri, consubstantialis esse dignaretur et matri, naturamque sibi nostram solus a peccato liber uniret, sub jugo diaboli generaliter teneretur humana captivitas.
+
+[Te Deum laudamus. 15.](01-psalterium.md#te-deum)
+
+::: heading
+[MENSE OCTOBRI.]{#officium-s-mariae-in-sabbato-octobri .month}
+
+[Sermo sancti Bernardi Abbatis.]{.source}
+
+[Ex Serm. in cap. 12. Apocalyps. ante medium.]{.citation}
+
+[Lectio iij.]{.lesson}
+:::
+
+[A]{.lettrine}[mplectamur]{.smallcaps} Mariæ vestigia, fratres mei, et devotissima supplicatione beatis illius pedibus provolvamur. Teneamus eam, nec dimittamus, donec benedixerit nobis: potens est enim. Nempe vellus est medium inter rorem et aream: mulier inter solem et lunam: Maria inter Christum et Ecclesiam constituta. Sed forte miraris, non tam vellus opertum rore, quam amictam sole mulierem. Magna siquidem familiaritas, sed mira omnino vicinitas solis, et mulieris. Quomodo enim in tam vehementi fervore tam fragilis natura subsistit? Merito quidem admiraris Moyses sancte, et curiosius desideras intueri. Verumtamen solve calceamenta de pedibus tuis, et involucra pone carnalium cogitationum, si accedere concupiscis.
+
+[Te Deum laudamus. 15.](01-psalterium.md#te-deum)
+
+::: heading
+[MENSE NOVEMBRI.]{#officium-s-mariae-in-sabbato-novembri .month}
+
+[De Expositione sancti Basilii Episcopi in Isaiam Prophetam.]{.source}
+
+[In cap. 8. post init.]{.citation}
+
+[Lectio iij.]{.lesson}
+:::
+
+[A]{.lettrine}[ccessi]{.smallcaps}, inquit, ad Prophetissam, et in utero accepit, et peperit filium. Quod Maria Prophetissa fuerit, ad quam proxime accessit Isaias per prænotionem spiritus, nemo contradixerit, qui sit memor verborum Mariæ, quæ prophetico afflata spiritu elocuta est. Quid enim ait? Magnificat anima mea Dominum: et exsultavit spiritus meus in Deo salutari meo: quia respexit humilitatem ancillæ suæ: ecce enim ex hoc beatam me dicent omnes generationes. Quod si animum accommodaveris universis ejus verbis; non utique per dissidium negaveris eam fuisse Prophetissam, quod Domini Spiritus in eam supervenerit, et virtus Altissimi obumbraverit ei.
+
+[Te Deum laudamus. 15.](01-psalterium.md#te-deum)
+
+::: heading
+[MENSE DECEMBRI.]{#officium-s-mariae-in-sabbato-decembri .month}
+:::
+
+::: center
+[Ante Adventum.]{.rubric}
+:::
+
+::: heading
+[Ex libro Officiorum sancti Ambrosii Episcopi.]{.source}
+
+[Lib. 1. cap. 18.]{.citation}
+
+[Lectio iij.]{.lesson}
+:::
+
+[B]{.lettrine}[onus]{.smallcaps} regendæ castitatis pudor est comes, qui primus in ipso cognitionis ingressu Domini matrem commendat legentibus, et tamquam testis locuples dignam quæ ad tale munus eligeretur adstruit: quod in cubiculo, quod sola, quod salutata ab Angelo tacet, et mota est in introitu ejus: quod ad virilis sexus speciem peregrinam turbatur adspectus Virginis. Itaque quamvis esset humilis, præ verecundia tamen non resalutavit, nec ullum responsum retulit, nisi ubi de suscipienda Domini generatione cognovit: ut qualitatem effectus disceret, non ut sermonem refelleret.
+
+[Te Deum laudamus. 15.](01-psalterium.md#te-deum)
+<!-- END SUPPLIED TEXT: Officium B. Mariæ in Sabbato. -->
 
 [← 03-proprium-sanctorum.md](03-proprium-sanctorum.md) | [Contents](README.md) | [05-officia-et-preces.md →](05-officia-et-preces.md)

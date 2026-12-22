@@ -17,7 +17,7 @@ import re
 import sys
 
 R = r'(?:[IVXLC]+|[ivxlc]+j?)'          # roman numeral (incl. iij)
-LES = r'Lec(?:t?io|ti)\s+(?:brevis|(?:[IVXLC]+|[ivxlc]+j?))\.?,?'
+LES = r'Lec(?:t?io|ti)\s+(?:brevis|(?:[IVXLC]+J?|[ivxlc]+j?))\.?,?'
 HOUR1 = (r'(?:(?:In|Ad)\s+' + R + r'\.?\s+Vesper(?:is|as)'
         r'|In\s+(?:primis|secundis)\s+Vesperis'
         r'|Ad\s+(?:Vesperas|Matutinum|Matutinas|Laudes|Primam|Tertiam|Sextam|Nonam|Completorium|Nocturnum)'
@@ -35,7 +35,7 @@ PART = {
     'responsory': r'(?:Responsorium(?:\s+breve)?|℟\.\s*br\.)\.?',
     'versicle': r'(?:Versus|℣\.)\.?',
 }
-CANTICLE_AD = r'Ad\s+(?:Magnificat|Benedictus|Nunc\s+dimittis)'
+CANTICLE_AD = r'Ad\s+(?:Magnificat|Magnif\.|Benedictus|Bened\.|Nunc\s+dimittis)'
 SRC = (r'(?:Incipiunt|Incipit|Homilia|Homil\.|Hom\.|Sermo|Serm\.|Ser\.|Tractatus|Tract\.|Lectio\s+(?:sancti|S\.)\s+Evang'
        r'|Lectio\s+Epistol|Incipit|Ex\s+|De\s+|Expositio|Liber|Epistola|Ex\s+Homilia|Lectio\s+libri)')
 CIT = (r'(?:Cap\.?|Lib\.|Lib\b|Serm\.|Ser\.|Hom\.|Homil|Homilia|Tract\.|Tractat|Epist\.|Epistola|In\s|Ex\s|Sup\.|Super|Orat\.|'
@@ -197,7 +197,7 @@ def heading_class(t, level):
     u = re.sub(r'\[|\]\([^)]*\)', '', t).upper()
     if level == 1:
         return 'part'
-    if re.match(rf'^(?:{MONTHS})[A-Z]*\.?$|^FESTA\s+(?:{MONTHS})', u):
+    if re.match(rf'^(?:{MONTHS})[A-Z]*\.?$|^(?:FESTA|MENSE)\s+(?:{MONTHS})', u):
         return 'month'
     if re.match(r'^DIE\s+[IVXLC]+\.?\s*(?:VEL\s+[IVXLC]+\.?\s*)?(?:' + MONTHS + r')', u):
         return 'date'
@@ -398,7 +398,7 @@ LABELS = [
     ('oration', r'(?:Oremus\.?\s+)?(?:Alia\s+)?Oratio\.?|Oremus\.?'),
     ('blessing', r'Benedictio\.?'),
     ('absolution', r'Absolutio\.?'),
-    ('invitatory', r'(?:Invitatorium|Invitator|Invitat)\.?'),
+    ('invitatory', r'(?:Invitatorium|Invitator|Invitat|Invit)\.?'),
     ('responsory', r'(?:℟\.\s*)?br\.|Responsorium(?:\s+breve)?\.?'),
     ('versicle', r'℣\.|Versus\.?|Versiculus\.?'),
     ('lesson', r'Lectio\s+brevis\.?|Lectio\s+br\.'),
@@ -452,7 +452,7 @@ NEST = [
     ('hymn', r'Hymn\.|Hymn(?:us|o|um|i|is)\b'),
     ('capitulum', r'Capit\.|Capitul(?:um|o|a|is)\b'),
     ('oration', r'Orat\.(?!\s*\d)|Oratio\b|Oratio(?:nes|nibus)\b|Oratio(?:nem|ne)\b(?!\s+Dominic)'),
-    ('invitatory', r'Invitat\.|Invitatori(?:um|o)\b'),
+    ('invitatory', r'Invit(?:at)?\.|Invitatori(?:um|o)\b'),
     ('responsory', r'℟℟\.(?:\s*br\.)?|℟\.\s*br\.|Responsori(?:um|a|o|is)\b(?:\s+brev(?:e|ia|ibus)\b)?'),
     ('versicle', r'℣℣\.|℣\.|Versic\.|Versicul(?:us|um|o|i|is)\b|Vers(?:us|um|ibus)\b'),
     ('lesson', r'Lect\.|Lectio(?:nes|nem|ne|nibus|num)?\b(?:\s+(?:[ivx]+\b\.?|brevis|br\.))?'),
