@@ -28,7 +28,7 @@ local ATTACH_PREV = set { 'rank', 'citation' }
 local ATTACH_NEXT = set { 'source', 'variant' }
 -- headings that run across both columns (the others stand in a column)
 local SPANNING = set { 'part', 'month', 'season' }
-local BOOKMARK = set { 'part', 'title', 'month', 'season', 'date', 'day', 'feast' }
+local BOOKMARK = set { 'part', 'title', 'month', 'season', 'date', 'day', 'feast', 'hour' }
 local RUNNING = set { 'day', 'feast' }
 local HEADCLASS = {}
 for k in pairs(LEVEL) do HEADCLASS[k] = true end
@@ -366,6 +366,69 @@ end
 
 local stats = { headings = {}, lettrine = 0 }
 
+-- Running heads of the Psalterium: "Day ad Hour" ("Feria II ad Primam",
+-- "Dominica ad Vesperas"); the hours said alike on every day (Terce,
+-- Sext, None, Compline) have the hour alone.  Elsewhere the running head
+-- is the day or feast.
+local psalterium = false
+local cur = { day = nil, hour = nil }
+local function lcfirst(t) return pandoc.text.lower(pandoc.text.sub(t, 1, 1)) .. pandoc.text.sub(t, 2) end
+local function ucfirst(t) return pandoc.text.upper(pandoc.text.sub(t, 1, 1)) .. pandoc.text.sub(t, 2) end
+local function psalterium_running(main, txt)
+  if main == 'day' then
+    local d, h = txt:match('^(.-) [Aa]d (.+)$')
+    if d then cur.day, cur.hour = d, 'ad ' .. h else cur.day = txt end
+  elseif main == 'hour' then
+    cur.hour = txt:match('^[Aa]d ') and lcfirst(txt) or txt
+  elseif main == 'title' then
+    cur.day = nil
+    return nil
+  elseif main == 'feast' then
+    cur.day, cur.hour = nil, nil
+    return txt
+  else
+    return nil
+  end
+  if cur.day and cur.hour then return cur.day .. ' ' .. cur.hour end
+  if cur.day then return cur.day end
+  return ucfirst(cur.hour)
+end
+
+-- the words of a heading line, if it is plain text
+local function plain_words(inl)
+  local w = {}
+  for _, el in ipairs(inl) do
+    if el.t == 'Str' then table.insert(w, el.text)
+    elseif el.t == 'RawInline' and el.format == 'html' then -- a comment
+    elseif el.t ~= 'Space' and el.t ~= 'SoftBreak' then return nil end
+  end
+  return w
+end
+local function words_tex(w, i, j)
+  local inl = pandoc.Inlines {}
+  for k = i, j do
+    if k > i then inl:insert(pandoc.Space()) end
+    inl:insert(pandoc.Str(w[k]))
+  end
+  return to_latex(conv(inl))
+end
+
+-- The citation of a canticle heading ("Canticum Zachariæ. Lucæ 1. 68"):
+-- the first word, after the name, that is a book (a capitalised word
+-- followed by a number: "Dan. 3", "Exodi 15", "Cap. 12", "Psalmus 119")
+-- or a number of a book ("1. Reg. 2").
+local function canticle_split(w)
+  for k = 2, #w do
+    local t, nx = w[k], w[k + 1]
+    local book = t:match('^%u') and nx and nx:match('^%d')
+    local num = t:match('^%d') and nx and nx:match('^%u')
+    -- "Annæ. 1. Reg. 2": the citation begins at the number
+    if book and nx:match('^%d+%.$') and w[k + 2] and w[k + 2]:match('^%u') then return k + 1 end
+    if book or num then return k end
+  end
+  return nil
+end
+
 local function make_heading(group)
   -- group = { cls = main class, lines = { {cls=, para=} ... } }
   local main = group.cls
@@ -374,13 +437,40 @@ local function make_heading(group)
     for _, id in ipairs(line_ids(ln.para)) do table.insert(ids, id) end
     local inl = strip_terminal_period(unwrap_heading_spans(ln.para.content))
     if ln.cls == main then table.insert(plainMain, stringify(inl)) end
-    inl = conv(lettrines(inl))
-    table.insert(linesTex, '\\brvline{' .. ln.cls .. '}{' .. to_latex(inl) .. '}')
+    local w = plain_words(inl)
+    local done = false
+    if w and #w >= 1 and (ln.cls == 'capitulum' or ln.cls == 'capitulum-ref')
+       and w[1]:match('^Capit') then
+      -- "Capitulum" at the left, the citation at the right
+      local label = w[1]:gsub(',$', ''):gsub('^Capitulum%.$', 'Capitulum')
+      table.insert(linesTex, '\\brvline{' .. ln.cls .. '}{\\brvcapitulum{'
+        .. words_tex({ label }, 1, 1) .. '}{' .. words_tex(w, 2, #w) .. '}}')
+      done = true
+    elseif w and ln.cls == 'canticle' then
+      local k = canticle_split(w)
+      if k then
+        local name = {}
+        for i = 1, k - 1 do name[i] = w[i] end
+        name[k - 1] = name[k - 1]:gsub('[%.,]$', '')
+        table.insert(linesTex, '\\brvline{canticle}{' .. words_tex(name, 1, k - 1) .. '}\\\\\n'
+          .. '\\brvcanticlecite{' .. words_tex(w, k, #w) .. '}')
+        done = true
+      end
+    end
+    if not done then
+      inl = conv(lettrines(inl))
+      table.insert(linesTex, '\\brvline{' .. ln.cls .. '}{' .. to_latex(inl) .. '}')
+    end
   end
   local keys = {}
   local ptxt = texescape(table.concat(plainMain, ' '):gsub('%s+', ' '))
   if BOOKMARK[main] then table.insert(keys, 'bookmark={' .. ptxt .. '}') end
-  if RUNNING[main] then table.insert(keys, 'running={' .. ptxt .. '}') end
+  if psalterium then
+    local r = psalterium_running(main, ptxt)
+    if r then table.insert(keys, 'running={' .. r .. '}') end
+  elseif RUNNING[main] then
+    table.insert(keys, 'running={' .. ptxt .. '}')
+  end
   local pre = ''
   for _, id in ipairs(ids) do pre = pre .. '\\anchor{' .. id .. '}' end
   if pre == '' and BOOKMARK[main] then pre = '\\phantomsection' end
@@ -513,6 +603,65 @@ function kalendarium_widths(tbl)
   tbl.colspecs = specs
 end
 
+-- A paragraph that begins with "Antiph." (or "Ant."), alone or after an
+-- hour or season ("Ad Vesperas, Antiph.", "Per Annum, Antiph.",
+-- "Ad Matutinum, Invitatorium."), has that lead-in in red, as a rubric;
+-- so has the "br." of a short responsory ("℟. br.").
+local LEAD = set { 'hour', 'season' }
+local LEAD_END = set { 'antiphon', 'antiphon-ref', 'invitatory', 'invitatory-ref' }
+local function red_lead(inl)
+  local i = 1
+  while inl[i] and inl[i].t == 'Span' and #inl[i].content == 0 do i = i + 1 end
+  local first = i
+  local j = i
+  while inl[j] do
+    local e = inl[j]
+    if e.t == 'Span' and #e.content > 0 and (has(e, 'hour') or has(e, 'season')) then
+      j = j + 1
+    elseif j > first and (e.t == 'Space' or (e.t == 'Str' and (e.text == ',' or e.text == '.'))) then
+      j = j + 1
+    elseif e.t == 'Span' and #e.content > 0 then
+      local ok = false
+      for c in pairs(LEAD_END) do if has(e, c) then ok = true end end
+      -- "[℟. br.]{.responsory}" at the start
+      if j == first and stringify(e):match('^℟%. br%.$') then ok = true end
+      if not ok then return inl end
+      local out = pandoc.Inlines {}
+      for k = 1, first - 1 do out:insert(inl[k]) end
+      local lead = pandoc.Inlines {}
+      for k = first, j do lead:insert(inl[k]) end
+      out:insert(pandoc.Span(lead, pandoc.Attr('', { 'rubric' })))
+      for k = j + 1, #inl do out:insert(inl[k]) end
+      return out
+    elseif e.t == 'Str' and (e.text == 'Antiph.' or e.text == 'Ant.') then
+      -- an unmarked label
+      local out = pandoc.Inlines {}
+      for k = 1, first - 1 do out:insert(inl[k]) end
+      local lead = pandoc.Inlines {}
+      for k = first, j do lead:insert(inl[k]) end
+      out:insert(pandoc.Span(lead, pandoc.Attr('', { 'rubric' })))
+      for k = j + 1, #inl do out:insert(inl[k]) end
+      return out
+    elseif e.t == 'Str' and e.text:match('^℟%.?$') and j == first then
+      -- ℟. br.
+      local k = j + 1
+      if inl[k] and inl[k].t == 'Space' then k = k + 1 end
+      local b = inl[k]
+      if b and ((b.t == 'Span' and stringify(b) == 'br.') or (b.t == 'Str' and b.text == 'br.')) then
+        local out = pandoc.Inlines {}
+        for m = 1, k - 1 do out:insert(inl[m]) end
+        out:insert(pandoc.Span(pandoc.Inlines { b }, pandoc.Attr('', { 'rubric' })))
+        for m = k + 1, #inl do out:insert(inl[m]) end
+        return out
+      end
+      return inl
+    else
+      return inl
+    end
+  end
+  return inl
+end
+
 local process_blocks
 
 local function process_block(b, ctx, dest)
@@ -527,6 +676,8 @@ local function process_block(b, ctx, dest)
   if t == 'RawBlock' then
     if b.format == 'latex' then
       if b.text:find('brvmainmatter') then colsOff(); mainmatter = true end
+      if b.text:find('%%brv%-psalterium%-begin') then psalterium = true end
+      if b.text:find('%%brv%-psalterium%-end') then psalterium = false end
       table.insert(dest, b)
     end
     return
@@ -581,7 +732,7 @@ local function process_block(b, ctx, dest)
       end
       table.insert(dest, rawb('\\end{versus}'))
     else
-      local inl = lettrines(b.content)
+      local inl = lettrines(red_lead(b.content))
       if t == 'Para' then table.insert(dest, pandoc.Para(inl)) else table.insert(dest, pandoc.Plain(inl)) end
       -- a paragraph with an initial that sets in one line only must not
       -- let the initial run into what follows

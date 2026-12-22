@@ -22,6 +22,8 @@
 \usepackage[fontsize=9pt]{fontsize}
 \linespread{1.0}
 \setlength\parindent{0pt}
+% single spaces after full stops, as in the original
+\frenchspacing
 \setlength\parskip{0pt plus .5pt}
 \setlength\emergencystretch{1.5em}
 \clubpenalty=500 \widowpenalty=500
@@ -236,8 +238,7 @@
 \__brv_heading:nnnnnn { nocturn } { 4 } { 1.5mm plus .5mm } { .5mm }
   { \scshape } { 5 }
 \clist_map_inline:nn
-  { lesson, capitulum, hymn, oration, antiphon, invitatory,
-    canticle, absolution, blessing, responsory, versicle, preces, generic,
+  { lesson, hymn, oration, antiphon, invitatory, absolution, blessing, responsory, versicle, preces, generic,
     source, citation, rank, variant, plain }
   {
     \__brv_heading:nnnnnn {#1} { 5 } { 1mm plus .5mm } { .3mm }
@@ -245,11 +246,24 @@
     \__brv_heading:nnnnnn {#1-ref} { 5 } { 1mm plus .5mm } { .3mm }
       { \scshape } { 6 }
   }
-% psalm headings: Gothic
-\__brv_heading:nnnnnn { psalm } { 5 } { 1.5mm plus .5mm } { .5mm }
-  { \gothfamily \fontsize{11pt}{13pt}\selectfont } { 6 }
-\__brv_heading:nnnnnn { psalm-ref } { 5 } { 1.5mm plus .5mm } { .5mm }
-  { \gothfamily \fontsize{11pt}{13pt}\selectfont } { 6 }
+% psalm and canticle headings: Gothic; the citation of a canticle
+% beneath it, small, red and italic
+\clist_map_inline:nn { psalm, psalm-ref, canticle, canticle-ref }
+  {
+    \__brv_heading:nnnnnn {#1} { 5 } { 1.5mm plus .5mm } { .5mm }
+      { \gothfamily \fontsize{11pt}{13pt}\selectfont } { 6 }
+  }
+\NewDocumentCommand \brvcanticlecite { m }
+  { { \normalfont \itshape \footnotesize \color{rubrum} #1 } }
+% capitula: red; "Capitulum" at the left in small capitals, the
+% citation at the right in italics
+\clist_map_inline:nn { capitulum, capitulum-ref }
+  {
+    \__brv_heading:nnnnnn {#1} { 5 } { 1mm plus .5mm } { .3mm }
+      { \color{rubrum} } { 6 }
+  }
+\NewDocumentCommand \brvcapitulum { m m }
+  { { \scshape #1 } \hfill { \itshape #2 } }
 % part headings begin a new page
 \DeclareInstance{heading}{brv-part}{display}
   {
@@ -269,7 +283,7 @@
 \usepackage{hyperref}
 \hypersetup{
   hidelinks,
-  bookmarksdepth = 3,
+  bookmarksdepth = 4,
   bookmarksopen  = true,
   bookmarksopenlevel = 0,
   pdftitle   = {Breviarium Romano-Seraphicum (Romae, 1883)},
