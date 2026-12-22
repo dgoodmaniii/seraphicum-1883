@@ -65,7 +65,7 @@ The text in `text/` is [Pandoc Markdown](https://pandoc.org/MANUAL.html#pandocs-
   - The page files in `work/pages/` are working files in an HTML-span notation, with visible page markers for proofreading against the scan. `tools/assemble.py` converts them to Pandoc Markdown (via `tools/to_pandoc.py`).
 - **Psalms, canticles and hymns**: each verse line ends with a hard break (` \`) and stanzas are separated by blank lines. The asterisk at the mediant is `\*` and the flex is `†`.
 - **Versicles and responses** are written ℣. and ℟. A responsory is `℟. … \* …` followed by `℣. …`.
-- **Italic** print is `*…*`. Spelling, accents and æ/œ are kept exactly as printed.
+- **Italic** print is `*…*`. Spelling and accents are kept exactly as printed. The diphthongs *ae* and *oe* are always written with the ligatures æ and œ, even where the print sets two letters, as it often does in the Supplementum. Where the letters are pronounced apart they stay separate (*Israel*, *Michael*, *Noe*, *aer*, *introeo*, *coerceo*, *coegit*). The print's own spellings are kept as they are, so *cælum* and *cœlum*, *cæteris* and *ceteris*, and *Raphæl* and *Raphael* all occur.
 - **Printer's errors** are transcribed as printed, with an HTML comment such as `<!-- sic: for … -->` (1,132 notes). Doubtful or damaged readings are also flagged in comments.
 
 ## Cross-references

@@ -2773,7 +2773,7 @@ Non congregabo conventicula eorum de sanguinibus: \* nec memor ero nominum eorum
 
 Dominus pars hæreditatis meæ, et calicis mei: \* tu es qui restitues hæreditatem meam mihi.
 
-Funes ceciderunt mihi in præclaris: \* etenim haereditas mea præclara est mihi.
+Funes ceciderunt mihi in præclaris: \* etenim hæreditas mea præclara est mihi.
 
 Benedicam Dominum, qui tribuit mihi intellectum: \* insuper et usque ad noctem increpuerunt me renes mei.
 
@@ -4109,7 +4109,7 @@ Amavit eum Dominus, \* et ornavit eum: stolam gloriæ induit eum, et ad portas p
 [Lectio iv.]{.lesson} [Lib. 9. cap. 6.]{.citation}
 :::
 
-[Q]{.lettrine}[ui]{.smallcaps} post Oríonas Hyadum nomine, nisi Doctores sanctae Ecclesiæ designantur? Qui, subductis Martyribus, eo jam tempore ad mundi notitiam venerunt, quo fides clarius elúcet: et repressa infidelitatis hieme, altius per corda fidelium sol veritatis calet. Qui remota tempestate persecutionis, expletis longis noctibus infidelitatis, tunc sanctæ Ecclesiæ orti sunt, cum ei jam per credulitatis vernum lucidior annus aperítur.
+[Q]{.lettrine}[ui]{.smallcaps} post Oríonas Hyadum nomine, nisi Doctores sanctæ Ecclesiæ designantur? Qui, subductis Martyribus, eo jam tempore ad mundi notitiam venerunt, quo fides clarius elúcet: et repressa infidelitatis hieme, altius per corda fidelium sol veritatis calet. Qui remota tempestate persecutionis, expletis longis noctibus infidelitatis, tunc sanctæ Ecclesiæ orti sunt, cum ei jam per credulitatis vernum lucidior annus aperítur.
 
 []{#commune-doctorum-r4}[Pro Doctore Pontifice,]{.rubric} ℟. Inveni David servum meum, oleo sancto meo unxi eum: \* Manus enim mea auxiliabitur ei. \
 ℣. Nihil proficiet inimicus in eo, et filius iniquitatis non nocebit ei. Manus.
@@ -6535,7 +6535,7 @@ Quis est iste Rex gloriæ? \* Dominus virtutum ipse est Rex gloriæ.
 []{#commune-ded-psalmus-45}[Psalmus 45.]{.psalm}
 :::
 
-[D]{.lettrine}[eus]{.smallcaps} noster refugium, et virtus: \* adjutor in tribulationibus, quae invenerunt nos nimis.
+[D]{.lettrine}[eus]{.smallcaps} noster refugium, et virtus: \* adjutor in tribulationibus, quæ invenerunt nos nimis.
 
 Propterea non timebimus, dum turbabitur terra, \* et transferentur montes in cor maris.
 
@@ -6549,7 +6549,7 @@ Conturbatæ sunt gentes, et inclinata sunt regna: \* dedit vocem suam, mota est 
 
 Dominus virtutum nobiscum: \* susceptor noster Deus Jacob.
 
-Venite, et videte opera Domini, quæ posuit prodigia super terram: \* auferens bella usque ad finem terrae.
+Venite, et videte opera Domini, quæ posuit prodigia super terram: \* auferens bella usque ad finem terræ.
 
 Arcum conteret, et confringet arma: \* et scuta comburet igni.
 
@@ -6577,7 +6577,7 @@ Ipsi videntes sic admirati sunt, <!-- pdf 1867 = p. cvi -->[]{#pg-cvi} conturbat
 
 Ibi dolores ut parturientis, \* in spiritu vehementi conteres naves Tharsis.
 
-Sicut audivimus, sic vidimus in civitate Domini virtutum, in civitate Dei nostri: \* Deus fundavit eam in aeternum.
+Sicut audivimus, sic vidimus in civitate Domini virtutum, in civitate Dei nostri: \* Deus fundavit eam in æternum.
 
 Suscepimus, Deus, misericordiam tuam, \* in medio templi tui.
 
@@ -7074,7 +7074,7 @@ Lapides pretiosi.
 ℣. Bene fundata est domus Domini. \
 ℟. Supra firmam petram.
 
-[¶ Tempore Paschali,]{.rubric} ℟. [br.]{.responsory} Hæc est domus Domini firmiter ædificata, \* Alleluja, alleluja. Hæc. ℣. Bene fundata est supra firmam petram. Alleluja, alleluja. Gloria Patri. Haec.
+[¶ Tempore Paschali,]{.rubric} ℟. [br.]{.responsory} Hæc est domus Domini firmiter ædificata, \* Alleluja, alleluja. Hæc. ℣. Bene fundata est supra firmam petram. Alleluja, alleluja. Gloria Patri. Hæc.
 
 ℣. Bene fundata est domus Domini, alleluja. \
 ℟. Supra firmam petram, alleluja.

@@ -2728,7 +2728,7 @@ O Virgo virginum, quomodo fiet istud: quia nec primam similem visa es, nec haber
 [Lectio vi.]{.lesson}
 :::
 
-[T]{.lettrine}[ot]{.smallcaps} catholicæ fidei incrementa perditissimorum hominum adeo excitaverunt odia, ut, conspiratione inita, Christi athletam ad necem quærerent; quam sibi imminere ipse in suo ad populum sermone prænunciavit. Cum itaque Vitepscum pastoralis visitationis gratia profectus esset, illi archiepiscopales invadunt ædes; obvios quosque feriunt ac cædunt. Tum vir mitissimus quærentibus sponte occurrit, eosque amice compellans, Filioli, inquit, quare familiares meos cæditis? Si quid contra me habetis, ecce adsum. Hinc impetu facto eum verberibus contundunt, telis confodiunt, ac demum immani securi necatum, in flumen projiciunt; die duodecima Novembris anni sexcentesimi vicesimi tertii supra millesimum, ætatis ejus quadragesimi tertii. Corpus mirabili luce circumfusum, ex imo fluminis alveo elatum est. Sanguis Martyris parricidis ipsis in primis profuit, qui fere omnes capitis damnati, ejurato schismate suum scelus detestati sunt. Cum tantus Præsul plurimis post obitum coruscaret miraculis, eum Urbanus Octavus Pontifex Maximus Beatorum honoribus decorávit. Pius Nonus tertio kalendas Iulias anni millesimi octingentesimi sexagesimi septimi, cum sæcularia Apostolorum Principum solemnia celebrarentur, coram Patrum Cardinalium senatu, simulque adstantibus fere quingentis, Patriarchis, Metropolitis, et Episcopis cujuscumque ritus, qui ex toto terrarum orbe convenerant, hunc ecclesiasticae unitatis adsertorem, primum ex orientalibus, solemni ritu in Vaticana Basilica Sanctorum ordini accensuit. Cujus Officium ac Missam Leo decimus tertius Summus Pontifex ad universam extendit Ecclesiam.
+[T]{.lettrine}[ot]{.smallcaps} catholicæ fidei incrementa perditissimorum hominum adeo excitaverunt odia, ut, conspiratione inita, Christi athletam ad necem quærerent; quam sibi imminere ipse in suo ad populum sermone prænunciavit. Cum itaque Vitepscum pastoralis visitationis gratia profectus esset, illi archiepiscopales invadunt ædes; obvios quosque feriunt ac cædunt. Tum vir mitissimus quærentibus sponte occurrit, eosque amice compellans, Filioli, inquit, quare familiares meos cæditis? Si quid contra me habetis, ecce adsum. Hinc impetu facto eum verberibus contundunt, telis confodiunt, ac demum immani securi necatum, in flumen projiciunt; die duodecima Novembris anni sexcentesimi vicesimi tertii supra millesimum, ætatis ejus quadragesimi tertii. Corpus mirabili luce circumfusum, ex imo fluminis alveo elatum est. Sanguis Martyris parricidis ipsis in primis profuit, qui fere omnes capitis damnati, ejurato schismate suum scelus detestati sunt. Cum tantus Præsul plurimis post obitum coruscaret miraculis, eum Urbanus Octavus Pontifex Maximus Beatorum honoribus decorávit. Pius Nonus tertio kalendas Iulias anni millesimi octingentesimi sexagesimi septimi, cum sæcularia Apostolorum Principum solemnia celebrarentur, coram Patrum Cardinalium senatu, simulque adstantibus fere quingentis, Patriarchis, Metropolitis, et Episcopis cujuscumque ritus, qui ex toto terrarum orbe convenerant, hunc ecclesiasticæ unitatis adsertorem, primum ex orientalibus, solemni ritu in Vaticana Basilica Sanctorum ordini accensuit. Cujus Officium ac Missam Leo decimus tertius Summus Pontifex ad universam extendit Ecclesiam.
 
 ℟. [Stola.](04-commune-sanctorum.md#commune-unius-martyris)
 
@@ -2910,7 +2910,7 @@ O Virgo virginum, quomodo fiet istud: quia nec primam similem visa es, nec haber
 [Lectio vi.]{.lesson}
 :::
 
-[Q]{.lettrine}[uibus]{.smallcaps} in exercitationibus annos complures perseverans, amplissimas sibi comparavit meritorum opes, et clarissimam sanctitatis famam. Postremo adventante morbo, Sacramentis Ecclesiæ pluries religiosa devotione susceptis, placidissime in Domino obdormivit, die undecima Decembris anni millesimi tercentesimi septuagesimi tertii. Demortui corpus multa popoli<!-- sic: for populi --> frequentia ac devotione in Ecclesia Plebana Sancti Ioannis Baptistæ Castri Foenii Dioeceseos Camerinensis conditum fuit. Cum porro ad eius intercessionem confugientes plura a Deo beneficia se accepisse testarentur, religiosus ei cultus delatus est, quem continenter auctum, et ad nos usque perductum, Pius nonus Pontifex Maximus ex Sacrorum Rituum Congregationis consulto probavit, ac Leo Decimustertius Pontifex Maximus ut eiusdem Beati Festum Officio ac Missa recoletur indulsit.
+[Q]{.lettrine}[uibus]{.smallcaps} in exercitationibus annos complures perseverans, amplissimas sibi comparavit meritorum opes, et clarissimam sanctitatis famam. Postremo adventante morbo, Sacramentis Ecclesiæ pluries religiosa devotione susceptis, placidissime in Domino obdormivit, die undecima Decembris anni millesimi tercentesimi septuagesimi tertii. Demortui corpus multa popoli<!-- sic: for populi --> frequentia ac devotione in Ecclesia Plebana Sancti Ioannis Baptistæ Castri Foenii Diœceseos Camerinensis conditum fuit. Cum porro ad eius intercessionem confugientes plura a Deo beneficia se accepisse testarentur, religiosus ei cultus delatus est, quem continenter auctum, et ad nos usque perductum, Pius nonus Pontifex Maximus ex Sacrorum Rituum Congregationis consulto probavit, ac Leo Decimustertius Pontifex Maximus ut eiusdem Beati Festum Officio ac Missa recoletur indulsit.
 
 ℟. [Iste homo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis)
 
@@ -4323,7 +4323,7 @@ Desponsatio tua, Dei Genitrix virgo, gaudium annuntiavit universo mundo: ex te e
 
 [Oratio.]{.oration-ref} [Famulis tuis, [ut supra.]{.rubric}](#desponsatio-bmv-oratio)
 
-[Et fit com. S. Joseph. [Antiph.]{.antiphon-inrub}]{.rubric} Ecce fidelis servus et prudens, quem constituit Dominus super familiam suam. ℣. Gloria et divitiæ in domo ejus. ℟. Et justitia ejus manet in sæculum sæculi. [Oratio]{.oration-ref} [Sanctissimae Genitricis. [ut supra.]{.rubric}](#desponsatio-bmv-s-joseph-oratio)
+[Et fit com. S. Joseph. [Antiph.]{.antiphon-inrub}]{.rubric} Ecce fidelis servus et prudens, quem constituit Dominus super familiam suam. ℣. Gloria et divitiæ in domo ejus. ℟. Et justitia ejus manet in sæculum sæculi. [Oratio]{.oration-ref} [Sanctissimæ Genitricis. [ut supra.]{.rubric}](#desponsatio-bmv-s-joseph-oratio)
 
 [Postea fit com.]{.rubric} [[sequentis.]{.rubric}](#p928-s-timothei)
 
@@ -8911,7 +8911,7 @@ Gaudia vitæ. Amen.
 
 [Q]{.lettrine}[uis]{.smallcaps} et qualis homo fuerit beatus Joseph, conjice ex appellatione, qua, licet dispensatoria, meruit honorari adeo, ut pater Dei et dictus, et creditus sit: conjice et ex proprio vocabulo, quod augmentum non dubitas interpretari. Simul et memento magni illius quondam Patriarchæ venditi in Ægypto, et scito ipsius istum non solum vocabulum fuisse sortitum, sed et castimoniam adeptum, innocentiam assecutum, et gratiam.
 
-[]{#s-joseph-r4}℟. Ascendit Joseph a Galilæa de civitate Nazareth in Judæam, in civitatem David, quae vocatur Bethlehem: \* Eo quod esset de domo et familia David. ℣. Ut profiteretur cum Maria desponsata sibi uxore. Eo.
+[]{#s-joseph-r4}℟. Ascendit Joseph a Galilæa de civitate Nazareth in Judæam, in civitatem David, quæ vocatur Bethlehem: \* Eo quod esset de domo et familia David. ℣. Ut profiteretur cum Maria desponsata sibi uxore. Eo.
 
 ::: heading
 [Lectio v.]{.lesson}
@@ -9160,7 +9160,7 @@ Descendit Jesus.
 [Duplex minus.]{.rank}
 :::
 
-[Omnia]{.rubric} [[de Communi Conf. non Pont.]{.rubric} lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [praeter sequentia.]{.rubric}<!-- sic: "ae" for "æ" -->
+[Omnia]{.rubric} [[de Communi Conf. non Pont.]{.rubric} lxx.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) [præter sequentia.]{.rubric}<!-- original prints "ae" unligatured; normalized to "æ" -->
 
 [Antiph.]{.antiphon-ref} [Similabo.](04-commune-sanctorum.md#commune-confessoris-non-pontificis) ℣. Amavit eum.
 
@@ -11566,7 +11566,7 @@ Amen.
 
 [Te Deum laudamus. 15.](01-psalterium.md#te-deum)
 
-[In Quadr. com. Feriæ. Deinde com. Ss. Tiburtii etc. Mm. [Oratio]{.oration-inrub}.]{.rubric} [Praesta quæsumus, [ut supra.]{.rubric} 1083.](#ss-tiburtii-valeriani-maximi-oratio)<!-- sic: "ae" for "æ" --> [[Vesperæ]{.hour-inrub} a [Capitulo]{.capitulum-inrub} de]{.rubric} [[seq.]{.rubric}](#p1085-s-cyrilli-alexandrini) [com. præcedentis et Feriæ in Quadrag.]{.rubric}
+[In Quadr. com. Feriæ. Deinde com. Ss. Tiburtii etc. Mm. [Oratio]{.oration-inrub}.]{.rubric} [Præsta quæsumus, [ut supra.]{.rubric} 1083.](#ss-tiburtii-valeriani-maximi-oratio)<!-- original prints "ae" unligatured; normalized to "æ" --> [[Vesperæ]{.hour-inrub} a [Capitulo]{.capitulum-inrub} de]{.rubric} [[seq.]{.rubric}](#p1085-s-cyrilli-alexandrini) [com. præcedentis et Feriæ in Quadrag.]{.rubric}
 
 ::: heading
 [DIE XV. APRILIS.]{#p1085-s-cyrilli-alexandrini .date}
@@ -11576,7 +11576,7 @@ Amen.
 [Duplex minus.]{.rank}
 :::
 
-[Omnia]{.rubric} [[de Comm. Conf. Pont.]{.rubric} liv.](04-commune-sanctorum.md#commune-confessoris-pontificis) [praeter sequentia.]{.rubric}<!-- sic: "ae" for "æ" -->
+[Omnia]{.rubric} [[de Comm. Conf. Pont.]{.rubric} liv.](04-commune-sanctorum.md#commune-confessoris-pontificis) [præter sequentia.]{.rubric}<!-- original prints "ae" unligatured; normalized to "æ" -->
 
 [In hymno,]{.rubric} [Meruit supremos.](04-commune-sanctorum.md#hymnus-iste-confessor)
 
@@ -11586,7 +11586,7 @@ Amen.
 [Oratio.]{.oration}
 :::
 
-[]{#s-cyrilli-alexandrini-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui beatum Cyrillum Confessorem tuum atque Pontificem divinæ maternitatis beatissimæ Virginis Mariae<!-- sic: "ae" for "æ" --> assertorem invictum effecisti: concede, ipso intercedente; ut qui vere eam Genitricem Dei credimus, materna ejusdem protectione salvemur. Per eumdem Dominum.
+[]{#s-cyrilli-alexandrini-oratio}[D]{.lettrine}[eus]{.smallcaps}, qui beatum Cyrillum Confessorem tuum atque Pontificem divinæ maternitatis beatissimæ Virginis Mariæ<!-- original prints "ae" unligatured; normalized to "æ" --> assertorem invictum effecisti: concede, ipso intercedente; ut qui vere eam Genitricem Dei credimus, materna ejusdem protectione salvemur. Per eumdem Dominum.
 
 [Et fit com. S. Justini Mart. [Oratio]{.oration-inrub},]{.rubric} [[ut supra.]{.rubric} 1083.](#s-justini-oratio)
 
@@ -24076,7 +24076,7 @@ Maria unxit pedes Jesu, et extersit capillis suis: et domus impleta est ex odore
 
 [V]{.lettrine}[erba]{.smallcaps} Domini nostri Jesu Christi, quæ modo ex Evangelio recitata sunt, admonent nos, esse unum aliquid, quo tendamus quando in hujus sæculi multitudine laboramus. Tendimus autem adhuc peregrinantes, nondum manentes: adhuc in via, nondum in patria: adhuc desiderando, nondum fruendo. Tamen tendamus, et sine pigritia, et sine intermissione tendamus, ut aliquando pervenire valeamus. Martha et Maria duæ sorores erant: ambæ non solum carne, sed etiam religione germanæ: ambæ Domino cohæserunt, ambæ Domino in carne præsenti concorditer servierunt.
 
-℟. [Haec est virgo.](04-commune-sanctorum.md#commune-virginum) <!-- sic: "Haec" -->
+℟. [Hæc est virgo.](04-commune-sanctorum.md#commune-virginum) <!-- original prints "Haec" unligatured; normalized to "Hæc" -->
 
 ::: heading
 [Lectio viii.]{.lesson}
@@ -31998,7 +31998,7 @@ Veni de Libano.
 [Lectio iv.]{.lesson}
 :::
 
-[E]{.lettrine}[lzearius]{.smallcaps}, qui et Eleazarus, Confessor Tertii Ordinis beati Francisci de regione Provinciae oriundus, vir insignis nobilitatis (fuit enim Comes Ariani) ab anno tertio decimo vitæ suæ jejuniis vacans, in nocte funem multorum nodorum subtus cingebat ad carnem, frænum lasciviæ petulantis, et secretum memoriale vulnerum Salvatoris; et in die cilicium portabat, ut et luce et tenebris dolores sustineret; atque hujusmodi doloribus et jejuniis corpus suum castigans, in servitutem spiritus redigebat. Sanctam et immaculatam virginitatem non solum animo, sed etiam corpore conservavit, cum sancta Delphina conjuge sua ducens perpetuum cœlibatum, non aspernantes jura conjugii, nec virginitatem in aliquo violantes.
+[E]{.lettrine}[lzearius]{.smallcaps}, qui et Eleazarus, Confessor Tertii Ordinis beati Francisci de regione Provinciæ oriundus, vir insignis nobilitatis (fuit enim Comes Ariani) ab anno tertio decimo vitæ suæ jejuniis vacans, in nocte funem multorum nodorum subtus cingebat ad carnem, frænum lasciviæ petulantis, et secretum memoriale vulnerum Salvatoris; et in die cilicium portabat, ut et luce et tenebris dolores sustineret; atque hujusmodi doloribus et jejuniis corpus suum castigans, in servitutem spiritus redigebat. Sanctam et immaculatam virginitatem non solum animo, sed etiam corpore conservavit, cum sancta Delphina conjuge sua ducens perpetuum cœlibatum, non aspernantes jura conjugii, nec virginitatem in aliquo violantes.
 
 ℟. [Honestum fecit.](04-commune-sanctorum.md#commune-confessoris-non-pontificis)
 

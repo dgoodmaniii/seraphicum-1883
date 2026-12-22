@@ -1270,7 +1270,7 @@ In sæculorum sæcula. Amen.
 [Lectio iii.]{.lesson}
 :::
 
-[I]{.lettrine}[dcirco]{.smallcaps} hæc dicit Dominus Deus: Ecce ego mittam in fundamentis Sion lapidem, lapidem probatum, angularem, pretiosum in fundamento fundatum. Qui crediderit, non festinet. Et ponam in pondere judicium, et justitiam in mensura, et subvertet grando spem mendacii: et protectionem aquae<!-- sic --> inundabunt. Et delebitur fœdus vestrum cum morte, et pactum vestrum cum inferno non stabit.
+[I]{.lettrine}[dcirco]{.smallcaps} hæc dicit Dominus Deus: Ecce ego mittam in fundamentis Sion lapidem, lapidem probatum, angularem, pretiosum in fundamento fundatum. Qui crediderit, non festinet. Et ponam in pondere judicium, et justitiam in mensura, et subvertet grando spem mendacii: et protectionem aquæ<!-- sic --> inundabunt. Et delebitur fœdus vestrum cum morte, et pactum vestrum cum inferno non stabit.
 
 ℟. [Qui venturus. 151.](#dominica-iii-adventus-r3)
 
@@ -9580,7 +9580,7 @@ Educ de custodia animam meam ad confitendum nomini tuo: \* me expectant justi do
 []{#hymnus-moerentes-oculi}[Hymnus.]{.hymn}
 :::
 
-[M]{.lettrine}[oerentes]{.smallcaps} oculi, spargite lacrymas,\
+[M]{.lettrine}[œrentes]{.smallcaps} oculi, spargite lacrymas,\
 Et luctu resonent intima cordium,\
 Illatas refero Numini ab impiis\
 Pœnas et fera vulnera<!-- sic: no stop -->
@@ -26930,7 +26930,7 @@ Exi cito in plateas, \* et vicos civitatis: et pauperes ac debiles, cæcos et cl
 [Lib. 2. Epist. 3. sub. initium.]{.citation}
 :::
 
-[I]{.lettrine}[n]{.smallcaps} sacerdote Melchisedech sacrificii dominici sacramentum praefiguratum<!-- sic: ae not ligatured --> videmus, secundum quod Scriptura divina testatur, et dicit: Et Melchisedech, rex Salem, protulit panem et vinum. Fuit autem sacerdos Dei summi, et benedixit Abraham. Quod autem Melchisedech typum Christi portaret, declarat in Psalmis Spiritus sanctus, ex persona Patris ad Filium dicens. Ante luciferum genui te: Tu es sacerdos in æternum secundum ordinem Melchisedech. Qui ordo utique hic est de sacrificio illo veniens, et inde descendens, quod Melchisedech sacerdos Dei summi fuit, quod panem et vinum obtulit, quod Abraham benedixit.
+[I]{.lettrine}[n]{.smallcaps} sacerdote Melchisedech sacrificii dominici sacramentum præfiguratum<!-- original prints "ae" unligatured; normalized to "æ" --> videmus, secundum quod Scriptura divina testatur, et dicit: Et Melchisedech, rex Salem, protulit panem et vinum. Fuit autem sacerdos Dei summi, et benedixit Abraham. Quod autem Melchisedech typum Christi portaret, declarat in Psalmis Spiritus sanctus, ex persona Patris ad Filium dicens. Ante luciferum genui te: Tu es sacerdos in æternum secundum ordinem Melchisedech. Qui ordo utique hic est de sacrificio illo veniens, et inde descendens, quod Melchisedech sacerdos Dei summi fuit, quod panem et vinum obtulit, quod Abraham benedixit.
 
 ℟. [Cœnantibus illis. 613.](#in-festo-corporis-christi-r4)
 

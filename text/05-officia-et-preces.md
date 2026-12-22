@@ -1943,7 +1943,7 @@ Libera, Domine, animam servi tui, sicut liberasti Henoch et Eliam de communi mor
 
 Libera Domine, animam servi tui, sicut liberasti Noe de diluvio. ℟. Amen.
 
-Libera, Domine, animam servi tui, sicut liberasti Abraham de Ur Chaldaeorum. ℟. Amen.
+Libera, Domine, animam servi tui, sicut liberasti Abraham de Ur Chaldæorum. ℟. Amen.
 
 Libera, Domine, animam servi tui, sicut liberasti Job de passionibus suis. ℟. Amen.
 
