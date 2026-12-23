@@ -75,14 +75,15 @@ def psalm_118_parts(s):
 # space on each side: "Domine, ✠ labia", "Deus, ✚ in adjutorium",
 # "Adjutorium nostrum ✚ in nomine Domini", "Converte ☨ nos",
 # "Benedictus ✚ Dominus Deus Israel" (the Canticle of Zachary),
-# "Indulgentiam ✚, absolutionem" (the print
+# "Indulgentiam ✚, absolutionem", "Magnificat ✚ * anima mea",
+# "Nunc dimittis ✚ servum tuum" (the print
 # sets them before it).  A comma after the word goes before the cross;
 # a full stop (an abbreviated incipit, "Adjutorium.") after it.
 CROSS_WORD = re.compile(
     r'(?P<x>[✠✚☨]) (?P<open>\[?)'
     r'(?P<word>(?:\[[A-Z]\]\{\.lettrine\}(?:\[[a-z]+\]\{\.smallcaps\}|[a-z]+))'
-    r'|Domine|Deus|Adjutorium nostrum|Adjutorium|Converte|Benedictus|Indulgentiam)(?P<punct>[,;:]?)')
-CROSS_TARGET = {'✠': ('Domine',), '✚': ('Deus', 'Adjutorium nostrum', 'Adjutorium', 'Benedictus', 'Indulgentiam'),
+    r'|Domine|Deus|Adjutorium nostrum|Adjutorium|Converte|Benedictus|Indulgentiam|Magnificat)(?P<punct>[,;:]?)')
+CROSS_TARGET = {'✠': ('Domine',), '✚': ('Deus', 'Adjutorium nostrum', 'Adjutorium', 'Benedictus', 'Indulgentiam', 'Magnificat'),
                 '☨': ('Converte',)}
 
 
@@ -99,7 +100,11 @@ def move_crosses(s, stats):
         if nxt == '.' and not m.group('punct'):
             return m.group('open') + word + ' ' + m.group('x')
         return m.group('open') + word + m.group('punct') + ' ' + m.group('x')
-    return CROSS_WORD.sub(rep, s)
+    s = CROSS_WORD.sub(rep, s)
+    # the Canticle of Simeon: after its first two words
+    s, n = re.subn(r'✚ (\[N\]\{\.lettrine\}\[unc\]\{\.smallcaps\} dimittis)', r'\1 ✚', s)
+    stats['crosses'] = stats.get('crosses', 0) + n
+    return s
 
 
 # The Tabula temporaria festorum mobilium of the print covers 1883-1917;
@@ -243,6 +248,21 @@ PSALTERIUM_TITLE = ('[PSALTERIUM DISPOSITUM PER HEBDOMADAM CUM ORDINARIO OFFICII
                     '[DISPOSITUM PER HEBDOMADAM CUM ORDINARIO OFFICII DE TEMPORE]{.subtitlelarge}')
 
 
+# A versicle or response sign that marks a verse or response is never
+# parted from its text at a line break; one named in the running text
+# of a rubric (\labinrub{\versiculum{}.}, "cum Antiph. et V.") may be.
+SIGN_TIE = re.compile(r'(\\lab\{)?(\\(?:versiculum|responsum)\{\}\.?)(\})? (?=\S)')
+
+
+def tie_signs(t):
+    def rep(m):
+        lab, sign, close = m.group(1), m.group(2), m.group(3)
+        if close and not lab:      # the end of \labinrub{...}: running text
+            return m.group(0)
+        return (lab or '') + sign + (close or '') + '~'
+    return SIGN_TIE.sub(rep, t)
+
+
 def front_tex(t):
     """LaTeX of the front matter: table captions (unnumbered, 7pt italic);
     a paragraph that begins with an initial is not indented."""
@@ -383,6 +403,7 @@ def main():
         '\\brvfrontmatter\n')
     tail = '\n\\end{document}\n'
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
+    out = tie_signs(out)
     open(OUT, 'w', encoding='utf-8').write(head + out + tail)
     print('links %(links)d, page numbers replaced %(pageref)d' % stats,
           '| %d link targets' % len(targets))
