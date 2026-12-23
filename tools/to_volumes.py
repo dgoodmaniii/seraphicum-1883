@@ -1,0 +1,229 @@
+#!/usr/bin/env python3
+"""The edition in five volumes, from the same Pandoc Markdown as the
+one-volume edition (tools/to_latex.py, which is not changed by this).
+
+  I.   Bullae, decreta, Kalendarium, Rubricae: the front matter
+  II.  Pars Hiemalis    III. Pars Verna
+  IV.  Pars Aestiva     V.   Pars Autumnalis
+
+Each Pars holds the Kalendarium (alone of the front matter), the parts
+said all the year (Psalterium, Commune
+Sanctorum, Officium B. Mariae in Sabbato, the Officia et Preces, the
+Indices), and its own season of the Proprium de Tempore, months of the
+Proprium Sanctorum and feasts of the Supplementum.
+
+  Proprium de Tempore
+    Hiemalis    Advent to the Saturday after Ash Wednesday
+    Verna       the first Sunday of Lent (its first Vespers) to the
+                Ember Saturday after Pentecost
+    Aestiva     Trinity Sunday to the Sunday before the Saturday nearest
+                the Kalends of September; with the homilies of the
+                Sundays after Pentecost (pp. 811 ff. of the print)
+    Autumnalis  that Saturday to Advent, with the homilies
+  Proprium Sanctorum: the dates on which a season can begin vary with
+  Easter, so the saints of those weeks are printed in both volumes:
+    Hiemalis    26 November - 14 March   (Lent: 7 February - 14 March)
+    Verna        7 February - 20 June    (Trinity: 16 May - 20 June)
+    Aestiva     16 May - 3 September     (September: 28 August - 3 Sept.)
+    Autumnalis  28 August - 2 December   (Advent: 26 November - 2 Dec.)
+  The octaves kept by the Third Order (25 August - 26 November) are in
+  the Aestiva and the Autumnalis.
+
+A link to a text that is not in the volume becomes \\xrefext (its text,
+not linked) and its page number \\pgrefext: the volume(s) and page(s)
+where the text stands, as "P. Verna, 312", from latex/volumes/brev-ext.tex,
+which tools/volumes_ext.py writes from the volumes' .aux files after a
+first compilation.
+
+Usage: python3 tools/to_volumes.py   (writes latex/volumes/brev-N.tex)
+"""
+import json, os, re, sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import to_latex as T
+
+OUTDIR = os.path.join(T.ROOT, 'latex', 'volumes')
+
+VOLUMES = [
+    # number, file name, title on the title page, form in references
+    (1, 'I', 'Volumen Primum', 'Bullæ, Decreta, Kalendarium, Rubricæ', 'Vol. I'),
+    (2, 'II', 'Pars Hiemalis', 'Volumen II', 'P. Hiemalis'),
+    (3, 'III', 'Pars Verna', 'Volumen III', 'P. Verna'),
+    (4, 'IV', 'Pars Æstiva', 'Volumen IV', 'P. Æstiva'),
+    (5, 'V', 'Pars Autumnalis', 'Volumen V', 'P. Autumnalis'),
+]
+
+
+def find_line(s, marker):
+    """Offset of the start of the line holding marker (once in s)."""
+    assert s.count(marker) == 1, (marker, s.count(marker))
+    k = s.index(marker)
+    return s.rindex('\n', 0, k) + 1
+
+
+def cut(s, marker):
+    """Split s before the heading line holding marker: (left, right).
+    If the line is inside a ::: heading block after other lines of it,
+    the block is closed on the left and opened again on the right; a
+    provenance comment or page comment just before goes to the right."""
+    k = find_line(s, marker)
+    before = s[:k].rstrip('\n').split('\n')
+    # the block the line stands in
+    j = len(before) - 1
+    while j >= 0 and before[j].strip() not in ('::: heading', ':::'):
+        j -= 1
+    inside = j >= 0 and before[j].strip() == '::: heading'
+    if inside and all(not x.strip() for x in before[j + 1:]):
+        # the line opens the block: cut before the block
+        k = sum(len(x) + 1 for x in before[:j])
+        before = before[:j]
+        inside = False
+    # comments just before belong with what follows
+    i = len(before)
+    while i > 0 and (not before[i - 1].strip() or before[i - 1].startswith(('<!-- BEGIN SUPPLIED', '<!-- pdf '))):
+        i -= 1
+    while i < len(before) and not before[i].strip():
+        i += 1
+    if i < len(before) and not inside:
+        k = sum(len(x) + 1 for x in before[:i])
+    left, right = s[:k], s[k:]
+    if inside:
+        left = left.rstrip('\n') + '\n:::\n'
+        right = '::: heading\n' + right
+    return left, right
+
+
+def slices(s, markers):
+    """s cut before each marker in turn: [head, piece1, piece2, ...]."""
+    out = []
+    rest = s
+    for m in markers:
+        a, rest = cut(rest, m)
+        out.append(a)
+    out.append(rest)
+    return out
+
+
+def month_heading(s, marker):
+    """A copy (without ids) of the heading of the month before marker."""
+    k = s.index(marker)
+    m = list(re.finditer(r'(?m)^(?:\[\]\{#[^}]*\})*\[(FESTA [A-Z]+\.)\]\{[^}]*\.month\}$', s[:k]))[-1]
+    return '\n::: heading\n[' + m.group(1) + ']{.month}\n:::\n\n'
+
+
+def book():
+    parts = dict(T.read_parts())
+    full = '\n\n'.join(parts[f] for f in T.FILES)
+    pages = T.page_map(full)
+    _, targets, _ = T.fix_links(full, pages)
+    ids_all = set(re.findall(r'\{#([^\s}]+)', full))
+
+    # Proprium de Tempore
+    t = parts['02-proprium-de-tempore.md']
+    t_head, t_hiem, t_verna, t_aest, t_aut, t_hom = slices(t, [
+        '{#sabbato-ante-dominicam-i-adventus .day}',
+        '{#sabbato-ante-dominicam-i-quadragesimae .day}',
+        '{#in-festo-ss-trinitatis .feast}',
+        '{#sabbato-ante-dominicam-i-septembris .day}',
+        '{#homiliae-et-orationes-in-dominicis .part}'])
+    # Proprium Sanctorum
+    p = parts['03-proprium-sanctorum.md']
+    marks = ['[]{#festa-novembris}[FESTA NOVEMBRIS.]{.month}',
+             '{#p847-s-francisci-xaverii .date}',            # 3 Dec.
+             '{#p959-b-antonii-de-stronconio .date}',        # 7 Feb.
+             '{#p1022-commemoratio-reliquiarum .date}',      # 15 Mar.
+             '{#p1159-s-joannis-nepomuceni .date}',          # 16 May
+             '{#p1249-s-aloysii .date}',                     # 21 Jun.
+             '{#p1427-s-augustini .date}',                   # 28 Aug.
+             '{#p1440-s-rosae-viterbiensis .date}',          # 4 Sep.
+             '{#p1643-s-leonardi-a-portu-mauritio .date}',   # 26 Nov.
+             '{#octavae-tertii-ordinis .part}']
+    (p_head, nov29_dec2, dec3_feb6, feb7_mar14, mar15_may15, may16_jun20,
+     jun21_aug27, aug28_sep3, sep4_nov25, nov26_28, octavae) = slices(p, marks)
+    # 29 Nov. - 2 Dec. after 26-28 Nov.: without its own "Festa Novembris"
+    nov_line = '[]{#festa-novembris}[FESTA NOVEMBRIS.]{.month}\n\n['
+    assert nov29_dec2.count(nov_line) == 1
+    nov29_dec2 = nov29_dec2.replace(nov_line, '[]{#festa-novembris}[')
+    mh = {k: month_heading(p, m) for k, m in
+          (('feb', marks[2]), ('may', marks[4]), ('aug', marks[6]), ('nov', marks[8]))}
+    # Supplementum
+    u = parts['07-supplementum.md']
+    u_head, u_feb9, u_may22, u_ros, u_ck, u_hf, u_lourdes, u_mat, u_reg = slices(u, [
+        '{#supplementum-b-aegidii-mariae-a-s-josepho .date}',
+        '{#supplementum-b-joannis-forest .date}',
+        '{#supplementum-ssmi-rosarii .day}',
+        '{#christi-regis .day}',
+        '{#sanctae-familiae .day}',
+        '{#apparitio-bmv-immaculatae .date}',
+        '<!-- BEGIN SUPPLIED TEXT: Editorial cross-references. The offices of the Maternity',
+        '{#bmv-reginae .date}'])
+
+    # the Kalendarium (alone of the front matter) opens each Pars
+    kal = slices(parts['00-praefatio.md'], ['{#kalendarium .', '{#rubricae-generales .'])[1]
+    common_head = [kal, parts['01-psalterium.md']]
+    common_tail = [parts['04-commune-sanctorum.md'], parts['05-officia-et-preces.md'],
+                   parts['06-indices.md']]
+    seasonal = {
+        2: ([t_head, t_hiem],
+            [p_head, mh['nov'], nov26_28, nov29_dec2, dec3_feb6, feb7_mar14],
+            [u_head, u_hf, u_feb9, u_lourdes]),
+        3: ([t_head, t_verna],
+            [p_head, mh['feb'], feb7_mar14, mar15_may15, may16_jun20],
+            [u_head, u_feb9, u_lourdes, u_may22, u_reg]),
+        4: ([t_head, t_aest, t_hom],
+            [p_head, mh['may'], may16_jun20, jun21_aug27, aug28_sep3, octavae],
+            [u_head, u_may22, u_reg]),
+        5: ([t_head, t_aut, t_hom],
+            [p_head, mh['aug'], aug28_sep3, sep4_nov25, nov26_28, nov29_dec2, octavae],
+            [u_head, u_ros, u_mat, u_ck]),
+    }
+    vols = {1: [parts['00-praefatio.md']]}
+    for n, (tem, san, sup) in seasonal.items():
+        vols[n] = common_head + tem + san + common_tail + sup
+    return vols, pages, targets & ids_all
+
+
+def title_page(v):
+    n, roman, title, sub, _ = v
+    return ('```{=latex}\n\\brvvolumetitle{%s}{%s}\n```\n\n' % (title, sub))
+
+
+EXT = re.compile(r'\\(xref|pgref)\{([^{}]*)\}')
+
+
+def main():
+    vols, pages, targets = book()
+    os.makedirs(OUTDIR, exist_ok=True)
+    where = {}
+    for v in VOLUMES:
+        n = v[0]
+        s = title_page(v) + '\n\n'.join(vols[n])
+        s, _, stats = T.fix_links(s, pages)
+        ids = set(re.findall(r'\{#([^\s}]+)', s))
+        dup = [i for i in ids if len(re.findall(r'\{#' + re.escape(i) + r'[\s}]', s)) > 1]
+        if dup:
+            print('vol %d: ids twice:' % n, dup[:10], file=sys.stderr)
+        for i in ids:
+            where.setdefault(i, []).append(n)
+        out = T.pandoc_latex(s, targets)
+        # links to texts in another volume
+        ext = {'n': 0}
+
+        def rep(m):
+            if m.group(2) in ids:
+                return m.group(0)
+            ext['n'] += 1
+            return '\\' + m.group(1) + 'ext{' + m.group(2) + '}'
+        out = EXT.sub(rep, out)
+        head = (T.HEAD.replace('@TOOL@', 'to_volumes.py')
+                + '\\InputIfFileExists{brev-ext}{}{}\n'
+                + '\\begin{document}\n\\brvfrontmatter\n')
+        path = os.path.join(OUTDIR, 'brev-%d.tex' % n)
+        open(path, 'w', encoding='utf-8').write(head + out + '\n\\end{document}\n')
+        print('vol %d: %s: links %d, to other volumes %d' % (n, v[2], stats['links'], ext['n']))
+    json.dump({'volumes': {str(v[0]): v[4] for v in VOLUMES}, 'where': where},
+              open(os.path.join(OUTDIR, 'where.json'), 'w'), ensure_ascii=False)
+
+
+if __name__ == '__main__':
+    main()

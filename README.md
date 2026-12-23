@@ -141,6 +141,14 @@ The rest of the book was checked automatically for other non-text graphics, and 
 - Page numbers in references are those of the LaTeX edition. A link text that ends in a page number of the 1883 print has that number replaced by `\pageref` to the link's target (5,103 places), so the print's own wrong page numbers are mended too. Numbers of rules, tables, responsories and ordinals are left as they are.
 - Every heading is a template heading (`\DeclareInstance{heading}…`), with a level from −1 (part) to 5 (lesson, hymn, psalm…), and the PDF is tagged (`\DocumentMetadata{… tagging=on}`, PDF 2.0, PDF/UA-2). Rank, source, citation and variant lines are set as further lines of the heading they qualify. Parts, titles, months, seasons, dates, days and feasts appear in the PDF bookmarks.
 
+### Edition in five volumes
+
+The same text is also built as five volumes, in [latex/volumes/](latex/volumes/) (`python3 tools/to_volumes.py`, then `tools/compile_volumes.sh`). The one-volume edition is not changed by it.
+
+- **I.** The front matter (bulls, decrees, De Anno, the tables, Kalendarium, Rubricæ generales and peculiares, the Decretum, Index, Tabellæ, Absolutiones).
+- **II–V. Pars Hiemalis, Verna, Æstiva, Autumnalis.** Each opens with the Kalendarium (alone of the front matter), and holds the parts said all the year (Psalterium, Commune Sanctorum, Officium B. Mariæ in Sabbato, Officia et Preces, Indices) with its own season of the Proprium de Tempore, its months of the Proprium Sanctorum and its feasts of the Supplementum. The Proprium de Tempore is divided at the first Vespers of the first Sunday of Lent, of Trinity Sunday, and of the Sunday nearest the Kalends of September; the homilies of the Sundays after Pentecost are in both the Æstiva and the Autumnalis. Since the days on which a season begins move with Easter, the saints of those weeks are in both volumes: Hiemalis 26 Nov.–14 Mar., Verna 7 Feb.–20 Jun., Æstiva 16 May–3 Sep., Autumnalis 28 Aug.–2 Dec.; the octaves of the Third Order are in the Æstiva and the Autumnalis.
+- A reference to a text in another volume is printed with the volume and its page ("*P. Verna*, 312"; "*Partes II–V*, 45" for a page that is the same in all four Partes, as in the Psalterium, and both volumes for a saint printed in two). The pages come from the volumes' `.aux` files (`tools/volumes_ext.py`, which writes `brev-ext.tex`); `tools/compile_volumes.sh` compiles the five in rounds until they settle.
+
 ## Working files and regeneration
 
 - `work/pages/GGGG.md` is one file per PDF page. This is the editable source. G = PDF page; pages 1001–1972 are in `brev_02.pdf` at G − 1000.
@@ -150,3 +158,4 @@ The rest of the book was checked automatically for other non-text graphics, and 
 - `tools/linkcheck.py work/pages` reports missing link targets and duplicate ids.
 - `tools/rg_anchors.py` adds paragraph anchors to the Rubricæ generales.
 - `tools/to_latex.py` builds `latex/breviarium.tex` from `text/`.
+- `tools/to_volumes.py` builds the five volumes `latex/volumes/brev-N.tex` from `text/`; `tools/compile_volumes.sh` compiles them, with `tools/volumes_ext.py` for the references between volumes.

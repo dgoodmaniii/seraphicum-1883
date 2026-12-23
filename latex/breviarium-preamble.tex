@@ -16,9 +16,13 @@
 %% e.g. "Venite, 3") are printed in black even inside a red rubric.
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% page
-\usepackage[paperwidth=110mm, paperheight=180mm,
-            top=13mm, bottom=9mm, inner=10mm, outer=9mm,
-            headheight=11pt, headsep=2.5mm, footskip=4mm]{geometry}
+% The page and its margins; a document may set \brvgeometry before
+% \input of this preamble for another page (as the 6 x 9 in. volumes do).
+\providecommand\brvgeometry{paperwidth=110mm, paperheight=180mm,
+            top=13mm, bottom=9mm, inner=10mm, outer=9mm}
+\usepackage{geometry}
+\expandafter\geometry\expandafter{\brvgeometry,
+            headheight=11pt, headsep=2.5mm, footskip=4mm}
 \usepackage[fontsize=8pt]{fontsize}
 \linespread{1.0}
 \setlength\parindent{0pt}
@@ -91,6 +95,25 @@
 \NewDocumentCommand\refer{m}{\leavevmode{\color{black}#1}}
 % A link target.
 \NewDocumentCommand\anchor{m}{\phantomsection\label{#1}}
+% The edition in volumes (tools/to_volumes.py): a link to a text in
+% another volume is not linked (\xrefext), and its page (\pgrefext) is
+% the volume(s) and page(s) where the text stands, as tools/volumes_ext.py
+% writes them in brev-ext.tex (\brvextdef{id}{text}).
+\NewDocumentCommand\xrefext{mm}{\leavevmode{\color{black}#2}}
+\NewDocumentCommand\brvextdef{mm}{\expandafter\def\csname brvext@#1\endcsname{#2}}
+\NewDocumentCommand\pgrefext{m}{%
+  \ifcsname brvext@#1\endcsname\csname brvext@#1\endcsname\else ??\fi}
+% the title page of a volume
+\NewDocumentCommand\brvvolumetitle{mm}{%
+  \begin{titlepage}\centering
+    \vspace*{.2\textheight}
+    {\gothfamily\fontsize{20pt}{25pt}\selectfont Breviarium\\Romano-Seraphicum\par}
+    \vspace{14mm}
+    {\gothfamily\fontsize{16.9pt}{20.4pt}\selectfont #1\par}
+    \vspace{5mm}
+    {\normalfont\scshape #2\par}
+  \end{titlepage}%
+  \cleardoublepage\setcounter{page}{1}}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% initials
 \usepackage{lettrine}
