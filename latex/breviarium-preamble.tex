@@ -59,7 +59,13 @@
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% colour
 \usepackage{xcolor}
-\definecolor{rubrum}{RGB}{185,28,22}
+% For printing in two colours, the red is a spot colour: a separation of
+% its own, named for its Pantone ink, which the printer prints on the
+% second plate; screens and proofs show it by its CMYK equivalent.  To
+% use another red, change the ink's name and its CMYK values here.
+% Everything else is black (in the grey colour model: the black plate).
+\usepackage{colorspace}
+\definespotcolor{rubrum}{PANTONE 1805 C}[cmyk]{0,.91,1,.23}
 
 % A rubric (an instruction): red.  The label words inside the text
 % ("Antiph.", "Psalm.", "Lectio") and all headings are black.
