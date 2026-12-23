@@ -3385,7 +3385,15 @@ Redimet Dominus animas servorum suorum: \* et non delinquent omnes, qui sperant 
 
 [Antiph.]{.antiphon} Expugna.
 
-[]{#psalmus-34}[J]{.lettrine}[udica]{.smallcaps}, Domine, nocentes me: \* expugna impugnantes me.
+<!-- BEGIN SUPPLIED TEXT: psalm heading, omitted in the print, supplied for consistency -->
+
+::: heading
+[]{#psalmus-34}[Psalmus 34.]{.psalm}
+:::
+
+<!-- END SUPPLIED TEXT -->
+
+[J]{.lettrine}[udica]{.smallcaps}, Domine, nocentes me: \* expugna impugnantes me.
 
 Apprehende arma, et scutum: \* et exurge in adjutorium mihi.
 

@@ -73,14 +73,16 @@ def psalm_118_parts(s):
 
 # The crosses of the opening versicles stand after their word, with a
 # space on each side: "Domine, ✠ labia", "Deus, ✚ in adjutorium",
-# "Adjutorium nostrum ✚ in nomine Domini", "Converte ☨ nos" (the print
+# "Adjutorium nostrum ✚ in nomine Domini", "Converte ☨ nos",
+# "Benedictus ✚ Dominus Deus Israel" (the Canticle of Zachary),
+# "Indulgentiam ✚, absolutionem" (the print
 # sets them before it).  A comma after the word goes before the cross;
 # a full stop (an abbreviated incipit, "Adjutorium.") after it.
 CROSS_WORD = re.compile(
     r'(?P<x>[✠✚☨]) (?P<open>\[?)'
     r'(?P<word>(?:\[[A-Z]\]\{\.lettrine\}(?:\[[a-z]+\]\{\.smallcaps\}|[a-z]+))'
-    r'|Domine|Deus|Adjutorium nostrum|Adjutorium|Converte)(?P<punct>[,;:]?)')
-CROSS_TARGET = {'✠': ('Domine',), '✚': ('Deus', 'Adjutorium nostrum', 'Adjutorium'),
+    r'|Domine|Deus|Adjutorium nostrum|Adjutorium|Converte|Benedictus|Indulgentiam)(?P<punct>[,;:]?)')
+CROSS_TARGET = {'✠': ('Domine',), '✚': ('Deus', 'Adjutorium nostrum', 'Adjutorium', 'Benedictus', 'Indulgentiam'),
                 '☨': ('Converte',)}
 
 
