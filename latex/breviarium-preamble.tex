@@ -220,17 +220,28 @@
 % a line of another class inside a heading (e.g. "De Isaia Propheta",
 % "Lectio i." under a day heading): text size and small capitals, as the
 % same line has when it stands as a heading of its own
-% (a subtitle of the front matter is set in a box of the full width, so
-% that its own lines, if it runs over, have its own line spacing)
 \NewDocumentCommand \brvsubline { m +m }
+  { { \normalfont \normalsize \scshape \use:c { brv@line@#1 } {#2} } }
+% the front matter's lines in Roman small capitals under a heading: one
+% box of the full width holding them all, each line (\brvsubpar) a
+% paragraph with its own line spacing, so that a line that runs over is
+% spaced as its own size requires
+% (the depth of the box, its lines after the first, is turned into space
+% below it: a heading across the columns keeps only a little depth)
+\box_new:N \l__brv_sub_box
+\NewDocumentCommand \brvsublines { +m }
   {
-    \str_if_in:nnTF {#1} { subtitle }
-      {
-        \parbox [t] { \linewidth }
-          { \normalfont \normalsize \scshape \centering \use:c { brv@line@#1 } { #2 \par } }
-      }
-      { { \normalfont \normalsize \scshape \use:c { brv@line@#1 } {#2} } }
+    \hbox_set:Nn \l__brv_sub_box
+      { \parbox [t] { \linewidth } { \normalfont \normalsize \scshape \centering #1 } }
+    \dim_set:Nn \l_tmpa_dim { \box_dp:N \l__brv_sub_box }
+    \box_set_dp:Nn \l__brv_sub_box { 0pt }
+    \box_use_drop:N \l__brv_sub_box
+    \par \nointerlineskip \nobreak
+    \skip_vertical:n { \l_tmpa_dim }
+    \prevdepth = 0pt
   }
+\NewDocumentCommand \brvsubpar { m +m }
+  { \use:c { brv@line@#1 } { #2 \par } }
 \cs_new_protected:Npn \__brv_linestyle:nn #1 #2
   { \cs_set_protected:cpn { brv@line@#1 } ##1 { { #2 ##1 } } }
 \clist_map_inline:nn

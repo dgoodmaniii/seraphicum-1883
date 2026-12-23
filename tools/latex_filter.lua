@@ -537,7 +537,7 @@ end
 local function make_heading(group)
   -- group = { cls = main class, lines = { {cls=, para=} ... } }
   local main = group.cls
-  local ids, linesTex, plainMain, seps = {}, {}, {}, {}
+  local ids, linesTex, plainMain, seps, subflag = {}, {}, {}, {}, {}
   for _, ln in ipairs(group.lines) do
     for _, id in ipairs(line_ids(ln.para)) do table.insert(ids, id) end
     local inl = strip_terminal_period(unwrap_heading_spans(ln.para.content))
@@ -582,8 +582,15 @@ local function make_heading(group)
       inl = conv(lettrines(inl))
       -- a line of another class inside the heading (a source or lesson
       -- line under a day heading) has its own size, not the heading's
-      local cmd = (ln.cls == main) and '\\brvline{' or '\\brvsubline{'
-      table.insert(linesTex, cmd .. ln.cls .. '}{' .. to_latex(inl) .. '}')
+      if ln.cls == 'subtitle' or ln.cls == 'subtitlelarge' then
+        -- a line in Roman small capitals: set with the other such lines
+        -- next to it in one box (below)
+        table.insert(linesTex, '\\brvsubpar{' .. ln.cls .. '}{' .. to_latex(inl) .. '}')
+        subflag[#linesTex] = true
+      else
+        local cmd = (ln.cls == main) and '\\brvline{' or '\\brvsubline{'
+        table.insert(linesTex, cmd .. ln.cls .. '}{' .. to_latex(inl) .. '}')
+      end
     end
     seps[#linesTex] = (ln.cls == 'subtitle' and main ~= 'subtitle') and '\\brvsubbreak{10pt}\n'
                       or (ln.cls == 'subtitlelarge' and main ~= 'subtitlelarge') and '\\brvsubbreak{12.5pt}\n'
@@ -610,8 +617,21 @@ local function make_heading(group)
   if pre == '' and BOOKMARK[main] then pre = '\\phantomsection' end
   stats.headings[main] = (stats.headings[main] or 0) + 1
   -- no break inside a heading
-  local body = linesTex[1] or ''
-  for k = 2, #linesTex do body = body .. (seps[k] or '\\\\*\n') .. linesTex[k] end
+  -- consecutive lines in small capitals go in one box of the full width,
+  -- each a paragraph with its own line spacing
+  local body, k = '', 1
+  while k <= #linesTex do
+    local sep = (k == 1) and '' or (seps[k] or '\\\\*\n')
+    if subflag[k] then
+      local j = k
+      while subflag[j + 1] do j = j + 1 end
+      body = body .. sep .. '\\brvsublines{' .. table.concat(linesTex, '\n', k, j) .. '}'
+      k = j + 1
+    else
+      body = body .. sep .. linesTex[k]
+      k = k + 1
+    end
+  end
   return pre .. '\\brvhead{' .. main .. '}{' .. table.concat(keys, ',') .. '}{%\n'
       .. body .. '}'
 end
