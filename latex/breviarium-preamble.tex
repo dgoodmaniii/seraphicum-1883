@@ -18,6 +18,9 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% page
 % The page and its margins; a document may set \brvgeometry before
 % \input of this preamble for another page (as the 6 x 9 in. volumes do).
+% The space around headings and hymn stanzas may be reduced by a factor
+% \brvvspace (num/den, as 2/3), as the 6 x 9 in. volumes do.
+\providecommand\brvvspace{1/1}
 \providecommand\brvgeometry{paperwidth=110mm, paperheight=180mm,
             top=13mm, bottom=9mm, inner=10mm, outer=9mm}
 \usepackage{geometry}
@@ -145,7 +148,8 @@
 % and after it and (the filter puts \nopagebreak between its lines) not
 % broken across columns or pages.
 \NewDocumentEnvironment{versus}{}
-  {\par\addvspace{.5\baselineskip}}{\par\addvspace{.5\baselineskip}}
+  {\par\addvspace{\glueexpr .5\baselineskip * \brvvspace \relax}}%
+  {\par\addvspace{\glueexpr .5\baselineskip * \brvvspace \relax}}
 \NewDocumentCommand\versline{}{\ifvmode\noindent\fi\hangindent=1em\hangafter=1\relax}
 \NewDocumentEnvironment{brvcenter}{}{\par\begin{center}\setlength\parskip{0pt}}{\end{center}}
 \NewDocumentEnvironment{brvright}{}{\par\begin{flushright}}{\end{flushright}}
@@ -314,8 +318,8 @@
       {
         , name                = brv#1
         , level               = #2
-        , before-vspace       = #3
-        , after-vspace        = #4
+        , before-vspace       = \glueexpr (#3) * \brvvspace \relax
+        , after-vspace        = \glueexpr (#4) * \brvvspace \relax
         , heading-decls       = \normalfont \centering #5
         , mark-cmd            = \InsertMark{brv}{##1}
         , headformat-instance = brv-centred

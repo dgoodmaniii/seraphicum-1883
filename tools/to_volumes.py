@@ -2,14 +2,15 @@
 """The edition in five volumes, from the same Pandoc Markdown as the
 one-volume edition (tools/to_latex.py, which is not changed by this).
 
-  I.   Bullae, decreta, Kalendarium, Rubricae: the front matter
+  I.   Bullae, decreta, Kalendarium, Rubricae: the front matter, with
+       the index of psalms, canticles and hymns and the index of saints
   II.  Pars Hiemalis    III. Pars Verna
   IV.  Pars Aestiva     V.   Pars Autumnalis
 
 Each Pars holds the Kalendarium (alone of the front matter), the parts
 said all the year (Psalterium, Commune
 Sanctorum, Officium B. Mariae in Sabbato, the Officia et Preces, the
-Indices), and its own season of the Proprium de Tempore, months of the
+index of psalms, canticles and hymns), and its own season of the Proprium de Tempore, months of the
 Proprium Sanctorum and feasts of the Supplementum.
 
   Proprium de Tempore
@@ -161,8 +162,11 @@ def book():
     # the Kalendarium (alone of the front matter) opens each Pars
     kal = slices(parts['00-praefatio.md'], ['{#kalendarium .', '{#rubricae-generales .'])[1]
     common_head = [kal, parts['01-psalterium.md']]
+    # the index of psalms, canticles and hymns is in every volume; the
+    # index of saints, which points into all four Partes, only in Vol. I
+    idx_psalms, idx_saints = slices(parts['06-indices.md'], ['{#index-alphabeticus .part}'])
     common_tail = [parts['04-commune-sanctorum.md'], parts['05-officia-et-preces.md'],
-                   parts['06-indices.md']]
+                   idx_psalms]
     seasonal = {
         2: ([t_head, t_hiem],
             [p_head, mh['nov'], nov26_28, nov29_dec2, dec3_feb6, feb7_mar14],
@@ -177,7 +181,7 @@ def book():
             [p_head, mh['aug'], aug28_sep3, sep4_nov25, nov26_28, nov29_dec2, octavae],
             [u_head, u_ros, u_mat, u_ck]),
     }
-    vols = {1: [parts['00-praefatio.md']]}
+    vols = {1: [parts['00-praefatio.md'], idx_psalms, idx_saints]}
     for n, (tem, san, sup) in seasonal.items():
         vols[n] = common_head + tem + san + common_tail + sup
     return vols, pages, targets & ids_all
