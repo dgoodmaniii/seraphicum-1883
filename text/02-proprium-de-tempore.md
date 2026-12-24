@@ -2532,7 +2532,7 @@ Benedictus Dominus in æternum: \* fiat, fiat.
 [Antiph.]{.antiphon} Lætentur cœli, et exultet terra ante faciem Domini, quoniam venit.
 
 ::: heading
-[]{#psalmus-95-nativitas}[Psalmus 95]{.psalm} <!-- sic: no stop -->
+[]{#psalmus-95-nativitas}[Psalmus 95.]{.psalm} <!-- misprint: stop omitted; corrected -->
 :::
 
 [C]{.lettrine}[antate]{.smallcaps} Domino canticum novum: \* cantate Domino, omnis terra.
@@ -2811,7 +2811,7 @@ De torrente in via bibet: \* propterea exaltabit caput.
 [Antiph.]{.antiphon} Redemptionem misit Dominus \* populo suo: mandavit in æternum testamentum suum.
 
 ::: heading
-[]{#psalmus-110-nativitas}[Psalmus 10.]{.psalm} <!-- sic: for 110 -->
+[]{#psalmus-110-nativitas}[Psalmus 110.]{.psalm} <!-- misprint "Psalmus 10." corrected -->
 :::
 
 [C]{.lettrine}[onfitebor]{.smallcaps} tibi, Domine, in toto corde meo: \* in consilio justorum, et congregatione.
@@ -5109,7 +5109,7 @@ Dominus virtutum nobiscum: \* susceptor noster Deus Jacob.
 [Antiph.]{.antiphon} Psallite Deo nostro, \* psallite: psallite Regi nostro, psallite sapienter.
 
 ::: heading
-[]{#psalmus-46-epiphania}[Psalmus 16.]{.psalm} <!-- sic: for 46 -->
+[]{#psalmus-46-epiphania}[Psalmus 46.]{.psalm} <!-- misprint "Psalmus 16." corrected -->
 :::
 
 [O]{.lettrine}[mnes]{.smallcaps} gentes, plaudite manibus: \* jubilate Deo in voce exultationis.
@@ -8785,7 +8785,7 @@ Domini est salus: \* et super populum tuum benedictio tua.
 [Antiph.]{.antiphon} Sustinui qui simul contristaretur, et non fuit, et qui consolaretur, et non inveni.
 
 ::: heading
-[Psalmus 2.]{.psalm} <!-- sic: for 12 -->
+[Psalmus 12.]{.psalm} <!-- misprint "Psalmus 2." corrected -->
 :::
 
 [U]{.lettrine}[squequo]{.smallcaps}, Domine, oblivisceris me in finem? \* Usquequo avertis faciem tuam a me?
@@ -16003,7 +16003,7 @@ Ne obliviscaris voces inimicorum tuorum: \* superbia eorum, qui te oderunt, asce
 [Antiph.]{.antiphon} Et bajulans sibi crucem, exivit in eum qui dicitur Calvariæ locum, ubi crucifixerunt eum.
 
 ::: heading
-[Psalmus 87]{.psalm} <!-- sic: stop omitted -->
+[Psalmus 87.]{.psalm} <!-- misprint: stop omitted; corrected -->
 :::
 
 [D]{.lettrine}[omine]{.smallcaps} Deus salutis meæ, \* in die clamavi, et nocte coram te.

@@ -41,11 +41,12 @@ ORDINAL_BEFORE = {'℟.', 'in', 'ad'}
 
 # Psalm 118 is said in eleven parts of sixteen verses (at Prime, Terce,
 # Sext and None).  In the LaTeX edition each part has a heading
-# "Psalmus 118, i" ... "xi": the four printed headings (at Prime the
-# misprint "Psalmus 18.", at the Little Hours "Psalmus.") are renamed,
+# "Psalmus 118, i" ... "xi": the four printed headings (at Prime
+# "Psalmus 118.", where the print has the misprint "Psalmus 18.", at the
+# Little Hours "Psalmus.") are renamed,
 # and the seven parts that begin without a heading get one.
 PS118_RENAME = [
-    ('[]{#psalmus-118-beati-immaculati}[Psalmus 18.]{.psalm}', 'i'),
+    ('[]{#psalmus-118-beati-immaculati}[Psalmus 118.]{.psalm}', 'i'),
     ('[]{#psalmus-118-legem-pone}[Psalmus.]{.psalm}', 'iii'),
     ('[]{#psalmus-118-defecit}[Psalmus.]{.psalm}', 'vi'),
     ('[]{#psalmus-118-mirabilia}[Psalmus.]{.psalm}', 'ix'),

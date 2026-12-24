@@ -1663,10 +1663,10 @@ Confitebor tibi, quoniam exaudisti me: \* et factus es mihi in salutem.
 Confitemini Domino quoniam bonus: \* quoniam in sæculum misericordia ejus.
 
 ::: heading
-[]{#psalmus-118}[]{#psalmus-118-beati-immaculati}[Psalmus 18.]{.psalm}
+[]{#psalmus-118}[]{#psalmus-118-beati-immaculati}[Psalmus 118.]{.psalm}
 :::
 
- <!-- sic; Ps. 118 -->
+ <!-- misprint "Psalmus 18." corrected -->
 
 [B]{.lettrine}eati immaculati in via, \* qui ambulant in lege Domini.
 
@@ -3781,7 +3781,7 @@ Exulta, et lauda, habitatio Sion: \* quia magnus in medio tui sanctus Israel.
 [Antiph.]{.antiphon} Laudate Dominum.
 
 ::: heading
-[Psalmus 48.]{.psalm} <!-- sic; Ps. 148 -->
+[Psalmus 148.]{.psalm} <!-- misprint "Psalmus 48." corrected -->
 :::
 
 [Laudate Dominum de cœlis: \* laudate eum in excelsis. 18.](#psalmus-148)
