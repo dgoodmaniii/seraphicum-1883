@@ -47,7 +47,7 @@ OUTDIR = os.path.join(T.ROOT, 'latex', 'volumes')
 
 VOLUMES = [
     # number, file name, title on the title page, form in references
-    (1, 'I', 'Volumen Primum', 'Bullæ, Decreta, Kalendarium, Rubricæ', 'Vol. I'),
+    (1, 'I', 'Pars Introducens', 'Volumen I', 'P. Introducens'),
     (2, 'II', 'Pars Hiemalis', 'Volumen II', 'P. Hiemalis'),
     (3, 'III', 'Pars Verna', 'Volumen III', 'P. Verna'),
     (4, 'IV', 'Pars Æstiva', 'Volumen IV', 'P. Æstiva'),
@@ -189,7 +189,7 @@ def book():
 
 def title_page(v):
     n, roman, title, sub, _ = v
-    return ('```{=latex}\n\\brvvolumetitle{%s}{%s}\n```\n\n' % (title, sub))
+    return ('```{=latex}\n\\brvvolumetitle{%s}\n```\n\n' % title)
 
 
 EXT = re.compile(r'\\(xref|pgref)\{([^{}]*)\}')

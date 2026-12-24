@@ -107,17 +107,89 @@
 \NewDocumentCommand\brvextdef{mm}{\expandafter\def\csname brvext@#1\endcsname{#2}}
 \NewDocumentCommand\pgrefext{m}{%
   \ifcsname brvext@#1\endcsname\csname brvext@#1\endcsname\else ??\fi}
-% the title page of a volume
-\NewDocumentCommand\brvvolumetitle{mm}{%
-  \begin{titlepage}\centering
-    \vspace*{.2\textheight}
-    {\gothfamily\fontsize{20pt}{25pt}\selectfont Breviarium\\Romano-Seraphicum\par}
-    \vspace{14mm}
-    {\gothfamily\fontsize{16.9pt}{20.4pt}\selectfont #1\par}
-    \vspace{5mm}
-    {\normalfont\scshape #2\par}
-  \end{titlepage}%
-  \cleardoublepage\setcounter{page}{1}}
+% The half-title, title and copyright pages of a volume (the edition in
+% volumes).  The sizes are those of the design for 6 x 9 in. books; on a
+% narrower text block they are reduced in proportion, so that the
+% largest lines still fit the measure.
+\ExplSyntaxOn
+\fp_new:N \l__brv_tp_fp
+\dim_new:N \l__brv_tp_dim
+\cs_new_protected:Npn \__brv_tp_size:nn #1#2
+  { \fontsize { \fp_eval:n { #1 * \l__brv_tp_fp } pt }
+              { \fp_eval:n { #2 * \l__brv_tp_fp } pt } \selectfont }
+\cs_new_protected:Npn \__brv_tp_fit:nnn #1#2#3
+  { % #1: font, #2: design size, #3: text; shrink the scale if it is too wide
+    \hbox_set:Nn \l_tmpa_box { #1 \fontsize{#2pt}{#2pt}\selectfont #3 }
+    \fp_set:Nn \l__brv_tp_fp
+      { min ( \l__brv_tp_fp , \dim_to_fp:n { \linewidth }
+                              / \dim_to_fp:n { \box_wd:N \l_tmpa_box } ) } }
+\cs_new_protected:Npn \__brv_tp_head:
+  {
+    \__brv_tp_size:nn {108} {108}
+    \gothfamily \color{rubrum}
+    \hbox_to_wd:nn { \linewidth } { \hfill Breviarium \hfill } \par
+    \__brv_tp_size:nn {58} {54}
+    \color{black}
+    \hbox_to_wd:nn { \linewidth } { \hfill Romano-Seraphicum \hfill } \par
+    \normalfont \__brv_tp_size:nn {18} {18}
+    \vskip 2em
+    \textsc { ex~decreto~SS.~Concilii~Tridentini~restitutum } \par
+    \vskip 2em
+  }
+\cs_new_protected:Npn \__brv_tp_rule:
+  { \hbox_to_wd:nn { \linewidth } { \hfil \vbox { \hrule width .5\linewidth } \hfil } }
+\NewDocumentCommand \brvvolumetitle { m }
+  {
+    \cleardoublepage
+    \group_begin:
+    \fp_set:Nn \l__brv_tp_fp { 1 }
+    \__brv_tp_fit:nnn { \gothfamily } {108} { Breviarium }
+    \__brv_tp_fit:nnn { \gothfamily } {58} { Romano-Seraphicum }
+    \__brv_tp_fit:nnn { \normalfont\scshape } {18}
+      { ex~decreto~SS.~Concilii~Tridentini~restitutum }
+    % the half-title
+    \thispagestyle{empty}
+    \begin{center} \__brv_tp_head: \end{center}
+    \newpage \thispagestyle{empty} \null \newpage
+    % the title
+    \thispagestyle{empty}
+    \vbox_to_ht:nn { \textheight }
+      {
+        \centering
+        \__brv_tp_head:
+        \__brv_tp_rule: \par
+        \vskip 1em \vfill
+        \__brv_tp_size:nn {24} {24}
+        { \color{rubrum} \bfseries \MakeUppercase { #1 } } \par
+        \vfill
+        \__brv_tp_rule: \par
+        \__brv_tp_size:nn {18} {18} \scshape
+        \vfill
+        Impressiones~Goretti \par
+        \vskip .1em
+        Ligneuspons~Virginiæ \par
+        \vskip .1em
+        MMXXVII \par
+      }
+    \newpage
+    % on its back
+    \thispagestyle{empty}
+    \vbox_to_ht:nn { .8\textheight }
+      {
+        \normalfont \normalsize
+        \vfill
+        \noindent 2027 \quad Public~domain. \par
+        \vfill
+        \noindent Impresso~in~mdccclxxxiij~(1883),~et~jure~ad~transcribendum~non~
+        renovato,~hic~textus~in~dominio~publico~est.~~Textus~originalis~
+        Romae~ex~typographia~Monaldi~et~Soc.~impressus~est.~~Non~nobis,~
+        Domine,~non~nobis,~sed~nomini~tuo~da~gloriam. \par
+      }
+    \newpage
+    \group_end:
+    \cleardoublepage \setcounter{page}{1}
+  }
+\ExplSyntaxOff
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% initials
 \usepackage{lettrine}
