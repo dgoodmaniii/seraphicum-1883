@@ -308,11 +308,34 @@ def book():
     held = {2: {'ic'}, 3: {'an'}, 4: {'cc', 'cl', 'an', 'bo'}, 5: {'st'}}
     vot_head = '\n* * *\n\n::: heading\n[OFFICIA VOTIVA.]{#officia-votiva .part}\n:::\n\n'
 
+    # Feasts a transfer can carry into a season whose Pars does not hold
+    # them (tools/transfer_sim.py, which writes the list): each Pars has
+    # them after its Proprium Sanctorum, in the order of the calendar
+    with open(os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                           'transferred-offices.json')) as f:
+        transfer = json.load(f)
+    heads = [(m.start(), m.group(0)) for m in
+             re.finditer(r'\{#[^\s}]+ \.(?:date|day|part)\}', p)]
+    def office(fid):
+        if fid == 'apparitio-bmv-immaculatae':
+            return u_lourdes
+        k = p.index('{#%s .' % fid)
+        nxt = next(h for (q, h) in heads if q > k)
+        return piece(p, p[k:p.index('}', k) + 1], nxt)
+    tr_head = ('\n* * *\n\n::: heading\n[FESTA TRANSLATA.]'
+               '{#festa-translata .part}\n:::\n\n')
+
     vols = {1: [parts['00-praefatio.md'], idx_psalms, idx_saints]}
     for n, (tem, san, sup) in seasonal.items():
         votiva = [vot_head] + [x for k in order if k not in held[n] for x in vot[k]]
         extra = [renovatio] if n == 3 else []
-        vols[n] = (common_head + tem + san + common_tail[:2] + extra + votiva
+        have = '\n'.join(tem + san + votiva + sup)
+        ids = [e['id'] for e in transfer.get(str(n), [])
+               if '{#%s .' % e['id'] not in have]
+        ids.sort(key=lambda i: (i == 'apparitio-bmv-immaculatae' and
+                                p.index('{#p965-b-joannae-valesiae .')) or p.index('{#%s .' % i))
+        translata = [tr_head] + [office(i) for i in ids] if ids else []
+        vols[n] = (common_head + tem + san + translata + common_tail[:2] + extra + votiva
                    + common_tail[2:] + sup)
         # every psalm after the Psalterium is given by its heading and
         # "Ut supra, N.", N its page in the Psalterium of the same volume
