@@ -7,7 +7,9 @@ one-volume edition (tools/to_latex.py, which is not changed by this).
   II.  Pars Hiemalis    III. Pars Verna
   IV.  Pars Aestiva     V.   Pars Autumnalis
 
-Each Pars holds the Kalendarium (alone of the front matter), the parts
+Each Pars holds, of the front matter, the Tabula temporaria festorum
+mobilium, the Kalendarium, the Observanda (the prayers before and after
+the Hours) and the Absolutiones et Benedictiones; then the parts
 said all the year (Psalterium, Commune
 Sanctorum, Officium B. Mariae in Sabbato, the Officia et Preces, the
 index of psalms, canticles and hymns), and its own season of the Proprium de Tempore, months of the
@@ -159,9 +161,15 @@ def book():
         '<!-- BEGIN SUPPLIED TEXT: Editorial cross-references. The offices of the Maternity',
         '{#bmv-reginae .date}'])
 
-    # the Kalendarium (alone of the front matter) opens each Pars
-    kal = slices(parts['00-praefatio.md'], ['{#kalendarium .', '{#rubricae-generales .'])[1]
-    common_head = [kal, parts['01-psalterium.md']]
+    # of the front matter each Pars has, in the order of the print, the
+    # Tabula temporaria festorum mobilium and the Kalendarium, then the
+    # prayers before and after the Hours (Observanda) and the
+    # Absolutiones et Benedictiones, which the Psalter and the Propers
+    # cite at every Matins
+    pr = slices(parts['00-praefatio.md'],
+                ['{#tabula-temporaria .', '{#rubricae-generales .', '{#observanda .'])
+    tab_kal, observanda = pr[1], pr[3]
+    common_head = [tab_kal, observanda, parts['01-psalterium.md']]
     # the index of psalms, canticles and hymns is in every volume; the
     # index of saints, which points into all four Partes, only in Vol. I
     idx_psalms, idx_saints = slices(parts['06-indices.md'], ['{#index-alphabeticus .part}'])
