@@ -114,6 +114,70 @@ def month_heading(s, marker):
     return '\n::: heading\n[' + m.group(1) + ']{.month}\n:::\n\n'
 
 
+
+def _psalm_key(line):
+    t = T.plain(line)
+    t = re.sub(r'[^a-zæœ ]', '', t.lower().replace('j', 'i'))
+    return ' '.join(t.split()[:5])
+
+
+def psalms_ut_supra(s, psalter, pages):
+    """In s (a repeated office), each psalm printed in full is reduced to
+    its heading and "Ut supra, N.", N its page in the Psalterium.  The
+    psalm is the heading's number, if its verses are in that psalm of the
+    Psalterium, or else the psalm of the Psalterium whose verse opens it."""
+    first, verses_of, cur = {}, {}, None
+    for line in psalter.split('\n'):
+        m = re.search(r'\{#(psalmus-\d+)\}', line)
+        if m:
+            cur = m.group(1)
+        if cur and '\\*' in line:
+            first.setdefault(_psalm_key(line), cur)
+            verses_of.setdefault(cur, set()).add(_psalm_key(line))
+    lines, out, i = s.split('\n'), [], 0
+    while i < len(lines):
+        line = lines[i]
+        out.append(line)
+        i += 1
+        if not re.search(r'\]\{[^}]*\.psalm\}', line):
+            continue
+        while i < len(lines) and lines[i].strip() != ':::':
+            out.append(lines[i])
+            i += 1
+        if i < len(lines):
+            out.append(lines[i])
+            i += 1
+        j, verses = i, []
+        while True:
+            k = j
+            while k < len(lines) and not lines[k].strip():
+                k += 1
+            if (k < len(lines) and '\\*' in lines[k]
+                    and not lines[k].startswith(('[Antiph', '::: '))):
+                verses.append(lines[k])
+                j = k + 1
+            else:
+                break
+        if not verses:
+            continue
+        m = re.search(r'Psalmus (\d+)', line)
+        tid = None
+        if m and any(_psalm_key(v) in verses_of.get('psalmus-' + m.group(1), ())
+                     for v in verses[:3]):
+            tid = 'psalmus-' + m.group(1)
+        else:
+            tid = next((first[_psalm_key(v)] for v in verses[:3]
+                        if _psalm_key(v) in first), None)
+        if not tid and m:
+            tid = 'psalmus-' + m.group(1)
+        if not tid or tid not in pages:
+            out.extend(lines[i:j])
+            i = j
+            continue
+        out += ['', '[[Ut supra,]{.rubric} %s.](#%s)' % (pages[tid][0], tid), '']
+        i = j
+    return '\n'.join(out)
+
 def book():
     parts = dict(T.read_parts())
     full = '\n\n'.join(parts[f] for f in T.FILES)
@@ -211,17 +275,18 @@ def book():
     }
     order = ['cc', 'ic', 'st', 'cl', 'an', 'bo']      # as in Rubr. pecul. 33
     held = {2: {'ic'}, 3: {'an'}, 4: {'cc', 'cl', 'an', 'bo'}, 5: {'st'}}
-    vot_head = ('\n* * *\n\n::: heading\n[OFFICIA VOTIVA.]{#officia-votiva .part}\n:::\n\n'
-                '*[ed.: the votive offices of the Order ([Rubr. pecul. 33](#rp-33)-35, '
-                '[166](#rp-166), [174](#rp-174), [199](#rp-199)) are said from the offices '
-                'of their feasts; those not in this volume are repeated here, with the '
-                'lessons of their Octaves.]*\n\n')
+    vot_head = '\n* * *\n\n::: heading\n[OFFICIA VOTIVA.]{#officia-votiva .part}\n:::\n\n'
 
     vols = {1: [parts['00-praefatio.md'], idx_psalms, idx_saints]}
     for n, (tem, san, sup) in seasonal.items():
         votiva = [vot_head] + [x for k in order if k not in held[n] for x in vot[k]]
         vols[n] = (common_head + tem + san + common_tail[:2] + votiva
                    + common_tail[2:] + sup)
+        # every psalm after the Psalterium is given by its heading and
+        # "Ut supra, N.", N its page in the Psalterium of the same volume
+        psal = parts['01-psalterium.md']
+        vols[n] = [x if x is psal else psalms_ut_supra(x, psal, pages)
+                   for x in vols[n]]
     return vols, pages, targets & ids_all
 
 
