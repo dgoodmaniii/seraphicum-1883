@@ -189,9 +189,39 @@ def book():
             [p_head, mh['aug'], aug28_sep3, sep4_nov25, nov26_28, nov29_dec2, octavae],
             [u_head, u_ros, u_mat, u_ck]),
     }
+    # Officia votiva (Rubr. pecul. 33-35, 166, 174, 199): said from the
+    # office of the feast as printed, the lessons of the ii. and iii.
+    # Nocturn in turn from the days of its Octave (for the Blessed
+    # Sacrament, the distribution of the Octave of Corpus Christi); each
+    # Pars repeats, after the Officia et Preces, the feasts (with their
+    # octave days) that it does not hold
+    def piece(text, a, b):
+        return slices(text, [a, b])[1]
+    vot = {
+        'cc': [piece(t, '{#in-festo-corporis-christi .feast}',
+                     '{#feria-vi-hebd-ii-post-pentecosten .day}')],
+        'ic': [piece(p, '{#p856-immaculata-conceptio .date}', '{#p862-b-joannae-de-signa .date}'),
+               piece(p, '{#p881-octava-immaculatae-conceptionis .date}', '{#p883-s-eusebii .date}')],
+        'st': [piece(p, '{#p1475-impressio-stigmatum .date}', '{#p1482-s-josephi-a-cupertino .date}')],
+        'cl': [piece(p, '{#p1385-s-clarae .date}', '{#p1391-b-petri-a-molleano .date}')],
+        'an': [piece(p, '{#p1229-s-antonii-de-padua .date}', '{#p1235-s-basilii .date}'),
+               piece(p, '{#p1247-octava-s-antonii .date}', '{#p1249-s-aloysii .date}')],
+        'bo': [piece(p, '{#p1308-s-bonaventurae .date}', '{#p1315-b-angelinae-de-marsciano .date}'),
+               piece(p, '{#p1326-octava-s-bonaventurae .date}', '{#p1328-s-mariae-magdalenae .date}')],
+    }
+    order = ['cc', 'ic', 'st', 'cl', 'an', 'bo']      # as in Rubr. pecul. 33
+    held = {2: {'ic'}, 3: {'an'}, 4: {'cc', 'cl', 'an', 'bo'}, 5: {'st'}}
+    vot_head = ('\n* * *\n\n::: heading\n[OFFICIA VOTIVA.]{#officia-votiva .part}\n:::\n\n'
+                '*[ed.: the votive offices of the Order ([Rubr. pecul. 33](#rp-33)-35, '
+                '[166](#rp-166), [174](#rp-174), [199](#rp-199)) are said from the offices '
+                'of their feasts; those not in this volume are repeated here, with the '
+                'lessons of their Octaves.]*\n\n')
+
     vols = {1: [parts['00-praefatio.md'], idx_psalms, idx_saints]}
     for n, (tem, san, sup) in seasonal.items():
-        vols[n] = common_head + tem + san + common_tail + sup
+        votiva = [vot_head] + [x for k in order if k not in held[n] for x in vot[k]]
+        vols[n] = (common_head + tem + san + common_tail[:2] + votiva
+                   + common_tail[2:] + sup)
     return vols, pages, targets & ids_all
 
 
