@@ -54,6 +54,7 @@
 \newattribute\brvheadattr
 \newattribute\brvshortattr
 \newattribute\brvinitattr
+\newattribute\brvverseattr
 \protected\def\brvheadmark{\brvheadattr=1\relax}
 \usepackage{luacode}
 \begin{luacode*}
@@ -84,6 +85,7 @@ end
 
 -- does a box hold an initial (a glyph set with \LettrineFontHook)?
 local initattr = luatexbase.attributes.brvinitattr
+local verseattr = luatexbase.attributes.brvverseattr
 local function hasinitial(b)
   for n in node.traverse(b.head) do
     if n.id == GLYPH and node.has_attribute(n, initattr) == 1 then return true end
@@ -225,7 +227,12 @@ function brvbreaks.buildpage(extrainfo)
           n.stretch, n.shrink = brvbreaks.line_stretch, brvbreaks.line_shrink
         end
       elseif n.subtype == PARSKIP then
-        n.stretch, n.shrink = brvbreaks.par_stretch, brvbreaks.par_shrink
+        if node.has_attribute(n, verseattr) == 1 then
+          -- between the lines of a stanza: as between lines
+          n.stretch, n.shrink = 0, 0
+        else
+          n.stretch, n.shrink = brvbreaks.par_stretch, brvbreaks.par_shrink
+        end
       end
     elseif pending then
       if n.id == PENALTY then
@@ -302,8 +309,21 @@ local function report(kind, page, where, n)
   texio.write_nl('log', string.format('BRVBREAK %s p.%s [pdf %d] %s: %s', kind,
     page, brvbreaks.count.pages, where, text(n, 60)))
 end
+-- A column that could be filled only by stretching its spaces more than
+-- \brvbreaks.maxratio times their stretch (a short pair of columns at the
+-- foot of a page, whose next stanza or heading does not fit) is
+-- stretched only so far; the rest of the space stays at its foot.
+brvbreaks.maxratio_cap = 3
+brvbreaks.count.capped = 0
 local function checkcol(col, page, where)
   brvbreaks.count.cols = brvbreaks.count.cols + 1
+  if col.glue_sign == 1 and col.glue_order == 0
+     and col.glue_set > brvbreaks.maxratio_cap then
+    texio.write_nl('log', string.format('BRVBREAK capped p.%s [pdf %d] %s: ratio %.2f',
+      page, brvbreaks.count.pages, where, col.glue_set))
+    col.glue_set = brvbreaks.maxratio_cap
+    brvbreaks.count.capped = brvbreaks.count.capped + 1
+  end
   local first, last = first_last(col)
   if last then
     local g = lastglyph(last)
@@ -378,8 +398,8 @@ function brvbreaks.summary()
   end
   local c = brvbreaks.count
   texio.write_nl('term and log', string.format(
-    'BRVBREAK summary: %d pages, %d columns; ending with a heading %d; beginning with a short last line %d; with an initial cut %d; largest stretch ratio %.2f (p.%s)',
-    c.pages, c.cols, c.head, c.short, c.initial, brvbreaks.maxratio, tostring(brvbreaks.maxpage)))
+    'BRVBREAK summary: %d pages, %d columns; ending with a heading %d; beginning with a short last line %d; with an initial cut %d; stretch capped in %d; largest stretch ratio %.2f (p.%s)',
+    c.pages, c.cols, c.head, c.short, c.initial, c.capped, brvbreaks.maxratio, tostring(brvbreaks.maxpage)))
 end
 \end{luacode*}
 \AddToHook{shipout/before}{\directlua{brvbreaks.check(\number\ShipoutBox,
@@ -570,9 +590,12 @@ end
 % continuation lines indented; the stanza is a block, with space before
 % and after it and (the filter puts \nopagebreak between its lines) not
 % broken across columns or pages.
+% (between its lines only the stretch of a line space, \brvverseattr;
+% the space between stanzas may stretch as between paragraphs)
 \NewDocumentEnvironment{versus}{}
-  {\par\addvspace{\glueexpr .5\baselineskip * \brvvspace \relax}}%
-  {\par\addvspace{\glueexpr .5\baselineskip * \brvvspace \relax}}
+  {\par\addvspace{\glueexpr (.5\baselineskip plus 1pt) * \brvvspace \relax}%
+   \brvverseattr=1\relax}%
+  {\par\addvspace{\glueexpr (.5\baselineskip plus 1pt) * \brvvspace \relax}}
 \NewDocumentCommand\versline{}{\ifvmode\noindent\fi\hangindent=1em\hangafter=1\relax}
 \NewDocumentEnvironment{brvcenter}{}{\par\begin{center}\setlength\parskip{0pt}}{\end{center}}
 \NewDocumentEnvironment{brvright}{}{\par\begin{flushright}}{\end{flushright}}
