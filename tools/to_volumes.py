@@ -24,11 +24,17 @@ Proprium Sanctorum and feasts of the Supplementum.
                 Sundays after Pentecost (pp. 811 ff. of the print)
     Autumnalis  that Saturday to Advent, with the homilies
   Proprium Sanctorum: the dates on which a season can begin vary with
-  Easter, so the saints of those weeks are printed in both volumes:
+  Easter, so the saints of those weeks are printed in both volumes, with
+  a few days more for feasts transferred across the boundary and for
+  texts the first days take "ut supra" from the days before:
     Hiemalis    26 November - 14 March   (Lent: 7 February - 14 March)
-    Verna        7 February - 20 June    (Trinity: 16 May - 20 June)
-    Aestiva     16 May - 3 September     (September: 28 August - 3 Sept.)
-    Autumnalis  28 August - 2 December   (Advent: 26 November - 2 Dec.)
+    Verna       31 January - 20 June     (Trinity: 16 May - 20 June)
+    Aestiva      8 May - 3 September     (September: 28 August - 3 Sept.)
+    Autumnalis  25 August - 2 December   (Advent: 26 November - 2 Dec.)
+  The Verna has also the Chair of St Peter at Rome (18 January), which
+  the Chair at Antioch (22 February) repeats, and the rite of the renewal
+  of vows (16 April); the Verna and the Aestiva have, after 25 May, the
+  ninth lesson of St Francis (4 October), which the Translation takes.
   The octaves kept by the Third Order (25 August - 26 November) are in
   the Aestiva and the Autumnalis.
 
@@ -197,22 +203,44 @@ def book():
     p = parts['03-proprium-sanctorum.md']
     marks = ['[]{#festa-novembris}[FESTA NOVEMBRIS.]{.month}',
              '{#p847-s-francisci-xaverii .date}',            # 3 Dec.
+             '{#p942-b-ludovicae-albertoniae .date}',        # 31 Jan.
              '{#p959-b-antonii-de-stronconio .date}',        # 7 Feb.
              '{#p1022-commemoratio-reliquiarum .date}',      # 15 Mar.
+             '{#p1144-apparitio-s-michaelis .date}',         # 8 May
              '{#p1159-s-joannis-nepomuceni .date}',          # 16 May
+             '{#p1191-s-philippi-nerii .date}',              # 26 May
              '{#p1249-s-aloysii .date}',                     # 21 Jun.
+             '{#p1421-s-ludovici-regis .day}',               # 25 Aug.
              '{#p1427-s-augustini .date}',                   # 28 Aug.
              '{#p1440-s-rosae-viterbiensis .date}',          # 4 Sep.
              '{#p1643-s-leonardi-a-portu-mauritio .date}',   # 26 Nov.
              '{#octavae-tertii-ordinis .part}']
-    (p_head, nov29_dec2, dec3_feb6, feb7_mar14, mar15_may15, may16_jun20,
-     jun21_aug27, aug28_sep3, sep4_nov25, nov26_28, octavae) = slices(p, marks)
+    (p_head, nov29_dec2, dec3_jan30, jan31_feb6, feb7_mar14, mar15_may7,
+     may8_may15, may16_may25, may26_jun20, jun21_aug24, aug25_aug27,
+     aug28_sep3, sep4_nov25, nov26_28, octavae) = slices(p, marks)
     # 29 Nov. - 2 Dec. after 26-28 Nov.: without its own "Festa Novembris"
     nov_line = '[]{#festa-novembris}[FESTA NOVEMBRIS.]{.month}\n\n['
     assert nov29_dec2.count(nov_line) == 1
     nov29_dec2 = nov29_dec2.replace(nov_line, '[]{#festa-novembris}[')
     mh = {k: month_heading(p, m) for k, m in
-          (('feb', marks[2]), ('may', marks[4]), ('aug', marks[6]), ('nov', marks[8]))}
+          (('may', marks[5]), ('aug', marks[9]), ('nov', marks[12]))}
+    # texts a Pars cites from a day it does not hold: in the Verna the
+    # Chair of St Peter at Rome (18 Jan.; the Chair at Antioch, 22 Feb.,
+    # is said "as in Cathedra Romana", and the commemoration of St Paul
+    # is printed there); in the Verna and the Aestiva the ninth lesson
+    # of St Francis (4 Oct.), which the Translation (25 May) takes
+    jan18 = '{#p913-cathedra-s-petri-romae .date}'
+    cathedra = (month_heading(p, jan18)
+                + slices(p, [jan18, '{#p917-s-canuti .date}'])[1])
+    k = p.index('{#p1525-s-p-n-francisci .date}')
+    head = p[p.rindex('::: heading', 0, k):p.index('\n:::\n', k) + 5]
+    head = re.sub(r'\[\]\{#[^}]*\}', '', re.sub(r'\{#[^\s}]+ \.', '{.', head))
+    k = p.index('[]{#s-p-n-francisci-lectio-ix}')
+    lesson = p[p.rindex('::: heading', 0, k):p.index('\n[Te Deum', k)]
+    francis9 = '\n' + head + '\n\n' + lesson + '\n\n'
+    # the rite of the renewal of vows (16 Apr.), cited in the Verna
+    renovatio = slices(parts['00-praefatio.md'], ['{#ritus-renovationis-professionis .',
+                                                  '{#decretum-ministri-generalis .'])[1]
     # Supplementum
     u = parts['07-supplementum.md']
     u_head, u_feb9, u_may22, u_ros, u_ck, u_hf, u_lourdes, u_mat, u_reg = slices(u, [
@@ -241,16 +269,19 @@ def book():
                    idx_psalms]
     seasonal = {
         2: ([t_head, t_hiem],
-            [p_head, mh['nov'], nov26_28, nov29_dec2, dec3_feb6, feb7_mar14],
+            [p_head, mh['nov'], nov26_28, nov29_dec2, dec3_jan30, jan31_feb6, feb7_mar14],
             [u_head, u_hf, u_feb9, u_lourdes]),
         3: ([t_head, t_verna],
-            [p_head, mh['feb'], feb7_mar14, mar15_may15, may16_jun20],
+            [p_head, cathedra, jan31_feb6, feb7_mar14, mar15_may7, may8_may15,
+             may16_may25, francis9, may26_jun20],
             [u_head, u_feb9, u_lourdes, u_may22, u_reg]),
         4: ([t_head, t_aest, t_hom],
-            [p_head, mh['may'], may16_jun20, jun21_aug27, aug28_sep3, octavae],
+            [p_head, mh['may'], may8_may15, may16_may25, francis9, may26_jun20,
+             jun21_aug24, aug25_aug27, aug28_sep3, octavae],
             [u_head, u_may22, u_reg]),
         5: ([t_head, t_aut, t_hom],
-            [p_head, mh['aug'], aug28_sep3, sep4_nov25, nov26_28, nov29_dec2, octavae],
+            [p_head, mh['aug'], aug25_aug27, aug28_sep3, sep4_nov25, nov26_28, nov29_dec2,
+             octavae],
             [u_head, u_ros, u_mat, u_ck]),
     }
     # Officia votiva (Rubr. pecul. 33-35, 166, 174, 199): said from the
@@ -280,7 +311,8 @@ def book():
     vols = {1: [parts['00-praefatio.md'], idx_psalms, idx_saints]}
     for n, (tem, san, sup) in seasonal.items():
         votiva = [vot_head] + [x for k in order if k not in held[n] for x in vot[k]]
-        vols[n] = (common_head + tem + san + common_tail[:2] + votiva
+        extra = [renovatio] if n == 3 else []
+        vols[n] = (common_head + tem + san + common_tail[:2] + extra + votiva
                    + common_tail[2:] + sup)
         # every psalm after the Psalterium is given by its heading and
         # "Ut supra, N.", N its page in the Psalterium of the same volume
