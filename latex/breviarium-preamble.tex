@@ -59,7 +59,8 @@
   Ligatures      = {Common},
   RawFeature     = {fallback=brvfallback}]
 % Gothic (blackletter) for the large headings: yfonts' Gothisch, OTF.
-\newfontfamily\gothfamily{ygoth.otf}[RawFeature={fallback=brvgothfallback}]
+% (without its historical ligatures and stylistic set 11)
+\newfontfamily\gothfamily{ygoth.otf}[RawFeature={fallback=brvgothfallback}, RawFeature=-hlig, RawFeature=-ss11]
 \newfontfamily\symbolafamily{Symbola}
 
 \usepackage[latin]{babel}
