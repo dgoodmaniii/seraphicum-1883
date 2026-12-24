@@ -141,6 +141,16 @@ The rest of the book was checked automatically for other non-text graphics, and 
 - Page numbers in references are those of the LaTeX edition. A link text that ends in a page number of the 1883 print has that number replaced by `\pageref` to the link's target (5,103 places), so the print's own wrong page numbers are mended too. Numbers of rules, tables, responsories and ordinals are left as they are.
 - Every heading is a template heading (`\DeclareInstance{heading}…`), with a level from −1 (part) to 5 (lesson, hymn, psalm…), and the PDF is tagged (`\DocumentMetadata{… tagging=on}`, PDF 2.0, PDF/UA-2). Rank, source, citation and variant lines are set as further lines of the heading they qualify. Parts, titles, months, seasons, dates, days and feasts appear in the PDF bookmarks.
 
+### Column and page breaks
+
+The preamble (Lua code under "breaks") controls where columns and pages break:
+
+- No break comes between a heading and the text it heads. This includes any anchors or labels in between, and the first two lines of that text.
+- No break leaves only the last line of a paragraph at the top of a column when that line is shorter than half the measure.
+- No break comes within the two lines that a lettrine spans.
+- The space left at the foot of a column is spread over the whole column. Every space between lines may stretch by up to 0.3 pt (or shrink by 0.1 pt), a space between paragraphs by up to 1 pt (or 0.3 pt), and the space before a heading by what its style allows. The space after a heading, and the line space within a lettrine, never change, so no more space is ever added after a heading than before it.
+- Each compilation writes a check to its log (lines beginning `BRVBREAK`). It counts the columns that still end with a heading, begin with a short last line or cut a lettrine, and writes the space added or taken away in each column to `<job>.brkstats`.
+
 ### Edition in five volumes
 
 The same text is also built as five volumes, in [latex/volumes/](latex/volumes/) (`python3 tools/to_volumes.py`, then `tools/compile_volumes.sh`). The one-volume edition is not changed by it.

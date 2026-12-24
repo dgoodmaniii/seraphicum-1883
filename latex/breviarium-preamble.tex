@@ -36,6 +36,356 @@
 \clubpenalty=500 \widowpenalty=500
 \raggedbottom
 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% breaks
+% Column and page breaks.
+% (1) No break between a heading and the text it heads.
+% (2) No break that leaves only the last line of a paragraph at the top
+%     of a column, when that line is shorter than half the measure: after
+%     each paragraph is broken into lines, the break before such a line
+%     is forbidden (\brvbreaks.shortlast, below).
+% The space then left at the foot of a column is spread over the
+% column's stretchable space (between paragraphs, before headings and
+% around stanzas; never after a heading).
+% \brvbreakcheck (in the log, lines "BRVBREAK") reports every column or
+% page that still ends with a heading or begins with such a short line.
+% no reward for a break before a heading (LaTeX's \@secpenalty, -300):
+% with the column's space able to stretch, it would end columns early
+\makeatletter \@secpenalty=0 \makeatother
+\newattribute\brvheadattr
+\newattribute\brvshortattr
+\newattribute\brvinitattr
+\protected\def\brvheadmark{\brvheadattr=1\relax}
+\usepackage{luacode}
+\begin{luacode*}
+brvbreaks = brvbreaks or {}
+local HLIST, VLIST, RULE = node.id('hlist'), node.id('vlist'), node.id('rule')
+local GLUE, PENALTY, GLYPH = node.id('glue'), node.id('penalty'), node.id('glyph')
+local headattr = luatexbase.attributes.brvheadattr
+local shortattr = luatexbase.attributes.brvshortattr
+local PARFILL = 15   -- glue subtypes: leftskip 8, rightskip 9, parfillskip 15
+local LINE = 1       -- hlist subtype of a line of a paragraph
+
+-- the natural width of a line's text, without its left/right skips and
+-- the \parfillskip
+local function textwidth(line)
+  local w = 0
+  for n in node.traverse(line.head) do
+    if n.id == GLUE then
+      if n.subtype ~= 8 and n.subtype ~= 9 and n.subtype ~= PARFILL then
+        w = w + n.width
+      end
+    else
+      local nw = node.dimensions(n, n.next)
+      w = w + nw
+    end
+  end
+  return w
+end
+
+-- does a box hold an initial (a glyph set with \LettrineFontHook)?
+local initattr = luatexbase.attributes.brvinitattr
+local function hasinitial(b)
+  for n in node.traverse(b.head) do
+    if n.id == GLYPH and node.has_attribute(n, initattr) == 1 then return true end
+    if (n.id == HLIST or n.id == VLIST) and n.head and hasinitial(n) then return true end
+  end
+  return false
+end
+brvbreaks.hasinitial = hasinitial
+local INITLINES = 2   -- the lines an initial spans (\DefaultLines)
+
+function brvbreaks.shortlast(head, groupcode)
+  local last, nlines, first = nil, 0, nil
+  for n in node.traverse_id(HLIST, head) do
+    if n.subtype == LINE then
+      nlines = nlines + 1; last = n
+      if not first then first = n end
+    end
+  end
+  -- (3) a paragraph that begins with an initial is not broken within
+  -- the lines the initial spans
+  if first and nlines >= 2 and hasinitial(first) then
+    node.set_attribute(first, initattr, 1)
+    if brvbreaks.enforce ~= false then
+      local k, n = 1, first.next
+      while n and k < INITLINES do
+        if n.id == HLIST and n.subtype == LINE then k = k + 1
+        elseif n.id == PENALTY then n.penalty = 10000 end
+        n = n.next
+      end
+      -- a two-line paragraph has no penalty node if none was needed
+      local second = first.next
+      while second and not (second.id == HLIST and second.subtype == LINE) do
+        second = second.next
+      end
+      if second and second.prev and second.prev.id ~= PENALTY then
+        local pen = node.new(PENALTY); pen.penalty = 10000
+        head = node.insert_before(head, second, pen)
+      end
+    end
+  end
+  if nlines < 2 then return head end
+  if textwidth(last) >= 0.5 * tex.hsize then return head end
+  node.set_attribute(last, shortattr, 1)
+  if brvbreaks.enforce == false then return head end
+  local found, p = false, last.prev
+  while p and not (p.id == HLIST and p.subtype == LINE) do
+    if p.id == PENALTY then p.penalty = 10000; found = true end
+    p = p.prev
+  end
+  if not found then
+    local pen = node.new(PENALTY); pen.penalty = 10000
+    head = node.insert_before(head, last, pen)
+  end
+  return head
+end
+luatexbase.add_to_callback('post_linebreak_filter', brvbreaks.shortlast,
+  'brvbreaks.shortlast')
+
+-- (1) after a heading, no break until the first line of the text it
+-- heads: the page builder's contributions are scanned before they move
+-- to the page, and every breakpoint between a heading and the next box
+-- that is not a heading is forbidden (a penalty of 10000, or one
+-- inserted before a glue that could be broken at).  Anchors, labels and
+-- marks between a heading and its text otherwise make the glue after
+-- them a legal breakpoint.
+local KERN = node.id('kern')
+local function isheading(n)
+  local g
+  if n.id == GLYPH then return node.has_attribute(n, headattr) == 1 end
+  for m in node.traverse(n.head) do
+    local x
+    if m.id == GLYPH then x = m
+    elseif (m.id == HLIST or m.id == VLIST) and m.head then
+      x = nil
+      -- the last glyph of a nested box
+      local function last(b)
+        local r
+        for y in node.traverse(b.head) do
+          if y.id == GLYPH then r = y
+          elseif (y.id == HLIST or y.id == VLIST) and y.head then
+            local z = last(y); if z then r = z end
+          end
+        end
+        return r
+      end
+      x = last(m)
+    end
+    if x then g = x end
+  end
+  return g ~= nil and node.has_attribute(g, headattr) == 1
+end
+brvbreaks.isheading = isheading
+local function isbox(n)
+  return n.id == HLIST or n.id == VLIST or n.id == RULE
+end
+-- is the list (from its tail backwards) after a heading, with no text
+-- box since?
+local function pending_after(tail)
+  local n = tail
+  while n do
+    if isbox(n) then return n.id ~= RULE and isheading(n) end
+    n = n.prev
+  end
+  return false
+end
+-- The space that fills a column is spread over the whole column: every
+-- space between lines may stretch (or shrink) a little, a space
+-- between paragraphs more, and the space before a heading as it is set
+-- (\__brv_heading:nnnnnn).  The space after a heading, and the space
+-- between the lines an initial spans, keep their size.
+local pt = 65536
+brvbreaks.line_stretch, brvbreaks.line_shrink = .3 * pt, .1 * pt
+brvbreaks.par_stretch,  brvbreaks.par_shrink  = 1 * pt, .3 * pt
+local BASELINESKIP, LINESKIP, PARSKIP = 2, 1, 3
+local function lastbox(n)
+  while n do
+    if isbox(n) then return n end
+    if n.id == GLUE and n.subtype == PARSKIP then return nil end
+    n = n.prev
+  end
+end
+function brvbreaks.buildpage(extrainfo)
+  local head = tex.lists.contrib_head
+  if not head then return end
+  local pagehead = tex.lists.page_head
+  local pending = pagehead and pending_after(node.tail(pagehead)) or false
+  local n = head
+  while n do
+    local nxt = n.next
+    if isbox(n) then
+      pending = n.id ~= RULE and isheading(n)
+    elseif n.id == GLUE and not pending and n.stretch_order == 0
+           and n.shrink_order == 0 then
+      if n.subtype == BASELINESKIP or n.subtype == LINESKIP then
+        local b = lastbox(n.prev)
+        if b and b.id == HLIST and node.has_attribute(b, initattr) == 1 then
+          n.stretch, n.shrink = 0, 0
+        else
+          n.stretch, n.shrink = brvbreaks.line_stretch, brvbreaks.line_shrink
+        end
+      elseif n.subtype == PARSKIP then
+        n.stretch, n.shrink = brvbreaks.par_stretch, brvbreaks.par_shrink
+      end
+    elseif pending then
+      if n.id == PENALTY then
+        if n.penalty < 10000 then n.penalty = 10000 end
+      elseif n.id == GLUE then
+        n.stretch = 0
+        if n.subtype == BASELINESKIP or n.subtype == LINESKIP
+           or n.subtype == PARSKIP then n.shrink = 0 end
+        local p = n.prev
+        if p and p.id ~= GLUE and p.id ~= PENALTY then
+          local pen = node.new(PENALTY); pen.penalty = 10000
+          node.insert_before(head, n, pen)
+        elseif not p and pagehead then
+          local tl = node.tail(pagehead)
+          if tl and tl.id ~= GLUE and tl.id ~= PENALTY then
+            local pen = node.new(PENALTY); pen.penalty = 10000
+            pen.next = n; n.prev = pen
+            head = pen
+            tex.lists.contrib_head = pen
+          end
+        end
+      end
+    end
+    n = nxt
+  end
+end
+luatexbase.add_to_callback('buildpage_filter', brvbreaks.buildpage,
+  'brvbreaks.buildpage')
+
+-- the checker
+local function lastglyph(n)
+  local g
+  if n.id == GLYPH then return n end
+  if n.id == HLIST or n.id == VLIST then
+    for m in node.traverse(n.head) do
+      local x = lastglyph(m)
+      if x then g = x end
+    end
+  end
+  return g
+end
+local function text(n, max)
+  local t = {}
+  local function walk(m)
+    for x in node.traverse(m) do
+      if #t >= max then return end
+      if x.id == GLYPH then
+        local c = x.char
+        if c < 0xF0000 then t[#t+1] = utf8.char(c) end
+      elseif x.id == GLUE then t[#t+1] = ' '
+      elseif (x.id == HLIST or x.id == VLIST) and x.head then walk(x.head) end
+    end
+  end
+  walk(n.head)
+  return table.concat(t)
+end
+local function content(n)
+  return n.id == HLIST or n.id == VLIST or n.id == RULE
+end
+local function first_last(box)
+  local first, last
+  for n in node.traverse(box.head) do
+    if content(n) then
+      if not first then first = n end
+      last = n
+    end
+  end
+  return first, last
+end
+brvbreaks.count = { head = 0, short = 0, initial = 0, pages = 0, cols = 0 }
+brvbreaks.maxratio = 0
+local function report(kind, page, where, n)
+  brvbreaks.count[kind] = brvbreaks.count[kind] + 1
+  texio.write_nl('log', string.format('BRVBREAK %s p.%s [pdf %d] %s: %s', kind,
+    page, brvbreaks.count.pages, where, text(n, 60)))
+end
+local function checkcol(col, page, where)
+  brvbreaks.count.cols = brvbreaks.count.cols + 1
+  local first, last = first_last(col)
+  if last then
+    local g = lastglyph(last)
+    if g and node.has_attribute(g, headattr) == 1 then
+      report('head', page, where, last)
+    end
+  end
+  if last and last.id == HLIST and last.subtype == LINE
+     and node.has_attribute(last, initattr) == 1 then
+    report('initial', page, where, last)
+  end
+  if first and first.id == HLIST and node.has_attribute(first, shortattr) == 1 then
+    report('short', page, where, first)
+  end
+  if col.glue_sign == 1 and col.glue_order == 0 and col.glue_set > brvbreaks.maxratio then
+    brvbreaks.maxratio = col.glue_set
+    brvbreaks.maxpage = page
+  end
+  -- the space added (or taken away) in the column, in all and in its
+  -- largest single gap
+  local total, gap, nstretch = 0, 0, 0
+  if col.glue_order == 0 and col.glue_sign ~= 0 then
+    for g in node.traverse_id(GLUE, col.head) do
+      local d = col.glue_sign == 1 and col.glue_set * g.stretch
+                or -col.glue_set * g.shrink
+      if g.stretch_order ~= 0 or g.shrink_order ~= 0 then d = 0 end
+      total = total + d
+      if math.abs(d) > math.abs(gap) then gap = d end
+      if d ~= 0 then nstretch = nstretch + 1 end
+    end
+  end
+  local st = brvbreaks.stats
+  local pt = 65536
+  st[#st+1] = string.format('%s\t%d\t%s\t%.2f\t%.2f\t%d\t%.2f',
+    page, brvbreaks.count.pages, where, total / pt, gap / pt, nstretch,
+    col.glue_sign == 1 and col.glue_set or (col.glue_sign == 2 and -col.glue_set or 0))
+end
+brvbreaks.stats = {}
+function brvbreaks.check(boxnum, textwidth, colsep, page)
+  local box = tex.getbox(boxnum)
+  if not box then return end
+  brvbreaks.count.pages = brvbreaks.count.pages + 1
+  local cw = (textwidth - colsep) / 2
+  local cols = 0
+  local function walk(b)
+    for n in node.traverse(b.head) do
+      if n.id == HLIST and n.head then
+        -- a row of columns: two vlists of the column width
+        local vs = {}
+        for m in node.traverse_id(VLIST, n.head) do
+          if math.abs(m.width - cw) < 65536 then vs[#vs+1] = m end
+        end
+        if #vs == 2 then
+          cols = cols + 1
+          checkcol(vs[1], page, 'col ' .. cols .. 'L')
+          checkcol(vs[2], page, 'col ' .. cols .. 'R')
+        else
+          walk(n)
+        end
+      elseif n.id == VLIST and n.head then
+        walk(n)
+      end
+    end
+  end
+  walk(box)
+end
+function brvbreaks.summary()
+  local f = io.open(tex.jobname .. '.brkstats', 'w')
+  if f then
+    f:write('page\tpdf\tcolumn\tadded\tlargestgap\tgaps\tratio\n')
+    f:write(table.concat(brvbreaks.stats, '\n'), '\n'); f:close()
+  end
+  local c = brvbreaks.count
+  texio.write_nl('term and log', string.format(
+    'BRVBREAK summary: %d pages, %d columns; ending with a heading %d; beginning with a short last line %d; with an initial cut %d; largest stretch ratio %.2f (p.%s)',
+    c.pages, c.cols, c.head, c.short, c.initial, brvbreaks.maxratio, tostring(brvbreaks.maxpage)))
+end
+\end{luacode*}
+\AddToHook{shipout/before}{\directlua{brvbreaks.check(\number\ShipoutBox,
+  \number\textwidth, \number\columnsep, "\thepage")}}
+\AddToHook{enddocument/afterlastpage}{\directlua{brvbreaks.summary()}}
+
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% fonts
 \usepackage{fontspec}
 % The signs of the cross (☩ ✠ ☨; the Greek cross ✚ of the Markdown is set
@@ -197,7 +547,7 @@
 \setlength\DefaultNindent{0pt}
 \setlength\DefaultSlope{0pt}
 % Initials: red, in the Gothic font.
-\renewcommand\LettrineFontHook{\gothfamily\color{rubrum}}
+\renewcommand\LettrineFontHook{\gothfamily\color{rubrum}\brvinitattr=1\relax}
 % Initials are slightly oversized so that their tops line up with the
 % ascenders of the first line (Alegreya: cap height .646 em,
 % ascenders .742 em), not merely with its capitals.  Unscaled, an
@@ -393,7 +743,7 @@
         , level               = #2
         , before-vspace       = \glueexpr (#3) * \brvvspace \relax
         , after-vspace        = \glueexpr (#4) * \brvvspace \relax
-        , heading-decls       = \normalfont \centering #5
+        , heading-decls       = \normalfont \centering \brvheadmark #5
         , mark-cmd            = \InsertMark{brv}{##1}
         , headformat-instance = brv-centred
       }
@@ -467,7 +817,7 @@
     , start-code          = \clearpage
     , after-penalty-vspace = 4mm
     , after-vspace        = 6mm plus 2mm
-    , heading-decls       = \normalfont \centering
+    , heading-decls       = \normalfont \centering \brvheadmark
                             \gothfamily \fontsize{16.9pt}{20.4pt}\selectfont
     , mark-cmd            = \InsertMark{brv}{#1}
     , headformat-instance = brv-centred
@@ -485,7 +835,7 @@
         , start-code          = \clearpage
         , after-penalty-vspace = 4mm
         , after-vspace        = 6mm plus 2mm
-        , heading-decls       = \normalfont \centering #3
+        , heading-decls       = \normalfont \centering \brvheadmark #3
         , mark-cmd            = \InsertMark{brv}{##1}
         , headformat-instance = brv-centred
       }
