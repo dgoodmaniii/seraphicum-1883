@@ -416,7 +416,7 @@ def main():
     if missing:
         print('link targets not found:', missing, file=sys.stderr)
     out = pandoc_latex(s, targets & ids)
-    head = HEAD.replace('@TOOL@', 'to_latex.py') + '\\begin{document}\n\\brvfrontmatter\n\\brvvolumetitle{Volumen Solum}\n'
+    head = HEAD.replace('@TOOL@', 'to_latex.py') + '\\begin{document}\n\\brvfrontmatter\n\\brvvolumetitle{Volumen Unicum}\n'
     tail = '\n\\end{document}\n'
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     open(OUT, 'w', encoding='utf-8').write(head + out + tail)
