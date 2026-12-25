@@ -55,7 +55,7 @@ OUTDIR = os.path.join(T.ROOT, 'latex', 'volumes')
 
 VOLUMES = [
     # number, file name, title on the title page, form in references
-    (1, 'I', 'Pars Introducens', 'Volumen I', 'P. Introducens'),
+    (1, 'I', 'Prologus', 'Volumen I', 'Prologus'),
     (2, 'II', 'Pars Hiemalis', 'Volumen II', 'P. Hiemalis'),
     (3, 'III', 'Pars Verna', 'Volumen III', 'P. Verna'),
     (4, 'IV', 'Pars Æstiva', 'Volumen IV', 'P. Æstiva'),
